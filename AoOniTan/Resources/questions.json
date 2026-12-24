@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T13:24:40Z",
+ "generatedAt": "2026-12-24T14:26:41Z",
  "questions": [
   {
    "id": "g3-yomi-01",
@@ -17,7 +17,9 @@
    "en": "To console a weeping broccoli, Ao-Oni rapped until dawn. Very gently.",
    "note": "「慰める」はつらい気持ちをやわらげること。音読みは「イ」（慰問・慰安）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yomi-02",
@@ -34,7 +36,9 @@
    "en": "At the morning assembly, the principal composed a tanka about his own socks. It was quite moving.",
    "note": "「詠む」は詩や歌をつくること。音読みは「エイ」（詠嘆・朗詠）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yomi-03",
@@ -51,7 +55,9 @@
    "en": "The pudding in the fridge was quietly delighted to be the only thing properly chilled.",
    "note": "「悦に入る」は、思いどおりになって一人で満足すること。（喜悦・満悦）",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yomi-04",
@@ -68,7 +74,9 @@
    "en": "Even on a stormy night, Ao-Oni's sleeping face remained serene. His horns, however, were glowing.",
    "note": "「穏やか」は静かで落ち着いているようす。音読みは「オン」（平穏・穏便）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yomi-05",
@@ -85,7 +93,9 @@
    "en": "Every morning, my brother has a sincere argument with his imaginary girlfriend.",
    "note": "「架空」は、実際にはなく想像でつくったもの。訓読みは「かける・かかる」（橋を架ける）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yomi-06",
@@ -102,7 +112,9 @@
    "en": "Our pigeon returns every other week, bows once at the door, and leaves.",
    "note": "「隔週」は一週おき。訓読みは「へだてる・へだたる」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yomi-07",
@@ -119,7 +131,9 @@
    "en": "The teacher hurriedly wiped the blackboard. What he wiped, it turned out, was a cloud outside the window.",
    "note": "「慌てる」は急なことにうろたえること。音読みは「コウ」（恐慌）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yomi-08",
@@ -136,7 +150,9 @@
    "en": "At three sharp, the construction robot always takes a break for green tea.",
    "note": "「憩」は「いこい・いこう」とも読む（憩いの場）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-kaki-01",
@@ -153,7 +169,9 @@
    "en": "In the park at dusk, Ao-Oni's back was full of melancholy. The cause: his wallet.",
    "note": "「哀愁」はもの悲しい感じ。「哀」は「あわれ・あわれむ」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-kaki-02",
@@ -170,7 +188,9 @@
    "en": "Deep in the fridge, the expired condiments throw a banquet every night.",
    "note": "「宴」は「うたげ」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-kaki-03",
@@ -187,7 +207,9 @@
    "en": "At the café, Grandma eats her spaghetti napolitan one noodle at a time, over three hours.",
    "note": "「喫」は飲む・味わうの意味（喫茶・満喫）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-kaki-04",
@@ -204,7 +226,9 @@
    "en": "To my little brother, the greatest threat is not homework but our mother's humming.",
    "note": "「脅威」はおびやかすもの。「驚異」はおどろくべきこと。意味で書き分ける。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-kaki-05",
@@ -221,7 +245,9 @@
    "en": "At his first matchmaking meeting, Ao-Oni was so nervous he poured tea on his own horn.",
    "note": "「緊」はきつくしめる意味（緊急・緊密）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-kaki-06",
@@ -238,7 +264,9 @@
    "en": "Leaving the house on a rainy day with a frying pan instead of an umbrella is not, strictly speaking, wise.",
    "note": "「賢明」はかしこく正しい判断ができること。「懸命」は力をつくすこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-kaki-07",
@@ -255,7 +283,9 @@
    "en": "Most of that greengrocer's clientele are the neighborhood crows.",
    "note": "「顧」は「かえりみる」とも読む（顧問・回顧）。「雇」はやとう。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-kaki-08",
@@ -272,7 +302,9 @@
    "en": "When Dad sings enka at karaoke, about three souls leave through his mouth.",
    "note": "音読みは「コン」（商魂・霊魂）。部首は「鬼（おに）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-okuri-01",
@@ -289,7 +321,9 @@
    "en": "Every morning, Ao-Oni hangs a towel on his horn.",
    "note": "「掛ける」「掛かる」。送りがなは活用する部分から。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-okuri-02",
@@ -306,7 +340,9 @@
    "en": "Having eaten his fill, the principal loosened his belt mid-meeting.",
    "note": "「緩める」「緩む」「緩い」。音読みは「カン」（緩和・緩慢）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-okuri-03",
@@ -323,7 +359,9 @@
    "en": "The neighbor's cat threatens my standing as the household's champion napper.",
    "note": "「脅かす」は「おびやかす」とも「おどかす」とも読む。「脅す」は「おどす」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-doukun-01",
@@ -340,7 +378,9 @@
    "en": "The teacher's hunches are always right, especially about second helpings at lunch.",
    "note": "「勘」は直感のこと（勘がいい・勘定）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-doukun-02",
@@ -357,7 +397,9 @@
    "en": "Once my brother decides something, he sees it through to the end: quitting after three days.",
    "note": "「貫徹」はやりとおすこと。「貫」は「つらぬく」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-doukun-03",
@@ -374,7 +416,9 @@
    "en": "Ao-Oni is terrible at telling ghost stories. He's always the one crying at the end.",
    "note": "「怪談」はおばけの話。「怪」は「あやしい」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-doukun-04",
@@ -391,7 +435,9 @@
    "en": "I now recall, with deep remorse, having eaten all of yesterday's curry.",
    "note": "「悔恨」は自分のしたことを悔やむこと。「悔」は「くいる・くやむ」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-jukugo-01",
@@ -409,7 +455,9 @@
    "en": "Ao-Oni's diary captures life's joys and sorrows in just three lines.",
    "note": "「哀（かなしみ）」と「歓（よろこび）」で、反対の意味の字を重ねた熟語。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-jukugo-02",
@@ -427,7 +475,9 @@
    "en": "When we aired out the classroom, the teacher's sleep-talking drifted out with the breeze.",
    "note": "「気を換える」で、下の字が上の字の目的語になっている。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-jukugo-03",
@@ -445,7 +495,9 @@
    "en": "Grandpa's old tales vary wildly in pace; he falls asleep three times along the way.",
    "note": "「緩（ゆるやか）」と「急（はやい）」で、反対の意味の字を重ねている。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-jukugo-04",
@@ -463,7 +515,9 @@
    "en": "An ominous singing voice drifts over from the school kitchen.",
    "note": "「不」が「穏（おだやか）」を打ち消している。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-jukugo-05",
@@ -481,7 +535,9 @@
    "en": "My brother signed a summer-only contract with a rhinoceros beetle.",
    "note": "「契（ちぎる）」も「約（約束する）」も似た意味の字。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yoji-01",
@@ -498,7 +554,9 @@
    "en": "In a single minute, Ao-Oni will show you joy, anger, sorrow, and pleasure. All of them.",
    "note": "「喜怒哀楽」は、喜び・怒り・哀しみ・楽しみのさまざまな感情。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yoji-02",
@@ -515,7 +573,9 @@
    "en": "Tanaka, our class rep, becomes a one-person army—but only during cleaning time.",
    "note": "「一騎当千」は、一人で千人を相手にできるほど強いこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yoji-03",
@@ -532,7 +592,9 @@
    "en": "The vending machine hit the jackpot. A once-in-a-lifetime chance—and I chose hot water.",
    "note": "「千載一遇」は、千年に一度しか出あえないほどの好機。「遇」は出あうこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-yoji-04",
@@ -549,13 +611,15 @@
    "en": "Even the park sandbox has witnessed the rise and fall of kingdoms.",
    "note": "「栄枯盛衰」は、栄えたり衰えたりをくり返すこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-taigi-01",
    "grade": "3",
    "kind": "taigi",
-   "prompt": "{校長|こうちょう}の{話|はなし}は[[概略]]だけで{一時間|いちじかん}かかる。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{校長|こうちょう}は「{概略|がいりゃく}だけ」と{言|い}いながら、[[□□]]まで{一時間|いちじかん}かけて{話|はな}した。",
    "answer": "詳細",
    "choices": [
     "詳細",
@@ -563,16 +627,18 @@
     "概要",
     "省略"
    ],
-   "en": "Even the principal's summary takes a full hour.",
+   "en": "The principal promised just the outline, then spent an hour on the details.",
    "note": "「概略（おおまか）」の反対は「詳細（くわしい）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "概略",
+   "relation": "反対"
   },
   {
    "id": "g3-taigi-02",
    "grade": "3",
    "kind": "taigi",
-   "prompt": "{兄|あに}の{武勇伝|ぶゆうでん}は、ほぼ[[虚構]]だ。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{兄|あに}の{武勇伝|ぶゆうでん}は{虚構|きょこう}だらけで、{出|で}てくる{敵|てき}もほぼ[[□□]]の{人物|じんぶつ}だ。",
    "answer": "架空",
    "choices": [
     "架空",
@@ -580,16 +646,18 @@
     "現実",
     "実在"
    ],
-   "en": "My brother's tales of heroism are, for the most part, fiction.",
+   "en": "My brother's heroic tales are riddled with fiction; even his enemies are mostly imaginary.",
    "note": "「虚構」も「架空」も、事実ではなくつくったもの。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "虚構",
+   "relation": "同じ"
   },
   {
    "id": "g3-taigi-03",
    "grade": "3",
    "kind": "taigi",
-   "prompt": "{青|あお}オニは{朝|あさ}だけ[[緩慢]]な{動|うご}きになる。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{朝|あさ}は{緩慢|かんまん}な{青|あお}オニも、おやつの{時間|じかん}だけは[[□□]]に{動|うご}く。",
    "answer": "敏速",
    "choices": [
     "敏速",
@@ -597,16 +665,18 @@
     "怠慢",
     "鈍重"
    ],
-   "en": "Ao-Oni moves sluggishly only in the mornings.",
+   "en": "Sluggish in the mornings, Ao-Oni moves with remarkable speed at snack time.",
    "note": "「緩慢（のろい）」の反対は「敏速（すばやい）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "緩慢",
+   "relation": "反対"
   },
   {
    "id": "g3-bushu-01",
    "grade": "3",
    "kind": "bushu",
-   "prompt": "[[岳]]　{父|ちち}は{洗濯物|せんたくもの}の{山|やま}を「{北|きた}アルプス」と{呼|よ}んでいる。",
+   "prompt": "[[岳]]　{父|ちち}は{洗濯物|せんたくもの}の{積|つ}み{重|かさ}なりを「{北|きた}アルプス」と{呼|よ}んでいる。",
    "answer": "山",
    "choices": [
     "山",
@@ -617,13 +687,15 @@
    "en": "Dad calls the mountain of laundry \"the Northern Alps.\"",
    "note": "「岳」の部首は「山（やま）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-bushu-02",
    "grade": "3",
    "kind": "bushu",
-   "prompt": "[[慰]]　{青|あお}オニの{心|こころ}は、なぐさめられると{二倍|にばい}に{広|ひろ}がる。",
+   "prompt": "[[慰]]　なぐさめられると、{青|あお}オニのツノは{少|すこ}しだけ{丸|まる}くなる。",
    "answer": "心",
    "choices": [
     "心",
@@ -631,16 +703,18 @@
     "寸",
     "示"
    ],
-   "en": "When comforted, Ao-Oni's heart expands to twice its size.",
+   "en": "When comforted, Ao-Oni's horns grow ever so slightly rounder.",
    "note": "「慰」の部首は下の「心（こころ）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-bushu-03",
    "grade": "3",
    "kind": "bushu",
-   "prompt": "[[魂]]　{右半分|みぎはんぶん}に{鬼|おに}が{住|す}んでいる。{青|あお}いかどうかは{不明|ふめい}。",
+   "prompt": "[[魂]]　{父|ちち}がカラオケで{三|みっ}つほど{口|くち}から{出|だ}すもの。",
    "answer": "鬼",
    "choices": [
     "鬼",
@@ -648,10 +722,12 @@
     "田",
     "儿"
    ],
-   "en": "There's an oni living in its right half. Whether it's blue remains unknown.",
+   "en": "What Dad releases from his mouth, roughly three at a time, at karaoke.",
    "note": "「魂」の部首は「鬼（おに）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-goji-01",
@@ -668,7 +744,9 @@
    "en": "Skip airing out the classroom because it's cold, and the teacher's drowsiness spreads to everyone.",
    "note": "空気を入れかえるのは「換気」。「喚」はさけぶ（喚声）。",
    "wrong": "喚",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-goji-02",
@@ -685,7 +763,9 @@
    "en": "Nervous at the recital, Ao-Oni read his entire script upside down—flawlessly.",
    "note": "「緊張」の「張」は、はりつめること。「帳」はノート（手帳）。",
    "wrong": "帳",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-goji-03",
@@ -702,7 +782,9 @@
    "en": "At the three o'clock break, the construction robot always composes a haiku.",
    "note": "「休憩」の「憩」は、いこうこと。「継」はつぐ（継続）。",
    "wrong": "継",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g3-goji-04",
@@ -719,7 +801,9 @@
    "en": "To boost customer satisfaction, the manager of that shop dances.",
    "note": "お客さんは「顧客」。「雇」はやとう（雇用）。",
    "wrong": "雇",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yomi-01",
@@ -736,7 +820,9 @@
    "en": "Whenever Ao-Oni sees frozen gyoza, he gets a strangely nostalgic look.",
    "note": "「懐」は「ふところ」とも読む。音読みは「カイ」（懐古・懐中）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yomi-02",
@@ -753,7 +839,9 @@
    "en": "Grandpa racks up views with videos of himself talking to his bonsai.",
    "note": "「稼ぐ」は働いてお金などを得ること。音読みは「カ」（稼働）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yomi-03",
@@ -770,7 +858,9 @@
    "en": "Stare into the washing machine's whirlpool long enough, and the answer to the universe almost becomes clear.",
    "note": "音読みは「カ」（渦中）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yomi-04",
@@ -787,7 +877,9 @@
    "en": "The principal spent three full minutes savoring the clouds outside the window. During a meeting.",
    "note": "「堪能」は十分に満足すること。「堪」の音読みは「カン」だが、この熟語は「たんのう」と読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yomi-05",
@@ -804,7 +896,9 @@
    "en": "The champion frog humbly credited everything to the flies.",
    "note": "「謙虚」はひかえめで素直なこと。（謙遜・謙譲）",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yomi-06",
@@ -821,7 +915,9 @@
    "en": "The amusement park on a weekday was deserted; the Ferris wheel was turning just for itself.",
    "note": "「閑散」はひっそりしているようす。（閑静・農閑期）",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yomi-07",
@@ -838,7 +934,9 @@
    "en": "Ao-Oni lied about his age to get into the pool at the children's rate.",
    "note": "「偽る」はうそをつくこと。「にせ」とも読む（偽物）。音読みは「ギ」（偽造）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yomi-08",
@@ -855,7 +953,9 @@
    "en": "Before every important meeting, Dad straightens the cat's collar.",
    "note": "「襟を正す」は気持ちを引きしめること。音読みは「キン」（胸襟）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-kaki-01",
@@ -872,7 +972,9 @@
    "en": "When I looked into the microscope, the bacteria were waving at me.",
    "note": "「菌」は「キン」（殺菌・菌類）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-kaki-02",
@@ -889,7 +991,9 @@
    "en": "Mom purchased a giant crab plushie online. It's her second.",
    "note": "「購」はお金を出して買うこと（購読・購買）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-kaki-03",
@@ -906,7 +1010,9 @@
    "en": "My brother's self-portrait is a masterpiece—though for some reason it looks exactly like Mom.",
    "note": "「傑」はすぐれていること（傑出・豪傑）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-kaki-04",
@@ -923,7 +1029,9 @@
    "en": "The principal who performed a rap at morning assembly was suspended for three days.",
    "note": "「謹慎」は反省して行いをつつしむこと。「謹」は「つつしむ」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-kaki-05",
@@ -940,7 +1048,9 @@
    "en": "Our Wi-Fi is stubborn. On rainy days, it refuses to connect. On principle.",
    "note": "「頑」はかたくなな意味（頑強・頑丈）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-kaki-06",
@@ -957,7 +1067,9 @@
    "en": "For Ao-Oni, bullet-train seats are cramped. It's the horns.",
    "note": "「窮」はきわまる・行きづまる意味（窮地・困窮）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-kaki-07",
@@ -974,7 +1086,9 @@
    "en": "Upon seeing a silkworm's cocoon, Grandma declared it a luxury pillow.",
    "note": "「繭」の音読みは「ケン」。同じ読みの「眉（まゆ）」と書き分ける。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-kaki-08",
@@ -991,7 +1105,9 @@
    "en": "Ao-Oni is hiding at the back of the classroom, camouflaged as a locker.",
    "note": "「擬」はにせる・まねる意味（擬人法・模擬）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-okuri-01",
@@ -1008,7 +1124,9 @@
    "en": "Dad shed a small tear, overcome with nostalgia for the soft noodles of his school lunches.",
    "note": "「懐かしい」「懐かしむ」。「懐く（なつく）」も同じ字。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-okuri-02",
@@ -1025,7 +1143,9 @@
    "en": "On a packed train, a stranger's umbrella got wedged in Ao-Oni's horn.",
    "note": "「挟む」「挟まる」。音読みは「キョウ」（挟撃）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-okuri-03",
@@ -1042,7 +1162,9 @@
    "en": "The butler bowed with great reverence and greeted his master's goldfish.",
    "note": "「恭しい」はていねいで礼儀正しいようす。音読みは「キョウ」（恭順）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-doukun-01",
@@ -1059,7 +1181,9 @@
    "en": "To contribute to the neighborhood association, Grandpa holds a meeting with the crows every morning.",
    "note": "「貢献」は役に立つこと。「貢」は「みつぐ」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-doukun-02",
@@ -1076,7 +1200,9 @@
    "en": "The teacher affirmed Ao-Oni's opinion—for exactly three seconds.",
    "note": "「肯定」はそのとおりだと認めること。反対は「否定」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-doukun-03",
@@ -1093,7 +1219,9 @@
    "en": "My brother is sleeping with every fiber of his being.",
    "note": "「一生懸命」は、命がけで物事をすること。「懸」は「かける」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-doukun-04",
@@ -1110,7 +1238,9 @@
    "en": "Despite winning, he was so modest that he stood underneath the podium.",
    "note": "「謙遜」はへりくだること。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-jukugo-01",
@@ -1128,7 +1258,9 @@
    "en": "Fortune and misfortune in life are mostly determined by whether there's any pudding left in the fridge.",
    "note": "「禍（わざわい）」と「福（しあわせ）」で、反対の意味の字を重ねている。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-jukugo-02",
@@ -1146,7 +1278,9 @@
    "en": "Grandpa is so nostalgic that he converted his smartphone to a rotary dial.",
    "note": "「古を懐かしむ」で、下の字が上の字の目的語になっている。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-jukugo-03",
@@ -1164,7 +1298,9 @@
    "en": "Ao-Oni's appetite is infinite.",
    "note": "「無」が「窮（きわまる）」を打ち消している。「無窮」は果てしないこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-jukugo-04",
@@ -1182,7 +1318,9 @@
    "en": "In a spirit of humility, my brother yielded the last piece of fried chicken to the dog.",
    "note": "「謙（へりくだる）」も「譲（ゆずる）」も似た意味の字。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-jukugo-05",
@@ -1200,7 +1338,9 @@
    "en": "Ao-Oni's horns glow a fluorescent hue at night.",
    "note": "「蛍の光」で、上の字が下の字を修飾している。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yoji-01",
@@ -1217,7 +1357,9 @@
    "en": "The clerk very courteously guided me all the way to an empty shelf.",
    "note": "「懇切丁寧」は、細かいところまで行き届いて親切なこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yoji-02",
@@ -1234,7 +1376,9 @@
    "en": "Grandma is unshakably stubborn; even in midwinter, she eats her ice cream outdoors.",
    "note": "「頑固一徹」は、自分の考えを最後まで押し通すこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yoji-03",
@@ -1251,7 +1395,9 @@
    "en": "The period drama is a classic tale of good triumphing over evil—though the villain is far more popular.",
    "note": "「勧善懲悪」は、善いことをすすめ悪いことをこらしめること。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-yoji-04",
@@ -1268,13 +1414,15 @@
    "en": "The butler is upright and austere—except in front of the goldfish, where he smiles.",
    "note": "「謹厳実直」は、まじめで正直なこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-taigi-01",
    "grade": "p2",
    "kind": "taigi",
-   "prompt": "{母|はは}はおやつには[[寛容]]だが、{歯|は}みがきには{一切|いっさい}{容赦|ようしゃ}がない。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{母|はは}はおやつには{寛容|かんよう}だが、{歯|は}みがきには[[□□]]だ。",
    "answer": "厳格",
    "choices": [
     "厳格",
@@ -1282,16 +1430,18 @@
     "温厚",
     "許容"
    ],
-   "en": "Mom is tolerant about snacks, but utterly merciless about brushing teeth.",
+   "en": "Mom is tolerant about snacks, but strict about brushing teeth.",
    "note": "「寛容（心が広くゆるす）」の反対は「厳格（きびしい）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "寛容",
+   "relation": "反対"
   },
   {
    "id": "p2-taigi-02",
    "grade": "p2",
    "kind": "taigi",
-   "prompt": "{兄|あに}の{寝相|ねぞう}の{悪|わる}さは、{町内|ちょうない}でも[[傑出]]している。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{兄|あに}の{寝相|ねぞう}の{悪|わる}さは{傑出|けっしゅつ}していて、{寝返|ねがえ}りの{技術|ぎじゅつ}も[[□□]]している。",
    "answer": "卓越",
    "choices": [
     "卓越",
@@ -1299,16 +1449,18 @@
     "凡庸",
     "普通"
    ],
-   "en": "My brother's sleeping posture is outstandingly bad, even by neighborhood standards.",
+   "en": "My brother's terrible sleeping posture is outstanding; his rolling technique, too, is second to none.",
    "note": "「傑出」も「卓越」も、ほかよりずばぬけてすぐれていること。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "傑出",
+   "relation": "同じ"
   },
   {
    "id": "p2-taigi-03",
    "grade": "p2",
    "kind": "taigi",
-   "prompt": "{優勝|ゆうしょう}したとたん、カエルは[[謙虚]]さを{忘|わす}れた。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{謙虚|けんきょ}だったカエルは、{優勝|ゆうしょう}したとたん[[□□]]な{態度|たいど}になった。",
    "answer": "尊大",
    "choices": [
     "尊大",
@@ -1316,16 +1468,18 @@
     "素直",
     "寛大"
    ],
-   "en": "The moment it won, the frog forgot all about humility.",
+   "en": "The once-humble frog turned haughty the moment it won.",
    "note": "「謙虚（ひかえめ）」の反対は「尊大（えらそう）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "謙虚",
+   "relation": "反対"
   },
   {
    "id": "p2-bushu-01",
    "grade": "p2",
    "kind": "bushu",
-   "prompt": "[[繭]]　{虫|むし}も{草|くさ}も{糸|いと}も{入|はい}っている、{欲張|よくば}りな{字|じ}。",
+   "prompt": "[[繭]]　{祖母|そぼ}いわく「{高級|こうきゅう}な{枕|まくら}」。",
    "answer": "糸",
    "choices": [
     "糸",
@@ -1333,16 +1487,18 @@
     "虫",
     "冂"
    ],
-   "en": "Bugs, grass, and thread, all in one character. Greedy.",
+   "en": "According to Grandma, a luxury pillow.",
    "note": "「繭」の部首は「糸（いと）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-bushu-02",
    "grade": "p2",
    "kind": "bushu",
-   "prompt": "[[献]]　{犬|いぬ}がいるのに「ささげる」という{意味|いみ}。{何|なに}をささげたのかは{犬|いぬ}しか{知|し}らない。",
+   "prompt": "[[献]]　{兄|あに}は{毎朝|まいあさ}、{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}にささげている。",
    "answer": "犬",
    "choices": [
     "犬",
@@ -1350,10 +1506,12 @@
     "大",
     "十"
    ],
-   "en": "There's a dog in it, yet it means \"to offer.\" What exactly was offered, only the dog knows.",
+   "en": "Every morning, my brother offers his first bite to the goldfish.",
    "note": "「献」の部首は「犬（いぬ）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-bushu-03",
@@ -1370,7 +1528,9 @@
    "en": "The face Ao-Oni makes upon seeing a green pepper.",
    "note": "「嫌」の部首は「女（おんなへん）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-goji-01",
@@ -1387,7 +1547,9 @@
    "en": "Grandpa is so stubborn he won't take off his sunglasses, even when it rains.",
    "note": "かたくななのは「頑固」。",
    "wrong": "岩",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-goji-02",
@@ -1404,7 +1566,9 @@
    "en": "The principal was confined to his home as punishment for his morning-assembly rap.",
    "note": "行いをつつしむのは「謹慎」。「慎」は「つつしむ」と読む。",
    "wrong": "真",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-goji-03",
@@ -1421,7 +1585,9 @@
    "en": "In the middle of the night, Mom purchased an extendable back scratcher from a shopping channel.",
    "note": "買い入れるのは「購入」。「講」は話して聞かせる（講義）。",
    "wrong": "講",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "p2-goji-04",
@@ -1438,7 +1604,9 @@
    "en": "For a horned Ao-Oni, every ride at the amusement park is a tight squeeze.",
    "note": "せまくて自由がきかないのは「窮屈」。「究」はきわめる（研究）。",
    "wrong": "究",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yomi-01",
@@ -1455,7 +1623,9 @@
    "en": "Whenever Ao-Oni buys a new book, he spends the first three minutes sniffing it.",
    "note": "音読みは「キュウ」（嗅覚）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yomi-02",
@@ -1472,7 +1642,9 @@
    "en": "My brother's idol is the man who gives speeches to pigeons in front of the station every morning.",
    "note": "音読みは「ショウ」（憧憬は「しょうけい」とも「どうけい」とも読む）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yomi-03",
@@ -1489,7 +1661,9 @@
    "en": "Grandma is ravenous only when it comes to free-sample counters.",
    "note": "「貪欲」はひどく欲が深いこと。「貪」は「むさぼる」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yomi-04",
@@ -1506,7 +1680,9 @@
    "en": "My brother's room is perfectly neat and tidy. Everything is taped to the ceiling.",
    "note": "「頓」は「トン」（頓着・頓挫）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yomi-05",
@@ -1523,7 +1699,9 @@
    "en": "Making zero progress on his homework, Ao-Oni decided to name his pencil.",
    "note": "音読みは「チョク」（進捗）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yomi-06",
@@ -1540,7 +1718,9 @@
    "en": "The goldfish in the tank, apparently, envies the robot vacuum's freedom of movement.",
    "note": "音読みは「セン」（羨望）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yomi-07",
@@ -1557,7 +1737,9 @@
    "en": "The single leek left at our front door every morning remains a mystery.",
    "note": "「謎」は訓読みの「なぞ」だけを覚えればよい。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yomi-08",
@@ -1574,7 +1756,9 @@
    "en": "In front of the mirror, Ao-Oni is researching bewitching poses.",
    "note": "「妖艶」はなまめかしく美しいこと。「妖」は「あやしい」、「艶」は「つや」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-kaki-01",
@@ -1591,7 +1775,9 @@
    "en": "Each time the cat sharpens its claws, it looks me in the eye. A warning, perhaps.",
    "note": "「爪」は「つま」とも読む（爪先）。形の似た「瓜（うり）」に注意。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-kaki-02",
@@ -1608,7 +1794,9 @@
    "en": "Dad keeps the house key in the freezer. He says it opens more easily when chilled.",
    "note": "音読みは「ケン」（鍵盤）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-kaki-03",
@@ -1625,7 +1813,9 @@
    "en": "On the night of the school trip, our teacher joined the pillow fight in earnest.",
    "note": "形の似た「沈（しずむ）」に注意。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-kaki-04",
@@ -1642,7 +1832,9 @@
    "en": "When my brother walked to school on his hands, only the crows sneered.",
    "note": "「嘲」は「あざける」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-kaki-05",
@@ -1659,7 +1851,9 @@
    "en": "Clenching his fist with resolve, Ao-Oni quietly made a rice ball.",
    "note": "音読みは「ケン」（拳法）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-kaki-06",
@@ -1676,7 +1870,9 @@
    "en": "Grandpa calls the goldfish in the rice bowl \"today's star.\"",
    "note": "「丼」は「どん」とも読む（天丼）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-kaki-07",
@@ -1693,7 +1889,9 @@
    "en": "The salmon swam upstream, and while they were at it, swam into my dreams.",
    "note": "「遡る」の音読みは「ソ」（遡及）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-kaki-08",
@@ -1710,7 +1908,9 @@
    "en": "My little brother wrote to Santa: \"Please send one genuine panda.\"",
    "note": "「戴」は頭にのせていただくこと。形の似た「載（のせる）」に注意。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-okuri-01",
@@ -1727,7 +1927,9 @@
    "en": "Dad stuck a cooling patch to his forehead and went straight to the office like that.",
    "note": "「貼る」の音読みは「チョウ」（貼付）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-okuri-02",
@@ -1744,7 +1946,9 @@
    "en": "Ao-Oni kicked the ball, and it was caught by the mayor of the next town.",
    "note": "「蹴る」の音読みは「シュウ」（一蹴）。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-okuri-03",
@@ -1761,7 +1965,9 @@
    "en": "Every time the neighbor's dog goes for a walk, our turtle envies it.",
    "note": "「羨む」「羨ましい」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-doukun-01",
@@ -1778,7 +1984,9 @@
    "en": "Winter ice spreads across the pond outside the window.",
    "note": "氷やテントは「張る」。紙などをくっつけるのは「貼る」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-doukun-02",
@@ -1795,7 +2003,9 @@
    "en": "I stick a note on the fridge. It reads, \"Do not open the fridge.\"",
    "note": "紙などをくっつけるのは「貼る」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-doukun-03",
@@ -1812,7 +2022,9 @@
    "en": "In the refreshing morning air, Grandpa shook hands with his bonsai.",
    "note": "「爽快」はさわやかで気持ちがよいこと。「爽」は「さわやか」とも読む。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-doukun-04",
@@ -1829,7 +2041,9 @@
    "en": "Ao-Oni vanished without a trace, then turned up three days later at the local sauna.",
    "note": "「失踪」はゆくえが分からなくなること。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-jukugo-01",
@@ -1847,7 +2061,9 @@
    "en": "The goldfish is jealous of the robot vacuum.",
    "note": "「嫉」も「妬」も、ねたむ意味の字。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-jukugo-02",
@@ -1865,7 +2081,9 @@
    "en": "One of Ao-Oni's molars is solid gold.",
    "note": "「臼のような歯」で、上の字が下の字を修飾している。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-jukugo-03",
@@ -1883,7 +2101,9 @@
    "en": "Every winter without fail, the remote for our kotatsu disappears.",
    "note": "「踪（あしあと）を失う」で、下の字が上の字の目的語になっている。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-jukugo-04",
@@ -1901,7 +2121,9 @@
    "en": "The cat that calls itself the greatest in the universe is a touch presumptuous.",
    "note": "「不」が「遜（へりくだる）」を打ち消している。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yoji-01",
@@ -1918,7 +2140,9 @@
    "en": "My brother describes himself as strikingly handsome, though his eyes are hidden behind his bangs.",
    "note": "「眉目秀麗」は、顔立ちがすぐれて美しいこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yoji-02",
@@ -1935,7 +2159,9 @@
    "en": "The cat that calls itself the greatest in the universe is the very picture of haughty arrogance.",
    "note": "「傲岸不遜」は、えらそうにして人を見下すこと。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-yoji-03",
@@ -1952,13 +2178,15 @@
    "en": "One Ao-Oni amid a flock of pigeons. \"A crane among chickens,\" he says of himself.",
    "note": "「群鶏一鶴」は、多くの凡人の中に一人だけすぐれた人がいること。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-taigi-01",
    "grade": "2",
    "kind": "taigi",
-   "prompt": "{優勝|ゆうしょう}してから、カエルは{少|すこ}し[[傲慢]]になった。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{傲慢|ごうまん}な{猫|ねこ}も、{獣医|じゅうい}さんの{前|まえ}では[[□□]]になる。",
    "answer": "謙虚",
    "choices": [
     "謙虚",
@@ -1966,16 +2194,18 @@
     "横柄",
     "高慢"
    ],
-   "en": "Since its victory, the frog has grown a little arrogant.",
+   "en": "Even an arrogant cat becomes humble in front of the vet.",
    "note": "「傲慢（おごりたかぶる）」の反対は「謙虚」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "傲慢",
+   "relation": "反対"
   },
   {
    "id": "g2-taigi-02",
    "grade": "2",
    "kind": "taigi",
-   "prompt": "{夏休|なつやす}みの{計画|けいかく}は、{初日|しょにち}の{昼寝|ひるね}で[[破綻]]した。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{夏休|なつやす}みの{計画|けいかく}は{初日|しょにち}で{破綻|はたん}し、{二日目|ふつかめ}には{家族|かぞく}の{予定|よてい}まで[[□□]]した。",
    "answer": "崩壊",
    "choices": [
     "崩壊",
@@ -1983,16 +2213,18 @@
     "完成",
     "維持"
    ],
-   "en": "My summer vacation plan collapsed on day one, during my first nap.",
+   "en": "My summer plan fell apart on day one; by day two, the whole family's schedule had collapsed too.",
    "note": "「破綻」も「崩壊」も、こわれてだめになること。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "破綻",
+   "relation": "同じ"
   },
   {
    "id": "g2-taigi-03",
    "grade": "2",
    "kind": "taigi",
-   "prompt": "{学芸会|がくげいかい}で{僕|ぼく}は「{木|き}」の[[脇役]]を{演|えん}じた。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "prompt": "{学芸会|がくげいかい}で「{木|き}」の{脇役|わきやく}だった{僕|ぼく}は、{来年|らいねん}こそ[[□□]]の「{大木|たいぼく}」をねらっている。",
    "answer": "主役",
    "choices": [
     "主役",
@@ -2000,16 +2232,18 @@
     "配役",
     "助演"
    ],
-   "en": "In the school play, I portrayed \"Tree,\" in a supporting role.",
+   "en": "Having played a supporting \"Tree\" in the school play, I'm aiming for the lead role of \"Giant Tree\" next year.",
    "note": "「脇役」の反対は「主役」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": "脇役",
+   "relation": "反対"
   },
   {
    "id": "g2-bushu-01",
    "grade": "2",
    "kind": "bushu",
-   "prompt": "[[亀]]　{部首|ぶしゅ}も{亀|かめ}。{自分|じぶん}の{家|いえ}は{自分|じぶん}で{背負|せお}うタイプ。",
+   "prompt": "[[亀]]　{散歩|さんぽ}に{行|い}く{犬|いぬ}を、いつもうらやましそうに{見|み}ている。",
    "answer": "亀",
    "choices": [
     "亀",
@@ -2017,10 +2251,12 @@
     "乙",
     "口"
    ],
-   "en": "Its radical is a turtle, too. It carries its own house, as it were.",
+   "en": "It always watches the dogs heading out for walks with quiet envy.",
    "note": "「亀」はそれ自体が部首。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-bushu-02",
@@ -2037,13 +2273,15 @@
    "en": "The character Ao-Oni finds most tedious to write.",
    "note": "「韓」の部首は「韋（なめしがわ）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-bushu-03",
    "grade": "2",
    "kind": "bushu",
-   "prompt": "[[蜜]]　ハチミツの「ミツ」。{部首|ぶしゅ}は{屋根|やね}ではない。",
+   "prompt": "[[蜜]]　ハチミツの「ミツ」。{青|あお}オニはいつもパンに{塗|ぬ}りすぎる。",
    "answer": "虫",
    "choices": [
     "虫",
@@ -2051,10 +2289,12 @@
     "必",
     "山"
    ],
-   "en": "The \"mitsu\" in honey. Its radical is not the roof.",
+   "en": "The \"mitsu\" in honey. Ao-Oni always spreads far too much of it on his toast.",
    "note": "「蜜」の部首は下の「虫（むし）」。",
    "wrong": null,
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-goji-01",
@@ -2071,7 +2311,9 @@
    "en": "At the New Year's shrine visit, my brother prayed: \"Ten times the New Year's money, please.\"",
    "note": "「頂戴」の「戴」は、いただくこと。「載」はのせる（記載）。",
    "wrong": "載",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-goji-02",
@@ -2088,7 +2330,9 @@
    "en": "My brother's excuses for oversleeping are always oddly meticulous.",
    "note": "きめ細かいのは「緻密」。「致」はいたす（一致）。",
    "wrong": "致",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-goji-03",
@@ -2105,7 +2349,9 @@
    "en": "Grandpa yearns for outer space so deeply that he buried a model rocket in the garden.",
    "note": "あこがれる気持ちは「憧憬」。「景」はけしき（風景）。",
    "wrong": "景",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   },
   {
    "id": "g2-goji-04",
@@ -2122,7 +2368,9 @@
    "en": "Every morning, Ao-Oni greets the refrigerator before opening its door.",
    "note": "「挨拶」の「拶」は、せまる・近づく意味。「殺」とは形も意味もちがう。",
    "wrong": "殺",
-   "verified": false
+   "verified": false,
+   "given": null,
+   "relation": null
   }
  ]
 }

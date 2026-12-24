@@ -292,34 +292,40 @@ note: 「栄枯盛衰」は、栄えたり衰えたりをくり返すこと。
 id: g3-taigi-01
 kind: taigi
 kanji: 概
-q: {校長|こうちょう}の{話|はなし}は[[概略]]だけで{一時間|いちじかん}かかる。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+given: 概略
+relation: 反対
+q: {校長|こうちょう}は「{概略|がいりゃく}だけ」と{言|い}いながら、[[□□]]まで{一時間|いちじかん}かけて{話|はな}した。
 a: 詳細
 c: 詳細 / 簡略 / 概要 / 省略
-en: Even the principal's summary takes a full hour.
+en: The principal promised just the outline, then spent an hour on the details.
 note: 「概略（おおまか）」の反対は「詳細（くわしい）」。
 
 id: g3-taigi-02
 kind: taigi
 kanji: 架
-q: {兄|あに}の{武勇伝|ぶゆうでん}は、ほぼ[[虚構]]だ。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）
+given: 虚構
+relation: 同じ
+q: {兄|あに}の{武勇伝|ぶゆうでん}は{虚構|きょこう}だらけで、{出|で}てくる{敵|てき}もほぼ[[□□]]の{人物|じんぶつ}だ。
 a: 架空
 c: 架空 / 事実 / 現実 / 実在
-en: My brother's tales of heroism are, for the most part, fiction.
+en: My brother's heroic tales are riddled with fiction; even his enemies are mostly imaginary.
 note: 「虚構」も「架空」も、事実ではなくつくったもの。
 
 id: g3-taigi-03
 kind: taigi
 kanji: 緩
-q: {青|あお}オニは{朝|あさ}だけ[[緩慢]]な{動|うご}きになる。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+given: 緩慢
+relation: 反対
+q: {朝|あさ}は{緩慢|かんまん}な{青|あお}オニも、おやつの{時間|じかん}だけは[[□□]]に{動|うご}く。
 a: 敏速
 c: 敏速 / 緩和 / 怠慢 / 鈍重
-en: Ao-Oni moves sluggishly only in the mornings.
+en: Sluggish in the mornings, Ao-Oni moves with remarkable speed at snack time.
 note: 「緩慢（のろい）」の反対は「敏速（すばやい）」。
 
 id: g3-bushu-01
 kind: bushu
 kanji: 岳
-q: [[岳]]　{父|ちち}は{洗濯物|せんたくもの}の{山|やま}を「{北|きた}アルプス」と{呼|よ}んでいる。
+q: [[岳]]　{父|ちち}は{洗濯物|せんたくもの}の{積|つ}み{重|かさ}なりを「{北|きた}アルプス」と{呼|よ}んでいる。
 a: 山
 c: 山 / 丘 / 斤 / 土
 en: Dad calls the mountain of laundry "the Northern Alps."
@@ -328,19 +334,19 @@ note: 「岳」の部首は「山（やま）」。
 id: g3-bushu-02
 kind: bushu
 kanji: 慰
-q: [[慰]]　{青|あお}オニの{心|こころ}は、なぐさめられると{二倍|にばい}に{広|ひろ}がる。
+q: [[慰]]　なぐさめられると、{青|あお}オニのツノは{少|すこ}しだけ{丸|まる}くなる。
 a: 心
 c: 心 / 尸 / 寸 / 示
-en: When comforted, Ao-Oni's heart expands to twice its size.
+en: When comforted, Ao-Oni's horns grow ever so slightly rounder.
 note: 「慰」の部首は下の「心（こころ）」。
 
 id: g3-bushu-03
 kind: bushu
 kanji: 魂
-q: [[魂]]　{右半分|みぎはんぶん}に{鬼|おに}が{住|す}んでいる。{青|あお}いかどうかは{不明|ふめい}。
+q: [[魂]]　{父|ちち}がカラオケで{三|みっ}つほど{口|くち}から{出|だ}すもの。
 a: 鬼
 c: 鬼 / 云 / 田 / 儿
-en: There's an oni living in its right half. Whether it's blue remains unknown.
+en: What Dad releases from his mouth, roughly three at a time, at karaoke.
 note: 「魂」の部首は「鬼（おに）」。
 
 id: g3-goji-01

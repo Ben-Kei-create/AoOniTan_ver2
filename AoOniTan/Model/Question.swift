@@ -17,6 +17,19 @@ struct Question: Codable, Identifiable, Hashable {
     let wrong: String?
     /// 公的資料と照合済みか（未照合は false）
     let verified: Bool
+    /// 対義語・類義語：もとの熟語（例：概略）
+    let given: String?
+    /// 対義語・類義語：「反対」か「同じ」
+    let relation: String?
+
+    /// 問題の上に出す指示
+    var instruction: String {
+        if kind == .taigi, let given {
+            let rel = relation == "同じ" ? "同じような" : "反対の"
+            return "「\(given)」と\(rel)意味の熟語を□に入れよ"
+        }
+        return kind.instruction
+    }
 
     /// 選択肢の表示文字
     func label(for choice: String) -> String {

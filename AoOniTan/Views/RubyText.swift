@@ -63,18 +63,33 @@ struct RubyText: View {
         }
     }
 
-    /// 出題箇所。□は空欄の枠として描く。
+    /// 出題箇所。□は空欄の枠として描く。答え合わせのあとは、□に答えの字を順に入れる。
     private func targetBody(_ text: String) -> some View {
-        HStack(spacing: 1) {
-            ForEach(Array(text.enumerated()), id: \.offset) { _, ch in
+        let chars = Array(text)
+        let fills = Array(blankFill ?? "")
+        var blankOrder: [Int: Int] = [:]
+        var n = 0
+        for (i, ch) in chars.enumerated() where ch == "□" {
+            blankOrder[i] = n
+            n += 1
+        }
+        let order = blankOrder
+        let blankCount = n
+        return HStack(spacing: 2) {
+            ForEach(Array(chars.enumerated()), id: \.offset) { i, ch in
                 if ch == "□" {
+                    let fill: String? = {
+                        guard let k = order[i] else { return nil }
+                        if fills.count == blankCount, k < fills.count { return String(fills[k]) }
+                        return k == 0 && !fills.isEmpty ? String(fills) : nil
+                    }()
                     ZStack {
                         RoundedRectangle(cornerRadius: 5, style: .continuous)
-                            .fill(blankFill == nil ? Color.white : Ao.hit.opacity(0.18))
+                            .fill(fill == nil ? Color.white : Ao.hit.opacity(0.18))
                         RoundedRectangle(cornerRadius: 5, style: .continuous)
-                            .strokeBorder(Ao.blue, style: StrokeStyle(lineWidth: 2, dash: blankFill == nil ? [4, 3] : []))
-                        if let blankFill {
-                            Text(blankFill)
+                            .strokeBorder(Ao.blue, style: StrokeStyle(lineWidth: 2, dash: fill == nil ? [4, 3] : []))
+                        if let fill {
+                            Text(fill)
                                 .font(.system(size: size * 0.9, weight: .heavy))
                                 .foregroundStyle(Ao.deep)
                         }

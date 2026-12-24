@@ -273,37 +273,43 @@ note: 「群鶏一鶴」は、多くの凡人の中に一人だけすぐれた�
 id: g2-taigi-01
 kind: taigi
 kanji: 傲
-q: {優勝|ゆうしょう}してから、カエルは{少|すこ}し[[傲慢]]になった。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+given: 傲慢
+relation: 反対
+q: {傲慢|ごうまん}な{猫|ねこ}も、{獣医|じゅうい}さんの{前|まえ}では[[□□]]になる。
 a: 謙虚
 c: 謙虚 / 尊大 / 横柄 / 高慢
-en: Since its victory, the frog has grown a little arrogant.
+en: Even an arrogant cat becomes humble in front of the vet.
 note: 「傲慢（おごりたかぶる）」の反対は「謙虚」。
 
 id: g2-taigi-02
 kind: taigi
 kanji: 綻
-q: {夏休|なつやす}みの{計画|けいかく}は、{初日|しょにち}の{昼寝|ひるね}で[[破綻]]した。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）
+given: 破綻
+relation: 同じ
+q: {夏休|なつやす}みの{計画|けいかく}は{初日|しょにち}で{破綻|はたん}し、{二日目|ふつかめ}には{家族|かぞく}の{予定|よてい}まで[[□□]]した。
 a: 崩壊
 c: 崩壊 / 成功 / 完成 / 維持
-en: My summer vacation plan collapsed on day one, during my first nap.
+en: My summer plan fell apart on day one; by day two, the whole family's schedule had collapsed too.
 note: 「破綻」も「崩壊」も、こわれてだめになること。
 
 id: g2-taigi-03
 kind: taigi
 kanji: 脇
-q: {学芸会|がくげいかい}で{僕|ぼく}は「{木|き}」の[[脇役]]を{演|えん}じた。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+given: 脇役
+relation: 反対
+q: {学芸会|がくげいかい}で「{木|き}」の{脇役|わきやく}だった{僕|ぼく}は、{来年|らいねん}こそ[[□□]]の「{大木|たいぼく}」をねらっている。
 a: 主役
 c: 主役 / 端役 / 配役 / 助演
-en: In the school play, I portrayed "Tree," in a supporting role.
+en: Having played a supporting "Tree" in the school play, I'm aiming for the lead role of "Giant Tree" next year.
 note: 「脇役」の反対は「主役」。
 
 id: g2-bushu-01
 kind: bushu
 kanji: 亀
-q: [[亀]]　{部首|ぶしゅ}も{亀|かめ}。{自分|じぶん}の{家|いえ}は{自分|じぶん}で{背負|せお}うタイプ。
+q: [[亀]]　{散歩|さんぽ}に{行|い}く{犬|いぬ}を、いつもうらやましそうに{見|み}ている。
 a: 亀
 c: 亀 / 田 / 乙 / 口
-en: Its radical is a turtle, too. It carries its own house, as it were.
+en: It always watches the dogs heading out for walks with quiet envy.
 note: 「亀」はそれ自体が部首。
 
 id: g2-bushu-02
@@ -318,10 +324,10 @@ note: 「韓」の部首は「韋（なめしがわ）」。
 id: g2-bushu-03
 kind: bushu
 kanji: 蜜
-q: [[蜜]]　ハチミツの「ミツ」。{部首|ぶしゅ}は{屋根|やね}ではない。
+q: [[蜜]]　ハチミツの「ミツ」。{青|あお}オニはいつもパンに{塗|ぬ}りすぎる。
 a: 虫
 c: 虫 / 宀 / 必 / 山
-en: The "mitsu" in honey. Its radical is not the roof.
+en: The "mitsu" in honey. Ao-Oni always spreads far too much of it on his toast.
 note: 「蜜」の部首は下の「虫（むし）」。
 
 id: g2-goji-01

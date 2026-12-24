@@ -142,6 +142,27 @@ def validate(b, errors):
         for c in choices:
             if kind in ("doukun", "yoji", "goji", "bushu") and len(c) != 1:
                 err(f"選択肢は1字: {c}")
+    if kind == "taigi":
+        if b.get("relation") not in ("反対", "同じ"):
+            err("対義語・類義語は relation に「反対」か「同じ」を書く")
+        given = b.get("given", "")
+        if not given:
+            err("対義語・類義語は given（もとの熟語）を書く")
+        elif given not in plain(q):
+            err(f"もとの熟語「{given}」が文に入っていない")
+        if targets and (set(targets[0]) != {"□"} or len(targets[0]) != len(a)):
+            err("対義語・類義語の出題箇所は、答えの字数ぶんの □（例：[[□□]]）")
+    elif b.get("given") or b.get("relation"):
+        err("given・relation は対義語・類義語だけ")
+
+    # 問題文に指示文が混ざっていないか
+    if re.search(r"[（(][^）)]*[？?][）)]", plain(q)):
+        err("問題文に指示文（…は？）が混ざっている。指示はアプリ側で出す")
+    # 答えが問題文の中に先に出ていないか
+    outside = plain(TARGET.sub("", q))
+    if kind in ("kaki", "okuri", "doukun", "yoji", "taigi", "bushu", "goji") and a in outside:
+        err(f"答え「{a}」が問題文の中に出ている")
+
     if b["kanji"] and len(b["kanji"]) != 1:
         err("kanji は出題の中心になる1字")
     if not re.search(r"[A-Za-z]", b["en"]):
@@ -177,6 +198,7 @@ def main():
         "id": b["id"], "grade": b["grade"], "kind": b["kind"], "prompt": b["q"],
         "answer": b["a"], "choices": b["choices"], "en": b["en"], "note": b["note"],
         "wrong": b.get("wrong") or None, "verified": b["id"] in verified,
+        "given": b.get("given") or None, "relation": b.get("relation") or None,
     } for b in blocks]
 
     counts = {}

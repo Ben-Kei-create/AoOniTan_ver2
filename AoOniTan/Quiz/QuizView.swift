@@ -230,7 +230,7 @@ private struct QuestionScreen: View {
 
     private var instruction: String {
         if question.kind == .goji && session.phase == .pickCorrect { return "見つけた。じゃあ正しい字は？" }
-        return question.kind.instruction
+        return question.instruction
     }
 
     private var showChoices: Bool {
@@ -249,7 +249,7 @@ private struct QuestionScreen: View {
                     showRuby: store.showRuby,
                     size: 22,
                     targetReading: (question.kind == .yomi && isFeedback) ? question.answer : nil,
-                    blankFill: (question.kind == .yoji && isFeedback) ? question.answer : nil,
+                    blankFill: ((question.kind == .yoji || question.kind == .taigi) && isFeedback) ? question.answer : nil,
                     tappable: question.kind == .goji && session.phase == .answering,
                     selectedID: question.kind == .goji ? session.tappedUnitID : nil,
                     correctID: (question.kind == .goji && session.phase != .answering) ? session.wrongUnitID(in: units) : nil,

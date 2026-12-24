@@ -291,46 +291,52 @@ note: 「謹厳実直」は、まじめで正直なこと。
 id: p2-taigi-01
 kind: taigi
 kanji: 寛
-q: {母|はは}はおやつには[[寛容]]だが、{歯|は}みがきには{一切|いっさい}{容赦|ようしゃ}がない。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+given: 寛容
+relation: 反対
+q: {母|はは}はおやつには{寛容|かんよう}だが、{歯|は}みがきには[[□□]]だ。
 a: 厳格
 c: 厳格 / 寛大 / 温厚 / 許容
-en: Mom is tolerant about snacks, but utterly merciless about brushing teeth.
+en: Mom is tolerant about snacks, but strict about brushing teeth.
 note: 「寛容（心が広くゆるす）」の反対は「厳格（きびしい）」。
 
 id: p2-taigi-02
 kind: taigi
 kanji: 傑
-q: {兄|あに}の{寝相|ねぞう}の{悪|わる}さは、{町内|ちょうない}でも[[傑出]]している。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）
+given: 傑出
+relation: 同じ
+q: {兄|あに}の{寝相|ねぞう}の{悪|わる}さは{傑出|けっしゅつ}していて、{寝返|ねがえ}りの{技術|ぎじゅつ}も[[□□]]している。
 a: 卓越
 c: 卓越 / 平凡 / 凡庸 / 普通
-en: My brother's sleeping posture is outstandingly bad, even by neighborhood standards.
+en: My brother's terrible sleeping posture is outstanding; his rolling technique, too, is second to none.
 note: 「傑出」も「卓越」も、ほかよりずばぬけてすぐれていること。
 
 id: p2-taigi-03
 kind: taigi
 kanji: 謙
-q: {優勝|ゆうしょう}したとたん、カエルは[[謙虚]]さを{忘|わす}れた。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+given: 謙虚
+relation: 反対
+q: {謙虚|けんきょ}だったカエルは、{優勝|ゆうしょう}したとたん[[□□]]な{態度|たいど}になった。
 a: 尊大
 c: 尊大 / 謙譲 / 素直 / 寛大
-en: The moment it won, the frog forgot all about humility.
+en: The once-humble frog turned haughty the moment it won.
 note: 「謙虚（ひかえめ）」の反対は「尊大（えらそう）」。
 
 id: p2-bushu-01
 kind: bushu
 kanji: 繭
-q: [[繭]]　{虫|むし}も{草|くさ}も{糸|いと}も{入|はい}っている、{欲張|よくば}りな{字|じ}。
+q: [[繭]]　{祖母|そぼ}いわく「{高級|こうきゅう}な{枕|まくら}」。
 a: 糸
 c: 糸 / 艹 / 虫 / 冂
-en: Bugs, grass, and thread, all in one character. Greedy.
+en: According to Grandma, a luxury pillow.
 note: 「繭」の部首は「糸（いと）」。
 
 id: p2-bushu-02
 kind: bushu
 kanji: 献
-q: [[献]]　{犬|いぬ}がいるのに「ささげる」という{意味|いみ}。{何|なに}をささげたのかは{犬|いぬ}しか{知|し}らない。
+q: [[献]]　{兄|あに}は{毎朝|まいあさ}、{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}にささげている。
 a: 犬
 c: 犬 / 南 / 大 / 十
-en: There's a dog in it, yet it means "to offer." What exactly was offered, only the dog knows.
+en: Every morning, my brother offers his first bite to the goldfish.
 note: 「献」の部首は「犬（いぬ）」。
 
 id: p2-bushu-03
