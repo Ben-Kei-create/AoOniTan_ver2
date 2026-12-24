@@ -104,7 +104,9 @@ struct HomeView: View {
                         .buttonStyle(.plain)
                     }
                 } else {
-                    Text("毎日10問、1分で終わる。")
+                    Text(store.canCharmSave()
+                         ? "昨日はお休み。お守りが青い炎を守ってる。今日やれば続くよ。"
+                         : "毎日10問、1分で終わる。")
                         .font(.system(size: 14, weight: .medium, design: .rounded))
                         .foregroundStyle(.white.opacity(0.9))
                     Button {
@@ -127,6 +129,12 @@ struct HomeView: View {
                 HStack(spacing: 3) {
                     Image("LaunchFlame").resizable().frame(width: 22, height: 22)
                     Text("\(streak)")
+                    if store.charms > 0 {
+                        Image(systemName: "shield.lefthalf.filled")
+                            .font(.system(size: 12, weight: .bold))
+                            .padding(.leading, 4)
+                            .accessibilityLabel("お守り \(store.charms)つ")
+                    }
                 }
                     .font(.system(size: 15, weight: .heavy, design: .rounded))
                     .foregroundStyle(.white)

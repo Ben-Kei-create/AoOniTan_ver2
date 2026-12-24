@@ -21,6 +21,15 @@ struct ResultView: View {
         return .smug
     }
 
+    private func charmNote(_ text: String, symbol: String) -> some View {
+        Label(text, systemImage: symbol)
+            .font(.system(size: 14, weight: .semibold, design: .rounded))
+            .foregroundStyle(Ao.deep)
+            .padding(.horizontal, 14).padding(.vertical, 10)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(RoundedRectangle(cornerRadius: 14, style: .continuous).fill(Ao.ice))
+    }
+
     /// 今日の青オニ戦のあと、明日の通知をワンタップで
     private var reminderOffer: some View {
         AoCard {
@@ -111,6 +120,12 @@ struct ResultView: View {
                         Label("青い炎 \(store.currentStreak())日連続", systemImage: "flame.fill")
                             .font(.system(size: 15, weight: .bold, design: .rounded))
                             .foregroundStyle(Ao.blue)
+                    }
+                    if store.charmUsedToday() {
+                        charmNote("お守りが、昨日のお休みから青い炎を守った。", symbol: "shield.lefthalf.filled")
+                    }
+                    if store.charmEarnedToday() {
+                        charmNote("\(ProgressStore.charmEvery)日続いたので、お守りをひとつもらった。1日休んでも炎が消えない。", symbol: "gift.fill")
                     }
                 }
 

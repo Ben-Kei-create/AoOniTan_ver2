@@ -28,6 +28,12 @@ struct ProgressSnapshot: Codable {
     var lastDailyDay: String?
     var history: [String: DailyRecord] = [:]
     var updatedAt: Double = 0
+    /// お守りの数（nil は初期の1つ）。1日休んでも青い炎を守る。7日続くと1つもらえる（持てるのは1つ）。
+    var charmsHeld: Int?
+    /// お守りが炎を守った日
+    var charmUsedOn: String?
+    /// お守りをもらった日
+    var charmEarnedOn: String?
 }
 
 @Observable
@@ -130,8 +136,17 @@ final class ProgressStore {
         if snap.lastDailyDay != today {
             if snap.lastDailyDay == DayKey.string(for: now.addingTimeInterval(-86_400)) {
                 snap.streak += 1
+            } else if canCharmSave(now: now) {
+                // 1日休んだが、お守りが炎を守る
+                snap.charmsHeld = charms - 1
+                snap.charmUsedOn = today
+                snap.streak += 1
             } else {
                 snap.streak = 1
+            }
+            if snap.streak % Self.charmEvery == 0 && charms < Self.charmMax {
+                snap.charmsHeld = charms + 1
+                snap.charmEarnedOn = today
             }
             snap.bestStreak = max(snap.bestStreak, snap.streak)
             snap.lastDailyDay = today
@@ -144,13 +159,30 @@ final class ProgressStore {
         snap.history[DayKey.string(for: now)]
     }
 
-    /// 昨日やっていなければ 0 として見せる
+    /// 昨日やっていなければ 0 として見せる（お守りで守れるときは続いている）
     func currentStreak(now: Date = Date()) -> Int {
         guard let last = snap.lastDailyDay else { return 0 }
         let today = DayKey.string(for: now)
         let yesterday = DayKey.string(for: now.addingTimeInterval(-86_400))
-        return (last == today || last == yesterday) ? snap.streak : 0
+        if last == today || last == yesterday { return snap.streak }
+        return canCharmSave(now: now) ? snap.streak : 0
     }
+
+    // MARK: - お守り
+
+    static let charmEvery = 7
+    static let charmMax = 1
+
+    var charms: Int { snap.charmsHeld ?? 1 }
+
+    /// 昨日だけ休んでいて、お守りを持っているとき
+    func canCharmSave(now: Date = Date()) -> Bool {
+        guard charms > 0, snap.streak > 0, let last = snap.lastDailyDay else { return false }
+        return last == DayKey.string(for: now.addingTimeInterval(-2 * 86_400))
+    }
+
+    func charmUsedToday(now: Date = Date()) -> Bool { snap.charmUsedOn == DayKey.string(for: now) }
+    func charmEarnedToday(now: Date = Date()) -> Bool { snap.charmEarnedOn == DayKey.string(for: now) }
 
     func box(of id: String) -> Int { snap.boxes[id] ?? 0 }
     func isSeen(_ id: String) -> Bool { snap.boxes[id] != nil }
