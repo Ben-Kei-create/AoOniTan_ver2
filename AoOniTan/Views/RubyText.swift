@@ -7,6 +7,8 @@ struct RubyText: View {
     var size: CGFloat = 22
     /// 読み問題の答え合わせ後に、出題箇所の上に出す読み
     var targetReading: String? = nil
+    /// 四字熟語の□に、答え合わせのあとで入れる字
+    var blankFill: String? = nil
     var tappable: Bool = false
     var selectedID: Int? = nil
     var correctID: Int? = nil
@@ -41,23 +43,16 @@ struct RubyText: View {
                 .foregroundStyle(unit.isTarget ? Ao.blue : Ao.sky)
                 .lineLimit(1)
                 .fixedSize()
-            Text(unit.base)
-                .font(.system(size: size, weight: unit.isTarget ? .heavy : .medium))
-                .foregroundStyle(unit.isTarget ? Ao.blue : Ao.ink)
-                .fixedSize()
-                .padding(.horizontal, unit.isTarget ? 4 : 0)
-                .background {
-                    if unit.isTarget {
-                        RoundedRectangle(cornerRadius: 6, style: .continuous)
-                            .fill(Ao.ice)
-                    }
-                }
-                .overlay(alignment: .bottom) {
-                    if unit.isTarget {
-                        Rectangle().fill(Ao.blue).frame(height: 2)
-                    }
-                }
+            if unit.isTarget {
+                targetBody(unit.base)
+            } else {
+                Text(unit.base)
+                    .font(.system(size: size, weight: .medium))
+                    .foregroundStyle(Ao.ink)
+                    .fixedSize()
+            }
         }
+        .padding(.horizontal, unit.isTarget ? 3 : 0)
         .padding(.horizontal, tappable ? 1 : 0)
         .background {
             if unit.id == correctID {
@@ -65,6 +60,39 @@ struct RubyText: View {
             } else if unit.id == selectedID {
                 RoundedRectangle(cornerRadius: 6).fill(Ao.miss.opacity(0.25))
             }
+        }
+    }
+
+    /// 出題箇所。□は空欄の枠として描く。
+    private func targetBody(_ text: String) -> some View {
+        HStack(spacing: 1) {
+            ForEach(Array(text.enumerated()), id: \.offset) { _, ch in
+                if ch == "□" {
+                    ZStack {
+                        RoundedRectangle(cornerRadius: 5, style: .continuous)
+                            .fill(blankFill == nil ? Color.white : Ao.hit.opacity(0.18))
+                        RoundedRectangle(cornerRadius: 5, style: .continuous)
+                            .strokeBorder(Ao.blue, style: StrokeStyle(lineWidth: 2, dash: blankFill == nil ? [4, 3] : []))
+                        if let blankFill {
+                            Text(blankFill)
+                                .font(.system(size: size * 0.9, weight: .heavy))
+                                .foregroundStyle(Ao.deep)
+                        }
+                    }
+                    .frame(width: size * 1.15, height: size * 1.15)
+                } else {
+                    Text(String(ch))
+                        .font(.system(size: size, weight: .heavy))
+                        .foregroundStyle(Ao.blue)
+                        .fixedSize()
+                }
+            }
+        }
+        .padding(.horizontal, 5)
+        .padding(.vertical, 2)
+        .background(RoundedRectangle(cornerRadius: 8, style: .continuous).fill(Ao.ice))
+        .overlay(alignment: .bottom) {
+            Rectangle().fill(Ao.blue).frame(height: 2).padding(.horizontal, 4)
         }
     }
 

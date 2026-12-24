@@ -11,12 +11,7 @@ struct HomeView: View {
             VStack(alignment: .leading, spacing: 18) {
                 header
 
-                Picker("級", selection: $store.grade) {
-                    ForEach(Grade.allCases) { grade in
-                        Text(grade.title).tag(grade)
-                    }
-                }
-                .pickerStyle(.segmented)
+                GradeSelector(selection: $store.grade)
 
                 dailyCard
 
@@ -24,37 +19,15 @@ struct HomeView: View {
                     Text(error).foregroundStyle(Ao.miss)
                 }
 
-                HStack(spacing: 12) {
-                    smallTile(title: "道場", subtitle: "形ごとに稽古", symbol: "figure.martial.arts") {
-                        path.append(.dojo)
-                    }
-                    smallTile(title: "なかま", subtitle: "今日の結果を比べる", symbol: "person.2.fill") {
-                        path.append(.friends)
-                    }
+                rowButton(title: "道場", subtitle: "本番の大問ごとに稽古", symbol: "figure.martial.arts", tint: Ao.blue) {
+                    path.append(.dojo)
                 }
 
                 let weak = DailyPlanner.weak(bank: bank, store: store, grade: store.grade)
                 if !weak.isEmpty {
-                    Button {
+                    rowButton(title: "苦手のおさらい", subtitle: "まちがえた \(weak.count) 問をもう一度", symbol: "arrow.counterclockwise", tint: Ao.miss) {
                         path.append(.quiz(QuizConfig(mode: .weak, grade: store.grade)))
-                    } label: {
-                        AoCard {
-                            HStack {
-                                Image(systemName: "bandage.fill").foregroundStyle(Ao.miss)
-                                VStack(alignment: .leading, spacing: 2) {
-                                    Text("苦手のおさらい")
-                                        .font(.system(size: 16, weight: .bold, design: .rounded))
-                                        .foregroundStyle(Ao.ink)
-                                    Text("まちがえた \(weak.count) 問を、青オニがもう一度")
-                                        .font(.system(size: 13))
-                                        .foregroundStyle(Ao.inkSoft)
-                                }
-                                Spacer()
-                                Image(systemName: "chevron.right").foregroundStyle(Ao.sky)
-                            }
-                        }
                     }
-                    .buttonStyle(.plain)
                 }
 
                 masteryCard
@@ -73,21 +46,10 @@ struct HomeView: View {
     }
 
     private var header: some View {
-        HStack(alignment: .center, spacing: 14) {
-            AoOniFace(mood: .smug, size: 58)
-            VStack(alignment: .leading, spacing: 2) {
-                Text("AoOniTan")
-                    .font(Ao.title(32))
-                    .foregroundStyle(Ao.deep)
-                Text("笑ってるうちに、漢字が身につく。")
-                    .font(.system(size: 14, weight: .semibold, design: .rounded))
-                    .foregroundStyle(Ao.inkSoft)
-                Text("Learn kanji while you're busy laughing.")
-                    .font(Ao.english(12))
-                    .foregroundStyle(Ao.sky)
-            }
-        }
-        .padding(.top, 8)
+        Text("AoOniTan")
+            .font(Ao.title(34))
+            .foregroundStyle(Ao.deep)
+            .padding(.top, 4)
     }
 
     @ViewBuilder
@@ -126,7 +88,7 @@ struct HomeView: View {
                         .buttonStyle(.plain)
                     }
                 } else {
-                    Text("毎日10問。1分で終わる。なかまと同じ問題で勝負。")
+                    Text("毎日10問、1分で終わる。")
                         .font(.system(size: 14, weight: .medium, design: .rounded))
                         .foregroundStyle(.white.opacity(0.9))
                     Button {
@@ -176,22 +138,63 @@ struct HomeView: View {
         }
     }
 
-    private func smallTile(title: String, subtitle: String, symbol: String, action: @escaping () -> Void) -> some View {
+    private func rowButton(title: String, subtitle: String, symbol: String, tint: Color,
+                           action: @escaping () -> Void) -> some View {
         Button(action: action) {
-            AoCard(padding: 14) {
-                VStack(alignment: .leading, spacing: 6) {
+            AoCard(padding: 16) {
+                HStack(spacing: 14) {
                     Image(systemName: symbol)
-                        .font(.system(size: 20, weight: .bold))
-                        .foregroundStyle(Ao.blue)
-                    Text(title)
-                        .font(.system(size: 16, weight: .bold, design: .rounded))
-                        .foregroundStyle(Ao.ink)
-                    Text(subtitle)
-                        .font(.system(size: 12))
-                        .foregroundStyle(Ao.inkSoft)
+                        .font(.system(size: 18, weight: .bold))
+                        .foregroundStyle(tint)
+                        .frame(width: 28)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(title)
+                            .font(.system(size: 16, weight: .bold, design: .rounded))
+                            .foregroundStyle(Ao.ink)
+                        Text(subtitle)
+                            .font(.system(size: 12))
+                            .foregroundStyle(Ao.inkSoft)
+                    }
+                    Spacer()
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 14, weight: .semibold))
+                        .foregroundStyle(Ao.sky)
                 }
             }
         }
         .buttonStyle(.plain)
+    }
+}
+
+/// 級の切り替え（3つを同じ幅で並べる）
+struct GradeSelector: View {
+    @Binding var selection: Grade
+    @Namespace private var pill
+
+    var body: some View {
+        HStack(spacing: 0) {
+            ForEach(Grade.allCases) { grade in
+                Button {
+                    withAnimation(.spring(response: 0.3, dampingFraction: 0.85)) { selection = grade }
+                } label: {
+                    Text(grade.title)
+                        .font(.system(size: 15, weight: .bold, design: .rounded))
+                        .foregroundStyle(selection == grade ? Color.white : Ao.deep)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 10)
+                        .background {
+                            if selection == grade {
+                                Capsule().fill(Ao.blue).matchedGeometryEffect(id: "pill", in: pill)
+                            }
+                        }
+                        .contentShape(Capsule())
+                }
+                .buttonStyle(.plain)
+                .accessibilityAddTraits(selection == grade ? .isSelected : [])
+            }
+        }
+        .padding(4)
+        .background(Capsule().fill(Color.white))
+        .overlay(Capsule().stroke(Ao.sky.opacity(0.3), lineWidth: 1))
     }
 }

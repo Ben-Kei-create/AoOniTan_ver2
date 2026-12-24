@@ -25,7 +25,6 @@ struct QuizView: View {
             }
         }
         .animation(.easeInOut(duration: 0.25), value: session?.index)
-        .navigationTitle(config.title)
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         #endif
@@ -107,8 +106,7 @@ private struct QuestionScreen: View {
                 }
 
                 if isFeedback {
-                    FeedbackPanel(question: question, correct: wasCorrect, oniLine: session.oniLine,
-                                  isLast: session.isLast) {
+                    FeedbackPanel(question: question, correct: wasCorrect, isLast: session.isLast) {
                         session.next()
                     }
                     .transition(.move(edge: .bottom).combined(with: .opacity))
@@ -144,6 +142,7 @@ private struct QuestionScreen: View {
                     showRuby: store.showRuby,
                     size: 22,
                     targetReading: (question.kind == .yomi && isFeedback) ? question.answer : nil,
+                    blankFill: (question.kind == .yoji && isFeedback) ? question.answer : nil,
                     tappable: question.kind == .goji && session.phase == .answering,
                     selectedID: question.kind == .goji ? session.tappedUnitID : nil,
                     correctID: (question.kind == .goji && session.phase != .answering) ? session.wrongUnitID(in: units) : nil,
@@ -209,25 +208,15 @@ private struct QuestionScreen: View {
 private struct FeedbackPanel: View {
     let question: Question
     let correct: Bool
-    let oniLine: String
     let isLast: Bool
     let onNext: () -> Void
 
     var body: some View {
         AoCard {
             VStack(alignment: .leading, spacing: 12) {
-                HStack(alignment: .center, spacing: 12) {
-                    AoOniFace(mood: correct ? .shocked : .smug, size: 46)
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text(correct ? "正解" : "ざんねん")
-                            .font(Ao.title(22))
-                            .foregroundStyle(correct ? Ao.blue : Ao.miss)
-                        Text(oniLine)
-                            .font(.system(size: 14, weight: .medium, design: .rounded))
-                            .foregroundStyle(Ao.ink)
-                            .fixedSize(horizontal: false, vertical: true)
-                    }
-                }
+                Text(correct ? "正解" : "ざんねん")
+                    .font(Ao.title(24))
+                    .foregroundStyle(correct ? Ao.blue : Ao.miss)
                 Divider()
                 HStack(alignment: .firstTextBaseline) {
                     Text("答え")
