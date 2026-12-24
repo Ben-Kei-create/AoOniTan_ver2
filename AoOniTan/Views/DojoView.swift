@@ -48,6 +48,7 @@ struct DojoView: View {
             .padding(20)
         }
         .background(Ao.background.ignoresSafeArea())
+        .safeAreaInset(edge: .bottom, spacing: 0) { AdBannerView() }
         .navigationTitle("道場")
     }
 }

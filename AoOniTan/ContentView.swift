@@ -34,4 +34,5 @@ struct ContentView: View {
     ContentView()
         .environment(QuestionBank())
         .environment(ProgressStore())
+        .environmentObject(AdConsentManager())
 }

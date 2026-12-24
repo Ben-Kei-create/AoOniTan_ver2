@@ -2,6 +2,7 @@ import SwiftUI
 
 struct SettingsView: View {
     @Environment(ProgressStore.self) private var store
+    @EnvironmentObject private var adConsent: AdConsentManager
     @State private var confirmReset = false
 
     var body: some View {
@@ -27,6 +28,13 @@ struct SettingsView: View {
                     .foregroundStyle(Ao.inkSoft)
             } header: {
                 Text("問題について")
+            }
+            if adConsent.privacyOptionsRequired {
+                Section("広告") {
+                    Button("広告のプライバシー設定") {
+                        Task { await adConsent.presentPrivacyOptionsFormIfRequired() }
+                    }
+                }
             }
             Section {
                 Button("記録をすべて消す", role: .destructive) { confirmReset = true }

@@ -35,6 +35,7 @@ struct HomeView: View {
             .padding(20)
         }
         .background(Ao.background.ignoresSafeArea())
+        .safeAreaInset(edge: .bottom, spacing: 0) { AdBannerView() }
         .toolbar {
             ToolbarItem(placement: .primaryAction) {
                 Button { path.append(.settings) } label: {

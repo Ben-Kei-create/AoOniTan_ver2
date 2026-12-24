@@ -5,6 +5,7 @@ struct AoOniTanApp: App {
     @State private var bank = QuestionBank()
     @State private var store = ProgressStore()
     @State private var showSplash = true
+    @StateObject private var adConsent = AdConsentManager()
 
     var body: some Scene {
         WindowGroup {
@@ -12,6 +13,7 @@ struct AoOniTanApp: App {
                 ContentView()
                     .environment(bank)
                     .environment(store)
+                    .environmentObject(adConsent)
                 if showSplash {
                     SplashView()
                         .transition(.opacity.combined(with: .scale(scale: 1.04)))
@@ -23,6 +25,7 @@ struct AoOniTanApp: App {
             .task {
                 try? await Task.sleep(for: .milliseconds(900))
                 withAnimation(.smooth(duration: 0.6)) { showSplash = false }
+                await adConsent.prepareIfNeeded()
             }
         }
     }

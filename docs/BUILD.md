@@ -43,7 +43,21 @@ python3 Scripts/build_content.py --check
 
 これをしなくてもアプリは動きます（記録はその端末だけに残ります）。
 
-## 5. 申請前に本人がすること
+## 5. 広告（AdMob のバナー）
+ホームと道場の画面の下に広告バーが出ます（問題を解く画面には出しません）。
+コードは入れてありますが、Google の SDK はまだ入っていないので、Xcode で一度だけ追加してください。追加するまでは広告なしで動きます。
+
+1. Xcode のメニュー File → Add Package Dependencies…
+2. 右上の検索に `https://github.com/googleads/swift-package-manager-google-mobile-ads.git` を入れ、Add Package。表示された **GoogleMobileAds** を AoOniTan ターゲットに追加
+3. 同じように `https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git` を追加し、**GoogleUserMessagingPlatform** を AoOniTan ターゲットに追加
+4. ⌘B → ⌘R。シミュレーター（Debug）では Google のテスト広告が出ます。本番の広告ユニットはリリースビルドだけで使います。
+
+- アプリID：`ca-app-pub-4859622277330192~3126409403`（`Config/Info.plist` の GADApplicationIdentifier）
+- バナー：`ca-app-pub-4859622277330192/6036798729`（`AoOniTan/Ads/AdBannerView.swift`）
+- 同意（ヨーロッパ向けの同意画面など）は Google の UMP で出します。AdMob の管理画面の「プライバシーとメッセージ」で、GDPR のメッセージを作っておくと表示されます。
+- 公開前に、AdMob の管理画面でこのアプリをストアのアプリとリンクし、開発者サイトに app-ads.txt を置く必要があります。
+
+## 6. 申請前に本人がすること
 - `PRODUCT_BUNDLE_IDENTIFIER` が仮（devplaceholder…）なので、正式なものに変える（例：`com.fumiakiMogi777.AoOniTan`）。
 - アプリアイコンを入れる（`ArtworkPrompts/IMAGE_LIST.md` の1）。
 - 問題の照合（`docs/KANJI_TO_CHECK.md`）。級の配当は記憶をもとに入れてあり、公的資料で確かめていません。
