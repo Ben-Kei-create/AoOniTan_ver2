@@ -6,7 +6,7 @@ import SwiftUI
 // 手順は docs/BUILD.md の「ウィジェット」。
 
 /// アプリ側（AoOniTan/Features/WidgetBridge.swift）と同じ形
-struct WidgetSnapshot: Codable {
+nonisolated struct WidgetSnapshot: Codable {
     var day: String
     var gradeTitle: String
     var streak: Int
@@ -20,12 +20,12 @@ struct WidgetSnapshot: Codable {
 private let appGroup = "group.com.fumiakiMogi777.AoOniTan"
 private let snapshotKey = "ao.widget.v1"
 
-struct AoEntry: TimelineEntry {
+nonisolated struct AoEntry: TimelineEntry {
     let date: Date
     let snapshot: WidgetSnapshot?
 }
 
-struct AoProvider: TimelineProvider {
+nonisolated struct AoProvider: TimelineProvider {
     func placeholder(in context: Context) -> AoEntry {
         AoEntry(date: .now, snapshot: .sample)
     }
@@ -95,6 +95,7 @@ struct AoWidgetView: View {
                 .padding(.horizontal, 8).padding(.vertical, 4)
                 .background(Capsule().fill(.white))
         }
+        .widgetURL(URL(string: "aoonitan://daily"))
         .containerBackground(for: .widget) {
             LinearGradient(colors: [WColor.blue, WColor.deep], startPoint: .topLeading, endPoint: .bottomTrailing)
         }
@@ -120,7 +121,7 @@ struct AoOniTanWidget: Widget {
 }
 
 extension WidgetSnapshot {
-    static let sample = WidgetSnapshot(
+    nonisolated static let sample = WidgetSnapshot(
         day: "", gradeTitle: "3級", streak: 3, doneToday: false, score: nil,
         kindTitle: "読み", instruction: "［ ］の読みは？",
         sentence: "青オニは泣いているブロッコリーを［慰める］ため、一晩中ラップを歌った。")

@@ -62,13 +62,13 @@ python3 Scripts/build_content.py --check
 1. Xcode の File > New > Target… > **Widget Extension**。Product Name は `AoOniTanWidget`、「Include Configuration App Intent」と「Include Live Activity」はチェックを外す。「Activate」は Activate でよい。
 2. ターミナルで、自動で作られたファイルを差しかえる：
    ```
-   cd ~/AoOniTan_ver2
+   cd /Applications/AoOniTan
    rm AoOniTanWidget/*.swift
    cp WidgetExtension/AoOniTanWidget.swift AoOniTanWidget/
    ```
 3. ターゲット AoOniTanWidget の General > Minimum Deployments を **iOS 17.0**、Supported Destinations を iPhone だけにする。
 4. Signing & Capabilities で、**AoOniTan と AoOniTanWidget の両方**に「App Groups」を足し、`group.com.fumiakiMogi777.AoOniTan` にチェック。
-5. アプリを一度開くと、ウィジェットに今日の1問と連続日数が出る。
+5. アプリを一度開くと、ウィジェットに今日の1問と連続日数が出る。ウィジェットをタップすると、今日の青オニ戦がすぐ始まる（終えた日はホーム）。
 
 ## 7. 夜の通知
 

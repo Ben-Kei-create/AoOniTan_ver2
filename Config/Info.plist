@@ -68,5 +68,16 @@
 		<dict><key>SKAdNetworkIdentifier</key><string>yclnxrl5pm.skadnetwork</string></dict>
 		<dict><key>SKAdNetworkIdentifier</key><string>ydx93a7ass.skadnetwork</string></dict>
 	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>com.fumiakiMogi777.AoOniTan</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>aoonitan</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>

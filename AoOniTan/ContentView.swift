@@ -10,6 +10,7 @@ enum Route: Hashable {
 
 struct ContentView: View {
     @State private var path: [Route] = []
+    @Environment(ProgressStore.self) private var store
 
     var body: some View {
         NavigationStack(path: $path) {
@@ -26,6 +27,15 @@ struct ContentView: View {
                         SettingsView()
                     }
                 }
+        }
+        // ウィジェットをタップしたら、今日の青オニ戦へまっすぐ（終えていればホーム）
+        .onOpenURL { url in
+            guard url.scheme == "aoonitan", url.host == "daily" else { return }
+            if store.todayRecord() == nil {
+                path = [.quiz(QuizConfig(mode: .daily, grade: store.grade))]
+            } else {
+                path = []
+            }
         }
     }
 }

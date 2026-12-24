@@ -6,6 +6,8 @@ struct ResultView: View {
     @Environment(ProgressStore.self) private var store
     @Environment(QuestionBank.self) private var bank
     @State private var shareImage: Image?
+    /// 通知のおすすめは一度答えたら二度と出さない
+    @AppStorage("ao.reminderOfferAnswered") private var reminderAsked = false
     @State private var line = ""
     @State private var saved = false
 
@@ -17,6 +19,38 @@ struct ResultView: View {
         if session.score == total { return .happy }
         if Double(session.score) / Double(total) >= 0.7 { return .shocked }
         return .smug
+    }
+
+    /// 今日の青オニ戦のあと、明日の通知をワンタップで
+    private var reminderOffer: some View {
+        AoCard {
+            VStack(alignment: .leading, spacing: 10) {
+                Text("明日も夜に、青オニがせかしに行こうか？")
+                    .font(.system(size: 15, weight: .bold, design: .rounded))
+                    .foregroundStyle(Ao.deep)
+                Text("終えた日は来ません。時刻は設定で変えられます。")
+                    .font(.system(size: 13))
+                    .foregroundStyle(Ao.inkSoft)
+                HStack(spacing: 10) {
+                    Button("\(store.reminderHour)時にせかして") {
+                        Task {
+                            let ok = await Reminder.requestPermission()
+                            withAnimation(Motion.panel) {
+                                store.reminderOn = ok
+                                reminderAsked = true
+                            }
+                            AppSync.refresh(bank: bank, store: store)
+                        }
+                    }
+                    .buttonStyle(AoPrimaryButtonStyle())
+                    Button("いらない") {
+                        withAnimation(Motion.panel) { reminderAsked = true }
+                    }
+                    .font(.system(size: 15, weight: .bold, design: .rounded))
+                    .foregroundStyle(Ao.inkSoft)
+                }
+            }
+        }
     }
 
     var body: some View {
@@ -78,6 +112,11 @@ struct ResultView: View {
                             .font(.system(size: 15, weight: .bold, design: .rounded))
                             .foregroundStyle(Ao.blue)
                     }
+                }
+
+                if isDaily && !store.reminderOn && !reminderAsked {
+                    reminderOffer
+                        .transition(.opacity.combined(with: .offset(y: 8)))
                 }
 
                 Button("ホームへ") { path.removeAll() }
