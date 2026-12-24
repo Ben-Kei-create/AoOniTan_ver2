@@ -2,11 +2,17 @@
 
 クラウドの作業環境では Xcode を動かせないため、**まだ一度もビルドしていません**。Mac で次を行ってください。
 
-## 1. ブランチを取ってくる
+## 1. main を取ってくる
+初めてなら：
+```sh
+git clone https://github.com/Ben-Kei-create/AoOniTan_ver2.git
+cd AoOniTan_ver2
+```
+すでに手元にあるなら：
 ```sh
 cd AoOniTan_ver2
-git fetch origin
-git checkout claude/aoonitan-v1
+git checkout main
+git pull origin main
 ```
 
 ## 2. 問題データを確かめる（任意）
