@@ -47,4 +47,4 @@ python3 Scripts/build_content.py --check
 - `PRODUCT_BUNDLE_IDENTIFIER` が仮（devplaceholder…）なので、正式なものに変える（例：`com.fumiakiMogi777.AoOniTan`）。
 - アプリアイコンを入れる（`ArtworkPrompts/IMAGE_LIST.md` の1）。
 - 問題の照合（`docs/KANJI_TO_CHECK.md`）。級の配当は記憶をもとに入れてあり、公的資料で確かめていません。
-- プロジェクトの対応先が iPhone・iPad・Mac・Vision Pro になっている。iPhone だけにするなら `SUPPORTED_PLATFORMS` と `TARGETED_DEVICE_FAMILY` を変える。
+- 対応は iPhone のみ（iOS 17.0 以上、縦向き）。iPad・Mac・Vision Pro 向けの設定は外してある。
