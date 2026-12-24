@@ -1,0 +1,271 @@
+# 準2級 音読みと訓読み（onkun）p2-o01-001〜030
+
+id: p2-o01-001
+kind: onkun
+kanji: 渦
+q: {青|あお}オニは{町内|ちょうない}の{綱引|つなひ}き{騒動|そうどう}の[[渦中]]にいながら、{湯船|ゆぶね}にできた[[渦]]をのんびり{数|かぞ}えている。
+a: かちゅう・うず
+c: かちゅう・うず / かじゅう・うず / かちゅう・うね / わちゅう・うず
+en: Though caught in the very eye of the neighborhood tug-of-war scandal, Ao-Oni calmly counts the little whirlpools forming in the bathtub.
+note: 「渦」は音読み「カ」（渦中＝さわぎや事件のまっただなか）、訓読み「うず」。
+
+id: p2-o01-002
+kind: onkun
+kanji: 稼
+q: {工場|こうじょう}のロボットは{昼|ひる}も{夜|よる}も[[稼働]]し、{休|やす}み{時間|じかん}には{祖父|そふ}の{肩|かた}たたきで{小銭|こぜに}を[[稼ぐ]]。
+a: かどう・かせぐ
+c: かどう・かせぐ / かどう・もうける / けどう・かせぐ / かろう・かせぐ
+en: The factory robot runs day and night, and on its breaks earns pocket change by giving Grandpa shoulder massages.
+note: 「稼」は音読み「カ」（稼働＝機械が動いて仕事をすること）、訓読み「かせぐ」。「もうける」は「儲ける」。
+
+id: p2-o01-003
+kind: onkun
+kanji: 渇
+q: {今年|ことし}の{夏|なつ}は[[渇水]]で{池|いけ}が{浅|あさ}くなり、カエルたちは「のどが[[渇く]]」と{書|か}いたプラカードを{掲|かか}げて{行進|こうしん}した。
+a: かっすい・かわく
+c: かっすい・かわく / かつすい・かわく / かっすい・からく / けっすい・かわく
+en: This summer's water shortage left the pond shallow, so the frogs marched with placards reading "We Are Thirsty."
+note: 「渇」は音読み「カツ」（渇水＝雨が少なく水が足りなくなること）、訓読み「かわく」。
+
+id: p2-o01-004
+kind: onkun
+kanji: 陥
+q: {道|みち}の[[陥没]]を{見|み}つけた{校長先生|こうちょうせんせい}は、その{穴|あな}に{名前|なまえ}をつけるべきかどうかで{深|ふか}い{悩|なや}みに[[陥る]]。
+a: かんぼつ・おちいる
+c: かんぼつ・おちいる / かんもつ・おちいる / かんぼつ・おとしいる / かんぼつ・おちる
+en: Upon discovering a cave-in in the road, the principal fell into deep agony over whether the hole ought to be given a name.
+note: 「陥」は音読み「カン」（陥没＝地面などがへこんで落ちこむこと）、訓読み「おちいる」「おとしいれる」。
+
+id: p2-o01-005
+kind: onkun
+kanji: 拒
+q: {金魚|きんぎょ}は{新|あたら}しいエサの{試食|ししょく}を[[拒否]]し、{口|くち}をぎゅっと{閉|と}じてインタビューまで[[拒む]]。
+a: きょひ・こばむ
+c: きょひ・こばむ / こひ・こばむ / きょひ・はばむ / きょふ・こばむ
+en: The goldfish refused to sample the new food and, mouth clamped firmly shut, declined the interview as well.
+note: 「拒」は音読み「キョ」（拒否）、訓読み「こばむ」。「はばむ」は「阻む」。
+
+id: p2-o01-006
+kind: onkun
+kanji: 謹
+q: トランプで{弟|おとうと}にずるをした{兄|あに}は{一週間|いっしゅうかん}の[[謹慎]]となり、「[[謹んで]]おわび{申|もう}し{上|あ}げます」と{金魚|きんぎょ}にまで{頭|あたま}を{下|さ}げている。
+a: きんしん・つつしんで
+c: きんしん・つつしんで / きんじん・つつしんで / きんしん・いさんで / こんしん・つつしんで
+en: Having cheated his little brother at cards, my older brother was confined to his room for a week, and now bows even to the goldfish, saying, "I humbly offer my apologies."
+note: 「謹」は音読み「キン」（謹慎＝反省して行いをひかえること）、訓読み「つつしむ」。「謹んで」は、うやうやしくの意味。
+
+id: p2-o01-007
+kind: onkun
+kanji: 襟
+q: {父|ちち}は「[[胸襟]]を{開|ひら}いて{語|かた}り{合|あ}おう」と{言|い}いながら、シャツの[[襟]]をアイロンでぴしっと{立|た}てている。
+a: きょうきん・えり
+c: きょうきん・えり / きょうえり・えり / きょうきん・そで / きょうこん・えり
+en: Dad proposes that we open our hearts and speak frankly, all while ironing his shirt collar perfectly upright.
+note: 「襟」は音読み「キン」（胸襟を開く＝心の中をすっかり打ち明ける）、訓読み「えり」。
+
+id: p2-o01-008
+kind: onkun
+kanji: 薫
+q: [[薫風]]の{吹|ふ}く{五月|ごがつ}、{祖母|そぼ}は{柏餅|かしわもち}がいちばんよく[[薫る]]{角度|かくど}を{分度器|ぶんどき}で{測|はか}っている。
+a: くんぷう・かおる
+c: くんぷう・かおる / くんふう・かおる / くんぷう・におう / とうふう・かおる
+en: In May, when the fragrant early-summer breeze blows, Grandma consults a protractor to find the angle at which an oak-leaf rice cake smells most delightful.
+note: 「薫」は音読み「クン」（薫風＝初夏の若葉の香りを運ぶ風）、訓読み「かおる」。
+
+id: p2-o01-009
+kind: onkun
+kanji: 蛍
+q: {弟|おとうと}は[[蛍光]]ペンで{夏休|なつやす}みの{宿題|しゅくだい}をすべてぬりつぶし、「これで[[蛍]]のように{夜|よる}も{光|ひか}る」と{胸|むね}を{張|は}った。
+a: けいこう・ほたる
+c: けいこう・ほたる / えいこう・ほたる / けいごう・ほたる / けいこう・ともる
+en: My little brother covered every page of his summer homework in highlighter, proudly declaring, "Now it will glow at night like a firefly."
+note: 「蛍」は音読み「ケイ」（蛍光）、訓読み「ほたる」。
+
+id: p2-o01-010
+kind: onkun
+kanji: 貢
+q: {青|あお}オニは{町|まち}の{豆|まめ}まき{大会|たいかい}に{長年|ながねん}[[貢献]]し、{自分|じぶん}にぶつけられる{豆|まめ}まで{主催者|しゅさいしゃ}に[[貢ぐ]]。
+a: こうけん・みつぐ
+c: こうけん・みつぐ / こうけん・つむぐ / くけん・みつぐ / こうげん・みつぐ
+en: Ao-Oni has contributed to the town's bean-throwing festival for years, even supplying the organizers with the very beans to be thrown at Ao-Oni.
+note: 「貢」は音読み「コウ」（貢献）と「ク」（年貢）、訓読み「みつぐ」。
+
+id: p2-o01-011
+kind: onkun
+kanji: 溝
+q: カラスは{駅前|えきまえ}の[[排水溝]]をのぞきこみ、{道|みち}の{端|はし}の[[溝]]に{落|お}ちたビー{玉|だま}を{一|ひと}つずつ{拾|ひろ}い{集|あつ}めている。
+a: はいすいこう・みぞ
+c: はいすいこう・みぞ / はいすいこう・ほり / はいすいこう・せき / はいすいく・みぞ
+en: The crow peers into the drain in front of the station, collecting, one by one, the marbles that have rolled into the roadside gutter.
+note: 「溝」は音読み「コウ」（排水溝）、訓読み「みぞ」。
+
+id: p2-o01-012
+kind: onkun
+kanji: 砕
+q: {祖父|そふ}は{氷|こおり}を[[粉砕]]する{機械|きかい}を{発明|はつめい}したが、{結局|けっきょく}{金|かな}づちで{氷|こおり}を[[砕く]]ほうが{速|はや}かった。
+a: ふんさい・くだく
+c: ふんさい・くだく / ふんさい・くじく / ふんすい・くだく / ふんさつ・くだく
+en: Grandpa invented a machine for pulverizing ice, but in the end it was quicker to crush the ice with a hammer.
+note: 「砕」は音読み「サイ」（粉砕）、訓読み「くだく」「くだける」。「くじく」は「挫く」。
+
+id: p2-o01-013
+kind: onkun
+kanji: 酢
+q: {校長先生|こうちょうせんせい}は[[酢酸]]の{話|はなし}を{始|はじ}めると{止|と}まらず、{給食|きゅうしょく}に{出|で}た[[酢]]の{物|もの}を{前|まえ}に{三十分|さんじゅっぷん}も{語|かた}り{続|つづ}けた。
+a: さくさん・す
+c: さくさん・す / さっさん・す / すさん・す / さくさん・すい
+en: Once the principal starts on the subject of acetic acid there is no stopping; faced with the vinegared salad at school lunch, the lecture ran a full thirty minutes.
+note: 「酢」は音読み「サク」（酢酸＝酢のすっぱさのもとになる成分）、訓読み「す」。
+
+id: p2-o01-014
+kind: onkun
+kanji: 傘
+q: {父|ちち}は[[落下傘]]で{空|そら}から{降|お}りる{夢|ゆめ}を{見|み}たらしく、{朝|あさ}から{家|いえ}の{中|なか}で[[傘]]を{開|ひら}いたまま{歩|ある}き{回|まわ}っている。
+a: らっかさん・かさ
+c: らっかさん・かさ / らっかがさ・かさ / らくかさん・かさ / らっかせん・かさ
+en: Dad apparently dreamed of floating down from the sky by parachute, and has been strolling around the house with an open umbrella since morning.
+note: 「傘」は音読み「サン」（落下傘＝パラシュート）、訓読み「かさ」。
+
+id: p2-o01-015
+kind: onkun
+kanji: 漆
+q: {祖父|そふ}は[[漆器]]のおわんを{大切|たいせつ}にするあまり、[[漆]]がはげないよう{毎晩|まいばん}おわんに{子守歌|こもりうた}を{歌|うた}っている。
+a: しっき・うるし
+c: しっき・うるし / しつき・うるし / しっき・うるみ / せっき・うるし
+en: Grandpa treasures his lacquered bowl so dearly that he sings it a lullaby every night so the lacquer will not peel.
+note: 「漆」は音読み「シツ」（漆器＝うるしをぬった器）、訓読み「うるし」。
+
+id: p2-o01-016
+kind: onkun
+kanji: 遮
+q: {弟|おとうと}は{雑音|ざつおん}を[[遮断]]するヘッドホンをつけ、{母|はは}の「ごはんよ」の{声|こえ}まで[[遮る]]ことに{成功|せいこう}してしまった。
+a: しゃだん・さえぎる
+c: しゃだん・さえぎる / じゃだん・さえぎる / しゃだん・ふさぐ / しょだん・さえぎる
+en: My little brother put on noise-canceling headphones and, regrettably, succeeded in blocking out even Mom's call of "Dinner's ready."
+note: 「遮」は音読み「シャ」（遮断）、訓読み「さえぎる」。
+
+id: p2-o01-017
+kind: onkun
+kanji: 汁
+q: {青|あお}オニは[[果汁]]{百|ひゃく}パーセントにこだわり、みそ[[汁]]にまでミカンをしぼっている。
+a: かじゅう・しる
+c: かじゅう・しる / かしゅう・しる / かじつ・しる / かじゅう・しぶ
+en: Ao-Oni insists on one hundred percent fruit juice, to the point of squeezing mandarin oranges into miso soup.
+note: 「汁」は音読み「ジュウ」（果汁・墨汁）、訓読み「しる」。
+
+id: p2-o01-018
+kind: onkun
+kanji: 誓
+q: {運動会|うんどうかい}で[[宣誓]]を{任|まか}されたカエルは、「{最後|さいご}までケロケロ{言|い}わずに{走|はし}ります」と{固|かた}く[[誓う]]。
+a: せんせい・ちかう
+c: せんせい・ちかう / せんぜい・ちかう / せんせい・ちぎる / せんしん・ちかう
+en: Entrusted with the athletes' oath at sports day, the frog solemnly vowed to run to the finish without croaking even once.
+note: 「誓」は音読み「セイ」（宣誓）、訓読み「ちかう」。「ちぎる」は「契る」。
+
+id: p2-o01-019
+kind: onkun
+kanji: 拙
+q: {兄|あに}の{描|か}いたカラスの{絵|え}は[[稚拙]]だが、{本物|ほんもの}のカラスはその[[拙い]]{絵|え}を{気|き}に{入|い}って{巣|す}に{持|も}ち{帰|かえ}った。
+a: ちせつ・つたない
+c: ちせつ・つたない / ちぜつ・つたない / ちせつ・おさない / じせつ・つたない
+en: My older brother's drawing of a crow is rather childish, yet a real crow took a liking to the clumsy picture and carried it home to its nest.
+note: 「拙」は音読み「セツ」（稚拙＝子どもっぽくてへたなこと）、訓読み「つたない」。
+
+id: p2-o01-020
+kind: onkun
+kanji: 薦
+q: {金魚|きんぎょ}たちの{学級委員|がっきゅういいん}にはなぜかメダカが[[推薦]]されたが、メダカは{辞退|じたい}して{隣|となり}の{水槽|すいそう}のカメを[[薦める]]。
+a: すいせん・すすめる
+c: すいせん・すすめる / すいぜん・すすめる / すいしん・すすめる / すいせん・ほめる
+en: For some reason a killifish was nominated as class representative of the goldfish; it declined and recommended the turtle in the next tank instead.
+note: 「薦」は音読み「セン」（推薦）、訓読み「すすめる」。人や物を推すときは「薦める」と書く。
+
+id: p2-o01-021
+kind: onkun
+kanji: 疎
+q: [[過疎]]の{村|むら}に{住|す}む{祖父|そふ}は{流行|りゅうこう}に[[疎い]]が、なぜかカラスの{言葉|ことば}だけは{最新|さいしん}の{言|い}い{回|まわ}しまで{知|し}っている。
+a: かそ・うとい
+c: かそ・うとい / かそう・うとい / かそ・うすい / かしょ・うとい
+en: Grandpa, who lives in a depopulated village, is hopelessly out of touch with trends, yet somehow knows the crows' language down to its latest slang.
+note: 「疎」は音読み「ソ」（過疎＝人が少なくなりすぎること）、訓読み「うとい」「うとむ」。
+
+id: p2-o01-022
+kind: onkun
+kanji: 挿
+q: {母|はは}は{生|い}け{花|ばな}の{作品|さくひん}にネギを{一本|いっぽん}[[挿入]]し、「{緑|みどり}が{足|た}りない」と{言|い}ってさらにもう{一本|いっぽん}[[挿す]]。
+a: そうにゅう・さす
+c: そうにゅう・さす / そうにゅう・はさむ / しょうにゅう・さす / そにゅう・さす
+en: Mom inserted a single green onion into her flower arrangement, then remarked that it lacked green and added another.
+note: 「挿」は音読み「ソウ」（挿入）、訓読み「さす」（花を挿す）。「はさむ」は「挟む」。
+
+id: p2-o01-023
+kind: onkun
+kanji: 藻
+q: {水族館|すいぞくかん}のカメは[[海藻]]サラダが{大好物|だいこうぶつ}で、{自分|じぶん}の{水槽|すいそう}に{生|は}えた[[藻]]には{見向|みむ}きもしない。
+a: かいそう・も
+c: かいそう・も / かいぞう・も / かいしょう・も / かいそう・こけ
+en: The aquarium turtle adores seaweed salad and pays no attention whatsoever to the algae growing in its own tank.
+note: 「藻」は音読み「ソウ」（海藻）、訓読み「も」。「こけ」は「苔」。
+
+id: p2-o01-024
+kind: onkun
+kanji: 眺
+q: {展望台|てんぼうだい}の[[眺望]]はすばらしいのに、{祖母|そぼ}は{足元|あしもと}のアリの{行列|ぎょうれつ}ばかりを{一時間|いちじかん}も[[眺める]]。
+a: ちょうぼう・ながめる
+c: ちょうぼう・ながめる / ちょうもう・ながめる / とうぼう・ながめる / ちょうぼう・みつめる
+en: The view from the observation deck is magnificent, yet Grandma spent a whole hour gazing only at the line of ants at her feet.
+note: 「眺」は音読み「チョウ」（眺望＝遠くまで見わたすながめ）、訓読み「ながめる」。
+
+id: p2-o01-025
+kind: onkun
+kanji: 釣
+q: {父|ちち}は{今日|きょう}の[[釣果]]を{自慢|じまん}しているが、{実際|じっさい}に[[釣る]]ことができたのは{長靴|ながぐつ}{一足|いっそく}だけだ。
+a: ちょうか・つる
+c: ちょうか・つる / ちょうが・つる / つりか・つる / ちょうか・つむ
+en: Dad is boasting of today's catch, though the only thing he actually managed to hook was a single pair of rubber boots.
+note: 「釣」は音読み「チョウ」（釣果＝つりの成果）、訓読み「つる」。
+
+id: p2-o01-026
+kind: onkun
+kanji: 培
+q: {祖父|そふ}はトマトの[[栽培]]で{長年|ながねん}{腕|うで}を[[培う]]うちに、トマトの{悩|なや}み{相談|そうだん}まで{受|う}けるようになった。
+a: さいばい・つちかう
+c: さいばい・つちかう / さいばい・やしなう / さいはい・つちかう / ざいばい・つちかう
+en: Over many years of honing his craft at growing tomatoes, Grandpa has become the tomatoes' personal counselor.
+note: 「培」は音読み「バイ」（栽培）、訓読み「つちかう」。「やしなう」は「養う」。
+
+id: p2-o01-027
+kind: onkun
+kanji: 扉
+q: {屋敷|やしき}の[[門扉]]はとても{重|おも}いので、{青|あお}オニは{毎朝|まいあさ}{体操|たいそう}のつもりで、それと{玄関|げんかん}の[[扉]]を{三回|さんかい}ずつ{開|あ}け{閉|し}めしている。
+a: もんぴ・とびら
+c: もんぴ・とびら / もんひ・とびら / もんび・とびら / もんぴ・とばり
+en: The mansion's gate is terribly heavy, so every morning Ao-Oni opens and closes it, along with the front door, three times each by way of calisthenics.
+note: 「扉」は音読み「ヒ」（門扉＝門のとびら。「ぴ」になる）、訓読み「とびら」。
+
+id: p2-o01-028
+kind: onkun
+kanji: 沸
+q: {兄|あに}はやかんのお{湯|ゆ}が[[沸騰]]する{瞬間|しゅんかん}を{見|み}たくて、お{湯|ゆ}が[[沸く]]まで{一度|いちど}もまばたきをしなかった。
+a: ふっとう・わく
+c: ふっとう・わく / ふつとう・わく / ふっとう・にえる / ひっとう・わく
+en: Determined to witness the exact moment the kettle reached a boil, my older brother did not blink once until the water boiled.
+note: 「沸」は音読み「フツ」（沸騰）、訓読み「わく」「わかす」。「にえる」は「煮える」。
+
+id: p2-o01-029
+kind: onkun
+kanji: 褒
+q: {先生|せんせい}は{宿題|しゅくだい}を{出|だ}したカラスにご[[褒美]]のクッキーをあげ、{字|じ}がきれいだと{何度|なんど}も[[褒める]]。
+a: ほうび・ほめる
+c: ほうび・ほめる / ほうみ・ほめる / ほうび・たたえる / ぼうび・ほめる
+en: The teacher rewarded the crow with a cookie for handing in its homework, and praised its tidy handwriting again and again.
+note: 「褒」は音読み「ホウ」（褒美）、訓読み「ほめる」。「たたえる」は「称える」。
+
+id: p2-o01-030
+kind: onkun
+kanji: 紡
+q: {祖母|そぼ}は{昔|むかし}[[紡績]]{工場|こうじょう}で{働|はたら}いていたので、{今|いま}でもネコの{抜|ぬ}け{毛|げ}を{集|あつ}めて{糸|いと}を[[紡ぐ]]。
+a: ぼうせき・つむぐ
+c: ぼうせき・つむぐ / ほうせき・つむぐ / ぼうせき・つなぐ / ぼうしゃく・つむぐ
+en: Grandma once worked at a spinning mill, so to this day she gathers the cat's shed fur and spins it into yarn.
+note: 「紡」は音読み「ボウ」（紡績＝綿などから糸をつくること）、訓読み「つむぐ」。

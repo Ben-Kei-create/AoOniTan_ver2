@@ -1,13 +1,13 @@
 # 準2級の問題（追加分 b01）
 
 id: p2-b01-001
-kind: bushu
+kind: yomi
 kanji: 亜
-q: {祖父|そふ}は{金魚|きんぎょ}の{水槽|すいそう}だけを、{一年中|いちねんじゅう}{亜熱帯|あねったい}の{気温|きおん}に{保|たも}っている。
-a: 二
-c: 二 / 一 / 口 / 亠
+q: {祖父|そふ}は{金魚|きんぎょ}の{水槽|すいそう}だけを、{一年中|いちねんじゅう}[[亜熱帯]]の{気温|きおん}に{保|たも}っている。
+a: あねったい
+c: あねったい / あくねったい / つぎねったい / えねったい
 en: Grandpa keeps the goldfish tank, and only the goldfish tank, at a subtropical temperature all year round.
-note: 「亜」の部首は「二（に）」。「亜熱帯」は熱帯に次ぐ暑い地帯。
+note: 「亜熱帯」は熱帯に次ぐ暑い地帯。「亜」の音読みは「ア」で、常用漢字表に訓読みはない。
 
 id: p2-b01-002
 kind: yomi
@@ -64,13 +64,13 @@ en: Whenever he is granted an audience with the goldfish, my brother always wear
 note: 「謁見」は身分の高い人にお目にかかること。「謁」は「エツ」。
 
 id: p2-b01-008
-kind: bushu
+kind: onkun
 kanji: 猿
-q: {動物園|どうぶつえん}の{類人猿|るいじんえん}は、{父|ちち}よりずっと{上手|じょうず}に{傘|かさ}をたたむ。
-a: 犭
-c: 犭 / 衣 / 土 / 口
-en: The great apes at the zoo fold umbrellas far more neatly than Dad does.
-note: 「猿」の部首は「犭（けものへん）」。
+q: {動物園|どうぶつえん}の[[類人猿]]は{父|ちち}よりずっと{上手|じょうず}に{傘|かさ}をたたみ、{隣|となり}の[[猿]]に{手本|てほん}を{見|み}せている。
+a: るいじんえん・さる
+c: るいじんえん・さる / るいにんえん・さる / るいじんえん・ましら / るいじんさる・えん
+en: The great apes at the zoo fold umbrellas far more neatly than Dad does, and demonstrate the technique for the monkeys next door.
+note: 「猿」の音読みは「エン」（類人猿・犬猿の仲）、訓読みは「さる」。
 
 id: p2-b01-009
 kind: jukugo
@@ -174,13 +174,13 @@ en: Thirty minutes in, Grandma's story has yet to touch upon the heart of the ma
 note: 「核心」は物事のいちばん大事なところ。「核」は「カク」（中核・結核）。
 
 id: p2-b01-020
-kind: bushu
+kind: onkun
 kanji: 殻
-q: {兄|あに}は{貝殻|かいがら}を{耳|みみ}に{当|あ}てて、{海|うみ}からの{留守電|るすでん}を{聞|き}いている。
-a: 殳
-c: 殳 / 士 / 冖 / 几
-en: My brother holds a seashell to his ear, listening to a voicemail from the sea.
-note: 「殻」の部首は「殳（ほこづくり・るまた）」。
+q: {兄|あに}は[[地殻]]の{動|うご}きを{聞|き}き{取|と}ろうと、{貝|かい}の[[殻]]を{耳|みみ}に{当|あ}てている。
+a: ちかく・から
+c: ちかく・から / ちこく・から / ちかく・かく / ちがら・から
+en: Hoping to hear the movements of the Earth's crust, my brother holds a seashell to his ear.
+note: 「殻」の音読みは「カク」（地殻＝地球の表面をおおう岩の層）、訓読みは「から」（貝殻＝かいがら）。
 
 id: p2-b01-021
 kind: kaki
@@ -386,13 +386,13 @@ en: My little brother has declared that, should he ever score a perfect hundred 
 note: 「〜の暁には」は「それが実現したときには」。もとは夜明けのこと。音読みは「ギョウ」（暁天）。
 
 id: p2-b01-043
-kind: bushu
+kind: onkun
 kanji: 琴
-q: {祖母|そぼ}が{琴|こと}を{弾|ひ}きはじめると、{庭|にわ}のカエルが{合唱|がっしょう}で{伴奏|ばんそう}をつける。
-a: 王
-c: 王 / 今 / 一 / 人
-en: When Grandma begins to play the koto, the frogs in the garden provide a choral accompaniment.
-note: 「琴」の部首は「王（おう・たまへん）」。音読みは「キン」（木琴・琴線）。
+q: {弟|おとうと}が[[木琴]]を{鳴|な}らすと{祖母|そぼ}が[[琴]]で{応|こた}え、{庭|にわ}のカエルが{合唱|がっしょう}で{伴奏|ばんそう}をつける。
+a: もっきん・こと
+c: もっきん・こと / もくきん・こと / もっきん・ごと / もっこと・きん
+en: When my little brother strikes the xylophone, Grandma answers on the koto, and the frogs in the garden provide a choral accompaniment.
+note: 「琴」の音読みは「キン」（木琴・琴線）、訓読みは「こと」。
 
 id: p2-b01-044
 kind: yomi
@@ -414,13 +414,13 @@ en: In a corner of the room, Dad is seeking life advice from a potted plant.
 note: かたすみのことは「一隅」。「隅」は「すみ」とも読む。「偶」は偶然・偶数の「グウ」。
 
 id: p2-b01-046
-kind: bushu
+kind: yomi
 kanji: 勲
-q: {金魚|きんぎょ}の{世話|せわ}を{十年|じゅうねん}{続|つづ}けた{父|ちち}に、{弟|おとうと}は{折|お}り{紙|がみ}の{勲章|くんしょう}を{授|さず}けた。
-a: 力
-c: 力 / 灬 / 里 / 十
+q: {金魚|きんぎょ}の{世話|せわ}を{十年|じゅうねん}{続|つづ}けた{父|ちち}に、{弟|おとうと}は{折|お}り{紙|がみ}の[[勲章]]を{授|さず}けた。
+a: くんしょう
+c: くんしょう / ぐんしょう / くんじょう / いさおしょう
 en: My little brother bestowed an origami medal upon Dad for ten years of devoted goldfish care.
-note: 「勲」の部首は「力（ちから）」。下の「灬」ではないので注意。
+note: 「勲章」は、手がらのあった人にあたえるしるし。「勲」の音読みは「クン」で、常用漢字表に訓読みはない。
 
 id: p2-b01-047
 kind: yomi
@@ -432,13 +432,13 @@ en: When the fragrant early-summer breeze blows, Ao-Oni opens the window and tak
 note: 「薫風」は初夏に若葉の香りを運んでくる風。「薫」は「かおる」とも読む。
 
 id: p2-b01-048
-kind: bushu
+kind: onkun
 kanji: 茎
-q: {祖母|そぼ}は、ブロッコリーは{茎|くき}こそが{本体|ほんたい}だと{言|い}い{張|は}っている。
-a: 艹
-c: 艹 / 土 / 又 / 工
-en: Grandma insists that the stem is the true essence of broccoli.
-note: 「茎」の部首は「艹（くさかんむり）」。音読みは「ケイ」（地下茎）。
+q: {祖母|そぼ}は、レンコンが[[地下茎]]だと{知|し}ってから、ブロッコリーも[[茎]]こそが{本体|ほんたい}だと{言|い}い{張|は}っている。
+a: ちかけい・くき
+c: ちかけい・くき / ちかきょう・くき / ちかけい・みき / ちげけい・くき
+en: Ever since learning that lotus root is an underground stem, Grandma has insisted that the stem is the true essence of broccoli as well.
+note: 「茎」の音読みは「ケイ」（地下茎＝地中にのびる茎）、訓読みは「くき」。レンコンはハスの地下茎。
 
 id: p2-b01-049
 kind: jukugo

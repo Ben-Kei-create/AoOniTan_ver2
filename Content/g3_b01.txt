@@ -132,7 +132,7 @@ kind: doukun
 kanji: 穫
 q: {祖父|そふ}の{家庭菜園|かていさいえん}の{今年|ことし}の{収|しゅう}[[カク]]は、ミニトマト{一個|いっこ}と{大量|たいりょう}のカエルだった。
 a: 穫
-c: 穫 / 獲 / 確 / 較
+c: 穫 / 獲 / 確 / 較 / 隔
 en: This year's harvest from Grandpa's vegetable patch: one cherry tomato and a great many frogs.
 note: 「収穫」は、農作物をとり入れること。「獲」は「獲物」のように動物をとらえること。
 
@@ -158,9 +158,9 @@ note: 「肝に銘じる」は、心に深くきざんで忘れないように�
 id: g3-b01-018
 kind: yoji
 kanji: 冠
-q: {祖父|そふ}は[[□婚葬祭]]のすべてに、{同|おな}じ{蝶|ちょう}ネクタイで{出席|しゅっせき}する。
-a: 冠
-c: 冠 / 官 / 換 / 完
+q: {祖父|そふ}は[[カンコン葬祭]]のすべてに、{同|おな}じ{蝶|ちょう}ネクタイで{出席|しゅっせき}する。
+a: 冠婚
+c: 冠婚 / 完婚 / 冠混 / 官婚
 en: Grandpa attends every ceremonial occasion, from weddings to memorials, in the very same bow tie.
 note: 「冠婚葬祭」は、元服（冠）・結婚・葬式・祖先の祭りなど、人生の大切な儀式。
 
@@ -233,7 +233,7 @@ kind: doukun
 kanji: 棋
 q: {祖父|そふ}は{毎晩|まいばん}、{縁側|えんがわ}でカラスと{将|しょう}[[キ]]を{指|さ}している。
 a: 棋
-c: 棋 / 期 / 旗 / 基
+c: 棋 / 期 / 旗 / 基 / 機
 en: Every evening, Grandpa plays shogi with a crow on the veranda.
 note: 「将棋」は駒を動かして王将をとり合うゲーム。将棋は「指す」、囲碁は「打つ」。
 
@@ -296,9 +296,9 @@ kind: taigi
 kanji: 虚
 given: 虚偽
 relation: 反対
-q: {兄|あに}の{日記|にっき}は{虚偽|きょぎ}だらけだが、{天気|てんき}の{欄|らん}にだけは[[□□]]が{書|か}いてある。
-a: 真実
-c: 真実 / 虚構 / 偽造 / 架空
+q: {兄|あに}の{日記|にっき}は{虚偽|きょぎ}だらけだが、{天気|てんき}の{欄|らん}にだけは[[真□]]が{書|か}いてある。
+a: 実
+c: 実 / 失 / 質 / 室
 en: My brother's diary is riddled with falsehoods; only the weather section contains the truth.
 note: 「虚偽（うそ）」の反対は「真実（ほんとう）」。「虚」は「むなしい」の意味もある（空虚）。
 
@@ -344,9 +344,9 @@ kind: taigi
 kanji: 偶
 given: 偶然
 relation: 反対
-q: {兄|あに}は{寝坊|ねぼう}を{偶然|ぐうぜん}だと{言|い}い{張|は}るが、{毎日|まいにち}なのでどう{見|み}ても[[□□]]だ。
-a: 必然
-c: 必然 / 偶発 / 突然 / 天然
+q: {兄|あに}は{寝坊|ねぼう}を{偶然|ぐうぜん}だと{言|い}い{張|は}るが、{毎日|まいにち}なのでどう{見|み}ても[[□然]]だ。
+a: 必
+c: 必 / 筆 / 匹 / 否
 en: My brother insists his oversleeping is pure chance, but since it happens daily, it is clearly inevitable.
 note: 「偶然（たまたま）」の反対は「必然（かならずそうなる）」。
 
@@ -398,9 +398,9 @@ note: 「鶏」の部首は右の「鳥（とり）」。訓読みは「にわ�
 id: g3-b01-044
 kind: yoji
 kanji: 鯨
-q: うちの{金魚|きんぎょ}は{体|からだ}は{小|ちい}さいのに[[□飲馬食]]で、{水槽|すいそう}の{水|みず}まで{減|へ}っている{気|き}がする。
-a: 鯨
-c: 鯨 / 牛 / 竜 / 虎
+q: うちの{金魚|きんぎょ}は{体|からだ}は{小|ちい}さいのに[[ゲイイン馬食]]で、{水槽|すいそう}の{水|みず}まで{減|へ}っている{気|き}がする。
+a: 鯨飲
+c: 鯨飲 / 芸飲 / 鯨引 / 迎飲
 en: Our goldfish may be small, but it eats and drinks like a whale—I suspect even the tank water is going down.
 note: 「鯨飲馬食」は、くじらが水を飲み、馬が草を食べるように、たくさん飲み食いすること。
 
@@ -409,9 +409,9 @@ kind: taigi
 kanji: 倹
 given: 倹約
 relation: 反対
-q: {祖父|そふ}は{電気代|でんきだい}には{倹約|けんやく}を{貫|つらぬ}くが、{金魚|きんぎょ}の{服|ふく}には{平気|へいき}で[[□□]]する。
-a: 浪費
-c: 浪費 / 節約 / 貯蓄 / 質素
+q: {祖父|そふ}は{電気代|でんきだい}には{倹約|けんやく}を{貫|つらぬ}くが、{金魚|きんぎょ}の{服|ふく}には{平気|へいき}で[[□費]]する。
+a: 浪
+c: 浪 / 労 / 朗 / 郎
 en: Grandpa is thrifty about the electric bill, yet thinks nothing of squandering money on clothes for the goldfish.
 note: 「倹約（むだづかいしない）」の反対は「浪費（むだにつかう）」。
 
@@ -429,7 +429,7 @@ kind: doukun
 kanji: 孤
 q: {弟|おとうと}は{雪合戦|ゆきがっせん}で{味方|みかた}{全員|ぜんいん}に{寝返|ねがえ}られ、{完全|かんぜん}に[[コ]]{立|りつ}した。
 a: 孤
-c: 孤 / 弧 / 個 / 故
+c: 孤 / 弧 / 個 / 故 / 固
 en: In the snowball fight, every one of my brother's teammates switched sides, leaving him completely isolated.
 note: 「孤立」は、ひとりだけ仲間からはなれてしまうこと。「孤」はひとりぼっち（孤独）。
 
@@ -438,7 +438,7 @@ kind: doukun
 kanji: 弧
 q: {兄|あに}の{投|な}げたボールは{美|うつく}しい[[コ]]を{描|えが}いて、{自分|じぶん}の{頭|あたま}に{戻|もど}ってきた。
 a: 弧
-c: 孤 / 弧 / 個 / 故
+c: 孤 / 弧 / 個 / 故 / 固
 en: The ball my brother threw traced a beautiful arc and came right back down onto his own head.
 note: 「弧」は弓のように曲がった線（円弧・括弧）。「弧を描く」で、弓なりの線をつくること。
 

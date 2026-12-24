@@ -322,31 +322,31 @@ en: The once-humble frog turned haughty the moment it won.
 note: 「謙虚（ひかえめ）」の反対は「尊大（えらそう）」。
 
 id: p2-bushu-01
-kind: bushu
+kind: onkun
 kanji: 繭
-q: カイコの{繭|まゆ}を{見|み}た{祖母|そぼ}は、「{高級|こうきゅう}な{枕|まくら}ね」とつぶやいた。
-a: 糸
-c: 糸 / 艹 / 虫 / 冂
-en: Looking at a silkworm cocoon, Grandma murmured, "What a luxurious pillow."
-note: 「繭」の部首は「糸（いと）」。
+q: {祖母|そぼ}は[[繭糸]]の{長|なが}さを{測|はか}ろうと、カイコの[[繭]]を{一日|いちにち}じゅうほどいている。
+a: けんし・まゆ
+c: けんし・まゆ / けいし・まゆ / けんし・まり / けんいと・まゆ
+en: Determined to measure the length of a single silk filament, Grandma spends the entire day unraveling a silkworm cocoon.
+note: 「繭」の音読みは「ケン」（繭糸＝まゆからとった糸）、訓読みは「まゆ」。まゆ1つは、長い1本の糸でできている。
 
 id: p2-bushu-02
-kind: bushu
+kind: yomi
 kanji: 献
-q: {兄|あに}は{毎朝|まいあさ}、トーストの{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}に{献上|けんじょう}している。
-a: 犬
-c: 犬 / 南 / 大 / 十
+q: {兄|あに}は{毎朝|まいあさ}、トーストの{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}に[[献上]]している。
+a: けんじょう
+c: けんじょう / こんじょう / けんしょう / かんじょう
 en: Every morning, my brother presents the first bite of his toast to the goldfish.
-note: 「献」の部首は右の「犬（いぬ）」。献上は、目上の人にさしあげること。
+note: 「献上」は、目上の人にさしあげること。「献」は「コン」とも読む（献立）。常用漢字表に訓読みはない。
 
 id: p2-bushu-03
-kind: bushu
+kind: onkun
 kanji: 嫌
-q: {青|あお}オニはピーマンを{見|み}ると、{世界|せかい}で{一番|いちばん}{機嫌|きげん}の{悪|わる}い{顔|かお}をする。
-a: 女
-c: 女 / 兼 / 八 / 又
-en: Whenever Ao-Oni sees a green pepper, he makes the grumpiest face in the world.
-note: 「嫌」の部首は左の「女（おんなへん）」。
+q: {青|あお}オニのピーマンへの[[嫌悪]]は{深|ふか}く、{皿|さら}の{上|うえ}のピーマンと{目|め}を{合|あ}わせることさえ[[嫌う]]。
+a: けんお・きらう
+c: けんお・きらう / げんお・きらう / けんあく・きらう / けんお・いとう
+en: Ao-Oni's loathing of green peppers runs deep; he refuses even to make eye contact with one on his plate.
+note: 「嫌」の音読みは「ケン」（嫌悪）と「ゲン」（機嫌）、訓読みは「きらう」「いや」。
 
 id: p2-goji-01
 kind: goji

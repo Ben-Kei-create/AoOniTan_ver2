@@ -145,13 +145,13 @@ en: At the school assembly, we were bestowed with the world's longest words of w
 note: 「賜る」は目上の人からいただくこと。音読みは「シ」（下賜・賜杯）。
 
 id: p2-b02-017
-kind: bushu
+kind: yomi
 kanji: 璽
-q: {弟|おとうと}は{消|け}しゴムで{作|つく}ったはんこを「{国璽|こくじ}」と{呼|よ}び、{宿題|しゅくだい}のプリントにだけ{押|お}している。
-a: 玉
-c: 玉 / 一 / 冂 / 爻
+q: {弟|おとうと}は{消|け}しゴムで{作|つく}ったはんこを「[[国璽]]」と{呼|よ}び、{宿題|しゅくだい}のプリントにだけ{押|お}している。
+a: こくじ
+c: こくじ / こくし / こくじん / くにじ
 en: My little brother calls his eraser-carved stamp "the Great Seal of State" and presses it only on his homework sheets.
-note: 「璽」の部首は下の「玉（たま）」。「国璽」は国のしるしとしておす印。
+note: 「国璽」は国のしるしとしておす印。「璽」の音読みは「ジ」で、常用漢字表に訓読みはない。
 
 id: p2-b02-018
 kind: jukugo
@@ -253,13 +253,13 @@ en: As remuneration for one hour of shoulder-tapping, my little brother demanded
 note: 「報酬」は働いたことへのお礼。「酬」はむくいる意味（応酬）。
 
 id: p2-b02-029
-kind: bushu
+kind: onkun
 kanji: 醜
-q: {父|ちち}は{結婚式|けっこんしき}のスピーチで{緊張|きんちょう}のあまり{醜態|しゅうたい}をさらし、{金魚|きんぎょ}の{話|はなし}を{十分|じっぷん}も{続|つづ}けた。
-a: 酉
-c: 酉 / 鬼 / 西 / 厶
-en: Overcome with nerves during his wedding speech, Dad made a spectacle of himself, talking about goldfish for ten whole minutes.
-note: 「醜」の部首は左の「酉（とりへん・ひよみのとり）」。「鬼」ではない。「醜態」はみっともないようす。
+q: {父|ちち}は{結婚式|けっこんしき}のスピーチで{金魚|きんぎょ}の{話|はなし}を{十分|じっぷん}も{続|つづ}ける[[醜態]]をさらしたが、{言|い}い{訳|わけ}は[[醜い]]と{言|い}って{堂々|どうどう}としている。
+a: しゅうたい・みにくい
+c: しゅうたい・みにくい / じゅうたい・みにくい / しゅうたい・にくい / しゅたい・みにくい
+en: Dad made a spectacle of himself at a wedding by talking about goldfish for ten whole minutes, yet he remains perfectly composed, declaring that excuses would be unseemly.
+note: 「醜」の音読みは「シュウ」（醜態＝みっともないようす）、訓読みは「みにくい」。
 
 id: p2-b02-030
 kind: yomi
@@ -289,13 +289,13 @@ en: Reluctant to go to the dentist, my big brother spent a full hour retying his
 note: 「渋る」は、いやがってなかなかしないこと。「渋い」とも使う。音読みは「ジュウ」（渋滞）。
 
 id: p2-b02-033
-kind: bushu
+kind: yomi
 kanji: 銃
-q: {青|あお}オニのくしゃみは{銃声|じゅうせい}のように{大|おお}きく、{校庭|こうてい}のハトが{一斉|いっせい}に{飛|と}び{立|た}つ。
-a: 金
-c: 金 / 儿 / 亠 / 厶
+q: {青|あお}オニのくしゃみは[[銃声]]のように{大|おお}きく、{校庭|こうてい}のハトが{一斉|いっせい}に{飛|と}び{立|た}つ。
+a: じゅうせい
+c: じゅうせい / じゅうごえ / しゅうせい / じゅせい
 en: Ao-Oni's sneeze is as loud as a gunshot; every pigeon in the schoolyard takes flight at once.
-note: 「銃」の部首は左の「金（かねへん）」。
+note: 「銃声」は銃をうつ音。「銃」の音読みは「ジュウ」で、常用漢字表に訓読みはない。
 
 id: p2-b02-034
 kind: yomi
@@ -325,13 +325,13 @@ en: The instant the principal called for silence, his own stomach growled.
 note: 「静粛」は、しんとしずかにしていること。「粛」はつつしむ意味（自粛・厳粛）。
 
 id: p2-b02-037
-kind: bushu
+kind: yomi
 kanji: 塾
-q: {青|あお}オニは{塾|じゅく}で、{人間|にんげん}にこわがられない{笑顔|えがお}の{作|つく}り{方|かた}を{習|なら}っている。
-a: 土
-c: 土 / 丸 / 亠 / 子
+q: {青|あお}オニは[[塾]]で、{人間|にんげん}にこわがられない{笑顔|えがお}の{作|つく}り{方|かた}を{習|なら}っている。
+a: じゅく
+c: じゅく / じゅつ / しゅく / じく
 en: At cram school, Ao-Oni is learning how to smile without frightening humans.
-note: 「塾」の部首は下の「土（つち）」。
+note: 「塾」の音読みは「ジュク」（学習塾・私塾）。常用漢字表に訓読みはない。
 
 id: p2-b02-038
 kind: kaki
@@ -352,13 +352,13 @@ en: The frogs of the pond have finally ratified the rain-dance treaty.
 note: 「批准」は、結んだ条約を国として最終的に認めること。「准」は「ジュン」と読む（准教授）。
 
 id: p2-b02-040
-kind: bushu
+kind: yomi
 kanji: 殉
-q: {祖父|そふ}は{盆栽|ぼんさい}への{愛|あい}に{殉|じゅん}じる{覚悟|かくご}で、{台風|たいふう}の{夜|よる}は{鉢|はち}を{抱|だ}いて{寝|ね}た。
-a: 歹
-c: 歹 / 日 / 勹 / 夕
+q: {祖父|そふ}は{盆栽|ぼんさい}への{愛|あい}に[[殉じる]]{覚悟|かくご}で、{台風|たいふう}の{夜|よる}は{鉢|はち}を{抱|だ}いて{寝|ね}た。
+a: じゅんじる
+c: じゅんじる / しゅんじる / ほうじる / じゅくじる
 en: Prepared to give his all for his love of bonsai, Grandpa slept hugging the pot on the night of the typhoon.
-note: 「殉」の部首は左の「歹（がつへん・かばねへん）」。「殉じる」は、あることのために身をささげること。
+note: 「殉じる」は、あることのために身をささげること。「殉」の音読みは「ジュン」（殉職）で、常用漢字表に訓読みはない。
 
 id: p2-b02-041
 kind: kaki
@@ -493,13 +493,13 @@ en: The frogs are preparing to file a lawsuit against my little brother for thro
 note: 「訴（うったえる）」も「訟（うったえる）」も似た意味の字。
 
 id: p2-b02-055
-kind: bushu
+kind: yomi
 kanji: 硝
-q: {祖母|そぼ}の{家|いえ}の{戸棚|とだな}には、{明治時代|めいじじだい}の{硝子|がらす}でできた{金魚鉢|きんぎょばち}が{飾|かざ}ってある。
-a: 石
-c: 石 / 月 / 小 / 口
-en: In Grandma's cupboard, there is a goldfish bowl made of Meiji-era glass on display.
-note: 「硝」の部首は左の「石（いしへん）」。「硝子」は「ガラス」と読む。
+q: {校長先生|こうちょうせんせい}は{理科室|りかしつ}の[[硝酸]]の{瓶|びん}にも、{毎朝|まいあさ}「おはよう」と{声|こえ}をかける。
+a: しょうさん
+c: しょうさん / しょうざん / しゅうさん / せきさん
+en: Every morning, the principal says "Good morning" even to the bottle of nitric acid in the science room.
+note: 「硝酸」は、理科で使う強い酸。「硝」の音読みは「ショウ」（硝石・硝煙）で、常用漢字表に訓読みはない。
 
 id: p2-b02-056
 kind: doukun

@@ -25,7 +25,13 @@ VERIFIED = CONTENT / "verified.txt"
 PREFIX = {"g3": "3", "p2": "p2", "g2": "2"}
 LISTS = CONTENT / "kanji_lists"
 GRADE_TITLE = {"3": "3級", "p2": "準2級", "2": "2級"}
-KINDS = ["yomi", "kaki", "okuri", "doukun", "jukugo", "yoji", "taigi", "bushu", "goji"]
+KINDS = ["yomi", "kaki", "okuri", "doukun", "jukugo", "yoji", "taigi", "bushu", "goji", "shikibetsu", "onkun"]
+# 本番の大問に合わせ、級ごとに出す形を決める（2026年度の試験問題例による）
+GRADE_KINDS = {
+    "3": {"yomi", "doukun", "shikibetsu", "jukugo", "bushu", "taigi", "okuri", "yoji", "goji", "kaki"},
+    "p2": {"yomi", "onkun", "jukugo", "yoji", "taigi", "doukun", "goji", "okuri", "kaki"},
+    "2": {"yomi", "onkun", "jukugo", "yoji", "taigi", "doukun", "goji", "okuri", "kaki"},
+}
 JUKUGO_CHOICES = ["ア", "イ", "ウ", "エ", "オ"]
 KANA = re.compile(r"^[\u3041-\u309F\u30A0-\u30FFー]+$")
 HIRA = re.compile(r"^[\u3041-\u309Fー]+$")
@@ -83,6 +89,9 @@ def validate(b, errors):
         err(f"kind が不正: {kind}")
         return
     q, a = b["q"], b["a"]
+    g = b["grade"]
+    if kind not in GRADE_KINDS[g]:
+        err(f"{kind} はこの級の本番に出ない形")
     choices = [c.strip() for c in b["c"].split("/")]
     b["choices"] = choices
 
@@ -96,9 +105,9 @@ def validate(b, errors):
             err(f"ルビの土台に漢字がない: {base}")
         if not KANA.match(reading):
             err(f"ルビがかなでない: {base}|{reading}")
-    # フリガナの振り忘れ（出題箇所・ルビ以外に漢字が残っていないか）
+    # フリガナの振り忘れ（出題箇所・ルビ以外に漢字が残っていないか）。漢字識別は本番どおりフリガナなし。
     leftover = KANJI.findall(TARGET.sub("", RUBY.sub("", q)))
-    if leftover:
+    if leftover and kind != "shikibetsu":
         err(f"フリガナがない漢字: {''.join(leftover)}")
 
     targets = TARGET.findall(q)
@@ -109,6 +118,26 @@ def validate(b, errors):
         k = b["kanji"]
         if not any(k in base for base, _ in RUBY.findall(q)):
             err(f"部首の問題は、文の中で「{k}」を実在する言葉の中で使う（例：{{韓国|かんこく}}）")
+        if b.get("wrong"):
+            err("wrong は誤字訂正だけ")
+    elif kind == "shikibetsu":
+        # 漢字識別：□をふくむ熟語3つ（例：警□・□楼・晩□）。3つに共通して入る1字を選ぶ。
+        if targets:
+            err("漢字識別に [[ ]] は使わない")
+        if q.count("□") != 3 or q.count("・") != 2:
+            err("漢字識別は「□をふくむ熟語3つ」を「・」で区切って書く（□はちょうど3つ）")
+        if b.get("wrong"):
+            err("wrong は誤字訂正だけ")
+    elif kind == "onkun":
+        # 音読みと訓読み：〇の漢字を使った音読みの熟語と訓読みの語。2つの読みを「・」でつないで答える。
+        if len(targets) != 2:
+            err("音読みと訓読みは [[ ]] がちょうど2つ（音読みの熟語、訓読みの語の順）")
+        elif not all(b["kanji"] in t for t in targets):
+            err("[[ ]] の2つとも、中心の漢字をふくむ")
+        for c in choices:
+            parts = c.split("・")
+            if len(parts) != 2 or not all(HIRA.match(x) for x in parts):
+                err(f"選択肢は「おんよみ・くんよみ」の形のひらがな: {c}")
         if b.get("wrong"):
             err("wrong は誤字訂正だけ")
     elif kind == "goji":
@@ -133,8 +162,9 @@ def validate(b, errors):
         if choices != JUKUGO_CHOICES:
             err("熟語の構成の選択肢は「ア / イ / ウ / エ / オ」")
     else:
-        if len(choices) != 4:
-            err(f"選択肢は4つ（今は{len(choices)}）")
+        need = 5 if kind == "shikibetsu" or (kind == "doukun" and g == "3") else 4
+        if len(choices) != need:
+            err(f"選択肢は{need}つ（今は{len(choices)}）")
     if a not in choices:
         err(f"答え「{a}」が選択肢にない")
     if len(set(choices)) != len(choices):
@@ -147,11 +177,30 @@ def validate(b, errors):
         t = targets[0]
         if kind in ("kaki", "okuri", "doukun") and not KANA.match(t):
             err(f"出題箇所はカタカナで: {t}")
-        if kind == "yoji" and (len(t) != 4 or "□" not in t):
-            err(f"四字熟語は□を含む4字: {t}")
+        if kind == "yoji":
+            if len(t) < 4:
+                err(f"四字熟語の出題箇所が短い: {t}")
+            if g == "3":
+                # 3級：カタカナの2字を漢字に（例：[[センキャク万来]]、答え 千客）
+                kana = "".join(ch for ch in t if KANA.match(ch))
+                if not kana or "□" in t or len(a) != 2:
+                    err("3級の四字熟語は、カタカナ部分を漢字2字にする形（答えは2字）")
+            elif g == "p2":
+                if t.count("□") != 1 or len(t) != 4 or len(a) != 1:
+                    err("準2級の四字熟語は、□1つに漢字1字（答えは1字）")
+            else:
+                if t.count("□") != 2 or len(t) != 4 or len(a) != 2:
+                    err("2級の四字熟語は、□□に漢字2字（答えは2字）")
+            for c in choices:
+                if len(c) != len(a):
+                    err(f"四字熟語の選択肢は答えと同じ字数: {c}")
+    if kind == "shikibetsu":
+        for c in choices:
+            if len(c) != 1:
+                err(f"選択肢は1字: {c}")
     if kind in ("kaki", "doukun", "yoji", "bushu", "goji") and kind != "okuri":
         for c in choices:
-            if kind in ("doukun", "yoji", "goji", "bushu") and len(c) != 1:
+            if kind in ("doukun", "goji", "bushu") and len(c) != 1:
                 err(f"選択肢は1字: {c}")
     if kind == "taigi":
         if b.get("relation") not in ("反対", "同じ"):
@@ -161,7 +210,15 @@ def validate(b, errors):
             err("対義語・類義語は given（もとの熟語）を書く")
         elif given not in plain(q):
             err(f"もとの熟語「{given}」が文に入っていない")
-        if targets and (set(targets[0]) != {"□"} or len(targets[0]) != len(a)):
+        if targets and g == "3":
+            # 3級：1字だけ□（例：非難 ― [[賞□]]、答え 賛）
+            t = targets[0]
+            if t.count("□") != 1 or len(a) != 1 or len(t) < 2:
+                err("3級の対義語・類義語は、熟語の1字だけを□にして答えは1字（例：[[賞□]]）")
+            for c in choices:
+                if len(c) != 1:
+                    err(f"選択肢は1字: {c}")
+        elif targets and (set(targets[0]) != {"□"} or len(targets[0]) != len(a)):
             err("対義語・類義語の出題箇所は、答えの字数ぶんの □（例：[[□□]]）")
     elif b.get("given") or b.get("relation"):
         err("given・relation は対義語・類義語だけ")
@@ -173,7 +230,7 @@ def validate(b, errors):
     outside = plain(TARGET.sub("", q))
     if kind == "bushu" and a == b["kanji"]:
         outside = outside.replace(a, "")
-    if kind in ("kaki", "okuri", "doukun", "yoji", "taigi", "bushu", "goji") and a in outside:
+    if kind in ("kaki", "okuri", "doukun", "yoji", "taigi", "bushu", "goji", "shikibetsu") and a in outside:
         err(f"答え「{a}」が問題文の中に出ている")
 
     if b["kanji"] and len(b["kanji"]) != 1:
@@ -269,7 +326,8 @@ def main():
         for b in todo:
             what = {"yomi": "級・読み", "kaki": "級・表記", "okuri": "級・送りがな", "doukun": "級・使い分け",
                     "jukugo": "級・構成の型", "yoji": "級・四字熟語の表記", "taigi": "級・対義/類義の組",
-                    "bushu": "級・部首", "goji": "級・誤字と正字"}[b["kind"]]
+                    "bushu": "級・部首", "goji": "級・誤字と正字",
+                    "shikibetsu": "級・3つの熟語がすべて実在するか", "onkun": "級・音読みと訓読み"}[b["kind"]]
             lines.append(f"| {b['id']} | {b['kanji']} | {b['kind']} | {b['a']} | {what} |")
         lines.append("")
     OUT_CHECK.parent.mkdir(parents=True, exist_ok=True)

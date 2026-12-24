@@ -168,9 +168,9 @@ note: 「呪」は「のろう」とも読む。形の似た「祝」に注意�
 id: g2-b02-019
 kind: yoji
 kanji: 袖
-q: {父|ちち}と{青|あお}オニのにらめっこが{三時間|さんじかん}{続|つづ}いても、{母|はは}は[[□手傍観]]を{決|き}めこんでいる。
-a: 袖
-c: 袖 / 拾 / 収 / 修
+q: {父|ちち}と{青|あお}オニのにらめっこが{三時間|さんじかん}{続|つづ}いても、{母|はは}は[[□□傍観]]を{決|き}めこんでいる。
+a: 袖手
+c: 袖手 / 拾手 / 修手 / 袖首
 en: Though Dad and Ao-Oni's staring contest has gone on for three hours, Mom remains a resolute bystander.
 note: 「袖手傍観」は、手を袖に入れたまま、そばで見ているだけで何もしないこと。
 
@@ -193,13 +193,13 @@ en: Dad polished the window so thoroughly that he forgot there was a window.
 note: よごれをとるのは「拭く」。風や笛は「吹く」。「拭」は「ぬぐう」とも読む。
 
 id: g2-b02-022
-kind: bushu
+kind: yomi
 kanji: 尻
-q: {祖父|そふ}は{盆栽|ぼんさい}をほめられると、{目尻|めじり}が{床|ゆか}につきそうなほど{下|さ}がる。
-a: 尸
-c: 尸 / 九 / 丿 / 匕
+q: {祖父|そふ}は{盆栽|ぼんさい}をほめられると、[[目尻]]が{床|ゆか}につきそうなほど{下|さ}がる。
+a: めじり
+c: めじり / めしり / もくじり / めがしら
 en: When someone praises his bonsai, the corners of Grandpa's eyes droop nearly to the floor.
-note: 「尻」の部首は「尸（しかばね・かばね）」。
+note: 「尻」は常用漢字表では訓読み「しり」だけの字（音読みはない）。「目尻」は、目の耳に近いほうのはし。
 
 id: g2-b02-023
 kind: kaki
@@ -220,13 +220,13 @@ en: Dad made a lavish bento, but forgot to put in the most essential part: the r
 note: 「肝腎」は最も大切なこと。「肝心」とも書く。「腎」は「ジン」（腎臓）。
 
 id: g2-b02-025
-kind: bushu
+kind: yomi
 kanji: 須
-q: {祖母|そぼ}によると、{旅行|りょこう}に{必須|ひっす}の{持|も}ち{物|もの}は{梅干|うめぼ}しだけらしい。
-a: 頁
-c: 頁 / 彡 / 貝 / 一
+q: {祖母|そぼ}によると、{旅行|りょこう}に[[必須]]の{持|も}ち{物|もの}は{梅干|うめぼ}しだけらしい。
+a: ひっす
+c: ひっす / ひっしゅ / ひっすう / ひっしゅう
 en: According to Grandma, the only essential item for travel is pickled plums.
-note: 「須」の部首は右の「頁（おおがい）」。左の「彡」ではない。
+note: 「須」の音読みは「ス」。常用漢字表に訓読みはない。「必須」は、かならず必要なこと。
 
 id: g2-b02-026
 kind: kaki
@@ -404,22 +404,22 @@ en: On New Year's morning, Grandpa announced his goals for the year to his bonsa
 note: 「元旦」は元日の朝（元日）。「旦」は「ダン」とも読む（旦那）。
 
 id: g2-b02-045
-kind: bushu
+kind: yomi
 kanji: 酎
-q: {祖父|そふ}は{焼酎|しょうちゅう}の{空|あ}き{瓶|びん}にタンポポを{一輪|いちりん}{生|い}けて、「{春|はる}の{新作|しんさく}」と{名|な}づけた。
-a: 酉
-c: 酉 / 寸 / 西 / 一
+q: {祖父|そふ}は[[焼酎]]の{空|あ}き{瓶|びん}にタンポポを{一輪|いちりん}{生|い}けて、「{春|はる}の{新作|しんさく}」と{名|な}づけた。
+a: しょうちゅう
+c: しょうちゅう / しょうしゅ / しょうちょう / しょうじゅう
 en: Grandpa placed a single dandelion in an empty shochu bottle and titled it "Spring's New Work."
-note: 「酎」の部首は左の「酉（とりへん）」。
+note: 「酎」の音読みは「チュウ」。常用漢字表に訓読みはない。
 
 id: g2-b02-046
-kind: bushu
+kind: yomi
 kanji: 椎
-q: {祖父|そふ}は{椎間板|ついかんばん}を{大切|たいせつ}にするあまり、{重|おも}い{物|もの}はすべて{孫|まご}に{持|も}たせている。
-a: 木
-c: 木 / 隹 / 十 / 亻
+q: {祖父|そふ}は[[椎間板]]を{大切|たいせつ}にするあまり、{重|おも}い{物|もの}はすべて{孫|まご}に{持|も}たせている。
+a: ついかんばん
+c: ついかんばん / すいかんばん / しいかんばん / ついけんばん
 en: Grandpa cherishes his spinal discs so dearly that he has his grandchildren carry everything heavy.
-note: 「椎」の部首は左の「木（きへん）」。
+note: 「椎」の音読みは「ツイ」（脊椎）。常用漢字表に訓読みはない。
 
 id: g2-b02-047
 kind: okuri

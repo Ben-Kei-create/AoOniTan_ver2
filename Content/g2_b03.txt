@@ -109,13 +109,13 @@ en: According to Grandma, the rubber band is the most versatile tool in the worl
 note: 「汎用」は、ひろくいろいろな用途に使えること。「汎」はひろい意味。
 
 id: g2-b03-013
-kind: bushu
+kind: yomi
 kanji: 斑
-q: カエルの{背中|せなか}の{斑点|はんてん}を、{祖父|そふ}は{星座|せいざ}に{見立|みた}てて{一|ひと}つずつ{名前|なまえ}をつけている。
-a: 文
-c: 文 / 王 / 玉 / 刀
+q: カエルの{背中|せなか}の[[斑点]]を、{祖父|そふ}は{星座|せいざ}に{見立|みた}てて{一|ひと}つずつ{名前|なまえ}をつけている。
+a: はんてん
+c: はんてん / ぶんてん / はんでん / へんてん
 en: Grandpa treats the spots on the frog's back as constellations and has named every one of them.
-note: 「斑」の部首は真ん中の「文（ぶん）」。両側の「王」ではない。
+note: 「斑」の音読みは「ハン」。常用漢字表に訓読みはない（「まだら」は表外の読み）。
 
 id: g2-b03-014
 kind: kaki
@@ -136,13 +136,13 @@ en: When his morning-assembly speech runs long, the principal props an elbow on 
 note: 「肘」は月（にくづき）に「寸」。形の似た「肝（きも）」に注意。
 
 id: g2-b03-016
-kind: bushu
+kind: yomi
 kanji: 訃
-q: {祖父|そふ}は{新聞|しんぶん}を{訃報|ふほう}{欄|らん}から{読|よ}み{始|はじ}め、{最後|さいご}に{四|よん}コマ{漫画|まんが}で{笑|わら}う。
-a: 言
-c: 言 / 卜 / 口 / 二
+q: {祖父|そふ}は{新聞|しんぶん}を[[訃報]]{欄|らん}から{読|よ}み{始|はじ}め、{最後|さいご}に{四|よん}コマ{漫画|まんが}で{笑|わら}う。
+a: ふほう
+c: ふほう / ぼくほう / ふっぽう / きほう
 en: Grandpa begins the newspaper with the obituaries and finishes it laughing at the four-panel comic.
-note: 「訃」の部首は「言（ごんべん）」。「訃報」は、人が亡くなった知らせ。
+note: 「訃」の音読みは「フ」。常用漢字表に訓読みはない。「訃報」は、人が亡くなった知らせ。
 
 id: g2-b03-017
 kind: yomi
@@ -313,13 +313,13 @@ en: Listening to the principal's long speech, I somehow felt courage welling up 
 note: 「湧く」は、水などがわき出ること。気持ちが生まれることにも使う。音読みは「ユウ」（湧水）。
 
 id: g2-b03-035
-kind: bushu
+kind: yomi
 kanji: 瘍
-q: {心配性|しんぱいしょう}の{青|あお}オニは、{胃潰瘍|いかいよう}にならないかを{毎晩|まいばん}{心配|しんぱい}している。
-a: 疒
-c: 疒 / 日 / 勿 / 一
+q: {心配性|しんぱいしょう}の{青|あお}オニは、{胃|い}[[潰瘍]]にならないかを{毎晩|まいばん}{心配|しんぱい}している。
+a: かいよう
+c: かいよう / かいしょう / かいとう / きよう
 en: Ao-Oni, a natural worrier, lies awake every night worrying that he might get a stomach ulcer.
-note: 「瘍」の部首は「疒（やまいだれ）」。病気に関係する字につく。
+note: 「瘍」の音読みは「ヨウ」（腫瘍）。常用漢字表に訓読みはない。「潰瘍」は、胃の内側などがただれてくずれること。
 
 id: g2-b03-036
 kind: taigi
@@ -333,13 +333,13 @@ en: Grandpa's field has rich, fertile soil; the neighboring Ao-Oni's field is ba
 note: 「肥沃（土地がこえている）」の反対は「不毛」。
 
 id: g2-b03-037
-kind: bushu
+kind: yomi
 kanji: 拉
-q: カラスは{祖父|そふ}の{帽子|ぼうし}を{拉致|らち}し、{三日後|みっかご}にきれいにたたんで{返|かえ}しに{来|き}た。
-a: 扌
-c: 扌 / 立 / 亠 / 丶
+q: カラスは{祖父|そふ}の{帽子|ぼうし}を[[拉致]]し、{三日後|みっかご}にきれいにたたんで{返|かえ}しに{来|き}た。
+a: らち
+c: らち / らっち / りっち / ろうち
 en: A crow abducted Grandpa's hat, then came back three days later to return it, neatly folded.
-note: 「拉」の部首は「扌（てへん）」。「拉致」は、むりに連れ去ること。
+note: 「拉」の音読みは「ラ」。常用漢字表に訓読みはない。「拉致」は、むりに連れ去ること。
 
 id: g2-b03-038
 kind: yomi
@@ -351,22 +351,22 @@ en: At the goldfish show, Grandma's remarks were more scathing than the judges'.
 note: 「辛辣」は、言い方がとても手きびしいこと。「辣」は「ラツ」（辣腕）。
 
 id: g2-b03-039
-kind: bushu
+kind: onkun
 kanji: 藍
-q: {父|ちち}は{藍染|あいぞ}めの{作務衣|さむえ}を{着|き}ると、{急|きゅう}に{陶芸家|とうげいか}のような{口調|くちょう}になる。
-a: 艹
-c: 艹 / 臣 / 皿 / 宀
-en: Whenever Dad puts on his indigo-dyed work robe, he suddenly starts talking like a master potter.
-note: 「藍」の部首は「艹（くさかんむり）」。藍は、青い染料をとる草。
+q: {青|あお}オニは[[出藍]]の{誉|ほま}れにあこがれて、{先生|せんせい}より{青|あお}く{見|み}えるよう[[藍]]で{染|そ}めたはちまきを{巻|ま}いている。
+a: しゅつらん・あい
+c: しゅつらん・あい / しゅつあい・あい / でらん・あい / しゅつらん・らん
+en: Yearning for the glory of the pupil who outshines the master, Ao-Oni wears a headband dyed in indigo so as to look bluer than his teacher.
+note: 「藍」は音読み「ラン」、訓読み「あい」。「出藍の誉れ」は、弟子が先生よりすぐれること（「青は藍より出でて藍より青し」から）。
 
 id: g2-b03-040
-kind: bushu
+kind: yomi
 kanji: 璃
-q: {弟|おとうと}は{道|みち}で{拾|ひろ}ったビー{玉|だま}を「{瑠璃|るり}の{宝石|ほうせき}」と{呼|よ}んで、{金庫|きんこ}にしまった。
-a: 王
-c: 王 / 亠 / 凵 / 冂
+q: {弟|おとうと}は{道|みち}で{拾|ひろ}ったビー{玉|だま}を「[[瑠璃]]の{宝石|ほうせき}」と{呼|よ}んで、{金庫|きんこ}にしまった。
+a: るり
+c: るり / りゅうり / るうり / るりん
 en: My little brother picked up a marble on the street, named it "the lapis jewel," and locked it in the safe.
-note: 「璃」の部首は「王（おうへん・たまへん）」。玉に関係する字につく。
+note: 「璃」の音読みは「リ」。常用漢字表に訓読みはない。「瑠璃」は、青い宝石。
 
 id: g2-b03-041
 kind: yomi
@@ -389,11 +389,11 @@ note: 「伴（つれ）」も「侶（とも・なかま）」も、似た意�
 id: g2-b03-043
 kind: yoji
 kanji: 瞭
-q: {台所|だいどころ}の{床|ゆか}に{点々|てんてん}と{続|つづ}くクリームを{見|み}れば、{犯人|はんにん}が{兄|あに}なのは[[一目□然]]だ。
-a: 瞭
-c: 瞭 / 了 / 僚 / 寮
+q: {台所|だいどころ}の{床|ゆか}に{点々|てんてん}と{続|つづ}くクリームを{見|み}れば、{犯人|はんにん}が{兄|あに}なのは[[一目□□]]だ。
+a: 瞭然
+c: 瞭然 / 療然 / 僚然 / 寮然
 en: One look at the trail of cream across the kitchen floor makes it plain as day that the culprit is my brother.
-note: 「一目瞭然」は、ひと目見ただけではっきり分かること。「瞭」はあきらか。「了」と書くのはまちがい。
+note: 「一目瞭然」は、ひと目見ただけではっきり分かること。「瞭然」は、はっきりしているさま。「瞭」はあきらか。
 
 id: g2-b03-044
 kind: kaki
@@ -442,10 +442,10 @@ en: Grandpa sits inside the birdcage, observing the birds outside.
 note: 「籠」は竹かんむりに「竜」。音読みは「ロウ」（籠城）。「こもる」とも読む。
 
 id: g2-b03-049
-kind: bushu
+kind: onkun
 kanji: 麓
-q: {青|あお}オニは{山|やま}の{麓|ふもと}の{村|むら}で、{毎年|まいとし}{豆|まめ}まき{大会|たいかい}の{審判|しんぱん}をしている。
-a: 鹿
-c: 鹿 / 林 / 木 / 广
-en: Every year, Ao-Oni serves as referee at the bean-throwing tournament in the village at the foot of the mountain.
-note: 「麓」の部首は下の「鹿（しか）」。上の「林」ではない。
+q: {青|あお}オニは[[山麓]]の{村|むら}に{生|う}まれ、{今|いま}も{山|やま}の[[麓]]で{毎年|まいとし}{豆|まめ}まき{大会|たいかい}の{審判|しんぱん}をしている。
+a: さんろく・ふもと
+c: さんろく・ふもと / さんりく・ふもと / さんろく・すそ / やまろく・ふもと
+en: Born in a village at the base of the mountain, Ao-Oni still referees the annual bean-throwing tournament at the mountain's foot.
+note: 「麓」は音読み「ロク」（山麓）、訓読み「ふもと」。

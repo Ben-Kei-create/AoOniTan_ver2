@@ -246,27 +246,27 @@ note: 「不」が「遜（へりくだる）」を打ち消している。
 id: g2-yoji-01
 kind: yoji
 kanji: 眉
-q: {兄|あに}は{自分|じぶん}のことを[[□目秀麗]]と{言|い}うが、{目|め}は{前髪|まえがみ}で{見|み}えない。
-a: 眉
-c: 眉 / 美 / 尾 / 微
+q: {兄|あに}は{自分|じぶん}のことを[[□□秀麗]]と{言|い}うが、{目|め}は{前髪|まえがみ}で{見|み}えない。
+a: 眉目
+c: 眉目 / 美目 / 眉毛 / 尾目
 en: My brother describes himself as strikingly handsome, though his eyes are hidden behind his bangs.
-note: 「眉目秀麗」は、顔立ちがすぐれて美しいこと。
+note: 「眉目秀麗」は、顔立ちがすぐれて美しいこと。「眉目」は、まゆと目、顔かたち。
 
 id: g2-yoji-02
 kind: yoji
 kanji: 傲
-q: {宇宙一|うちゅういち}を{名乗|なの}る{猫|ねこ}の{態度|たいど}は、まさに[[□岸不遜]]だ。
-a: 傲
-c: 傲 / 豪 / 剛 / 強
+q: {宇宙一|うちゅういち}を{名乗|なの}る{猫|ねこ}の{態度|たいど}は、まさに[[□□不遜]]だ。
+a: 傲岸
+c: 傲岸 / 豪岸 / 剛岸 / 傲眼
 en: The cat that calls itself the greatest in the universe is the very picture of haughty arrogance.
-note: 「傲岸不遜」は、えらそうにして人を見下すこと。
+note: 「傲岸不遜」は、えらそうにして人を見下すこと。「傲岸」は、おごりたかぶること。
 
 id: g2-yoji-03
 kind: yoji
 kanji: 鶴
-q: ハトの{群|む}れの{中|なか}に{青|あお}オニが{一人|ひとり}。「これぞ[[群鶏一□]]」と{本人|ほんにん}は{言|い}っている。
-a: 鶴
-c: 鶴 / 鷹 / 鶏 / 鴨
+q: ハトの{群|む}れの{中|なか}に{青|あお}オニが{一人|ひとり}。「これぞ[[群鶏□□]]」と{本人|ほんにん}は{言|い}っている。
+a: 一鶴
+c: 一鶴 / 一鷹 / 一羽 / 一鴨
 en: One Ao-Oni amid a flock of pigeons. "A crane among chickens," he says of himself.
 note: 「群鶏一鶴」は、多くの凡人の中に一人だけすぐれた人がいること。
 
@@ -304,31 +304,31 @@ en: Having played a supporting "Tree" in the school play, I'm aiming for the lea
 note: 「脇役」の反対は「主役」。
 
 id: g2-bushu-01
-kind: bushu
+kind: onkun
 kanji: 亀
-q: {祖父|そふ}と{盆栽|ぼんさい}の{友情|ゆうじょう}に、{初|はじ}めて{亀裂|きれつ}が{入|はい}った。
-a: 亀
-c: 亀 / 田 / 乙 / 口
-en: For the first time, a crack has appeared in the friendship between Grandpa and his bonsai.
-note: 「亀」はそれ自体が部首。亀裂は、ひびわれのこと。
+q: {祖父|そふ}と{盆栽|ぼんさい}の{友情|ゆうじょう}に{初|はじ}めて[[亀裂]]が{入|はい}ったのは、{盆栽|ぼんさい}が[[亀]]の{背中|せなか}に{乗|の}って{家出|いえで}した{日|ひ}だ。
+a: きれつ・かめ
+c: きれつ・かめ / ぎれつ・かめ / きりつ・かめ / きれつ・がめ
+en: The friendship between Grandpa and his bonsai first cracked on the day the bonsai ran away from home on a turtle's back.
+note: 「亀」は音読み「キ」（亀裂＝ひびわれ）、訓読み「かめ」。
 
 id: g2-bushu-02
-kind: bushu
+kind: yomi
 kanji: 韓
-q: {青|あお}オニは{韓国|かんこく}{語|ご}の{教室|きょうしつ}で、なぜか{毎回|まいかい}{太鼓|たいこ}の{係|かかり}をしている。
-a: 韋
-c: 韋 / 十 / 日 / 卓
+q: {青|あお}オニは[[韓国]]{語|ご}の{教室|きょうしつ}で、なぜか{毎回|まいかい}{太鼓|たいこ}の{係|かかり}をしている。
+a: かんこく
+c: かんこく / ちょうこく / がんこく / かんごく
 en: In his Korean class, Ao-Oni somehow always ends up in charge of the drum.
-note: 「韓」の部首は右の「韋（なめしがわ）」。
+note: 「韓」の音読みは「カン」（日韓・来韓）。常用漢字表に訓読みはない。
 
 id: g2-bushu-03
-kind: bushu
+kind: yomi
 kanji: 蜜
-q: {青|あお}オニはパンに{蜂蜜|はちみつ}を{塗|ぬ}りすぎて、パンが{見|み}えなくなった。
-a: 虫
-c: 虫 / 宀 / 必 / 山
+q: {青|あお}オニはパンに[[蜂蜜]]を{塗|ぬ}りすぎて、パンが{見|み}えなくなった。
+a: はちみつ
+c: はちみつ / ほうみつ / はちびつ / ほうみち
 en: Ao-Oni spread so much honey on his bread that the bread vanished from sight.
-note: 「蜜」の部首は下の「虫（むし）」。
+note: 「蜜」の音読みは「ミツ」（蜜月・糖蜜）。常用漢字表に訓読みはない。
 
 id: g2-goji-01
 kind: goji

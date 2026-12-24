@@ -1,13 +1,13 @@
 # 2級の問題（追加分 b01）
 
 id: g2-b01-001
-kind: bushu
+kind: yomi
 kanji: 挨
-q: {青|あお}オニは{毎朝|まいあさ}、{庭|にわ}のカエル{一匹|いっぴき}ずつに{丁寧|ていねい}な{挨拶|あいさつ}をしてから{学校|がっこう}へ{行|い}く。
-a: 扌
-c: 扌 / 厶 / 矢 / 亠
+q: {青|あお}オニは{毎朝|まいあさ}、{庭|にわ}のカエル{一匹|いっぴき}ずつに{丁寧|ていねい}な[[挨拶]]をしてから{学校|がっこう}へ{行|い}く。
+a: あいさつ
+c: あいさつ / あいせつ / かいさつ / いさつ
 en: Every morning, Ao-Oni offers a courteous greeting to each frog in the garden, one by one, before heading to school.
-note: 「挨」の部首は左の「扌（てへん）」。「挨」は「挨拶」以外ではほとんど使わない字。
+note: 「挨」の音読みは「アイ」。常用漢字表に訓読みはない。「挨拶」以外ではほとんど使わない字。
 
 id: g2-b01-002
 kind: taigi
@@ -207,9 +207,9 @@ note: 「俳諧」は、こっけいみのある連歌から生まれた文芸�
 id: g2-b01-023
 kind: yoji
 kanji: 崖
-q: {弟|おとうと}は{公園|こうえん}の{砂場|すなば}に{作|つく}った{高|たか}さ{二十|にじゅっ}センチの{山|やま}を、[[断□絶壁]]と{呼|よ}んでいる。
-a: 崖
-c: 崖 / 涯 / 害 / 街
+q: {弟|おとうと}は{公園|こうえん}の{砂場|すなば}に{作|つく}った{高|たか}さ{二十|にじゅっ}センチの{山|やま}を、[[□□絶壁]]と{呼|よ}んでいる。
+a: 断崖
+c: 断崖 / 断涯 / 段崖 / 断街
 en: My brother calls the twenty-centimeter mound he built in the park sandbox a "sheer precipice."
 note: 「断崖絶壁」は、切り立ったけわしいがけ。「崖」は「ガイ」「がけ」。形の似た「涯（生涯）」に注意。
 
@@ -298,11 +298,11 @@ note: 「歌舞伎」の「伎」は人へん。「技」は手へんで「わ�
 id: g2-b01-033
 kind: yoji
 kanji: 毀
-q: {青|あお}オニが{描|か}いたカエルの{肖像画|しょうぞうが}は、{町内会|ちょうないかい}で[[□誉褒貶]]{相半|あいなか}ばする{問題作|もんだいさく}となった。
-a: 毀
-c: 毀 / 帰 / 機 / 棄
+q: {青|あお}オニが{描|か}いたカエルの{肖像画|しょうぞうが}は、{町内会|ちょうないかい}で[[□□褒貶]]{相半|あいなか}ばする{問題作|もんだいさく}となった。
+a: 毀誉
+c: 毀誉 / 帰誉 / 棄誉 / 毀予
 en: Ao-Oni's portrait of a frog became the neighborhood association's most divisive work, drawing praise and censure in equal measure.
-note: 「毀誉褒貶」は、ほめたりけなしたりすること。世間のさまざまな評価。「毀」は「キ」（毀損）。
+note: 「毀誉褒貶」は、ほめたりけなしたりすること。世間のさまざまな評価。「毀」は「キ」（毀損）、「毀誉」は、けなすこととほめること。
 
 id: g2-b01-034
 kind: kaki
@@ -314,13 +314,13 @@ en: Ao-Oni toured every prefecture in the Kinki region and struck the very same 
 note: 「畿」は都の周りの地域を表す字（畿内）。形の似た「幾（いく）」に注意。
 
 id: g2-b01-035
-kind: bushu
+kind: yomi
 kanji: 巾
-q: {校長先生|こうちょうせんせい}は{雑巾|ぞうきん}がけの{速|はや}さで、{今|いま}も{全校|ぜんこう}{一位|いちい}の{座|ざ}を{守|まも}っている。
-a: 巾
-c: 巾 / 冂 / 丨 / 亅
+q: {校長先生|こうちょうせんせい}は[[雑巾]]がけの{速|はや}さで、{今|いま}も{全校|ぜんこう}{一位|いちい}の{座|ざ}を{守|まも}っている。
+a: ぞうきん
+c: ぞうきん / ざっきん / ぞうけん / ざつきん
 en: In floor-wiping speed, the principal still holds first place in the entire school.
-note: 「巾」はそれ自体が部首（はば・きんべん）。「雑巾」「布巾」「頭巾」。
+note: 「巾」の音読みは「キン」（布巾・頭巾）。常用漢字表に訓読みはない。「雑巾」の「雑」は「ゾウ」と読む。
 
 id: g2-b01-036
 kind: okuri
@@ -379,11 +379,11 @@ note: 「詣でる」は神社や寺にお参りすること。音読みは「�
 id: g2-b01-042
 kind: yoji
 kanji: 稽
-q: {弟|おとうと}の「{金魚|きんぎょ}が{夜中|よなか}に{宿題|しゅくだい}を{食|た}べた」という{言|い}い{訳|わけ}は、[[荒唐無□]]そのものだ。
-a: 稽
-c: 稽 / 計 / 径 / 憩
+q: {弟|おとうと}の「{金魚|きんぎょ}が{夜中|よなか}に{宿題|しゅくだい}を{食|た}べた」という{言|い}い{訳|わけ}は、[[荒唐□□]]そのものだ。
+a: 無稽
+c: 無稽 / 無計 / 夢稽 / 無径
 en: My brother's excuse, "the goldfish ate my homework in the night," is the very definition of preposterous.
-note: 「荒唐無稽」は、言うことにでたらめで根拠がないこと。「稽」は「ケイ」（稽古・滑稽）。
+note: 「荒唐無稽」は、言うことにでたらめで根拠がないこと。「無稽」は、よりどころがないこと。「稽」は「ケイ」（稽古・滑稽）。
 
 id: g2-b01-043
 kind: doukun
@@ -431,13 +431,13 @@ en: Perched on Ao-Oni's shoulder, the crow puffs out its chest like the fox that
 note: 「虎の威を借る狐」は、強い者の力をたのんでいばる者のたとえ。音読みは「コ」（猛虎）。
 
 id: g2-b01-048
-kind: bushu
+kind: yomi
 kanji: 錮
-q: {青|あお}オニは{裁判|さいばん}ドラマの{見|み}すぎで、{弟|おとうと}がつまみ{食|ぐ}いをするたびに「{禁錮|きんこ}{三分|さんぷん}！」と{叫|さけ}ぶ。
-a: 金
-c: 金 / 囗 / 古 / 十
+q: {青|あお}オニは{裁判|さいばん}ドラマの{見|み}すぎで、{弟|おとうと}がつまみ{食|ぐ}いをするたびに「[[禁錮]]{三分|さんぷん}！」と{叫|さけ}ぶ。
+a: きんこ
+c: きんこ / きんご / きんこう / きんけい
 en: Having watched too many courtroom dramas, Ao-Oni shouts "Three minutes' confinement!" whenever my little brother sneaks a bite.
-note: 「錮」の部首は左の「金（かねへん）」。「禁錮」は閉じこめておく刑罰の名前。
+note: 「錮」の音読みは「コ」。常用漢字表に訓読みはない。「禁錮」は閉じこめておく刑罰の名前。
 
 id: g2-b01-049
 kind: yomi

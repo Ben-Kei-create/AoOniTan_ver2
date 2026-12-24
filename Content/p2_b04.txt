@@ -285,22 +285,22 @@ en: Dad's stance hardened at first, but softened the instant my brother offered 
 note: 「硬化（かたくなる）」の反対は「軟化（やわらかくなる）」。
 
 id: p2-b04-032
-kind: bushu
+kind: onkun
 kanji: 尼
-q: {尼寺|あまでら}の{庭|にわ}では、カラスまで{静|しず}かに{座禅|ざぜん}を{組|く}んでいるように{見|み}える。
-a: 尸
-c: 尸 / 匕 / 一 / 乙
-en: In the garden of the nunnery, even the crows appear to be sitting in silent meditation.
-note: 「尼」の部首は「尸（しかばね・かばね）」。
+q: [[尼僧]]が{座禅|ざぜん}を{組|く}む[[尼寺]]の{庭|にわ}では、カラスまで{静|しず}かに{目|め}を{閉|と}じているように{見|み}える。
+a: にそう・あまでら
+c: にそう・あまでら / じそう・あまでら / にそう・にでら / あまそう・あまじ
+en: In the garden of the nunnery, where the nuns sit in meditation, even the crows appear to close their eyes in silence.
+note: 「尼」の音読みは「ニ」（尼僧）、訓読みは「あま」（尼寺＝あまでら）。
 
 id: p2-b04-033
-kind: bushu
+kind: yomi
 kanji: 妊
-q: {動物園|どうぶつえん}のパンダの{妊娠|にんしん}が{発表|はっぴょう}され、{祖父|そふ}がなぜか{赤飯|せきはん}を{炊|た}いた。
-a: 女
-c: 女 / 士 / 王 / 亻
+q: {動物園|どうぶつえん}のパンダの[[懐妊]]が{発表|はっぴょう}され、{祖父|そふ}がなぜか{赤飯|せきはん}を{炊|た}いた。
+a: かいにん
+c: かいにん / かいじん / かいにゅう / えにん
 en: When the zoo announced that its panda was expecting, Grandpa, for some reason, cooked celebratory red rice.
-note: 「妊」の部首は左の「女（おんなへん）」。
+note: 「懐妊」は、おなかに子どもができること。「妊」の音読みは「ニン」（妊娠・妊婦）で、常用漢字表に訓読みはない。
 
 id: p2-b04-034
 kind: yoji
@@ -387,13 +387,13 @@ en: My brother stuck his own drawing on the fridge and declared himself "Maestro
 note: 「画伯」は画家をうやまって言う言葉。（伯仲・伯父＝おじ）
 
 id: p2-b04-043
-kind: bushu
+kind: yomi
 kanji: 舶
-q: {祖父|そふ}は{百円|ひゃくえん}の{輪|わ}ゴムを「{舶来品|はくらいひん}だ」と{言|い}い{張|は}っている。
-a: 舟
-c: 舟 / 白 / 月 / 丿
+q: {祖父|そふ}は{百円|ひゃくえん}の{輪|わ}ゴムを「[[舶来品]]だ」と{言|い}い{張|は}っている。
+a: はくらいひん
+c: はくらいひん / ばくらいひん / はくらいびん / ふなきひん
 en: Grandpa insists that a one-hundred-yen rubber band is a fine imported article.
-note: 「舶」の部首は左の「舟（ふねへん）」。舶来品は外国から来た品。
+note: 「舶来品」は外国から来た品。「舶」の音読みは「ハク」（船舶）で、常用漢字表に訓読みはない。
 
 id: p2-b04-044
 kind: goji
@@ -442,13 +442,13 @@ en: Ao-Oni apparently finds polishing his horns every morning a bit of a bother.
 note: 「煩わしい」はめんどうで気が重いこと。音読みは「ハン・ボン」（煩雑・煩悩）。
 
 id: p2-b04-049
-kind: bushu
+kind: yomi
 kanji: 頒
-q: {兄|あに}は{寝言|ねごと}を{書|か}き{留|と}めた{冊子|さっし}を、{文化祭|ぶんかさい}で{頒布|はんぷ}した。
-a: 頁
-c: 頁 / 分 / 八 / 刀
+q: {兄|あに}は{寝言|ねごと}を{書|か}き{留|と}めた{冊子|さっし}を、{文化祭|ぶんかさい}で[[頒布]]した。
+a: はんぷ
+c: はんぷ / ぶんぷ / はんふ / ふんぷ
 en: At the school festival, my brother distributed a booklet transcribing his own sleep talk.
-note: 「頒」の部首は右の「頁（おおがい）」。頒布は広く配ること。
+note: 「頒布」は広く配ること。「頒」の音読みは「ハン」で、常用漢字表に訓読みはない。
 
 id: p2-b04-050
 kind: yomi

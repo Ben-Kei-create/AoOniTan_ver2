@@ -11,6 +11,8 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
     case taigi     // 対義語・類義語
     case bushu     // 部首
     case goji      // 誤字訂正
+    case shikibetsu // 漢字識別（3級）
+    case onkun     // 音読みと訓読み（準2級・2級）
 
     var id: String { rawValue }
 
@@ -26,6 +28,8 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .taigi: return "対義語・類義語"
         case .bushu: return "部首"
         case .goji: return "誤字訂正"
+        case .shikibetsu: return "漢字識別"
+        case .onkun: return "音読みと訓読み"
         }
     }
 
@@ -41,20 +45,24 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .taigi: return "反対の間"
         case .bushu: return "部首の間"
         case .goji: return "ツッコミの間"
+        case .shikibetsu: return "見破りの間"
+        case .onkun: return "音と訓の間"
         }
     }
 
     var instruction: String {
         switch self {
-        case .yomi: return "青い字の読みを選べ"
-        case .kaki: return "カタカナを漢字にすると？"
-        case .okuri: return "漢字と送りがなの正しい組み合わせは？"
-        case .doukun: return "カタカナに当てはまる漢字は？"
-        case .jukugo: return "この熟語の組み立ては？"
+        case .yomi: return "青い字の読みは？"
+        case .kaki: return "カタカナを漢字に直すと？"
+        case .okuri: return "カタカナを漢字一字と送りがなに直すと？"
+        case .doukun: return "カタカナにあてはまる漢字は？"
+        case .jukugo: return "この熟語の構成は、ア〜オのどれ？"
         case .yoji: return "□に入る漢字は？"
-        case .taigi: return "当てはまる熟語を選べ"
+        case .taigi: return "当てはまる熟語は？"
         case .bushu: return "この漢字の部首は？"
-        case .goji: return "青オニのボケ（まちがった字）をタップしてツッコめ"
+        case .goji: return "まちがって使われている漢字をタップ"
+        case .shikibetsu: return "3つの□に共通して入る漢字は？"
+        case .onkun: return "青い2つの語の読みは？（音読み・訓読み）"
         }
     }
 
@@ -69,6 +77,8 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .taigi: return "arrow.left.arrow.right"
         case .bushu: return "puzzlepiece"
         case .goji: return "hand.point.up.left"
+        case .shikibetsu: return "square.on.square"
+        case .onkun: return "character.book.closed"
         }
     }
 

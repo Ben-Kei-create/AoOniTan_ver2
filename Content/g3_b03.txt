@@ -51,11 +51,11 @@ kind: taigi
 kanji: 衰
 given: 衰退
 relation: 反対
-q: {池|いけ}のカエルの{王国|おうこく}は{一度|いちど}{衰退|すいたい}したが、{雨|あめ}の{多|おお}い{夏|なつ}にふたたび[[□□]]した。
-a: 繁栄
-c: 繁栄 / 衰微 / 没落 / 停滞
+q: {池|いけ}のカエルの{王国|おうこく}は{一度|いちど}{衰退|すいたい}したが、{雨|あめ}の{多|おお}い{夏|なつ}にふたたび[[□栄]]した。
+a: 繁
+c: 繁 / 範 / 販 / 搬
 en: The frog kingdom of the pond once fell into decline, but it flourished again in a rainy summer.
-note: 「衰退（おとろえていく）」の反対は「繁栄（さかえる）」。「衰」の訓読みは「おとろえる」。
+note: 「衰退（おとろえていく）」の反対は「繁栄（さかえる）」。□には「繁」が入る。「衰」の訓読みは「おとろえる」。
 
 id: g3-b03-007
 kind: yomi
@@ -134,7 +134,7 @@ kind: doukun
 kanji: 請
 q: {弟|おとうと}はサンタクロースに、{去年|きょねん}{届|とど}かなかった{分|ぶん}のプレゼントも[[セイ]]{求|きゅう}した。
 a: 請
-c: 請 / 精 / 清 / 誠
+c: 請 / 精 / 清 / 誠 / 製
 en: My brother sent Santa Claus a bill that included last year's undelivered gifts.
 note: 「請求」は、当然のこととして相手に求めること。「請」は「こう・うける」とも読む（請け負う）。
 
@@ -242,9 +242,9 @@ note: 「礎」は建物の土台の石、また、ものごとの土台。音�
 id: g3-b03-027
 kind: yoji
 kanji: 双
-q: {父|ちち}はじゃんけんだけは[[天下無□]]で、{町内|ちょうない}のだれにも{負|ま}けたことがない。
-a: 双
-c: 双 / 想 / 相 / 争
+q: {父|ちち}はじゃんけんだけは[[天下ムソウ]]で、{町内|ちょうない}のだれにも{負|ま}けたことがない。
+a: 無双
+c: 無双 / 無想 / 夢想 / 無相
 en: At rock-paper-scissors alone, Dad is peerless under heaven. No one in the neighborhood has ever beaten him.
 note: 「天下無双」は、世の中に並ぶ者がいないほどすぐれていること。「双」は「ふた」とも読む（双子）。
 
@@ -281,7 +281,7 @@ kind: doukun
 kanji: 遭
 q: {傘|かさ}を{三本|さんぼん}{持|も}って{出|で}かけた{日|ひ}に{限|かぎ}って、{父|ちち}は{一度|いちど}も{雨|あめ}に[[ア]]わない。
 a: 遭
-c: 遭 / 会 / 合 / 相
+c: 遭 / 会 / 合 / 相 / 併
 en: On the very days Dad heads out with three umbrellas, he never once encounters rain.
 note: 思いがけないことやいやなことに出あうときは「遭う」（雨に遭う・事故に遭う）。音読みは「ソウ」（遭難・遭遇）。
 
@@ -369,9 +369,9 @@ note: 「滝」は高いところから流れ落ちる水（滝つぼ・滝の�
 id: g3-b03-041
 kind: yoji
 kanji: 択
-q: {弟|おとうと}は「{宿題|しゅくだい}か{昼寝|ひるね}か」の[[二者□一]]で{三時間|さんじかん}{悩|なや}み、そのまま{寝|ね}た。
-a: 択
-c: 択 / 沢 / 宅 / 卓
+q: {弟|おとうと}は「{宿題|しゅくだい}か{昼寝|ひるね}か」の[[二者タクイツ]]で{三時間|さんじかん}{悩|なや}み、そのまま{寝|ね}た。
+a: 択一
+c: 択一 / 沢一 / 宅一 / 卓一
 en: Faced with a choice between homework and a nap, my brother deliberated for three hours and fell asleep.
 note: 「二者択一」は、二つのうちどちらか一つを選ぶこと。「択」は、えらぶ意味（選択・採択）。
 
@@ -389,7 +389,7 @@ kind: doukun
 kanji: 託
 q: {青|あお}オニは{旅行中|りょこうちゅう}、{金魚|きんぎょ}の{世話|せわ}を{近所|きんじょ}のカラスに{委|い}[[タク]]した。
 a: 託
-c: 託 / 宅 / 卓 / 択
+c: 託 / 宅 / 卓 / 択 / 拓
 en: While traveling, Ao-Oni entrusted the care of his goldfish to a neighborhood crow.
 note: 「委託」は、人にまかせてたのむこと。「託」は、あずける・まかせる意味（託す・信託）。
 

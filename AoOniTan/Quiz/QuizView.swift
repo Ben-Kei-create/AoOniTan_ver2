@@ -286,11 +286,15 @@ private struct QuestionScreen: View {
                 if question.kind == .bushu, let kanji = question.kanji {
                     bushuTile(kanji)
                 }
+                if question.kind == .shikibetsu {
+                    ShikibetsuWords(prompt: question.prompt, fill: isFeedback ? question.answer : nil)
+                } else {
                 RubyText(
                     markup: question.prompt,
                     showRuby: store.showRuby,
                     size: 22,
                     targetReading: (question.kind == .yomi && isFeedback) ? question.answer : nil,
+                    targetReadings: (question.kind == .onkun && isFeedback) ? question.answer.components(separatedBy: "・") : nil,
                     blankFill: ((question.kind == .yoji || question.kind == .taigi) && isFeedback) ? question.answer : nil,
                     highlight: question.kind == .bushu ? question.kanji : nil,
                     tappable: question.kind == .goji && session.phase == .answering,
@@ -299,6 +303,7 @@ private struct QuestionScreen: View {
                     onTap: { unit in withAnimation(Motion.panel) { session.tap(unit) } }
                 )
                 .animation(Motion.panel, value: isFeedback)
+                }
                 if store.showEnglish && !question.en.isEmpty {
                     Text(question.en)
                         .font(Ao.english(14))
@@ -325,15 +330,15 @@ private struct QuestionScreen: View {
     }
 
     private var choiceGrid: some View {
-        let columns = question.kind == .jukugo
+        let columns = (question.kind == .jukugo || question.kind == .onkun)
             ? [GridItem(.flexible())]
             : [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
         return LazyVGrid(columns: columns, spacing: 12) {
-            ForEach(session.choices, id: \.self) { choice in
+            ForEach(Array(session.choices.enumerated()), id: \.element) { i, choice in
                 Button {
                     withAnimation(Motion.panel) { session.choose(choice) }
                 } label: {
-                    choiceLabel(choice)
+                    choiceLabel(choice, index: i)
                 }
                 .buttonStyle(ChoiceButtonStyle())
                 .disabled(isFeedback)
@@ -342,13 +347,24 @@ private struct QuestionScreen: View {
         }
     }
 
-    private func choiceLabel(_ choice: String) -> some View {
+    /// 本番のマークシートと同じく、ア〜オの記号をつける形
+    private var usesKanaMarks: Bool {
+        [.doukun, .bushu, .shikibetsu].contains(question.kind)
+    }
+
+    private func choiceLabel(_ choice: String, index: Int) -> some View {
         let isAnswer = isFeedback && choice == question.answer
         let isMiss = isFeedback && choice == session.selectedChoice && choice != question.answer
         let dimmed = isFeedback && !isAnswer && !isMiss
+        let marks = ["ア", "イ", "ウ", "エ", "オ"]
         return HStack(spacing: 8) {
+            if usesKanaMarks && index < marks.count {
+                Text(marks[index])
+                    .font(.system(size: 13, weight: .bold, design: .rounded))
+                    .foregroundStyle(Ao.sky)
+            }
             Text(question.label(for: choice))
-                .font(.system(size: question.kind == .jukugo ? 15 : 22,
+                .font(.system(size: question.kind == .jukugo ? 15 : (question.kind == .onkun ? 19 : 22),
                               weight: .bold, design: question.kind == .yomi ? .rounded : .default))
                 .multilineTextAlignment(.leading)
             if isAnswer {
@@ -445,5 +461,43 @@ private struct FeedbackPanel: View {
         default:
             return question.answer
         }
+    }
+}
+
+
+/// 漢字識別：□をふくむ熟語3つ。答え合わせのあとは□に答えを入れる。
+private struct ShikibetsuWords: View {
+    let prompt: String
+    let fill: String?
+
+    var body: some View {
+        let words = prompt.components(separatedBy: "・")
+        HStack(spacing: 14) {
+            ForEach(Array(words.enumerated()), id: \.offset) { _, word in
+                HStack(spacing: 2) {
+                    ForEach(Array(word.enumerated()), id: \.offset) { _, ch in
+                        if ch == "□" {
+                            ZStack {
+                                RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                    .fill(fill == nil ? Color.white : Ao.hit.opacity(0.18))
+                                RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                    .strokeBorder(Ao.blue, style: StrokeStyle(lineWidth: 2, dash: fill == nil ? [4, 3] : []))
+                                if let fill {
+                                    Text(fill).font(.system(size: 26, weight: .heavy)).foregroundStyle(Ao.deep)
+                                }
+                            }
+                            .frame(width: 34, height: 34)
+                        } else {
+                            Text(String(ch))
+                                .font(.system(size: 28, weight: .bold))
+                                .foregroundStyle(Ao.ink)
+                        }
+                    }
+                }
+            }
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 8)
+        .accessibilityLabel(prompt.replacingOccurrences(of: "□", with: "空欄"))
     }
 }

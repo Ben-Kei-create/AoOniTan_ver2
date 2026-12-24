@@ -33,7 +33,7 @@ kind: doukun
 kanji: 超
 q: {青|あお}オニの{荷物|にもつ}は{重量|じゅうりょう}[[チョウ]]{過|か}で、{空港|くうこう}でツノを{一本|いっぽん}だけ{預|あず}けることになった。
 a: 超
-c: 超 / 跳 / 徴 / 兆
+c: 超 / 跳 / 徴 / 兆 / 彫
 en: Ao-Oni's luggage was over the weight limit, so one horn had to be checked at the airport.
 note: 「超過」は、決められた量をこえること。「超」は「こえる・こす」とも読む。
 
@@ -49,9 +49,9 @@ note: 「聴衆」は、演説や音楽を聞きに集まった人々。「聴�
 id: g3-b04-006
 kind: yoji
 kanji: 陳
-q: {金魚|きんぎょ}は[[新□代謝]]を{上|あ}げるため、{毎朝|まいあさ}{水槽|すいそう}の{中|なか}でラジオ{体操|たいそう}をしている。
-a: 陳
-c: 陳 / 鎮 / 珍 / 賃
+q: {金魚|きんぎょ}は[[シンチン代謝]]を{上|あ}げるため、{毎朝|まいあさ}{水槽|すいそう}の{中|なか}でラジオ{体操|たいそう}をしている。
+a: 新陳
+c: 新陳 / 新鎮 / 心陳 / 新珍
 en: To boost its metabolism, the goldfish does radio calisthenics in its tank every morning.
 note: 「新陳代謝」は、古いものが新しいものと入れかわること。体の中の入れかわりにも使う。
 
@@ -60,11 +60,11 @@ kind: taigi
 kanji: 鎮
 given: 鎮静
 relation: 反対
-q: {運動会|うんどうかい}で{一等|いっとう}をとった{祖父|そふ}は、{三日|みっか}たっても[[□□]]が{冷|さ}めず、{鎮静|ちんせい}どころか{庭|にわ}を{走|はし}り{続|つづ}けている。
-a: 興奮
-c: 興奮 / 沈着 / 冷静 / 安静
+q: {運動会|うんどうかい}で{一等|いっとう}をとった{祖父|そふ}は、{三日|みっか}たっても[[興□]]が{冷|さ}めず、{鎮静|ちんせい}どころか{庭|にわ}を{走|はし}り{続|つづ}けている。
+a: 奮
+c: 奮 / 憤 / 粉 / 噴
 en: Three days after winning first place at sports day, Grandpa's excitement has yet to cool; far from calming down, he is still running laps of the garden.
-note: 「鎮静（気持ちが落ち着くこと）」の反対は「興奮」。「鎮」は「しずめる・しずまる」とも読む。
+note: 「鎮静（気持ちが落ち着くこと）」の反対は「興奮」。□には「奮」が入る。「鎮」は「しずめる・しずまる」とも読む。
 
 id: g3-b04-008
 kind: jukugo
@@ -170,9 +170,9 @@ note: 名前をかくすのは「匿名」。「匿」はかくす意味（隠�
 id: g3-b04-019
 kind: yoji
 kanji: 篤
-q: {校長先生|こうちょうせんせい}は[[温厚□実]]な{人柄|ひとがら}で、{教室|きょうしつ}に{迷|まよ}いこんだハトにも{敬語|けいご}で{話|はな}しかける。
-a: 篤
-c: 篤 / 督 / 徳 / 特
+q: {校長先生|こうちょうせんせい}は[[温厚トクジツ]]な{人柄|ひとがら}で、{教室|きょうしつ}に{迷|まよ}いこんだハトにも{敬語|けいご}で{話|はな}しかける。
+a: 篤実
+c: 篤実 / 督実 / 徳実 / 特実
 en: The principal is so gentle and sincere that even a pigeon that wanders into the classroom is addressed in honorific speech.
 note: 「温厚篤実」は、おだやかでやさしく、誠実なこと。「篤」は心がこもっている意味。
 
@@ -251,9 +251,9 @@ note: 「殺伐」は、あらあらしく、うるおいのないようす。�
 id: g3-b04-028
 kind: yoji
 kanji: 帆
-q: {弟|おとうと}の{人生|じんせい}は[[順風満□]]に{見|み}えるが、{自転車|じてんしゃ}の{補助輪|ほじょりん}はまだ{外|はず}れていない。
-a: 帆
-c: 帆 / 版 / 判 / 般
+q: {弟|おとうと}の{人生|じんせい}は[[順風マンパン]]に{見|み}えるが、{自転車|じてんしゃ}の{補助輪|ほじょりん}はまだ{外|はず}れていない。
+a: 満帆
+c: 満帆 / 満版 / 万帆 / 満般
 en: My little brother's life appears to be smooth sailing, though the training wheels have yet to come off his bicycle.
 note: 「順風満帆」は、追い風を帆にいっぱい受けて進むように、物事が順調に進むこと。「帆」は「ほ」とも読む。
 
@@ -289,22 +289,22 @@ kind: taigi
 kanji: 蛮
 given: 野蛮
 relation: 反対
-q: {兄|あに}は{手|て}づかみでスパゲッティを{食|た}べる{野蛮|やばん}な{暮|く}らしをやめ、ついにフォークという[[□□]]の{利器|りき}を{手|て}に{入|い}れた。
-a: 文明
-c: 文明 / 未開 / 原始 / 粗野
+q: {兄|あに}は{手|て}づかみでスパゲッティを{食|た}べる{野蛮|やばん}な{暮|く}らしをやめ、ついにフォークという[[文□]]の{利器|りき}を{手|て}に{入|い}れた。
+a: 明
+c: 明 / 盟 / 迷 / 鳴
 en: Abandoning his barbaric habit of eating spaghetti by hand, my brother has at last embraced that marvel of civilization: the fork.
-note: 「野蛮」の反対は「文明」。「文明の利器」は、文明が生んだ便利な道具のこと。
+note: 「野蛮」の反対は「文明」。□には「明」が入る。「文明の利器」は、文明が生んだ便利な道具のこと。
 
 id: g3-b04-033
 kind: taigi
 kanji: 卑
 given: 卑下
 relation: 反対
-q: {兄|あに}は{自分|じぶん}の{絵|え}を「{下手|へた}だから」と{卑下|ひげ}しつつ、{玄関|げんかん}に{十枚|じゅうまい}も{飾|かざ}って{客|きゃく}に[[□□]]している。
-a: 自慢
-c: 自慢 / 謙遜 / 卑屈 / 遠慮
+q: {兄|あに}は{自分|じぶん}の{絵|え}を「{下手|へた}だから」と{卑下|ひげ}しつつ、{玄関|げんかん}に{十枚|じゅうまい}も{飾|かざ}って{客|きゃく}に[[自□]]している。
+a: 慢
+c: 慢 / 満 / 漫 / 万
 en: My brother belittles his own paintings as "just bad," yet he has hung ten of them in the entryway and shows them off to every guest.
-note: 「卑下（自分を低く見ること）」の反対は「自慢」。「卑」は「いやしい」とも読む。
+note: 「卑下（自分を低く見ること）」の反対は「自慢」。□には「慢」が入る。「卑」は「いやしい」とも読む。
 
 id: g3-b04-034
 kind: kaki
@@ -374,7 +374,7 @@ kind: doukun
 kanji: 封
 q: {祖母|そぼ}から{届|とど}いた[[フウ]]{筒|とう}を{開|あ}けると、{中|なか}には{手紙|てがみ}ではなく{干|ほ}しシイタケが{一枚|いちまい}{入|はい}っていた。
 a: 封
-c: 封 / 風 / 夫 / 富
+c: 封 / 風 / 夫 / 富 / 符
 en: I opened the envelope from Grandma. Inside, instead of a letter, was a single dried shiitake mushroom.
 note: 「封筒」は、手紙などを入れる紙のふくろ。「封」は「ホウ」とも読む（封建）。
 

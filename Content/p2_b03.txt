@@ -65,13 +65,13 @@ en: All day long, the goldfish purses its lips as if it has something to say.
 note: 音読みは「シン」（口唇）。
 
 id: p2-b03-008
-kind: bushu
+kind: yomi
 kanji: 娠
-q: {飼|か}い{猫|ねこ}が{妊娠|にんしん}したと{聞|き}いて、{父|ちち}は{子猫|こねこ}の{名前|なまえ}を{二百個|にひゃっこ}{考|かんが}えた。
-a: 女
-c: 女 / 辰 / 厂 / 口
+q: {飼|か}い{猫|ねこ}が[[妊娠]]したと{聞|き}いて、{父|ちち}は{子猫|こねこ}の{名前|なまえ}を{二百個|にひゃっこ}{考|かんが}えた。
+a: にんしん
+c: にんしん / にんじん / にんしょう / じんしん
 en: Upon hearing that the cat was expecting, Dad came up with two hundred names for the kittens.
-note: 「娠」の部首は左の「女（おんなへん）」。
+note: 「妊娠」は、おなかに子どもができること。「娠」の音読みは「シン」で、常用漢字表に訓読みはない。
 
 id: p2-b03-009
 kind: kaki
@@ -119,13 +119,13 @@ en: My brother's misunderstanding is extreme: he believes the refrigerator is a 
 note: 「甚だしい」は程度がひどいこと。「甚だ」も同じ送りがな。音読みは「ジン」（甚大）。
 
 id: p2-b03-014
-kind: bushu
+kind: yomi
 kanji: 帥
-q: {近所|きんじょ}のカラスの{群|む}れには、{元帥|げんすい}と{呼|よ}ばれる{一羽|いちわ}がいる。
-a: 巾
-c: 巾 / 阝 / 冂 / 丿
+q: {近所|きんじょ}のカラスの{群|む}れには、[[元帥]]と{呼|よ}ばれる{一羽|いちわ}がいる。
+a: げんすい
+c: げんすい / がんすい / げんし / げんじ
 en: In the neighborhood crow flock, there is one known as the Field Marshal.
-note: 「帥」の部首は右の「巾（はば）」。「元帥」は軍隊のいちばん上の位。
+note: 「元帥」は軍隊のいちばん上の位。「帥」の音読みは「スイ」（統帥）で、常用漢字表に訓読みはない。
 
 id: p2-b03-015
 kind: kaki
@@ -219,13 +219,13 @@ en: The two brothers' portraits differ in skill, yet both look like nothing but 
 note: 「巧（たくみ）」と「拙（つたない）」で、反対の意味の字を重ねている。
 
 id: p2-b03-025
-kind: bushu
+kind: yomi
 kanji: 窃
-q: カラスは{窃盗|せっとう}の{常習犯|じょうしゅうはん}で、{今朝|けさ}も{父|ちち}の{靴下|くつした}を{持|も}って{行|い}った。
-a: 穴
-c: 穴 / 切 / 宀 / 刀
+q: カラスは[[窃盗]]の{常習犯|じょうしゅうはん}で、{今朝|けさ}も{父|ちち}の{靴下|くつした}を{持|も}って{行|い}った。
+a: せっとう
+c: せっとう / せつどう / さいとう / せいとう
 en: The crow is a habitual thief; this morning, it made off with one of Dad's socks again.
-note: 「窃」の部首は上の「穴（あなかんむり）」。
+note: 「窃盗」は、人の物をこっそりぬすむこと。「窃」の音読みは「セツ」で、常用漢字表に訓読みはない。
 
 id: p2-b03-026
 kind: kaki
@@ -329,13 +329,13 @@ en: We have drifted apart from our distant relatives, but we are on intimate ter
 note: 「疎遠（つきあいが遠のく）」の反対は「親密（仲がよい）」。「疎」は「うとい」とも読む。
 
 id: p2-b03-037
-kind: bushu
+kind: yomi
 kanji: 塑
-q: {美術室|びじゅつしつ}の{塑像|そぞう}は、{夜|よる}になると{少|すこ}しだけ{向|む}きが{変|か}わっている。
-a: 土
-c: 土 / 月 / 屮 / 十
+q: {美術室|びじゅつしつ}の[[塑像]]は、{夜|よる}になると{少|すこ}しだけ{向|む}きが{変|か}わっている。
+a: そぞう
+c: そぞう / さくぞう / そしょう / げきぞう
 en: The clay statue in the art room faces a slightly different direction every night.
-note: 「塑」の部首は下の「土（つち）」。「塑像」は粘土などで作った像。
+note: 「塑像」は粘土などで作った像。「塑」の音読みは「ソ」（彫塑）で、常用漢字表に訓読みはない。
 
 id: p2-b03-038
 kind: yoji
@@ -374,13 +374,13 @@ en: For some reason, the principal appears in the illustrations of every essay m
 note: 「挿絵」は文章の間に入れる絵。「挿」は「さす」、音読みは「ソウ」（挿入）。
 
 id: p2-b03-042
-kind: bushu
+kind: yomi
 kanji: 曹
-q: {祖母|そぼ}は{重曹|じゅうそう}さえあれば、{家|いえ}じゅうの{何|なん}でもピカピカにできると{信|しん}じている。
-a: 曰
-c: 曰 / 日 / 一 / 十
+q: {祖母|そぼ}は[[重曹]]さえあれば、{家|いえ}じゅうの{何|なん}でもピカピカにできると{信|しん}じている。
+a: じゅうそう
+c: じゅうそう / ちょうそう / じゅうぞう / じゅうしょう
 en: Grandma firmly believes that with baking soda, she can make anything in the house sparkle.
-note: 「曹」の部首は下の「曰（ひらび）」。「日（ひへん）」とは別の部首。
+note: 「重曹」は、料理やそうじに使う白い粉。「曹」の音読みは「ソウ」（法曹）で、常用漢字表に訓読みはない。
 
 id: p2-b03-043
 kind: jukugo
@@ -477,13 +477,13 @@ en: Along with the laundry, Mom nearly hung Dad out to dry in the middle of his 
 note: 衣類をあらうのは「洗濯」。「択」はえらぶ意味（選択）。
 
 id: p2-b03-053
-kind: bushu
+kind: yomi
 kanji: 但
-q: {店|みせ}の{貼|は}り{紙|がみ}には「{試食|ししょく}{自由|じゆう}。{但|ただ}し、{青|あお}オニは{三個|さんこ}まで」と{書|か}いてあった。
-a: 亻
-c: 亻 / 日 / 一 / 彳
+q: {店|みせ}の{貼|は}り{紙|がみ}には「{試食|ししょく}{自由|じゆう}。[[但し]]、{青|あお}オニは{三個|さんこ}まで」と{書|か}いてあった。
+a: ただし
+c: ただし / たんし / なおし / ただじ
 en: The sign at the shop read: "Free samples. Provided, however, that Ao-Oni takes no more than three."
-note: 「但」の部首は左の「亻（にんべん）」。「但し」は前の内容に条件をつけるときに使う。
+note: 「但し」は前の内容に条件をつけるときに使う。常用漢字表での「但」の読みは訓読みの「ただし」だけで、音読みはない。
 
 id: p2-b03-054
 kind: kaki

@@ -27,8 +27,12 @@ struct Question: Codable, Identifiable, Hashable {
     /// 問題の上に出す指示
     var instruction: String {
         if kind == .taigi, let given {
-            let rel = relation == "同じ" ? "同じような" : "反対の"
-            return "「\(given)」と\(rel)意味の熟語を□に入れよ"
+            let rel = relation == "同じ" ? "類義語" : "対義語"
+            if answer.count == 1 { return "「\(given)」の\(rel)になるよう、□に入る漢字は？" }
+            return "「\(given)」の\(rel)は？"
+        }
+        if kind == .yoji, !prompt.contains("□") {
+            return "四字熟語のカタカナを漢字に直すと？"
         }
         return kind.instruction
     }

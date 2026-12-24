@@ -1,0 +1,362 @@
+# 3級 漢字識別（shikibetsu）g3-s01-001〜040
+# 書き方は Content/README.md の「漢字識別」を参照
+
+id: g3-s01-001
+kind: shikibetsu
+kanji: 哀
+q: 悲□・□愁・□願
+a: 哀
+c: 哀 / 憂 / 慰 / 悔 / 慨
+en: The scarecrow pleaded with deep sorrow and an air of melancholy, which the crows found rather overdone.
+note: 悲哀（ひあい）・哀愁（あいしゅう）・哀願（あいがん）。「哀」は、かなしい・あわれむ。
+
+id: g3-s01-002
+kind: shikibetsu
+kanji: 慰
+q: □問・□安・□労
+a: 慰
+c: 慰 / 訪 / 疲 / 慈 / 偶
+en: The goldfish paid a comforting visit to the tired kettle and threw it a small appreciation party.
+note: 慰問（いもん）・慰安（いあん）・慰労（いろう）。「慰」は、なぐさめる。
+
+id: g3-s01-003
+kind: shikibetsu
+kanji: 詠
+q: □嘆・朗□・□唱
+a: 詠
+c: 詠 / 感 / 読 / 歌 / 驚
+en: The frog recited a poem aloud, sighed with deep feeling, then chanted it once more for the pond.
+note: 詠嘆（えいたん）・朗詠（ろうえい）・詠唱（えいしょう）。「詠」は、詩や歌をよむ・声に出してうたう。
+
+id: g3-s01-004
+kind: shikibetsu
+kanji: 悦
+q: 喜□・満□・□楽
+a: 悦
+c: 悦 / 快 / 足 / 娯 / 越
+en: Grandfather's cat, utterly content, lay in the sun and took its pleasures very seriously.
+note: 喜悦（きえつ）・満悦（まんえつ）・悦楽（えつらく）。「悦」は、よろこぶ。
+
+id: g3-s01-005
+kind: shikibetsu
+kanji: 閲
+q: □覧・校□・検□
+a: 閲
+c: 閲 / 観 / 正 / 査 / 悦
+en: Before anyone could browse the crow's diary, it was proofread and inspected by a very strict pigeon.
+note: 閲覧（えつらん）・校閲（こうえつ）・検閲（けんえつ）。「閲」は、調べて見る。
+
+id: g3-s01-006
+kind: shikibetsu
+kanji: 炎
+q: 火□・肺□・□天
+a: 炎
+c: 炎 / 災 / 晴 / 臓 / 談
+en: Under the blazing summer sky, the snowman explained, with great dignity, that it was simply not built for this.
+note: 火炎（かえん）・肺炎（はいえん）・炎天（えんてん）。「炎」は、ほのお・もえる・熱をもってはれる。
+
+id: g3-s01-007
+kind: shikibetsu
+kanji: 宴
+q: □会・酒□・祝□
+a: 宴
+c: 宴 / 杯 / 席 / 典 / 演
+en: The radishes held a banquet to celebrate their harvest, though the guest of honor was, regrettably, a salad bowl.
+note: 宴会（えんかい）・酒宴（しゅえん）・祝宴（しゅくえん）。「宴」は、さかもり・うたげ。
+
+id: g3-s01-008
+kind: shikibetsu
+kanji: 架
+q: 担□・高□・□空
+a: 架
+c: 架 / 当 / 価 / 航 / 加
+en: The imaginary hero was carried on a stretcher beneath the elevated railway. Nobody asked why.
+note: 担架（たんか）・高架（こうか）・架空（かくう）。「架」は、かけわたす。
+
+id: g3-s01-009
+kind: shikibetsu
+kanji: 滑
+q: 円□・□走・□車
+a: 滑
+c: 滑 / 満 / 競 / 停 / 骨
+en: Thanks to a well-oiled pulley, the penguin's takeoff run went perfectly smoothly. The flying part did not.
+note: 円滑（えんかつ）・滑走（かっそう）・滑車（かっしゃ）。「滑」は、すべる・なめらか。
+
+id: g3-s01-010
+kind: shikibetsu
+kanji: 肝
+q: □心・□臓・□要
+a: 肝
+c: 肝 / 重 / 心 / 中 / 汗
+en: The principal declared that the essential point of a good liver is, above all, to keep calm.
+note: 肝心（かんじん）・肝臓（かんぞう）・肝要（かんよう）。「肝」は、きも・大切なところ。
+
+id: g3-s01-011
+kind: shikibetsu
+kanji: 緩
+q: □和・□慢・□急
+a: 緩
+c: 緩 / 平 / 自 / 救 / 援
+en: The snail eased the tension with sluggish grace, though its sense of pacing left something to be desired.
+note: 緩和（かんわ）・緩慢（かんまん）・緩急（かんきゅう）。「緩」は、ゆるい・ゆるめる。
+
+id: g3-s01-012
+kind: shikibetsu
+kanji: 軌
+q: □道・常□・□跡
+a: 軌
+c: 軌 / 鉄 / 識 / 奇 / 遺
+en: The toy train left its orbit, and its trajectory was, by any measure, beyond the bounds of reason.
+note: 軌道（きどう）・常軌（じょうき）・軌跡（きせき）。「軌」は、車の通ったあと・わだち。
+
+id: g3-s01-013
+kind: shikibetsu
+kanji: 凝
+q: □視・□固・□縮
+a: 凝
+c: 凝 / 注 / 強 / 短 / 疑
+en: The pudding stared intently at the fridge door until it solidified, its whole life condensed into that moment.
+note: 凝視（ぎょうし）・凝固（ぎょうこ）・凝縮（ぎょうしゅく）。「凝」は、こる・かたまる。
+
+id: g3-s01-014
+kind: shikibetsu
+kanji: 緊
+q: □張・□急・□密
+a: 緊
+c: 緊 / 主 / 至 / 秘 / 厳
+en: In an emergency meeting of great tension, the three teaspoons maintained very close cooperation.
+note: 緊張（きんちょう）・緊急（きんきゅう）・緊密（きんみつ）。「緊」は、きつくしめる・さしせまる。
+
+id: g3-s01-015
+kind: shikibetsu
+kanji: 偶
+q: □然・□数・土□
+a: 偶
+c: 偶 / 自 / 奇 / 器 / 遇
+en: By pure coincidence, the clay figurine owned an even number of hats. It wore none of them.
+note: 偶然（ぐうぜん）・偶数（ぐうすう）・土偶（どぐう）。「偶」は、たまたま・二で割れる・人形。
+
+id: g3-s01-016
+kind: shikibetsu
+kanji: 幻
+q: □想・□覚・夢□
+a: 幻
+c: 幻 / 感 / 理 / 錯 / 幼
+en: Ao-Oni's fantasy of a flying cabbage was not a hallucination, merely a dreamlike Tuesday.
+note: 幻想（げんそう）・幻覚（げんかく）・夢幻（むげん）。「幻」は、まぼろし。
+
+id: g3-s01-017
+kind: shikibetsu
+kanji: 孤
+q: □独・□立・□島
+a: 孤
+c: 孤 / 単 / 自 / 半 / 弧
+en: Isolated on a solitary island, the lighthouse enjoyed its loneliness with considerable style.
+note: 孤独（こどく）・孤立（こりつ）・孤島（ことう）。「孤」は、ひとりぼっち。
+
+id: g3-s01-018
+kind: shikibetsu
+kanji: 顧
+q: 回□・□客・□問
+a: 顧
+c: 顧 / 転 / 乗 / 質 / 雇
+en: The bakery's advisor, a retired owl, recalled every customer by the shape of their crumbs.
+note: 回顧（かいこ）・顧客（こきゃく）・顧問（こもん）。「顧」は、ふりかえる・気にかける。
+
+id: g3-s01-019
+kind: shikibetsu
+kanji: 巧
+q: 技□・精□・□妙
+a: 巧
+c: 巧 / 術 / 密 / 奇 / 功
+en: With ingenious technique, the beetle carved an exquisite replica of its own front door.
+note: 技巧（ぎこう）・精巧（せいこう）・巧妙（こうみょう）。「巧」は、たくみ・じょうず。
+
+id: g3-s01-020
+kind: shikibetsu
+kanji: 符
+q: □号・切□・音□
+a: 符
+c: 符 / 番 / 手 / 楽 / 府
+en: The crow's train ticket bore a secret code made entirely of musical notes. The conductor hummed it and let it board.
+note: 符号（ふごう）・切符（きっぷ）・音符（おんぷ）。「符」は、しるし・ふだ。
+
+id: g3-s01-021
+kind: shikibetsu
+kanji: 硬
+q: □貨・強□・□直
+a: 硬
+c: 硬 / 雑 / 引 / 正 / 便
+en: Faced with a firm refusal, the coin went stiff with embarrassment and rolled under the sofa.
+note: 硬貨（こうか）・強硬（きょうこう）・硬直（こうちょく）。「硬」は、かたい。
+
+id: g3-s01-022
+kind: shikibetsu
+kanji: 酵
+q: 発□・□素・□母
+a: 酵
+c: 酵 / 要 / 祖 / 表 / 孝
+en: The bread dough, fermenting thanks to its yeast, praised its enzymes in a long and humble speech.
+note: 発酵（はっこう）・酵素（こうそ）・酵母（こうぼ）。「酵」は、酒のもと・発酵させる働き。
+
+id: g3-s01-023
+kind: shikibetsu
+kanji: 催
+q: 開□・主□・□促
+a: 催
+c: 催 / 始 / 張 / 督 / 推
+en: The organizer of the frog choir, eager to hold the concert, kept pressing the moon to rise sooner.
+note: 開催（かいさい）・主催（しゅさい）・催促（さいそく）。「催」は、もよおす・うながす。
+
+id: g3-s01-024
+kind: shikibetsu
+kanji: 施
+q: 実□・□設・□行
+a: 施
+c: 施 / 現 / 建 / 旅 / 旋
+en: The new rule for the snail facility took effect today and was carried out at an appropriate speed.
+note: 実施（じっし）・施設（しせつ）・施行（しこう／せこう）。「施」は、ほどこす・おこなう。
+
+id: g3-s01-025
+kind: shikibetsu
+kanji: 慈
+q: □悲・□善・□愛
+a: 慈
+c: 慈 / 改 / 恋 / 友 / 磁
+en: Out of mercy and charity, Grandmother knitted a scarf for the snowman, gazing at it with tender affection.
+note: 慈悲（じひ）・慈善（じぜん）・慈愛（じあい）。「慈」は、いつくしむ。
+
+id: g3-s01-026
+kind: shikibetsu
+kanji: 疾
+q: □走・□患・□病
+a: 疾
+c: 疾 / 逃 / 疫 / 看 / 族
+en: The doctor sprinted down the hall at full speed, merely to say the hamster had no illness of any kind.
+note: 疾走（しっそう）・疾患（しっかん）・疾病（しっぺい）。「疾」は、はやい・病気。
+
+id: g3-s01-027
+kind: shikibetsu
+kanji: 湿
+q: □気・□度・□地
+a: 湿
+c: 湿 / 温 / 陸 / 空 / 混
+en: On the wetland, the humidity reached a level the frogs described as simply perfect.
+note: 湿気（しっけ）・湿度（しつど）・湿地（しっち）。「湿」は、しめる・しめりけ。
+
+id: g3-s01-028
+kind: shikibetsu
+kanji: 匠
+q: 巨□・師□・意□
+a: 匠
+c: 匠 / 大 / 範 / 見 / 近
+en: The great master of rice balls passed down an old mentor's design to a very attentive seagull.
+note: 巨匠（きょしょう）・師匠（ししょう）・意匠（いしょう）。「匠」は、たくみ・すぐれた技をもつ人・工夫。
+
+id: g3-s01-029
+kind: shikibetsu
+kanji: 掌
+q: 車□・合□・□握
+a: 掌
+c: 掌 / 庫 / 把 / 唱 / 堂
+en: The conductor pressed both palms together and, within minutes, had full command of the carriage of ducks.
+note: 車掌（しゃしょう）・合掌（がっしょう）・掌握（しょうあく）。「掌」は、てのひら・つかさどる。
+
+id: g3-s01-030
+kind: shikibetsu
+kanji: 晶
+q: 結□・水□・液□
+a: 晶
+c: 晶 / 果 / 体 / 道 / 品
+en: The snowflake, a crystal of the finest order, admired itself on an LCD screen beside a quartz pebble.
+note: 結晶（けっしょう）・水晶（すいしょう）・液晶（えきしょう）。「晶」は、すきとおって光る石・規則正しく並んだもの。
+
+id: g3-s01-031
+kind: shikibetsu
+kanji: 衝
+q: □突・□撃・折□
+a: 衝
+c: 衝 / 激 / 攻 / 半 / 衡
+en: After a gentle collision of shopping carts, the shock was resolved through polite negotiation.
+note: 衝突（しょうとつ）・衝撃（しょうげき）・折衝（せっしょう）。「衝」は、つく・ぶつかる。
+
+id: g3-s01-032
+kind: shikibetsu
+kanji: 審
+q: □判・不□・□査
+a: 審
+c: 審 / 裁 / 調 / 安 / 番
+en: The referee found the sumo-wrestling turnips suspicious and ordered a thorough examination of their leaves.
+note: 審判（しんぱん）・不審（ふしん）・審査（しんさ）。「審」は、くわしく調べる・明らかにする。
+
+id: g3-s01-033
+kind: shikibetsu
+kanji: 随
+q: □筆・追□・□時
+a: 随
+c: 随 / 鉛 / 加 / 同 / 髄
+en: The cat wrote essays at any time it pleased, and the dog followed suit, one paw behind.
+note: 随筆（ずいひつ）・追随（ついずい）・随時（ずいじ）。「随」は、したがう・思うまま。
+
+id: g3-s01-034
+kind: shikibetsu
+kanji: 潜
+q: □水・□在・□伏
+a: 潜
+c: 潜 / 存 / 降 / 洪 / 替
+en: The goldfish went diving to uncover its latent talent, then lay low under a leaf for the rest of the day.
+note: 潜水（せんすい）・潜在（せんざい）・潜伏（せんぷく）。「潜」は、ひそむ・もぐる。
+
+id: g3-s01-035
+kind: shikibetsu
+kanji: 粗
+q: □末・□品・□雑
+a: 粗
+c: 粗 / 週 / 複 / 作 / 租
+en: The modest gift was humbly called a trifle, yet it was wrapped with anything but carelessness.
+note: 粗末（そまつ）・粗品（そしな）・粗雑（そざつ）。「粗」は、あらい・おおざっぱ。
+
+id: g3-s01-036
+kind: shikibetsu
+kanji: 卓
+q: □球・食□・□越
+a: 卓
+c: 卓 / 野 / 品 / 超 / 草
+en: Father's table tennis skills, displayed on the dining table, were outstanding. The soy sauce disagreed.
+note: 卓球（たっきゅう）・食卓（しょくたく）・卓越（たくえつ）。「卓」は、つくえ・ぬきんでる。
+
+id: g3-s01-037
+kind: shikibetsu
+kanji: 託
+q: 委□・信□・□児
+a: 託
+c: 託 / 任 / 育 / 頼 / 宅
+en: The penguin entrusted its savings to a trust and its egg to a daycare, then went skating with a clear mind.
+note: 委託（いたく）・信託（しんたく）・託児（たくじ）。「託」は、まかせる・あずける。
+
+id: g3-s01-038
+kind: shikibetsu
+kanji: 諾
+q: 承□・快□・受□
+a: 諾
+c: 諾 / 認 / 晴 / 験 / 若
+en: The moon gladly consented to the frogs' request and accepted their invitation to sing along, with full approval.
+note: 承諾（しょうだく）・快諾（かいだく）・受諾（じゅだく）。「諾」は、ひきうける・はいと答える。
+
+id: g3-s01-039
+kind: shikibetsu
+kanji: 抽
+q: □選・□象・□出
+a: 抽
+c: 抽 / 当 / 印 / 提 / 油
+en: The prize-drawing machine extracted a single abstract painting, which no one could identify as a winner.
+note: 抽選（ちゅうせん）・抽象（ちゅうしょう）・抽出（ちゅうしゅつ）。「抽」は、ぬき出す。
+
+id: g3-s01-040
+kind: shikibetsu
+kanji: 漂
+q: □流・□白・□着
+a: 漂
+c: 漂 / 交 / 空 / 到 / 標
+en: After drifting for weeks, the bleached sock washed ashore and asked, quite calmly, for its partner.
+note: 漂流（ひょうりゅう）・漂白（ひょうはく）・漂着（ひょうちゃく）。「漂」は、ただよう。

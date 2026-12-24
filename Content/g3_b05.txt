@@ -69,7 +69,7 @@ kind: doukun
 kanji: 房
 q: {弟|おとうと}は{文|ぶん}[[ボウ]]{具|ぐ}{店|てん}で、{三時間|さんじかん}ずっと{消|け}しゴムのにおいをかいでいた。
 a: 房
-c: 房 / 防 / 坊 / 棒
+c: 房 / 防 / 坊 / 棒 / 忘
 en: My little brother spent three full hours at the stationery shop, sniffing erasers.
 note: 「文房具」は筆記用具など。「房」は「ふさ」とも読む（ブドウの房）。（冷房・暖房）
 
@@ -87,7 +87,7 @@ kind: doukun
 kanji: 膨
 q: {兄|あに}の{言|い}い{訳|わけ}は[[ボウ]]{大|だい}な{量|りょう}になり、ついに{一冊|いっさつ}の{本|ほん}になった。
 a: 膨
-c: 膨 / 暴 / 冒 / 望
+c: 膨 / 暴 / 冒 / 望 / 忙
 en: My brother's excuses grew so vast in number that they eventually became a book.
 note: 「膨大」は数や量がとても多いこと。「膨」は「ふくらむ・ふくれる」とも読む。
 
@@ -177,9 +177,9 @@ note: 人の心を強くひきつけるのは「魅了」。「味」はあじ�
 id: g3-b05-020
 kind: yoji
 kanji: 滅
-q: {寝起|ねお}きの{兄|あに}の{話|はなし}は[[支離□裂]]で、なぜか{最後|さいご}はペンギンの{話|はなし}になる。
-a: 滅
-c: 滅 / 減 / 迷 / 明
+q: {寝起|ねお}きの{兄|あに}の{話|はなし}は[[支離メツレツ]]で、なぜか{最後|さいご}はペンギンの{話|はなし}になる。
+a: 滅裂
+c: 滅裂 / 滅烈 / 減裂 / 滅列
 en: My brother's talk upon waking is utterly incoherent, and for some reason always ends up being about penguins.
 note: 「支離滅裂」は、ばらばらでまとまりがないこと。「滅」は「ほろびる・ほろぼす」とも読む。
 
@@ -341,7 +341,7 @@ kind: doukun
 kanji: 励
 q: {試験前|しけんまえ}の{兄|あに}を、{祖母|そぼ}は{玄関先|げんかんさき}での{盆踊|ぼんおど}りで{激|げき}[[レイ]]した。
 a: 励
-c: 励 / 例 / 礼 / 麗
+c: 励 / 例 / 礼 / 麗 / 冷
 en: On the eve of his exam, Grandma encouraged my brother with a Bon dance on the front step.
 note: 「激励」ははげまして元気づけること。「励」は「はげむ・はげます」とも読む。
 
@@ -377,20 +377,20 @@ kind: taigi
 kanji: 廉
 given: 高価
 relation: 反対
-q: {父|ちち}は{高価|こうか}なスーツに{身|み}を{包|つつ}み、[[□□]]なカップ{麺|めん}を{三|みっ}つ{並|なら}べて{優雅|ゆうが}にすすった。
-a: 廉価
-c: 廉価 / 安易 / 高額 / 定価
+q: {父|ちち}は{高価|こうか}なスーツに{身|み}を{包|つつ}み、[[□価]]なカップ{麺|めん}を{三|みっ}つ{並|なら}べて{優雅|ゆうが}にすすった。
+a: 廉
+c: 廉 / 連 / 練 / 錬
 en: Dressed in an expensive suit, Dad lined up three inexpensive cup noodles and slurped them with great elegance.
-note: 「高価（ねだんが高い）」の反対は「廉価（ねだんが安い）」。「廉」は音読み「レン」（清廉）。
+note: 「高価（ねだんが高い）」の反対は「廉価（ねだんが安い）」。□には「廉」が入る。「廉」は音読み「レン」（清廉）。
 
 id: g3-b05-043
 kind: yoji
 kanji: 錬
-q: {祖母|そぼ}は{商店街|しょうてんがい}の{福引|ふくびき}では[[百戦□磨]]で、{回|まわ}し{方|かた}だけで{一等|いっとう}を{当|あ}ててしまう。
-a: 錬
-c: 錬 / 連 / 廉 / 恋
+q: {祖母|そぼ}は{商店街|しょうてんがい}の{福引|ふくびき}では[[百戦レンマ]]で、{回|まわ}し{方|かた}だけで{一等|いっとう}を{当|あ}ててしまう。
+a: 錬磨
+c: 錬磨 / 連磨 / 廉磨 / 錬魔
 en: At the shopping-street lottery, Grandma is a seasoned veteran; her cranking technique alone wins her first prize.
-note: 「百戦錬磨」は、多くの経験をつんで鍛えられていること。「錬」は金属をきたえる意味（鍛錬）。
+note: 「百戦錬磨」は、多くの戦いや経験をつんで鍛えられていること。「錬」は金属をきたえる意味（鍛錬）。
 
 id: g3-b05-044
 kind: yomi

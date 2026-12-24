@@ -19,13 +19,13 @@ en: Upon learning that the water plants in its tank were fake, the goldfish was 
 note: 「憤慨」はひどく腹を立てること。「憤」は「いきどおる」とも読む（義憤）。
 
 id: p2-b05-003
-kind: bushu
+kind: yomi
 kanji: 丙
-q: {青|あお}オニのおでん{審査|しんさ}は{甲|こう}・{乙|おつ}・{丙|へい}の{三段階|さんだんかい}で、ちくわぶは{毎年|まいとし}{丙|へい}だ。
-a: 一
-c: 一 / 冂 / 人 / 大
+q: {青|あお}オニのおでん{審査|しんさ}は{甲|こう}・{乙|おつ}・[[丙]]の{三段階|さんだんかい}で、ちくわぶは{毎年|まいとし}いちばん{下|した}の{評価|ひょうか}だ。
+a: へい
+c: へい / べい / ほう / ひょう
 en: Ao-Oni grades oden on a three-tier scale, and the chikuwabu receives the lowest mark every single year.
-note: 「丙」の部首は「一（いち）」。甲・乙・丙は、ものの順番や等級を表す。
+note: 甲・乙・丙は、ものの順番や等級を表す（甲がいちばん上）。「丙」の音読みは「ヘイ」で、常用漢字表に訓読みはない。
 
 id: p2-b05-004
 kind: yomi
@@ -110,13 +110,13 @@ en: At the morning assembly, the principal earnestly praised the excellent postu
 note: 「褒める」はほめること。音読みは「ホウ」（褒美・褒賞）。
 
 id: p2-b05-013
-kind: bushu
+kind: yomi
 kanji: 剖
-q: {弟|おとうと}は{自由研究|じゆうけんきゅう}で{大根|だいこん}を{解剖|かいぼう}し、{断面図|だんめんず}を{百枚|ひゃくまい}{描|か}いた。
-a: 刂
-c: 刂 / 立 / 口 / 亠
+q: {弟|おとうと}は{自由研究|じゆうけんきゅう}で{大根|だいこん}を[[解剖]]し、{断面図|だんめんず}を{百枚|ひゃくまい}{描|か}いた。
+a: かいぼう
+c: かいぼう / かいほう / げぼう / かいばい
 en: For his summer science project, my little brother dissected a daikon radish and drew a hundred cross-sections.
-note: 「剖」の部首は右の「刂（りっとう）」。「解剖」は、生物のからだを切りひらいて中を調べること。
+note: 「解剖」は、生物のからだを切りひらいて中を調べること。「剖」の音読みは「ボウ」で、常用漢字表に訓読みはない。
 
 id: p2-b05-014
 kind: yomi
@@ -368,22 +368,22 @@ en: Unasked by anyone, my brother produced a map covering every vending machine 
 note: 「網羅」は残らず集めること。（羅列・羅針盤）
 
 id: p2-b05-041
-kind: bushu
+kind: yomi
 kanji: 酪
-q: {酪農家|らくのうか}の{祖父|そふ}は、{牛|うし}たちに{毎朝|まいあさ}{演歌|えんか}を{聞|き}かせている。
-a: 酉
-c: 酉 / 各 / 口 / 夂
+q: [[酪農家]]の{祖父|そふ}は、{牛|うし}たちに{毎朝|まいあさ}{演歌|えんか}を{聞|き}かせている。
+a: らくのうか
+c: らくのうか / かくのうか / らくのうけ / らいのうか
 en: Grandpa, a dairy farmer, plays enka ballads for his cows every morning.
-note: 「酪」の部首は「酉（とりへん）」。酪農は、牛などを飼って乳や乳製品をとる仕事。
+note: 「酪農」は、牛などを飼って乳や乳製品をとる仕事。「酪」の音読みは「ラク」で、常用漢字表に訓読みはない。
 
 id: p2-b05-042
-kind: bushu
+kind: yomi
 kanji: 痢
-q: {青|あお}オニはかき{氷|ごおり}を{十杯|じゅっぱい}{食|た}べても{下痢|げり}をしない、{鉄|てつ}の{胃袋|いぶくろ}の{持|も}ち{主|ぬし}だ。
-a: 疒
-c: 疒 / 广 / 禾 / 刂
+q: {青|あお}オニはかき{氷|ごおり}を{十杯|じゅっぱい}{食|た}べても[[下痢]]をしない、{鉄|てつ}の{胃袋|いぶくろ}の{持|も}ち{主|ぬし}だ。
+a: げり
+c: げり / かり / げつ / げいり
 en: Ao-Oni can eat ten bowls of shaved ice without the slightest stomach trouble. He has a stomach of iron.
-note: 「痢」の部首は「疒（やまいだれ）」。病気に関係する字につく。
+note: 「下痢」は、おなかをこわして便がゆるくなること。「痢」の音読みは「リ」（赤痢）で、常用漢字表に訓読みはない。
 
 id: p2-b05-043
 kind: yomi
@@ -494,13 +494,13 @@ en: The cat that ran away from home returns only at dinnertime.
 note: 「戻る」はもとの所に帰ること。音読みは「レイ」（返戻）。
 
 id: p2-b05-055
-kind: bushu
+kind: onkun
 kanji: 鈴
-q: {青|あお}オニはツノに{風鈴|ふうりん}をつるして、{夏|なつ}を{全身|ぜんしん}で{表現|ひょうげん}している。
-a: 金
-c: 金 / 令 / 人 / 卩
-en: Ao-Oni hangs a wind chime from his horn, expressing summer with his entire being.
-note: 「鈴」の部首は「金（かねへん）」。「鈴」は「すず」とも読む。
+q: {青|あお}オニはツノに[[風鈴]]を、{腰|こし}に[[鈴]]をつるして、{夏|なつ}を{全身|ぜんしん}で{表現|ひょうげん}している。
+a: ふうりん・すず
+c: ふうりん・すず / ふうれい・すず / ふうりん・りん / ふうすず・りん
+en: Ao-Oni hangs a wind chime from his horn and a bell from his waist, expressing summer with his entire being.
+note: 「鈴」の音読みは「リン」（風鈴）と「レイ」（予鈴）、訓読みは「すず」。
 
 id: p2-b05-056
 kind: okuri
@@ -512,10 +512,10 @@ en: Out of her pension, Grandma covers the food budget for the thirty sparrows t
 note: 「賄う」は必要なお金や物を用意すること。音読みは「ワイ」（収賄）。
 
 id: p2-b05-057
-kind: bushu
+kind: yomi
 kanji: 枠
-q: {父|ちち}は{窓枠|まどわく}に、カラス{専用|せんよう}の{小|ちい}さな{座布団|ざぶとん}を{置|お}いている。
-a: 木
-c: 木 / 九 / 十 / 亠
+q: {父|ちち}は[[窓枠]]に、カラス{専用|せんよう}の{小|ちい}さな{座布団|ざぶとん}を{置|お}いている。
+a: まどわく
+c: まどわく / まどこ / そうわく / まどぶち
 en: Dad keeps a tiny cushion on the window frame, reserved exclusively for crows.
-note: 「枠」の部首は「木（きへん）」。「枠」は日本で作られた字（国字）。
+note: 「枠」は日本で作られた字（国字）で、常用漢字表の読みは訓読みの「わく」だけ。

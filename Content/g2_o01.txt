@@ -1,0 +1,226 @@
+# 2級 音読みと訓読み（onkun）g2-o01-001〜025
+
+id: g2-o01-001
+kind: onkun
+kanji: 畏
+q: {金魚|きんぎょ}たちは{水槽|すいそう}を{掃除|そうじ}する{父|ちち}に[[畏敬]]の{念|ねん}をいだき、その{大|おお}きな{手|て}を{神|かみ}のように[[畏れる]]。
+a: いけい・おそれる
+c: いけい・おそれる / いきょう・おそれる / いけい・あがめる / えけい・おそれる
+en: The goldfish regard Dad, cleaner of their tank, with reverence, and fear those enormous hands as one might fear a god.
+note: 「畏」は音読み「イ」（畏敬＝おそれうやまうこと）、訓読み「おそれる」。
+
+id: g2-o01-002
+kind: onkun
+kanji: 萎
+q: {兄|あに}は{白鳥|はくちょう}の{前|まえ}で{踊|おど}るといつも[[萎縮]]してしまい、{羽|はね}の{美|うつく}しさを{見|み}ただけで{気|き}が[[萎える]]。
+a: いしゅく・なえる
+c: いしゅく・なえる / いしゅく・かれる / ぎしゅく・なえる / いじゅく・なえる
+en: Dancing before the swans always leaves my brother cowed; a single glance at their elegant plumage, and the will to continue simply wilts.
+note: 「萎」は音読み「イ」（萎縮＝ちぢこまること）、訓読み「なえる」（気力がなくなる）。
+
+id: g2-o01-003
+kind: onkun
+kanji: 牙
+q: {祖母|そぼ}の{家|いえ}には[[象牙]]{色|いろ}のピアノがあり、{青|あお}オニはその{前|まえ}に{座|すわ}る{前|まえ}に{必|かなら}ず[[牙]]をていねいにみがく。
+a: ぞうげ・きば
+c: ぞうげ・きば / ぞうが・きば / ぞうげ・は / しょうげ・きば
+en: Grandma's house has an ivory-colored piano, and Ao-Oni never sits down at it without first giving those fangs a thorough brushing.
+note: 「牙」は音読み「ガ・ゲ」（象牙＝ぞうげ、毒牙＝どくが）、訓読み「きば」。
+
+id: g2-o01-004
+kind: onkun
+kanji: 瓦
+q: {父|ちち}の「{毎朝|まいあさ}{五時|ごじ}{起床|きしょう}」{計画|けいかく}は{三日|みっか}で[[瓦解]]し、{今|いま}は[[瓦]]せんべいを{枕元|まくらもと}に{置|お}いて{昼|ひる}まで{寝|ね}ている。
+a: がかい・かわら
+c: がかい・かわら / かかい・かわら / がかい・いらか / かいが・かわら
+en: Dad's plan to rise at five every morning collapsed within three days; these days Dad sleeps until noon with a roof-tile cracker by the pillow.
+note: 「瓦」は音読み「ガ」（瓦解＝一部のくずれから全体がくずれること）、訓読み「かわら」。
+
+id: g2-o01-005
+kind: onkun
+kanji: 葛
+q: カエルは{長|なが}い[[葛藤]]の{末|すえ}、{今夜|こんや}の{夕食|ゆうしょく}をハエではなく[[葛]]もちにした。
+a: かっとう・くず
+c: かっとう・くず / かつとう・くず / かっとう・つた / がっとう・くず
+en: After a long inner struggle, the frog chose kudzu-starch mochi over flies for tonight's dinner.
+note: 「葛」は音読み「カツ」（葛藤＝心の中で迷い、争うこと）、訓読み「くず」（葛もち・葛湯）。
+
+id: g2-o01-006
+kind: onkun
+kanji: 嗅
+q: {校長|こうちょう}{先生|せんせい}は[[嗅覚]]を{鍛|きた}えるため、{毎朝|まいあさ}{校庭|こうてい}の{石|いし}を{一|ひと}つずつ[[嗅ぐ]]。
+a: きゅうかく・かぐ
+c: きゅうかく・かぐ / しゅうかく・かぐ / きょうかく・かぐ / きゅうかく・きく
+en: To sharpen the sense of smell, the principal sniffs every stone in the schoolyard, one by one, each morning.
+note: 「嗅」は音読み「キュウ」（嗅覚＝においを感じる感覚）、訓読み「かぐ」。
+
+id: g2-o01-007
+kind: onkun
+kanji: 僅
+q: {青|あお}オニは{豆|まめ}まきの{人気|にんき}{投票|とうひょう}で{福|ふく}の{神|かみ}に[[僅差]]で{敗|やぶ}れ、その{差|さ}は[[僅か]]{一票|いっぴょう}だった。
+a: きんさ・わずか
+c: きんさ・わずか / ぎんさ・わずか / きんさ・かすか / こんさ・わずか
+en: Ao-Oni lost the Setsubun popularity vote to the god of fortune by a hair's breadth: a margin of merely one vote.
+note: 「僅」は音読み「キン」（僅差＝ほんの少しの差）、訓読み「わずか」。
+
+id: g2-o01-008
+kind: onkun
+kanji: 詣
+q: {祖父|そふ}は[[参詣]]の{作法|さほう}を{完璧|かんぺき}に{覚|おぼ}えたカラスを{連|つ}れて、{毎朝|まいあさ}{近所|きんじょ}の{神社|じんじゃ}に[[詣でる]]。
+a: さんけい・もうでる
+c: さんけい・もうでる / さんし・もうでる / さんげい・もうでる / さんけい・もうける
+en: Every morning Grandpa pays a visit to the local shrine, accompanied by a crow that has flawlessly memorized the etiquette of worship.
+note: 「詣」は音読み「ケイ」（参詣＝神社や寺にお参りすること）、訓読み「もうでる」。
+
+id: g2-o01-009
+kind: onkun
+kanji: 拳
+q: {弟|おとうと}は{通信|つうしん}{講座|こうざ}で[[拳法]]を{習|なら}い{始|はじ}め、{今|いま}では{鏡|かがみ}の{前|まえ}で{自分|じぶん}の[[拳]]に{名前|なまえ}をつけている。
+a: けんぽう・こぶし
+c: けんぽう・こぶし / げんぽう・こぶし / けんぽう・にぎり / けんぼう・こぶし
+en: My little brother took up a martial art by correspondence course and now stands before the mirror bestowing names upon each fist.
+note: 「拳」は音読み「ケン」（拳法）、訓読み「こぶし」。
+
+id: g2-o01-010
+kind: onkun
+kanji: 鍵
+q: {母|はは}は[[鍵盤]]ハーモニカの{名人|めいじん}で、{家|いえ}の[[鍵]]をなくした{日|ひ}も{一曲|いっきょく}{吹|ふ}いてから{探|さが}し{始|はじ}めた。
+a: けんばん・かぎ
+c: けんばん・かぎ / けいばん・かぎ / けんぱん・かぎ / けんばん・じょう
+en: Mom is a virtuoso of the keyboard harmonica; even on the day the house key went missing, one tune came first and the search came after.
+note: 「鍵」は音読み「ケン」（鍵盤＝ピアノなどのキーの並び）、訓読み「かぎ」。
+
+id: g2-o01-011
+kind: onkun
+kanji: 虎
+q: {動物園|どうぶつえん}の[[猛虎]]は{意外|いがい}にも{猫舌|ねこじた}で、{飼育員|しいくいん}は[[虎]]のスープを{毎回|まいかい}ふうふう{冷|さ}ましている。
+a: もうこ・とら
+c: もうこ・とら / もうご・とら / みょうこ・とら / もうふ・とら
+en: The zoo's ferocious tiger, surprisingly, cannot handle hot food, so the keeper patiently blows on every bowl of its soup.
+note: 「虎」は音読み「コ」（猛虎＝たけだけしいトラ）、訓読み「とら」。
+
+id: g2-o01-012
+kind: onkun
+kanji: 痕
+q: {兄|あに}は{台所|だいどころ}に{残|のこ}ったプリンの[[痕跡]]を{調|しら}べ、{冷蔵庫|れいぞうこ}についた{小|ちい}さな{指|ゆび}の[[痕]]から{弟|おとうと}を{犯人|はんにん}と{見|み}ぬいた。
+a: こんせき・あと
+c: こんせき・あと / こんせき・すじ / こうせき・あと / ごんせき・あと
+en: Examining the traces of pudding left in the kitchen, my older brother identified our little brother as the culprit from the tiny finger marks on the fridge.
+note: 「痕」は音読み「コン」（痕跡＝何かがあったあと）、訓読み「あと」。
+
+id: g2-o01-013
+kind: onkun
+kanji: 塞
+q: {父|ちち}の{部屋|へや}は{集|あつ}めた{招|まね}き{猫|ねこ}で[[閉塞]]{状態|じょうたい}になり、ついに{入口|いりぐち}まで[[塞ぐ]]ほどになった。
+a: へいそく・ふさぐ
+c: へいそく・ふさぐ / へいさい・ふさぐ / へいそく・とざす / へいぞく・ふさぐ
+en: Dad's room grew so clogged with beckoning-cat figurines that they eventually blocked the doorway itself.
+note: 「塞」は音読み「ソク・サイ」（閉塞＝閉じてふさがること、要塞＝ようさい）、訓読み「ふさぐ・ふさがる」。
+
+id: g2-o01-014
+kind: onkun
+kanji: 斬
+q: カラスの{評論家|ひょうろんか}は{校長|こうちょう}{先生|せんせい}の[[斬新]]なネクタイをほめたあと、{最近|さいきん}のかかしの{流行|りゅうこう}を{鋭|するど}く[[斬る]]。
+a: ざんしん・きる
+c: ざんしん・きる / さんしん・きる / ざんしん・たつ / せんしん・きる
+en: Having praised the principal's innovative necktie, the crow critic then delivers a cutting verdict on this season's scarecrow fashions.
+note: 「斬」は音読み「ザン」（斬新＝とても新しいこと）、訓読み「きる」（「世相を斬る」のように、するどく批評する意味でも使う）。
+
+id: g2-o01-015
+kind: onkun
+kanji: 蹴
+q: {金魚|きんぎょ}の「{水槽|すいそう}を{広|ひろ}くして」という{要求|ようきゅう}は{父|ちち}に[[一蹴]]され、{金魚|きんぎょ}はくやしそうに{水|みず}を[[蹴る]]。
+a: いっしゅう・ける
+c: いっしゅう・ける / いっしゅく・ける / いっしゅう・ふむ / いちしゅう・ける
+en: The goldfish's demand for a larger tank was flatly dismissed by Dad, and the goldfish now kicks at the water in frustration.
+note: 「蹴」は音読み「シュウ」（一蹴＝相手の要求などをはねつけること）、訓読み「ける」。
+
+id: g2-o01-016
+kind: onkun
+kanji: 憧
+q: {弟|おとうと}は{雪|ゆき}だるまに[[憧憬]]の{念|ねん}をいだいていて、{冬|ふゆ}になると{冷|つめ}たくて{丸|まる}い{体|からだ}に[[憧れる]]。
+a: しょうけい・あこがれる
+c: しょうけい・あこがれる / しょうきょう・あこがれる / しょうけい・こがれる / どうきょう・あこがれる
+en: My little brother harbors a deep admiration for snowmen and, every winter, yearns for a cold, perfectly round body.
+note: 「憧」は音読み「ショウ」（憧憬＝あこがれ。「どうけい」とも読む）、訓読み「あこがれる」。
+
+id: g2-o01-017
+kind: onkun
+kanji: 拭
+q: {青|あお}オニは「{怖|こわ}い」という{印象|いんしょう}を[[払拭]]しようと、{頼|たの}まれてもいないのに{毎日|まいにち}{近所|きんじょ}の{窓|まど}をぴかぴかに[[拭く]]。
+a: ふっしょく・ふく
+c: ふっしょく・ふく / ふつしき・ふく / ふっしょく・はく / ほっしょく・ふく
+en: Determined to dispel the impression of being frightening, Ao-Oni polishes the neighbors' windows to a sparkle every day, unasked.
+note: 「拭」は音読み「ショク」（払拭＝すっかりとりのぞくこと）、訓読み「ふく・ぬぐう」。
+
+id: g2-o01-018
+kind: onkun
+kanji: 煎
+q: {祖母|そぼ}は{上等|じょうとう}な[[煎茶]]を{飲|の}みながら、{台所|だいどころ}でカエルに{見守|みまも}られて{豆|まめ}を[[煎る]]のが{日課|にっか}だ。
+a: せんちゃ・いる
+c: せんちゃ・いる / ぜんちゃ・いる / せんちゃ・にる / せんさ・いる
+en: Sipping a fine sencha, Grandma roasts beans in the kitchen each day under the watchful gaze of a frog.
+note: 「煎」は音読み「セン」（煎茶）、訓読み「いる」（豆などを火にかけてこがす）。
+
+id: g2-o01-019
+kind: onkun
+kanji: 遡
+q: {父|ちち}はサケの[[遡上]]に{感動|かんどう}するあまり、{散歩|さんぽ}のときも{必|かなら}ず{川|かわ}ぞいの{道|みち}を{上流|じょうりゅう}へと[[遡る]]。
+a: そじょう・さかのぼる
+c: そじょう・さかのぼる / さくじょう・さかのぼる / そじょう・のぼる / そうじょう・さかのぼる
+en: So moved is Dad by salmon swimming upstream that every walk now follows the riverside path toward the source.
+note: 「遡」は音読み「ソ」（遡上＝流れをさかのぼること）、訓読み「さかのぼる」。
+
+id: g2-o01-020
+kind: onkun
+kanji: 爽
+q: {青|あお}オニは{朝|あさ}の{乾布|かんぷ}まさつで[[爽快]]な{気分|きぶん}になり、{見|み}ていた{金魚|きんぎょ}まで[[爽やか]]な{顔|かお}になった。
+a: そうかい・さわやか
+c: そうかい・さわやか / しょうかい・さわやか / そうかい・すこやか / そっかい・さわやか
+en: A brisk morning towel rub leaves Ao-Oni thoroughly refreshed, and even the goldfish looking on acquires a refreshed expression.
+note: 「爽」は音読み「ソウ」（爽快＝さわやかで気持ちがよいこと）、訓読み「さわやか」。
+
+id: g2-o01-021
+kind: onkun
+kanji: 捉
+q: {校長|こうちょう}{先生|せんせい}はレーダーで{迷子|まいご}の{風船|ふうせん}を[[捕捉]]し、その{動|うご}きを{正確|せいかく}に[[捉える]]ことに{人生|じんせい}をかけている。
+a: ほそく・とらえる
+c: ほそく・とらえる / ほさく・とらえる / ほそく・おさえる / ほしょく・とらえる
+en: The principal has staked an entire life on tracking stray balloons by radar and capturing their every movement with precision.
+note: 「捉」は音読み「ソク」（捕捉＝つかまえること、位置などをつかむこと）、訓読み「とらえる」。
+
+id: g2-o01-022
+kind: onkun
+kanji: 綻
+q: {兄|あに}の「{宿題|しゅくだい}は{犬|いぬ}が{食|た}べた」という{言|い}い{訳|わけ}は{家|いえ}に{犬|いぬ}がいないことで[[破綻]]し、{母|はは}の{口元|くちもと}が{思|おも}わず[[綻びる]]。
+a: はたん・ほころびる
+c: はたん・ほころびる / はじょう・ほころびる / はたん・ほどける / はだん・ほころびる
+en: My brother's claim that the dog ate the homework fell apart, since we own no dog, and a smile tugged involuntarily at the corners of Mom's mouth.
+note: 「綻」は音読み「タン」（破綻＝うまくいかなくなること）、訓読み「ほころびる」（ぬい目がほどける、表情がやわらぐ）。
+
+id: g2-o01-023
+kind: onkun
+kanji: 諦
+q: カエルは{空|そら}を{飛|と}ぶ{夢|ゆめ}を[[諦観]]の{境地|きょうち}で{眺|なが}めているが、{凧|たこ}あげだけは{決|けっ}して[[諦める]]ことがない。
+a: ていかん・あきらめる
+c: ていかん・あきらめる / たいかん・あきらめる / ていかん・あかめる / てっかん・あきらめる
+en: The frog now contemplates the dream of flight with serene detachment, yet never, ever gives up on flying kites.
+note: 「諦」は音読み「テイ」（諦観＝ものごとの本質を見きわめること、悟ってあきらめること）、訓読み「あきらめる」。
+
+id: g2-o01-024
+kind: onkun
+kanji: 瞳
+q: {青|あお}オニは{映画館|えいがかん}の{暗|くら}がりで[[瞳孔]]を{大|おお}きく{開|ひら}き、{豆|まめ}の{出|で}てくる{場面|ばめん}だけ[[瞳]]をかがやかせる。
+a: どうこう・ひとみ
+c: どうこう・ひとみ / とうこう・ひとみ / どうこう・まなこ / どうく・ひとみ
+en: In the darkness of the cinema, Ao-Oni's pupils open wide, and those eyes sparkle only in the scenes that feature beans.
+note: 「瞳」は音読み「ドウ」（瞳孔＝目の中の光が入る黒い部分）、訓読み「ひとみ」。
+
+id: g2-o01-025
+kind: onkun
+kanji: 貪
+q: {兄|あに}は{知識|ちしき}に[[貪欲]]で、{夜|よ}ふけに{辞書|じしょ}を{枕|まくら}にしたまま{百科|ひゃっか}{事典|じてん}を[[貪る]]ように{読|よ}む。
+a: どんよく・むさぼる
+c: どんよく・むさぼる / たんよく・むさぼる / どんよく・あさる / とんよく・むさぼる
+en: My brother is ravenous for knowledge, devouring encyclopedias late into the night with a dictionary for a pillow.
+note: 「貪」は音読み「ドン」（貪欲＝とても欲が深いこと）、訓読み「むさぼる」。

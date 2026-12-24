@@ -7,6 +7,8 @@ struct RubyText: View {
     var size: CGFloat = 22
     /// 読み問題の答え合わせ後に、出題箇所の上に出す読み
     var targetReading: String? = nil
+    /// 出題箇所が2つ以上のとき、順に出す読み（音読みと訓読み）
+    var targetReadings: [String]? = nil
     /// 四字熟語の□に、答え合わせのあとで入れる字
     var blankFill: String? = nil
     /// この字をふくむ言葉を青くする（部首の問題）
@@ -18,14 +20,15 @@ struct RubyText: View {
 
     var body: some View {
         let units = RubyMarkup.units(markup)
+        let order = Dictionary(uniqueKeysWithValues: units.filter(\.isTarget).enumerated().map { ($1.id, $0) })
         FlowLayout(spacing: 0, lineSpacing: 6) {
             ForEach(units) { unit in
                 if tappable && !isPunctuation(unit.base) {
-                    Button { onTap?(unit) } label: { cell(unit) }
+                    Button { onTap?(unit) } label: { cell(unit, targetIndex: order[unit.id]) }
                         .buttonStyle(.plain)
                         .accessibilityLabel(unit.reading.map { "\(unit.base)、\($0)" } ?? unit.base)
                 } else {
-                    cell(unit)
+                    cell(unit, targetIndex: order[unit.id])
                 }
             }
         }
@@ -34,9 +37,12 @@ struct RubyText: View {
     }
 
     @ViewBuilder
-    private func cell(_ unit: RubyUnit) -> some View {
+    private func cell(_ unit: RubyUnit, targetIndex: Int?) -> some View {
         let reading: String = {
-            if unit.isTarget { return targetReading ?? "" }
+            if unit.isTarget {
+                if let list = targetReadings, let i = targetIndex, i < list.count { return list[i] }
+                return targetReading ?? ""
+            }
             return showRuby ? (unit.reading ?? "") : ""
         }()
         VStack(spacing: 0) {

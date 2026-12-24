@@ -4,9 +4,9 @@
 id: g3-b02-001
 kind: yoji
 kanji: 巧
-q: カラスは[[□言令色]]のかぎりをつくして、{祖母|そぼ}からせんべいを{三枚|さんまい}せしめた。
-a: 巧
-c: 巧 / 功 / 好 / 交
+q: カラスは[[コウゲン令色]]のかぎりをつくして、{祖母|そぼ}からせんべいを{三枚|さんまい}せしめた。
+a: 巧言
+c: 巧言 / 功言 / 巧元 / 好言
 en: With honeyed words and an ingratiating face, the crow talked Grandma out of three rice crackers.
 note: 「巧言令色」は、言葉をかざり顔つきをつくろって人にこびること。「巧」は「たくみ」とも読む（巧妙・技巧）。
 
@@ -33,9 +33,9 @@ kind: taigi
 kanji: 拘
 given: 拘束
 relation: 反対
-q: {一日|いちにち}じゅうこたつに{拘束|こうそく}されていた{青|あお}オニは、{夕方|ゆうがた}になってようやく[[□□]]された。
-a: 解放
-c: 解放 / 開放 / 束縛 / 拘留
+q: {一日|いちにち}じゅうこたつに{拘束|こうそく}されていた{青|あお}オニは、{夕方|ゆうがた}になってようやく[[□放]]された。
+a: 解
+c: 解 / 開 / 介 / 戒
 en: Held captive by the kotatsu all day, Ao-Oni was finally released at dusk.
 note: 「拘束（自由をしばる）」の反対は「解放（ときはなつ）」。「開放」は戸や場所をあけはなすこと。
 
@@ -62,9 +62,9 @@ kind: taigi
 kanji: 硬
 given: 軟化
 relation: 反対
-q: {父|ちち}がプリンを{食|た}べた{件|けん}で、{母|はは}の{態度|たいど}は{軟化|なんか}するどころか、ますます[[□□]]した。
-a: 硬化
-c: 硬化 / 強化 / 鈍化 / 変化
+q: {父|ちち}がプリンを{食|た}べた{件|けん}で、{母|はは}の{態度|たいど}は{軟化|なんか}するどころか、ますます[[□化]]した。
+a: 硬
+c: 硬 / 効 / 鋼 / 構
 en: Over the matter of Dad eating the pudding, Mom's stance did not soften. It hardened.
 note: 「軟化（やわらぐ）」の反対は「硬化（かたくなる）」。「硬」は「かたい」とも読む。
 
@@ -73,7 +73,7 @@ kind: doukun
 kanji: 絞
 q: カエルは{最後|さいご}の{力|ちから}を{振|ふ}り[[シボ]]って、となりのハスの{葉|は}へ{跳|と}んだ。{距離|きょり}は{三|さん}センチだった。
 a: 絞
-c: 絞 / 搾 / 縛 / 締
+c: 絞 / 搾 / 縛 / 締 / 縮
 en: Summoning the last of its strength, the frog leapt to the next lotus leaf. A distance of three centimeters.
 note: 力や声を出しきるのは「絞る」（力を振り絞る・声を絞り出す）。牛の乳などをしぼりとるのは「搾る」。
 
@@ -91,7 +91,7 @@ kind: doukun
 kanji: 酵
 q: {祖母|そぼ}の{手作|てづく}り{味噌|みそ}は、{押|お}し{入|い}れの{中|なか}で{演歌|えんか}を{聞|き}きながら{発|はっ}[[コウ]]している。
 a: 酵
-c: 酵 / 効 / 光 / 行
+c: 酵 / 効 / 光 / 行 / 硬
 en: Grandma's homemade miso is fermenting in the closet, listening to enka.
 note: 味噌やパンが菌のはたらきで変化するのは「発酵」。「発効」は法律などが効力をもつこと、「発光」は光を出すこと。
 
@@ -173,8 +173,8 @@ kind: doukun
 kanji: 搾
 q: {校長先生|こうちょうせんせい}は{牧場|ぼくじょう}で{牛|うし}の{乳|ちち}を[[シボ]]る{前|まえ}に、{牛|うし}へていねいに{自己紹介|じこしょうかい}をした。
 a: 搾
-c: 絞 / 搾 / 縛 / 締
-en: Before milking the cow at the ranch, the principal formally introduced himself to it.
+c: 絞 / 搾 / 縛 / 締 / 縮
+en: Before milking the cow at the ranch, the principal offered it a most courteous self-introduction.
 note: 乳や果汁などをしぼりとるのは「搾る」（乳搾り・搾取）。力や声をしぼるのは「絞る」。
 
 id: g3-b02-020
@@ -236,7 +236,7 @@ kind: doukun
 kanji: 諮
 q: {校長先生|こうちょうせんせい}は「{朝礼|ちょうれい}は{全員|ぜんいん}スキップで{入場|にゅうじょう}する」という{案|あん}を、{職員会議|しょくいんかいぎ}に[[ハカ]]った。
 a: 諮
-c: 諮 / 図 / 計 / 測
+c: 諮 / 図 / 計 / 測 / 量
 en: The principal submitted to the staff meeting a proposal that everyone skip into morning assembly.
 note: 会議などに意見を求めるのは「諮る」（諮問）。くわだてるのは「図る」、数や時間は「計る」、長さや深さは「測る」。
 
@@ -270,9 +270,9 @@ note: 「掛け軸」は、書や絵を表装して床の間などにかける�
 id: g3-b02-030
 kind: yoji
 kanji: 疾
-q: {弟|おとうと}は{宿題|しゅくだい}となると{牛歩|ぎゅうほ}だが、おやつの{時間|じかん}だけは[[□風迅雷]]の{速|はや}さで{台所|だいどころ}へ{向|む}かう。
-a: 疾
-c: 疾 / 失 / 質 / 室
+q: {弟|おとうと}は{宿題|しゅくだい}となると{牛歩|ぎゅうほ}だが、おやつの{時間|じかん}だけは[[シップウ迅雷]]の{速|はや}さで{台所|だいどころ}へ{向|む}かう。
+a: 疾風
+c: 疾風 / 失風 / 湿風 / 質風
 en: My little brother moves at a snail's pace for homework, but at snack time he reaches the kitchen like a bolt of lightning.
 note: 「疾風迅雷」は、はやい風とはげしい雷のように行動がすばやいこと。「疾」は速い意味（疾走）。
 
@@ -281,9 +281,9 @@ kind: taigi
 kanji: 湿
 given: 湿潤
 relation: 反対
-q: カエルは{湿潤|しつじゅん}な{気候|きこう}を{好|この}み、[[□□]]した{部屋|へや}に{入|はい}ると{無言|むごん}で{帰|かえ}っていく。
-a: 乾燥
-c: 乾燥 / 豊潤 / 湿気 / 寒冷
+q: カエルは{湿潤|しつじゅん}な{気候|きこう}を{好|この}み、[[□燥]]した{部屋|へや}に{入|はい}ると{無言|むごん}で{帰|かえ}っていく。
+a: 乾
+c: 乾 / 完 / 感 / 観
 en: The frog favors a humid climate; on entering a dry room, it turns and leaves without a word.
 note: 「湿潤（しめりけが多い）」の反対は「乾燥（かわいている）」。「湿」は「しめる・しめす」とも読む。
 

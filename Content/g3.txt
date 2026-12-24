@@ -177,7 +177,7 @@ kind: doukun
 kanji: 勘
 q: {先生|せんせい}の[[カン]]はよく{当|あ}たる。{特|とく}に{給食|きゅうしょく}のおかわりについては。
 a: 勘
-c: 勘 / 貫 / 冠 / 肝
+c: 勘 / 貫 / 冠 / 肝 / 環
 en: The teacher's hunches are always right, especially about second helpings at lunch.
 note: 「勘」は直感のこと（勘がいい・勘定）。
 
@@ -186,7 +186,7 @@ kind: doukun
 kanji: 貫
 q: {兄|あに}は{一度|いちど}{決|き}めたことを{最後|さいご}まで[[カン]]{徹|てつ}する。{三日坊主|みっかぼうず}という{決意|けつい}を。
 a: 貫
-c: 勘 / 貫 / 冠 / 肝
+c: 勘 / 貫 / 冠 / 肝 / 環
 en: Once my brother decides something, he sees it through to the end: quitting after three days.
 note: 「貫徹」はやりとおすこと。「貫」は「つらぬく」とも読む。
 
@@ -195,7 +195,7 @@ kind: doukun
 kanji: 怪
 q: {青|あお}オニは[[カイ]]{談|だん}を{話|はな}すのが{下手|へた}で、{最後|さいご}はいつも{自分|じぶん}が{泣|な}く。
 a: 怪
-c: 怪 / 悔 / 塊 / 皆
+c: 怪 / 悔 / 塊 / 皆 / 壊
 en: Ao-Oni is terrible at telling ghost stories. He's always the one crying at the end.
 note: 「怪談」はおばけの話。「怪」は「あやしい」とも読む。
 
@@ -204,7 +204,7 @@ kind: doukun
 kanji: 悔
 q: {昨日|きのう}のカレーを{全部|ぜんぶ}{食|た}べてしまったことを、{今|いま}さら[[カイ]]{恨|こん}の{念|ねん}とともに{思|おも}い{出|だ}す。
 a: 悔
-c: 怪 / 悔 / 塊 / 皆
+c: 怪 / 悔 / 塊 / 皆 / 壊
 en: I now recall, with deep remorse, having eaten all of yesterday's curry.
 note: 「悔恨」は自分のしたことを悔やむこと。「悔」は「くいる・くやむ」とも読む。
 
@@ -256,36 +256,36 @@ note: 「契（ちぎる）」も「約（約束する）」も似た意味の�
 id: g3-yoji-01
 kind: yoji
 kanji: 哀
-q: {青|あお}オニは{一分間|いっぷんかん}で[[喜怒□楽]]をすべて{見|み}せてくれる。
-a: 哀
-c: 哀 / 愛 / 相 / 悲
+q: {青|あお}オニは{一分間|いっぷんかん}で[[喜怒アイラク]]をすべて{見|み}せてくれる。
+a: 哀楽
+c: 哀楽 / 愛楽 / 哀落 / 合楽
 en: In a single minute, Ao-Oni will show you joy, anger, sorrow, and pleasure. All of them.
 note: 「喜怒哀楽」は、喜び・怒り・哀しみ・楽しみのさまざまな感情。
 
 id: g3-yoji-02
 kind: yoji
 kanji: 騎
-q: {学級委員|がっきゅういいん}の{田中|たなか}さんは、{掃除|そうじ}の{時間|じかん}だけ[[一□当千]]になる。
-a: 騎
-c: 騎 / 機 / 気 / 器
-en: Tanaka, our class rep, becomes a one-person army—but only during cleaning time.
+q: {学級委員|がっきゅういいん}の{弟|おとうと}は、{掃除|そうじ}の{時間|じかん}だけ[[イッキ当千]]になる。
+a: 一騎
+c: 一騎 / 一気 / 一機 / 一期
+en: My little brother, the class representative, becomes a one-man army—but only during cleaning time.
 note: 「一騎当千」は、一人で千人を相手にできるほど強いこと。
 
 id: g3-yoji-03
 kind: yoji
 kanji: 遇
-q: {自販機|じはんき}の{当|あ}たりが{出|で}た。[[千載一□]]のチャンスに、{僕|ぼく}は{白湯|さゆ}を{選|えら}んだ。
-a: 遇
-c: 遇 / 偶 / 隅 / 宮
+q: {自販機|じはんき}の{当|あ}たりが{出|で}た。[[千載イチグウ]]のチャンスに、{僕|ぼく}は{白湯|さゆ}を{選|えら}んだ。
+a: 一遇
+c: 一遇 / 一偶 / 一宮 / 一具
 en: The vending machine hit the jackpot. A once-in-a-lifetime chance—and I chose hot water.
 note: 「千載一遇」は、千年に一度しか出あえないほどの好機。「遇」は出あうこと。
 
 id: g3-yoji-04
 kind: yoji
 kanji: 枯
-q: {公園|こうえん}の{砂場|すなば}にも、{王国|おうこく}の[[栄□盛衰]]がある。
-a: 枯
-c: 枯 / 古 / 固 / 個
+q: {公園|こうえん}の{砂場|すなば}にも、{王国|おうこく}の[[エイコ盛衰]]がある。
+a: 栄枯
+c: 栄枯 / 英古 / 栄固 / 永枯
 en: Even the park sandbox has witnessed the rise and fall of kingdoms.
 note: 「栄枯盛衰」は、栄えたり衰えたりをくり返すこと。
 
@@ -294,9 +294,9 @@ kind: taigi
 kanji: 概
 given: 概略
 relation: 反対
-q: {校長|こうちょう}は「{概略|がいりゃく}だけ」と{言|い}いながら、[[□□]]まで{一時間|いちじかん}かけて{話|はな}した。
-a: 詳細
-c: 詳細 / 簡略 / 概要 / 省略
+q: {校長|こうちょう}は「{概略|がいりゃく}だけ」と{言|い}いながら、[[□細]]まで{一時間|いちじかん}かけて{話|はな}した。
+a: 詳
+c: 詳 / 承 / 証 / 賞
 en: The principal promised just the outline, then spent an hour on the details.
 note: 「概略（おおまか）」の反対は「詳細（くわしい）」。
 
@@ -305,9 +305,9 @@ kind: taigi
 kanji: 架
 given: 虚構
 relation: 同じ
-q: {兄|あに}の{武勇伝|ぶゆうでん}は{虚構|きょこう}だらけで、{出|で}てくる{敵|てき}もほぼ[[□□]]の{人物|じんぶつ}だ。
-a: 架空
-c: 架空 / 事実 / 現実 / 実在
+q: {兄|あに}の{武勇伝|ぶゆうでん}は{虚構|きょこう}だらけで、{出|で}てくる{敵|てき}もほぼ[[□空]]の{人物|じんぶつ}だ。
+a: 架
+c: 架 / 加 / 化 / 課
 en: My brother's heroic tales are riddled with fiction; even his enemies are mostly imaginary.
 note: 「虚構」も「架空」も、事実ではなくつくったもの。
 
@@ -316,9 +316,9 @@ kind: taigi
 kanji: 緩
 given: 緩慢
 relation: 反対
-q: {朝|あさ}は{緩慢|かんまん}な{青|あお}オニも、おやつの{時間|じかん}だけは[[□□]]に{動|うご}く。
-a: 敏速
-c: 敏速 / 緩和 / 怠慢 / 鈍重
+q: {朝|あさ}は{緩慢|かんまん}な{青|あお}オニも、おやつの{時間|じかん}だけは[[□速]]に{動|うご}く。
+a: 敏
+c: 敏 / 便 / 貧 / 品
 en: Sluggish in the mornings, Ao-Oni moves with remarkable speed at snack time.
 note: 「緩慢（のろい）」の反対は「敏速（すばやい）」。
 
