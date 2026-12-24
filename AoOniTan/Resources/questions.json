@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T15:28:16Z",
+ "generatedAt": "2026-12-24T16:17:45Z",
  "questions": [
   {
    "id": "g3-yomi-01",
@@ -12808,6 +12808,86 @@
    "given": null,
    "relation": null,
    "kanji": "枠"
+  },
+  {
+   "id": "p2-b06-001",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{祖父|そふ}は{毎朝|まいあさ}、{畑|はたけ}の[[畝]]を{一本|いっぽん}ずつ{呼|よ}んで{点呼|てんこ}をとっている。",
+   "answer": "うね",
+   "choices": [
+    "うね",
+    "あぜ",
+    "みぞ",
+    "つか"
+   ],
+   "en": "Every morning, Grandpa takes roll call of the ridges in his field, one by one.",
+   "note": "「畝（うね）」は、畑で作物を植えるために土を細長く盛り上げたところ。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "畝"
+  },
+  {
+   "id": "p2-b06-002",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{青|あお}オニのくしゃみは、{全国|ぜんこく}[[津々浦々]]にまで{響|ひび}きわたった。",
+   "answer": "つつうらうら",
+   "choices": [
+    "つつうらうら",
+    "しんしんほうほう",
+    "つづうらうら",
+    "しんしんうらうら"
+   ],
+   "en": "Ao-Oni's sneeze echoed to every corner of the land.",
+   "note": "「津々浦々」は、全国のすみずみまで、という意味。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "浦"
+  },
+  {
+   "id": "p2-b06-003",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "{青|あお}オニはかなりの[[ネコジタ]]なので、アイスも{少|すこ}し{冷|さ}ましてから{食|た}べる。",
+   "answer": "猫舌",
+   "choices": [
+    "猫舌",
+    "描舌",
+    "猫下",
+    "苗舌"
+   ],
+   "en": "Ao-Oni has such a sensitive tongue that even ice cream gets cooled a little before eating.",
+   "note": "「猫舌」は、熱いものが苦手なこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "猫"
+  },
+  {
+   "id": "p2-b06-004",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{校長|こうちょう}{先生|せんせい}は、[[附属]]の{説明書|せつめいしょ}だけを{三回|さんかい}{読|よ}み、{本体|ほんたい}は{箱|はこ}から{出|だ}さなかった。",
+   "answer": "ふぞく",
+   "choices": [
+    "ふぞく",
+    "ふしょく",
+    "ふそく",
+    "ぶぞく"
+   ],
+   "en": "The principal read only the enclosed manual three times and never took the device out of its box.",
+   "note": "「附属」は、主となるものについていること。「付属」とも書く。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "附"
   },
   {
    "id": "g2-yomi-01",

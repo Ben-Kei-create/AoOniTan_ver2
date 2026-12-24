@@ -28,6 +28,8 @@ struct ContentView: View {
                     }
                 }
         }
+        // 中身が画面に収まるときは、引っぱっても動かない（下に空白が出ない）
+        .scrollBounceBehavior(.basedOnSize)
         // ウィジェットをタップしたら、今日の青オニ戦へまっすぐ（終えていればホーム）
         .onOpenURL { url in
             guard url.scheme == "aoonitan", url.host == "daily" else { return }

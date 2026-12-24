@@ -28,13 +28,13 @@ struct HomeView: View {
                     Text(error).foregroundStyle(Ao.miss)
                 }
 
-                rowButton(title: "道場", subtitle: "本番の大問ごとに稽古", symbol: "figure.martial.arts", tint: Ao.blue) {
+                rowButton(title: "道場", symbol: "figure.martial.arts", tint: Ao.blue) {
                     path.append(.dojo)
                 }
 
                 let weak = DailyPlanner.weak(bank: bank, store: store, grade: store.grade)
                 if !weak.isEmpty {
-                    rowButton(title: "苦手のおさらい", subtitle: "まちがえた \(weak.count) 問をもう一度", symbol: "arrow.counterclockwise", tint: Ao.miss) {
+                    rowButton(title: "苦手のおさらい", symbol: "arrow.counterclockwise", tint: Ao.miss) {
                         path.append(.quiz(QuizConfig(mode: .weak, grade: store.grade)))
                     }
                 }
@@ -67,7 +67,7 @@ struct HomeView: View {
         let streak = store.currentStreak()
         ZStack(alignment: .topTrailing) {
             VStack(alignment: .leading, spacing: 12) {
-                Text("今日の青オニ戦")
+                Text("青オニ戦")
                     .font(Ao.title(24))
                     .foregroundStyle(.white)
                 if let record = store.todayRecord() {
@@ -106,13 +106,13 @@ struct HomeView: View {
                 } else {
                     Text(store.canCharmSave()
                          ? "昨日はお休み。お守りが青い炎を守ってる。今日やれば続くよ。"
-                         : "毎日10問、1分で終わる。")
+                         : "1分で終わる。")
                         .font(.system(size: 14, weight: .medium, design: .rounded))
                         .foregroundStyle(.white.opacity(0.9))
                     Button {
                         path.append(.quiz(QuizConfig(mode: .daily, grade: store.grade)))
                     } label: {
-                        Text("\(store.grade.title)で勝負する")
+                        Text("勝負")
                             .font(.system(size: 18, weight: .bold, design: .rounded))
                             .foregroundStyle(Ao.deep)
                             .frame(maxWidth: .infinity)
@@ -160,19 +160,19 @@ struct HomeView: View {
         let ratio = store.mastery(of: all)
         return AoCard {
             VStack(alignment: .leading, spacing: 10) {
-                Text("\(store.grade.title)の身につき度")
+                Text("定着度")
                     .font(.system(size: 15, weight: .bold, design: .rounded))
                     .foregroundStyle(Ao.ink)
                 ProgressView(value: ratio)
                     .tint(Ao.blue)
-                Text("\(Int(ratio * 100))%（\(all.count)問中）・\(store.grade.levelNote)")
+                Text("\(Int(ratio * 100))%（\(all.count)問中）")
                     .font(.system(size: 12))
                     .foregroundStyle(Ao.inkSoft)
             }
         }
     }
 
-    private func rowButton(title: String, subtitle: String, symbol: String, tint: Color,
+    private func rowButton(title: String, symbol: String, tint: Color,
                            action: @escaping () -> Void) -> some View {
         Button(action: action) {
             AoCard(padding: 16) {
@@ -181,14 +181,9 @@ struct HomeView: View {
                         .font(.system(size: 18, weight: .bold))
                         .foregroundStyle(tint)
                         .frame(width: 28)
-                    VStack(alignment: .leading, spacing: 2) {
-                        Text(title)
-                            .font(.system(size: 16, weight: .bold, design: .rounded))
-                            .foregroundStyle(Ao.ink)
-                        Text(subtitle)
-                            .font(.system(size: 12))
-                            .foregroundStyle(Ao.inkSoft)
-                    }
+                    Text(title)
+                        .font(.system(size: 16, weight: .bold, design: .rounded))
+                        .foregroundStyle(Ao.ink)
                     Spacer()
                     Image(systemName: "chevron.right")
                         .font(.system(size: 14, weight: .semibold))

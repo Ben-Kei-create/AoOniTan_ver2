@@ -193,7 +193,7 @@ final class ProgressStore {
         return due <= now.timeIntervalSince1970
     }
 
-    /// 箱3以上を「身についた」とした割合
+    /// 箱3以上を「定着した」とした割合
     func mastery(of questions: [Question]) -> Double {
         guard !questions.isEmpty else { return 0 }
         let learned = questions.filter { box(of: $0.id) >= 3 }.count

@@ -1,0 +1,35 @@
+id: p2-b06-001
+kind: yomi
+kanji: 畝
+q: {祖父|そふ}は{毎朝|まいあさ}、{畑|はたけ}の[[畝]]を{一本|いっぽん}ずつ{呼|よ}んで{点呼|てんこ}をとっている。
+a: うね
+c: うね / あぜ / みぞ / つか
+en: Every morning, Grandpa takes roll call of the ridges in his field, one by one.
+note: 「畝（うね）」は、畑で作物を植えるために土を細長く盛り上げたところ。
+
+id: p2-b06-002
+kind: yomi
+kanji: 浦
+q: {青|あお}オニのくしゃみは、{全国|ぜんこく}[[津々浦々]]にまで{響|ひび}きわたった。
+a: つつうらうら
+c: つつうらうら / しんしんほうほう / つづうらうら / しんしんうらうら
+en: Ao-Oni's sneeze echoed to every corner of the land.
+note: 「津々浦々」は、全国のすみずみまで、という意味。
+
+id: p2-b06-003
+kind: kaki
+kanji: 猫
+q: {青|あお}オニはかなりの[[ネコジタ]]なので、アイスも{少|すこ}し{冷|さ}ましてから{食|た}べる。
+a: 猫舌
+c: 猫舌 / 描舌 / 猫下 / 苗舌
+en: Ao-Oni has such a sensitive tongue that even ice cream gets cooled a little before eating.
+note: 「猫舌」は、熱いものが苦手なこと。
+
+id: p2-b06-004
+kind: yomi
+kanji: 附
+q: {校長|こうちょう}{先生|せんせい}は、[[附属]]の{説明書|せつめいしょ}だけを{三回|さんかい}{読|よ}み、{本体|ほんたい}は{箱|はこ}から{出|だ}さなかった。
+a: ふぞく
+c: ふぞく / ふしょく / ふそく / ぶぞく
+en: The principal read only the enclosed manual three times and never took the device out of its box.
+note: 「附属」は、主となるものについていること。「付属」とも書く。

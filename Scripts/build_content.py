@@ -253,7 +253,7 @@ def main():
              "ここから消えます。", ""]
     lines.append("## 網羅率")
     lines.append("")
-    lines.append("`Content/kanji_lists/` の一覧（記憶から並べたもの・未照合）に対して、問題の中心になっている字の割合。")
+    lines.append("`Content/kanji_lists/` の一覧（公式の級別漢字表と2つの一覧サイトで照合済み、2026-12-25）に対して、問題の中心になっている字の割合。")
     lines.append("")
     for g in ["3", "p2", "2"]:
         if g in coverage:
