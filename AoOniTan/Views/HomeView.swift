@@ -34,7 +34,7 @@ struct HomeView: View {
 
                 let weak = DailyPlanner.weak(bank: bank, store: store, grade: store.grade)
                 if !weak.isEmpty {
-                    rowButton(title: "苦手のおさらい", symbol: "arrow.counterclockwise", tint: Ao.miss) {
+                    rowButton(title: "復習", symbol: "arrow.counterclockwise", tint: Ao.miss) {
                         path.append(.quiz(QuizConfig(mode: .weak, grade: store.grade)))
                     }
                 }
@@ -60,6 +60,7 @@ struct HomeView: View {
             .font(Ao.title(34))
             .foregroundStyle(Ao.deep)
             .padding(.top, 4)
+            .frame(maxWidth: .infinity, alignment: .center)
     }
 
     @ViewBuilder
@@ -104,15 +105,15 @@ struct HomeView: View {
                         .buttonStyle(.plain)
                     }
                 } else {
-                    Text(store.canCharmSave()
-                         ? "昨日はお休み。お守りが青い炎を守ってる。今日やれば続くよ。"
-                         : "1分で終わる。")
-                        .font(.system(size: 14, weight: .medium, design: .rounded))
-                        .foregroundStyle(.white.opacity(0.9))
+                    if store.canCharmSave() {
+                        Text("昨日はお休み。お守りが青い炎を守ってる。今日やれば続くよ。")
+                            .font(.system(size: 14, weight: .medium, design: .rounded))
+                            .foregroundStyle(.white.opacity(0.9))
+                    }
                     Button {
                         path.append(.quiz(QuizConfig(mode: .daily, grade: store.grade)))
                     } label: {
-                        Text("勝負")
+                        Text("開始")
                             .font(.system(size: 18, weight: .bold, design: .rounded))
                             .foregroundStyle(Ao.deep)
                             .frame(maxWidth: .infinity)

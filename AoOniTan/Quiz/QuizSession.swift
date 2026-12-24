@@ -17,7 +17,7 @@ struct QuizConfig: Hashable {
         case .daily: return "今日の青オニ戦"
         case .practice: return "もう10問"
         case .dojo(let kind): return kind.dojoName
-        case .weak: return "苦手のおさらい"
+        case .weak: return "復習"
         }
     }
 }
