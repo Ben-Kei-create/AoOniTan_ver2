@@ -1,0 +1,479 @@
+# 3級の問題（追加分 b02）
+# 書き方は Content/README.md を参照
+
+id: g3-b02-001
+kind: yoji
+kanji: 巧
+q: カラスは[[□言令色]]のかぎりをつくして、{祖母|そぼ}からせんべいを{三枚|さんまい}せしめた。
+a: 巧
+c: 巧 / 功 / 好 / 交
+en: With honeyed words and an ingratiating face, the crow talked Grandma out of three rice crackers.
+note: 「巧言令色」は、言葉をかざり顔つきをつくろって人にこびること。「巧」は「たくみ」とも読む（巧妙・技巧）。
+
+id: g3-b02-002
+kind: yomi
+kanji: 甲
+q: {父|ちち}はくしゃみをしたあと、なぜか[[甲高い]]{声|こえ}で「{失礼|しつれい}」と{言|い}う。
+a: かんだかい
+c: かんだかい / こうだかい / かただかい / きんだかい
+en: After every sneeze, Dad says "Pardon me" in an inexplicably shrill voice.
+note: 「甲高い」は、声や音の調子が高くするどいこと。「甲」は「コウ・カン」と読む（甲羅・甲板）。
+
+id: g3-b02-003
+kind: kaki
+kanji: 坑
+q: カエルたちは{田|た}んぼの{下|した}に、{地下鉄|ちかてつ}のような[[コウドウ]]を{張|は}りめぐらせている。
+a: 坑道
+c: 坑道 / 抗道 / 鉱道 / 講道
+en: Beneath the rice paddy, the frogs have dug a network of tunnels not unlike a subway.
+note: 「坑道」は、地下にほったトンネルのような通路。「坑」はあなの意味（炭坑）。「抗」はふせぐ（抵抗）。
+
+id: g3-b02-004
+kind: taigi
+kanji: 拘
+given: 拘束
+relation: 反対
+q: {一日|いちにち}じゅうこたつに{拘束|こうそく}されていた{青|あお}オニは、{夕方|ゆうがた}になってようやく[[□□]]された。
+a: 解放
+c: 解放 / 開放 / 束縛 / 拘留
+en: Held captive by the kotatsu all day, Ao-Oni was finally released at dusk.
+note: 「拘束（自由をしばる）」の反対は「解放（ときはなつ）」。「開放」は戸や場所をあけはなすこと。
+
+id: g3-b02-005
+kind: kaki
+kanji: 郊
+q: カラスの{一家|いっか}は{都会|とかい}のさわがしさに{疲|つか}れ、[[コウガイ]]の{一軒家|いっけんや}に{引|ひ}っこした。
+a: 郊外
+c: 郊外 / 効外 / 交外 / 降外
+en: Weary of city noise, the crow family moved to a house in the suburbs.
+note: 「郊外」は、都市のまわりの田園や住宅地。「郊」は町はずれの意味（近郊）。
+
+id: g3-b02-006
+kind: okuri
+kanji: 控
+q: {祖父|そふ}は{健康|けんこう}のため、ようかんを{一日|いちにち}{五本|ごほん}までに[[ヒカエテ]]いる。
+a: 控えて
+c: 控えて / 控て / 控かえて / 控ええて
+en: For the sake of his health, Grandpa limits himself to five bars of yokan a day.
+note: 「控える」。送りがなは「える」。音読みは「コウ」（控除・控訴）。
+
+id: g3-b02-007
+kind: taigi
+kanji: 硬
+given: 軟化
+relation: 反対
+q: {父|ちち}がプリンを{食|た}べた{件|けん}で、{母|はは}の{態度|たいど}は{軟化|なんか}するどころか、ますます[[□□]]した。
+a: 硬化
+c: 硬化 / 強化 / 鈍化 / 変化
+en: Over the matter of Dad eating the pudding, Mom's stance did not soften. It hardened.
+note: 「軟化（やわらぐ）」の反対は「硬化（かたくなる）」。「硬」は「かたい」とも読む。
+
+id: g3-b02-008
+kind: doukun
+kanji: 絞
+q: カエルは{最後|さいご}の{力|ちから}を{振|ふ}り[[シボ]]って、となりのハスの{葉|は}へ{跳|と}んだ。{距離|きょり}は{三|さん}センチだった。
+a: 絞
+c: 絞 / 搾 / 縛 / 締
+en: Summoning the last of its strength, the frog leapt to the next lotus leaf. A distance of three centimeters.
+note: 力や声を出しきるのは「絞る」（力を振り絞る・声を絞り出す）。牛の乳などをしぼりとるのは「搾る」。
+
+id: g3-b02-009
+kind: kaki
+kanji: 綱
+q: {町内|ちょうない}の[[ツナヒキ]]{大会|たいかい}で、{青|あお}オニのチームはカエル{三匹|さんびき}に{負|ま}けた。
+a: 綱引き
+c: 綱引き / 網引き / 鋼引き / 綿引き
+en: At the neighborhood tug-of-war, Ao-Oni's team lost to three frogs.
+note: 「綱」はつな。音読みは「コウ」（要綱・横綱）。形の似た「網」はあみ。
+
+id: g3-b02-010
+kind: doukun
+kanji: 酵
+q: {祖母|そぼ}の{手作|てづく}り{味噌|みそ}は、{押|お}し{入|い}れの{中|なか}で{演歌|えんか}を{聞|き}きながら{発|はっ}[[コウ]]している。
+a: 酵
+c: 酵 / 効 / 光 / 行
+en: Grandma's homemade miso is fermenting in the closet, listening to enka.
+note: 味噌やパンが菌のはたらきで変化するのは「発酵」。「発効」は法律などが効力をもつこと、「発光」は光を出すこと。
+
+id: g3-b02-011
+kind: jukugo
+kanji: 克
+q: {兄|あに}は[[克己]]{心|しん}をきたえるため、{目|め}の{前|まえ}にケーキを{置|お}いて{一時間|いちじかん}{見|み}つめている。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: To train his self-discipline, my brother places a cake before him and stares at it for an hour.
+note: 「克己」は「己（おのれ）に克（か）つ」で、下の字が上の字の目的語になっている。
+
+id: g3-b02-012
+kind: kaki
+kanji: 獄
+q: {祖母|そぼ}は[[ジゴクミミ]]で、{二階|にかい}でポテトチップスの{袋|ふくろ}を{開|あ}ける{音|おと}まで{聞|き}きつける。
+a: 地獄耳
+c: 地獄耳 / 地極耳 / 地獄身 / 地酷耳
+en: Grandma has the ears of a hawk; she can hear a bag of potato chips being opened upstairs.
+note: 「地獄耳」は、うわさなどを何でもすばやく聞きつけること。「獄」は音読み「ゴク」（地獄・獄中）。
+
+id: g3-b02-013
+kind: yomi
+kanji: 恨
+q: {金魚|きんぎょ}は、えさを{忘|わす}れた{兄|あに}を{水槽|すいそう}の{中|なか}から[[恨めしそう]]に{見|み}つめていた。
+a: うらめしそう
+c: うらめしそう / うらやましそう / うとましそう / いまいましそう
+en: From inside the tank, the goldfish gazed reproachfully at my brother, who had forgotten to feed it.
+note: 「恨めしい」は、うらみに思う気持ち。「恨む」とも。音読みは「コン」（痛恨・遺恨）。
+
+id: g3-b02-014
+kind: kaki
+kanji: 紺
+q: {父|ちち}はパジャマもネクタイも{傘|かさ}も、すべて[[コンイロ]]でそろえている。
+a: 紺色
+c: 紺色 / 根色 / 混色 / 婚色
+en: Dad's pajamas, ties, and umbrellas are all, without exception, navy blue.
+note: 「紺色」は、むらさきがかった深い青。「紺」は音読み「コン」（紺屋）。
+
+id: g3-b02-015
+kind: yomi
+kanji: 墾
+q: {祖父|そふ}は{定年|ていねん}{後|ご}、{裏山|うらやま}を[[開墾]]して、カボチャを{一個|いっこ}だけ{育|そだ}てている。
+a: かいこん
+c: かいこん / かいこう / かいけん / かいぎん
+en: After retiring, Grandpa cleared the hillside behind the house and now grows a single pumpkin.
+note: 「開墾」は、山や野をきりひらいて田畑にすること。（墾田）
+
+id: g3-b02-016
+kind: bushu
+kanji: 債
+q: カラスは{拾|ひろ}ったボタンを{元手|もとで}に、{国債|こくさい}を{買|か}う{計画|けいかく}を{立|た}てている。
+a: 亻
+c: 亻 / 貝 / 土 / 月
+en: Using the buttons it has collected as capital, the crow is planning to buy government bonds.
+note: 「債」の部首は左の「亻（にんべん）」。国債は、国が発行する借金の証書。
+
+id: g3-b02-017
+kind: okuri
+kanji: 催
+q: {青|あお}オニは{毎年|まいとし}、{庭|にわ}でカエルのための{音楽会|おんがくかい}を[[モヨオス]]。
+a: 催す
+c: 催す / 催おす / 催よおす / 催おおす
+en: Every year, Ao-Oni holds a concert in the garden for the frogs.
+note: 「催す」は、会などを開くこと。音読みは「サイ」（開催・主催）。
+
+id: g3-b02-018
+kind: goji
+kanji: 削
+q: {家計|かけい}の{見直|みなお}しで{父|ちち}のおこづかいは{策減|さくげん}され、{昼|ひる}ごはんは{毎日|まいにち}おにぎり{半分|はんぶん}になった。
+wrong: 策
+a: 削
+c: 削 / 作 / 索 / 錯
+en: In the household budget review, Dad's allowance was cut; lunch is now half a rice ball every day.
+note: けずってへらすのは「削減」。「策」ははかりごと（対策）。
+
+id: g3-b02-019
+kind: doukun
+kanji: 搾
+q: {校長先生|こうちょうせんせい}は{牧場|ぼくじょう}で{牛|うし}の{乳|ちち}を[[シボ]]る{前|まえ}に、{牛|うし}へていねいに{自己紹介|じこしょうかい}をした。
+a: 搾
+c: 絞 / 搾 / 縛 / 締
+en: Before milking the cow at the ranch, the principal formally introduced himself to it.
+note: 乳や果汁などをしぼりとるのは「搾る」（乳搾り・搾取）。力や声をしぼるのは「絞る」。
+
+id: g3-b02-020
+kind: yomi
+kanji: 錯
+q: {金魚|きんぎょ}は、{水槽|すいそう}のガラスに{映|うつ}った{自分|じぶん}を{親友|しんゆう}だと[[錯覚]]している。
+a: さっかく
+c: さっかく / さくかく / せっかく / しゃっかく
+en: The goldfish is under the impression that its reflection in the glass is its best friend.
+note: 「錯覚」は、実際とちがうように感じたり思いこんだりすること。（錯誤・交錯）
+
+id: g3-b02-021
+kind: kaki
+kanji: 撮
+q: {祖父|そふ}は{新|あたら}しいスマホで、{自分|じぶん}の{耳|みみ}の{穴|あな}ばかり[[サツエイ]]している。
+a: 撮影
+c: 撮影 / 撤影 / 撮映 / 冊影
+en: With his new smartphone, Grandpa photographs almost nothing but the inside of his own ear.
+note: 「撮影」は、写真や映像をとること。「撮」は「とる」とも読む。「撤」はとりさる（撤去）。
+
+id: g3-b02-022
+kind: jukugo
+kanji: 擦
+q: リモコンの{置|お}き{場所|ばしょ}をめぐって、{父|ちち}と{母|はは}の{間|あいだ}に[[摩擦]]が{生|しょう}じている。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Friction has arisen between Mom and Dad over where the remote control belongs.
+note: 「摩（こする）」も「擦（する）」も、似た意味の字を重ねた熟語。
+
+id: g3-b02-023
+kind: yomi
+kanji: 暫
+q: {弟|おとうと}はしりとり{大会|たいかい}で、[[暫定]]{一位|いちい}のまま{眠|ねむ}ってしまった。
+a: ざんてい
+c: ざんてい / ぜんてい / さんてい / ざいてい
+en: At the word-chain tournament, my little brother fell asleep while in provisional first place.
+note: 「暫定」は、正式に決まるまでのかりの決まり。音読みは「ザン」（暫時）。
+
+id: g3-b02-024
+kind: kaki
+kanji: 祉
+q: {祖母|そぼ}は{町|まち}の[[フクシ]]センターで、{毎週|まいしゅう}カラスにあやとりを{教|おし}えている。
+a: 福祉
+c: 福祉 / 福社 / 福止 / 副祉
+en: At the town welfare center, Grandma teaches cat's cradle to crows every week.
+note: 「福祉」は、人々のしあわせやくらしの安定。「祉」も幸いの意味。形の似た「社」に注意。
+
+id: g3-b02-025
+kind: yomi
+kanji: 施
+q: {祖父|そふ}は{盆栽|ぼんさい}に、まるで{手術|しゅじゅつ}のような{念入|ねんい}りな{手入|てい}れを[[施した]]。
+a: ほどこした
+c: ほどこした / しめした / ほどいた / おこした
+en: Grandpa performed upon his bonsai a meticulous procedure not unlike surgery.
+note: 「施す」は、物事を行ったり人にあたえたりすること。音読みは「シ・セ」（施設・施主）。
+
+id: g3-b02-026
+kind: doukun
+kanji: 諮
+q: {校長先生|こうちょうせんせい}は「{朝礼|ちょうれい}は{全員|ぜんいん}スキップで{入場|にゅうじょう}する」という{案|あん}を、{職員会議|しょくいんかいぎ}に[[ハカ]]った。
+a: 諮
+c: 諮 / 図 / 計 / 測
+en: The principal submitted to the staff meeting a proposal that everyone skip into morning assembly.
+note: 会議などに意見を求めるのは「諮る」（諮問）。くわだてるのは「図る」、数や時間は「計る」、長さや深さは「測る」。
+
+id: g3-b02-027
+kind: kaki
+kanji: 侍
+q: {祖父|そふ}は{時代劇|じだいげき}を{見|み}すぎて、スーパーのレジでも[[サムライ]]の{口調|くちょう}で{話|はな}す。
+a: 侍
+c: 侍 / 待 / 持 / 時
+en: Having watched too many period dramas, Grandpa speaks like a samurai even at the supermarket checkout.
+note: 「侍」は音読み「ジ」（侍従）。「待」「持」「時」と形が似ているので注意。
+
+id: g3-b02-028
+kind: yomi
+kanji: 慈
+q: {祖母|そぼ}は{庭|にわ}の{雑草|ざっそう}まで[[慈しんで]]いて、{勝手|かって}に{抜|ぬ}くと{本気|ほんき}で{怒|おこ}る。
+a: いつくしんで
+c: いつくしんで / なつかしんで / いとおしんで / おしんで
+en: Grandma cherishes even the weeds in the garden; pull one without asking and she is genuinely upset.
+note: 「慈しむ」は、かわいがって大切にすること。音読みは「ジ」（慈愛・慈悲）。
+
+id: g3-b02-029
+kind: kaki
+kanji: 軸
+q: {祖父|そふ}の{部屋|へや}の[[カケジク]]には、{達筆|たっぴつ}な{字|じ}で「{昼寝|ひるね}」とだけ{書|か}いてある。
+a: 掛け軸
+c: 掛け軸 / 掛け抽 / 掛け袖 / 掛け軌
+en: The hanging scroll in Grandpa's room bears a single word in elegant brushwork: "Nap."
+note: 「掛け軸」は、書や絵を表装して床の間などにかけるもの。「軸」は音読み「ジク」（地軸・車軸）。
+
+id: g3-b02-030
+kind: yoji
+kanji: 疾
+q: {弟|おとうと}は{宿題|しゅくだい}となると{牛歩|ぎゅうほ}だが、おやつの{時間|じかん}だけは[[□風迅雷]]の{速|はや}さで{台所|だいどころ}へ{向|む}かう。
+a: 疾
+c: 疾 / 失 / 質 / 室
+en: My little brother moves at a snail's pace for homework, but at snack time he reaches the kitchen like a bolt of lightning.
+note: 「疾風迅雷」は、はやい風とはげしい雷のように行動がすばやいこと。「疾」は速い意味（疾走）。
+
+id: g3-b02-031
+kind: taigi
+kanji: 湿
+given: 湿潤
+relation: 反対
+q: カエルは{湿潤|しつじゅん}な{気候|きこう}を{好|この}み、[[□□]]した{部屋|へや}に{入|はい}ると{無言|むごん}で{帰|かえ}っていく。
+a: 乾燥
+c: 乾燥 / 豊潤 / 湿気 / 寒冷
+en: The frog favors a humid climate; on entering a dry room, it turns and leaves without a word.
+note: 「湿潤（しめりけが多い）」の反対は「乾燥（かわいている）」。「湿」は「しめる・しめす」とも読む。
+
+id: g3-b02-032
+kind: yomi
+kanji: 赦
+q: {祖母|そぼ}はオセロになると、{孫|まご}にも[[容赦]]しない。{盤|ばん}が{真|ま}っ{黒|くろ}になるまで。
+a: ようしゃ
+c: ようしゃ / ようせき / ようしゃく / ようさ
+en: At Othello, Grandma shows no mercy, not even to her grandchildren. Not until the board is entirely black.
+note: 「容赦」は、ゆるして手かげんすること。「赦」は罪をゆるす意味（恩赦・赦免）。
+
+id: g3-b02-033
+kind: yomi
+kanji: 邪
+q: {青|あお}オニは[[風邪]]をひくと、ツノにまでマスクをかける。
+a: かぜ
+c: かぜ / ふうじゃ / ふうき / かざ
+en: When Ao-Oni catches a cold, he puts a mask on his horn as well.
+note: 「風邪」は特別な読み方（熟字訓）。「邪」の音読みは「ジャ」（邪魔・無邪気）。
+
+id: g3-b02-034
+kind: bushu
+kanji: 殊
+q: {兄|あに}は{特殊|とくしゅ}な{訓練|くんれん}をつんで、{三秒|さんびょう}で{二度寝|にどね}できるようになった。
+a: 歹
+c: 歹 / 木 / 夕 / 牛
+en: After special training, my brother can now fall back asleep in three seconds.
+note: 「殊」の部首は左の「歹（がつへん・かばねへん）」。特殊は、ふつうとちがっていること。
+
+id: g3-b02-035
+kind: jukugo
+kanji: 寿
+q: {祖父|そふ}は[[長寿]]の{秘訣|ひけつ}を{聞|き}かれると、{毎回|まいかい}ちがう{答|こた}えを{言|い}う。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: Whenever Grandpa is asked the secret to his long life, he gives a different answer.
+note: 「長（ながい）」が「寿（いのち）」をくわしくしている。上の字が下の字を修飾する熟語。
+
+id: g3-b02-036
+kind: yomi
+kanji: 潤
+q: {三年|さんねん}ぶりに{雨|あめ}が{降|ふ}り、カエルたちの{心|こころ}も{田|た}んぼも[[潤った]]。
+a: うるおった
+c: うるおった / うるんだ / にごった / みのった
+en: For the first time in three years it rained, and the frogs' hearts and rice paddies alike were replenished.
+note: 「潤う」は、しめりけをおびる・ゆたかになること。「潤む（うるむ）」とも読む。音読みは「ジュン」（潤沢）。
+
+id: g3-b02-037
+kind: kaki
+kanji: 遵
+q: そのカラスは{交通|こうつう}ルールを[[ジュンシュ]]し、{赤信号|あかしんごう}ではきちんと{電線|でんせん}の{上|うえ}で{待|ま}っている。
+a: 遵守
+c: 遵守 / 尊守 / 導守 / 遵手
+en: That crow observes the traffic rules; at a red light it waits properly on the power line.
+note: 「遵守」は、規則や法律をよく守ること。「遵」はしたがう意味（遵法）。
+
+id: g3-b02-038
+kind: yomi
+kanji: 如
+q: {会議中|かいぎちゅう}、{校長先生|こうちょうせんせい}は[[突如]]として{立|た}ち{上|あ}がり、{窓|まど}の{外|そと}のカラスに{手|て}をふった。
+a: とつじょ
+c: とつじょ / とつにょ / とつぜん / とうじょ
+en: In the middle of the meeting, the principal suddenly stood and waved to a crow outside the window.
+note: 「突如」は、だしぬけに・急に。「如」は「ジョ・ニョ」と読む（欠如・如実）。
+
+id: g3-b02-039
+kind: kaki
+kanji: 徐
+q: カタツムリの{運転|うんてん}する{車|くるま}は、{高速道路|こうそくどうろ}でもずっと[[ジョコウ]]{運転|うんてん}だ。
+a: 徐行
+c: 徐行 / 除行 / 叙行 / 序行
+en: A car driven by a snail proceeds slowly, even on the expressway.
+note: 「徐行」は、すぐ止まれる速さでゆっくり進むこと。「徐」はゆるやか（徐々に）。「除」はのぞく。
+
+id: g3-b02-040
+kind: bushu
+kanji: 匠
+q: {弟|おとうと}は{近所|きんじょ}のカラスを{師匠|ししょう}とあおぎ、{毎朝|まいあさ}ベランダで{一緒|いっしょ}に{発声練習|はっせいれんしゅう}をしている。
+a: 匚
+c: 匚 / 斤 / 亠 / 冂
+en: My brother regards the neighborhood crow as his master, and every morning they do vocal exercises together on the balcony.
+note: 「匠」の部首は「匚（はこがまえ）」。師匠は、学問や芸を教える先生。
+
+id: g3-b02-041
+kind: okuri
+kanji: 昇
+q: {祖父|そふ}は{毎朝|まいあさ}、{朝日|あさひ}が[[ノボル]]と{同時|どうじ}に{体操|たいそう}を{始|はじ}め、{日|ひ}が{沈|しず}むと{同時|どうじ}にやめる。
+a: 昇る
+c: 昇る / 昇ぼる / 昇のぼる / 昇るる
+en: Each day, Grandpa begins his exercises the moment the sun rises and stops the moment it sets.
+note: 日や月が空に上がるのは「昇る」。音読みは「ショウ」（上昇・昇進）。
+
+id: g3-b02-042
+kind: bushu
+kanji: 掌
+q: その{電車|でんしゃ}の{車掌|しゃしょう}は、{駅|えき}に{着|つ}くたびに{俳句|はいく}を{一句|いっく}よむ。
+a: 手
+c: 手 / 口 / 冖 / 小
+en: The conductor on that train composes a haiku at every station.
+note: 「掌」の部首は下の「手（て）」。「掌」は「てのひら」の意味（合掌）。車掌は列車で乗客の案内などをする人。
+
+id: g3-b02-043
+kind: yomi
+kanji: 晶
+q: {祖母|そぼ}の[[水晶]]{玉|だま}には、いつも{明日|あした}の{晩|ばん}ごはんしか{映|うつ}らない。
+a: すいしょう
+c: すいしょう / すいじょう / みずしょう / すいせい
+en: Grandma's crystal ball only ever reveals tomorrow's dinner.
+note: 「水晶」は、すきとおった石英の結晶。「晶」は音読み「ショウ」（結晶）。
+
+id: g3-b02-044
+kind: okuri
+kanji: 焦
+q: {父|ちち}はトーストを[[コガシ]]て、「これは{香|こう}ばしいのだ」と{言|い}いはった。
+a: 焦がし
+c: 焦がし / 焦し / 焦こがし / 焦げし
+en: Dad burned the toast and insisted that it was merely "aromatic."
+note: 「焦がす」「焦げる」「焦る（あせる）」。音読みは「ショウ」（焦点）。
+
+id: g3-b02-045
+kind: goji
+kanji: 衝
+q: {青|あお}オニはときどき、{会議中|かいぎちゅう}に{鼻歌|はなうた}を{歌|うた}いたい{障動|しょうどう}にかられる。
+wrong: 障
+a: 衝
+c: 衝 / 床 / 傷 / 証
+en: Every so often, Ao-Oni is seized by the urge to hum in the middle of a meeting.
+note: 思わず何かをしたくなる心の動きは「衝動」。「障」はさしさわり（障害）。
+
+id: g3-b02-046
+kind: kaki
+kanji: 鐘
+q: {大|おお}みそかに{祖父|そふ}はお{寺|てら}で[[カネ]]をつき、{一回|いっかい}ごとに{深々|ふかぶか}とおじぎをした。
+a: 鐘
+c: 鐘 / 錘 / 鏡 / 錠
+en: On New Year's Eve, Grandpa struck the temple bell and bowed deeply after every single strike.
+note: 「鐘」はつりがね。音読みは「ショウ」（警鐘・半鐘）。
+
+id: g3-b02-047
+kind: yomi
+kanji: 冗
+q: {校長先生|こうちょうせんせい}のあいさつはあまりに[[冗長]]で、{途中|とちゅう}で{季節|きせつ}が{変|か}わった。
+a: じょうちょう
+c: じょうちょう / じょうなが / じょうちょ / ちょうじょう
+en: The principal's address was so long-winded that the season changed partway through.
+note: 「冗長」は、むだが多くて長いこと。「冗」はむだの意味（冗談・冗漫）。
+
+id: g3-b02-048
+kind: kaki
+kanji: 嬢
+q: {池|いけ}の{主|ぬし}の[[レイジョウ]]であるカエルは、{毎朝|まいあさ}ハスの{葉|は}の{上|うえ}で{紅茶|こうちゃ}を{飲|の}む。
+a: 令嬢
+c: 令嬢 / 令譲 / 令壌 / 礼嬢
+en: The frog who is the daughter of the pond's master takes her tea on a lotus leaf every morning.
+note: 「令嬢」は、他人のむすめをうやまっていう言葉。「嬢」はむすめの意味（お嬢さん）。
+
+id: g3-b02-049
+kind: goji
+kanji: 錠
+q: {青|あお}オニは{寝|ね}る{前|まえ}に{玄関|げんかん}の{施定|せじょう}を{三回|さんかい}{確|たし}かめ、{最後|さいご}にカエルにも{確|たし}かめさせる。
+wrong: 定
+a: 錠
+c: 錠 / 状 / 城 / 浄
+en: Before bed, Ao-Oni checks three times that the front door is locked, then has the frog check as well.
+note: かぎをかけるのは「施錠」。「錠」はかぎ（錠前）。
+
+id: g3-b02-050
+kind: okuri
+kanji: 譲
+q: {青|あお}オニは{電車|でんしゃ}でカエルに{席|せき}を[[ユズッタ]]。カエルはその{席|せき}の{上|うえ}で{正座|せいざ}した。
+a: 譲った
+c: 譲った / 譲ずった / 譲た / 譲るった
+en: On the train, Ao-Oni gave up his seat to a frog. The frog sat upon it in formal kneeling posture.
+note: 「譲る」。音読みは「ジョウ」（譲歩・謙譲）。
+
+id: g3-b02-051
+kind: yomi
+kanji: 嘱
+q: その{金魚|きんぎょ}は、{金魚|きんぎょ}すくい{界|かい}で{将来|しょうらい}を[[嘱望]]される{期待|きたい}の{新人|しんじん}だ。
+a: しょくぼう
+c: しょくぼう / ぞくぼう / しょくもう / しゅくぼう
+en: That goldfish is a promising newcomer, regarded as the future of the goldfish-scooping world.
+note: 「嘱望」は、将来に期待をかけること。「嘱」はたのむ・まかせる意味（委嘱・嘱託）。
+
+id: g3-b02-052
+kind: jukugo
+kanji: 辱
+q: {先週|せんしゅう}ジャンケンで{弟|おとうと}に{負|ま}けた{青|あお}オニは、{今日|きょう}こそ[[雪辱]]を{果|は}たすと{誓|ちか}った。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Having lost to my little brother at rock-paper-scissors last week, Ao-Oni vowed to avenge himself today.
+note: 「雪辱」は「辱（はじ）を雪（すす）ぐ」で、下の字が上の字の目的語になっている。

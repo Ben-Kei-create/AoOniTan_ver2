@@ -1,0 +1,448 @@
+# 3級の問題（追加分 b05）
+# 書き方は Content/README.md を参照
+
+id: g3-b05-001
+kind: kaki
+kanji: 胞
+q: {兄|あに}は{全身|ぜんしん}の[[サイボウ]]で{昼寝|ひるね}を{求|もと}めている。{朝|あさ}{八時|はちじ}の{時点|じてん}で。
+a: 細胞
+c: 細胞 / 細包 / 細砲 / 再胞
+en: Every cell in my brother's body is demanding a nap. As of eight in the morning.
+note: 「細胞」は生き物の体をつくる小さな単位。「胞」は音読み「ホウ」（同胞・胞子）。
+
+id: g3-b05-002
+kind: yomi
+kanji: 倣
+q: {弟|おとうと}は{青|あお}オニに[[倣って]]、{毎朝|まいあさ}{金棒|かなぼう}の{代|か}わりにネギで{素振|すぶ}りをしている。
+a: ならって
+c: ならって / ほうって / なぞって / まなって
+en: Following Ao-Oni's example, my little brother practices his swings every morning—with a leek instead of an iron club.
+note: 「倣う」は手本としてまねること。音読みは「ホウ」（模倣）。
+
+id: g3-b05-003
+kind: okuri
+kanji: 崩
+q: {祖父|そふ}が{三日|みっか}かけて{積|つ}んだ{角砂糖|かくざとう}の{塔|とう}は、カラスのくしゃみ{一回|いっかい}で[[クズレタ]]。
+a: 崩れた
+c: 崩れた / 崩ずれた / 崩た / 崩れれた
+en: The sugar-cube tower Grandpa spent three days stacking collapsed at a single sneeze from a crow.
+note: 「崩れる」「崩す」。送りがなは「れる」「す」。音読みは「ホウ」（崩壊）。
+
+id: g3-b05-004
+kind: yomi
+kanji: 飽
+q: {金魚|きんぎょ}は{水槽|すいそう}の{景色|けしき}に[[飽きた]]らしく、{最近|さいきん}は{窓|まど}の{外|そと}ばかり{見|み}ている。
+a: あきた
+c: あきた / こりた / うえた / みちた
+en: The goldfish appears to have tired of the aquarium scenery. Lately it only gazes out the window.
+note: 「飽きる」はいやになるほど十分になること。音読みは「ホウ」（飽和・飽食）。
+
+id: g3-b05-005
+kind: kaki
+kanji: 縫
+q: {青|あお}オニは[[サイホウ]]が{得意|とくい}で、{自分|じぶん}のトラ{柄|がら}パンツを{毎年|まいとし}{手作|てづく}りしている。
+a: 裁縫
+c: 裁縫 / 才縫 / 裁逢 / 栽縫
+en: Ao-Oni is a skilled sewer; every year he makes his own tiger-print underpants by hand.
+note: 「裁縫」は布を切ったりぬったりして衣服をつくること。「縫」は「ぬう」とも読む。
+
+id: g3-b05-006
+kind: yomi
+kanji: 乏
+q: {父|ちち}のギャグは{種類|しゅるい}が[[乏しく]]、{一年中|いちねんじゅう}{同|おな}じダジャレで{勝負|しょうぶ}している。
+a: とぼしく
+c: とぼしく / まずしく / さびしく / むなしく
+en: Dad's repertoire of jokes is meager; he competes all year round with the very same pun.
+note: 「乏しい」は足りない・少ないこと。音読みは「ボウ」（欠乏・貧乏）。
+
+id: g3-b05-007
+kind: kaki
+kanji: 妨
+q: {朝|あさ}{五時|ごじ}に{鳴|な}くニワトリを、{祖父|そふ}は{本気|ほんき}で{安眠|あんみん}[[ボウガイ]]として{町内会|ちょうないかい}に{訴|うった}えた。
+a: 妨害
+c: 妨害 / 防害 / 坊害 / 妨外
+en: Grandpa formally reported the five a.m. rooster to the neighborhood association for disturbing his sleep.
+note: 「妨害」はじゃまをすること。「妨」は「さまたげる」とも読む。「防」はふせぐ。
+
+id: g3-b05-008
+kind: doukun
+kanji: 房
+q: {弟|おとうと}は{文|ぶん}[[ボウ]]{具|ぐ}{店|てん}で、{三時間|さんじかん}ずっと{消|け}しゴムのにおいをかいでいた。
+a: 房
+c: 房 / 防 / 坊 / 棒
+en: My little brother spent three full hours at the stationery shop, sniffing erasers.
+note: 「文房具」は筆記用具など。「房」は「ふさ」とも読む（ブドウの房）。（冷房・暖房）
+
+id: g3-b05-009
+kind: yomi
+kanji: 某
+q: {校長先生|こうちょうせんせい}は、{都内|とない}[[某所]]で{盆踊|ぼんおど}りの{秘密特訓|ひみつとっくん}を{受|う}けているらしい。
+a: ぼうしょ
+c: ぼうしょ / ばいしょ / ぼうじょ / むしょ
+en: Word has it the principal is receiving secret Bon-dance training at an undisclosed location in Tokyo.
+note: 「某所」は、名前をはっきり言わない、ある場所。音読みは「ボウ」（某氏・某国）。
+
+id: g3-b05-010
+kind: doukun
+kanji: 膨
+q: {兄|あに}の{言|い}い{訳|わけ}は[[ボウ]]{大|だい}な{量|りょう}になり、ついに{一冊|いっさつ}の{本|ほん}になった。
+a: 膨
+c: 膨 / 暴 / 冒 / 望
+en: My brother's excuses grew so vast in number that they eventually became a book.
+note: 「膨大」は数や量がとても多いこと。「膨」は「ふくらむ・ふくれる」とも読む。
+
+id: g3-b05-011
+kind: jukugo
+kanji: 謀
+q: {青|あお}オニは、{素手|すで}でウナギをつかむという[[無謀]]な{挑戦|ちょうせん}を{毎年|まいとし}{続|つづ}けている。
+a: オ
+c: ア / イ / ウ / エ / オ
+en: Every year, Ao-Oni renews his reckless attempt to catch an eel with his bare hands.
+note: 「無」が「謀（はかりごと・よく考えること）」を打ち消している。「無謀」は先をよく考えないこと。
+
+id: g3-b05-012
+kind: bushu
+kanji: 墨
+q: {祖母|そぼ}の{水墨画|すいぼくが}には、なぜか{毎回|まいかい}すみっこに{小|ちい}さくカエルが{描|えが}かれている。
+a: 土
+c: 土 / 黒 / 灬 / 田
+en: For some reason, every one of Grandma's ink-wash paintings has a tiny frog tucked into the corner.
+note: 「墨」の部首は下の「土（つち）」。「墨」は「すみ」、音読みは「ボク」。
+
+id: g3-b05-013
+kind: yomi
+kanji: 没
+q: {祖母|そぼ}は{金魚|きんぎょ}の{似顔絵|にがおえ}に[[没頭]]するあまり、{自分|じぶん}の{誕生日|たんじょうび}を{忘|わす}れた。
+a: ぼっとう
+c: ぼっとう / ぼつとう / もっとう / ぼうとう
+en: So absorbed was Grandma in drawing the goldfish's portrait that she forgot her own birthday.
+note: 「没頭」は一つのことに夢中になること。「没」は音読み「ボツ」（日没・没収）。
+
+id: g3-b05-014
+kind: kaki
+kanji: 翻
+q: {父|ちち}は{金魚|きんぎょ}の{口|くち}パクを[[ホンヤク]]できると{言|い}い{張|は}っている。
+a: 翻訳
+c: 翻訳 / 反訳 / 翻約 / 本訳
+en: Dad insists he can translate the goldfish's silent mouthing.
+note: 「翻訳」はある言葉を別の言葉に直すこと。「翻」は「ひるがえる・ひるがえす」とも読む。
+
+id: g3-b05-015
+kind: bushu
+kanji: 魔
+q: {弟|おとうと}は{勉強|べんきょう}の{邪魔|じゃま}をしないよう、{金魚|きんぎょ}にも{小声|こごえ}で{話|はな}しかける。
+a: 鬼
+c: 鬼 / 广 / 麻 / 木
+en: So as not to disturb anyone's studies, my little brother addresses even the goldfish in a whisper.
+note: 「魔」の部首は「鬼（おに）」。上の「麻」は音をあらわす部分。
+
+id: g3-b05-016
+kind: okuri
+kanji: 埋
+q: うちの{犬|いぬ}は、{父|ちち}の{靴下|くつした}を{毎晩|まいばん}{庭|にわ}に[[ウメル]]。
+a: 埋める
+c: 埋める / 埋る / 埋づめる / 埋めめる
+en: Every night, our dog buries one of Dad's socks in the garden.
+note: 「埋める」「埋まる」「埋もれる」。音読みは「マイ」（埋蔵・埋没）。
+
+id: g3-b05-017
+kind: goji
+kanji: 膜
+q: {祖父|そふ}のくしゃみは{大|おお}きすぎて、{隣町|となりまち}のカエルの{鼓幕|こまく}までふるわせる。
+wrong: 幕
+a: 膜
+c: 膜 / 漠 / 墓 / 模
+en: Grandpa's sneezes are so loud they rattle the eardrums of frogs in the next town.
+note: 耳の中のうすい皮は「鼓膜」。「膜」は体の中のうすい皮（粘膜）。「幕」は布のまく（開幕）。
+
+id: g3-b05-018
+kind: yomi
+kanji: 又
+q: {父|ちち}の{話|はなし}は、{今日|きょう}も[[又]]{同|おな}じ{武勇伝|ぶゆうでん}から{始|はじ}まった。
+a: また
+c: また / まだ / さら / ゆう
+en: Today, once again, Dad's story began with the very same heroic tale.
+note: 「又」は「また」と読む（又聞き）。
+
+id: g3-b05-019
+kind: goji
+kanji: 魅
+q: {青|あお}オニの{歌声|うたごえ}は、{池|いけ}のカエルたちを{完全|かんぜん}に{味了|みりょう}した。
+wrong: 味
+a: 魅
+c: 魅 / 未 / 美 / 実
+en: Ao-Oni's singing voice utterly captivated the frogs of the pond.
+note: 人の心を強くひきつけるのは「魅了」。「味」はあじ。「魅」の部首は「鬼」（魅力）。
+
+id: g3-b05-020
+kind: yoji
+kanji: 滅
+q: {寝起|ねお}きの{兄|あに}の{話|はなし}は[[支離□裂]]で、なぜか{最後|さいご}はペンギンの{話|はなし}になる。
+a: 滅
+c: 滅 / 減 / 迷 / 明
+en: My brother's talk upon waking is utterly incoherent, and for some reason always ends up being about penguins.
+note: 「支離滅裂」は、ばらばらでまとまりがないこと。「滅」は「ほろびる・ほろぼす」とも読む。
+
+id: g3-b05-021
+kind: kaki
+kanji: 免
+q: {祖父|そふ}は{八十歳|はちじっさい}で{船|ふね}の[[メンキョ]]を{取|と}り、{公園|こうえん}の{池|いけ}のアヒルボートで{練習|れんしゅう}している。
+a: 免許
+c: 免許 / 面許 / 免挙 / 綿許
+en: At eighty, Grandpa earned his boating license, and now practices in the swan boats on the park pond.
+note: 「免許」は、ある資格をみとめて許すこと。「免」は「まぬかれる」とも読む（免除）。
+
+id: g3-b05-022
+kind: kaki
+kanji: 幽
+q: うちの{屋根裏|やねうら}の[[ユウレイ]]は、{夜|よる}になると{父|ちち}の{腹筋|ふっきん}の{回数|かいすう}を{数|かぞ}えてくれる。
+a: 幽霊
+c: 幽霊 / 幽礼 / 有霊 / 遊霊
+en: The ghost in our attic counts Dad's sit-ups for him every night.
+note: 「幽霊」はおばけ。「幽」はかすかで奥深い意味（幽玄・幽谷）。
+
+id: g3-b05-023
+kind: okuri
+kanji: 誘
+q: カエルは{毎晩|まいばん}、{池|いけ}の{仲間|なかま}をカラオケに[[サソウ]]。{全員|ぜんいん}が{同|おな}じ{曲|きょく}を{歌|うた}う。
+a: 誘う
+c: 誘う / 誘そう / 誘さう / 誘る
+en: Every night, the frog invites his pond friends to karaoke. They all sing the same song.
+note: 「誘う」は送りがな「う」。音読みは「ユウ」（勧誘・誘導）。
+
+id: g3-b05-024
+kind: yomi
+kanji: 憂
+q: {青|あお}オニは{秋|あき}になると、{窓辺|まどべ}で[[憂い]]を{帯|お}びた{目|め}をしてサンマを{待|ま}つ。
+a: うれい
+c: うれい / うとい / ゆうい / うらい
+en: When autumn comes, Ao-Oni waits by the window for saury, his eyes tinged with melancholy.
+note: 「憂い」は心配や悲しみ。「憂える」とも使う。音読みは「ユウ」（憂慮）。
+
+id: g3-b05-025
+kind: yomi
+kanji: 揚
+q: {祖母|そぼ}は{天|てん}ぷらを[[揚げる]]{音|おと}だけで、{明日|あした}の{天気|てんき}を{当|あ}てる。
+a: あげる
+c: あげる / かかげる / はねる / ゆげる
+en: Grandma can forecast tomorrow's weather from nothing but the sound of tempura frying.
+note: 「揚げる」は油で調理すること。音読みは「ヨウ」（高揚・抑揚）。「かかげる」は「掲げる」。
+
+id: g3-b05-026
+kind: kaki
+kanji: 揺
+q: {金魚|きんぎょ}にじっと{見|み}つめられて、{校長先生|こうちょうせんせい}は{明|あき}らかに[[ドウヨウ]]していた。
+a: 動揺
+c: 動揺 / 童謡 / 同様 / 動謡
+en: Stared down by the goldfish, the principal was visibly shaken.
+note: 「動揺」は心がゆれて落ち着かないこと。「揺」は「ゆれる・ゆらす・ゆする」とも読む。
+
+id: g3-b05-027
+kind: kaki
+kanji: 擁
+q: {試合|しあい}に{勝|か}った{弟|おとうと}は、なぜか{相手|あいて}チームのマスコットと{熱|あつ}い[[ホウヨウ]]を{交|か}わした。
+a: 抱擁
+c: 抱擁 / 包擁 / 抱用 / 包容
+en: Having won the match, my little brother, for reasons unknown, shared a warm embrace with the opposing team's mascot.
+note: 「抱擁」はだきしめること。「擁」はかかえて守る意味（擁護）。
+
+id: g3-b05-028
+kind: jukugo
+kanji: 抑
+q: {校長先生|こうちょうせんせい}の{話|はなし}は[[抑揚]]がなさすぎて、{全校生徒|ぜんこうせいと}が{同時|どうじ}に{寝息|ねいき}を{立|た}てた。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: The principal's speech was so devoid of intonation that the entire student body began snoring in unison.
+note: 「抑（おさえる・下げる）」と「揚（あげる）」で、反対の意味の字を重ねている。
+
+id: g3-b05-029
+kind: yomi
+kanji: 裸
+q: {青|あお}オニは{一年中|いちねんじゅう}[[裸足]]だが、{冬|ふゆ}だけは{靴下|くつした}を{耳|みみ}につける。
+a: はだし
+c: はだし / はだかあし / らそく / はだあし
+en: Ao-Oni goes barefoot all year round, though in winter he wears socks on his ears.
+note: 「裸足」は特別な読み方で「はだし」。「裸」は「はだか」、音読みは「ラ」（裸眼）。
+
+id: g3-b05-030
+kind: yomi
+kanji: 濫
+q: {父|ちち}は「{一生|いっしょう}のお{願|ねが}い」を[[濫用]]しすぎて、もう{三十回|さんじっかい}は{生|う}まれ{変|か}わった{計算|けいさん}になる。
+a: らんよう
+c: らんよう / かんよう / りょうよう / らんしょう
+en: Dad has abused "my once-in-a-lifetime wish" so often that, by his math, he has been reborn about thirty times.
+note: 「濫用」はむやみに使うこと。「乱用」とも書く。音読みは「ラン」。
+
+id: g3-b05-031
+kind: yomi
+kanji: 吏
+q: その{国|くに}の[[官吏]]は、{書類|しょるい}にハンコの{代|か}わりに{肉球|にくきゅう}を{押|お}す。
+a: かんり
+c: かんり / かんし / かんじ / かんれい
+en: In that country, government officials stamp documents with a paw print instead of a seal.
+note: 「官吏」は役人のこと。「吏」は音読み「リ」。
+
+id: g3-b05-032
+kind: kaki
+kanji: 隆
+q: {弟|おとうと}の{寝|ね}ぐせは{毎朝|まいあさ}[[リュウキ]]して、{頭|あたま}の{上|うえ}に{小|ちい}さな{山脈|さんみゃく}をつくる。
+a: 隆起
+c: 隆起 / 竜起 / 流起 / 隆期
+en: Every morning, my little brother's bed hair uplifts into a small mountain range atop his head.
+note: 「隆起」は土地などが高く盛り上がること。「隆」は高く盛んな意味（隆盛）。
+
+id: g3-b05-033
+kind: jukugo
+kanji: 了
+q: {父|ちち}による{夏休|なつやす}みの{宿題|しゅくだい}の{手伝|てつだ}いは、{八月|はちがつ}{三十一日|さんじゅういちにち}の{深夜|しんや}に[[終了]]した。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Dad's assistance with the summer homework concluded late on the night of August thirty-first.
+note: 「終（おわる）」も「了（おわる）」も似た意味の字。
+
+id: g3-b05-034
+kind: kaki
+kanji: 猟
+q: {青|あお}オニの[[シュリョウ]]{本能|ほんのう}は、スーパーで{半額|はんがく}シールを{見|み}たときにだけ{目覚|めざ}める。
+a: 狩猟
+c: 狩猟 / 守猟 / 狩漁 / 首猟
+en: Ao-Oni's hunting instinct awakens only at the sight of a half-price sticker in the supermarket.
+note: 「狩猟」は鳥やけものをとること。「猟」は音読み「リョウ」（猟師）。「漁」は魚をとる。
+
+id: g3-b05-035
+kind: yomi
+kanji: 陵
+q: その[[丘陵]]{地帯|ちたい}では、{毎朝|まいあさ}カエルたちが{整列|せいれつ}して{日|ひ}の{出|で}を{拝|おが}む。
+a: きゅうりょう
+c: きゅうりょう / きゅうりく / おかりょう / きゅうろう
+en: In those rolling hills, the frogs line up every morning to pay their respects to the sunrise.
+note: 「丘陵」はなだらかな低い山の続く所。「陵」は「みささぎ」とも読む。
+
+id: g3-b05-036
+kind: yomi
+kanji: 糧
+q: {祖母|そぼ}は、{金魚|きんぎょ}のあくびを{一日|いちにち}の{心|こころ}の[[糧]]にしている。
+a: かて
+c: かて / りょう / えさ / ろう
+en: Grandma draws her daily spiritual sustenance from the goldfish's yawns.
+note: 「心の糧」は、心を豊かにしてくれるもの。音読みは「リョウ・ロウ」（食糧・兵糧）。
+
+id: g3-b05-037
+kind: yomi
+kanji: 厘
+q: {父|ちち}が「{今度|こんど}こそダイエットする」と{言|い}ったとき、{家族|かぞく}は[[九分九厘]]{無理|むり}だと{思|おも}った。
+a: くぶくりん
+c: くぶくりん / きゅうぶきゅうりん / くぶくり / くぶきゅうりん
+en: When Dad announced that this time he really would diet, the family judged it ninety-nine percent impossible.
+note: 「九分九厘」はほとんど確実なこと。「厘」は「分」の十分の一で、音読みは「リン」。
+
+id: g3-b05-038
+kind: doukun
+kanji: 励
+q: {試験前|しけんまえ}の{兄|あに}を、{祖母|そぼ}は{玄関先|げんかんさき}での{盆踊|ぼんおど}りで{激|げき}[[レイ]]した。
+a: 励
+c: 励 / 例 / 礼 / 麗
+en: On the eve of his exam, Grandma encouraged my brother with a Bon dance on the front step.
+note: 「激励」ははげまして元気づけること。「励」は「はげむ・はげます」とも読む。
+
+id: g3-b05-039
+kind: bushu
+kanji: 零
+q: {零下|れいか}の{朝|あさ}でも、{青|あお}オニは{池|いけ}のカエルたちにアイスを{配|くば}って{回|まわ}る。
+a: 雨
+c: 雨 / 令 / 一 / 冫
+en: Even on mornings below freezing, Ao-Oni makes his rounds handing out ice cream to the frogs in the pond.
+note: 「零」の部首は上の「雨（あめかんむり）」。「零下」は0度より低いこと。
+
+id: g3-b05-040
+kind: kaki
+kanji: 霊
+q: {動物園|どうぶつえん}の[[レイチョウルイ]]コーナーで、{父|ちち}はなぜか{自己紹介|じこしょうかい}を{始|はじ}めた。
+a: 霊長類
+c: 霊長類 / 礼長類 / 霊鳥類 / 令長類
+en: At the primate section of the zoo, Dad, for some reason, began introducing himself.
+note: 「霊長類」はサルやヒトのなかま。「霊」は音読み「レイ・リョウ」、訓読み「たま」。
+
+id: g3-b05-041
+kind: kaki
+kanji: 裂
+q: {兄|あに}が{作|つく}った{特大|とくだい}の{水風船|みずふうせん}は、{校長先生|こうちょうせんせい}の{目|め}の{前|まえ}で{見事|みごと}に[[ハレツ]]した。
+a: 破裂
+c: 破裂 / 破烈 / 波裂 / 破列
+en: The giant water balloon my brother made burst magnificently right before the principal's eyes.
+note: 「破裂」は勢いよくやぶれること。「裂」は「さく・さける」とも読む（分裂）。
+
+id: g3-b05-042
+kind: taigi
+kanji: 廉
+given: 高価
+relation: 反対
+q: {父|ちち}は{高価|こうか}なスーツに{身|み}を{包|つつ}み、[[□□]]なカップ{麺|めん}を{三|みっ}つ{並|なら}べて{優雅|ゆうが}にすすった。
+a: 廉価
+c: 廉価 / 安易 / 高額 / 定価
+en: Dressed in an expensive suit, Dad lined up three inexpensive cup noodles and slurped them with great elegance.
+note: 「高価（ねだんが高い）」の反対は「廉価（ねだんが安い）」。「廉」は音読み「レン」（清廉）。
+
+id: g3-b05-043
+kind: yoji
+kanji: 錬
+q: {祖母|そぼ}は{商店街|しょうてんがい}の{福引|ふくびき}では[[百戦□磨]]で、{回|まわ}し{方|かた}だけで{一等|いっとう}を{当|あ}ててしまう。
+a: 錬
+c: 錬 / 連 / 廉 / 恋
+en: At the shopping-street lottery, Grandma is a seasoned veteran; her cranking technique alone wins her first prize.
+note: 「百戦錬磨」は、多くの経験をつんで鍛えられていること。「錬」は金属をきたえる意味（鍛錬）。
+
+id: g3-b05-044
+kind: yomi
+kanji: 炉
+q: {青|あお}オニは{冬|ふゆ}になると、[[暖炉]]の{前|まえ}で{自分|じぶん}のトラ{柄|がら}パンツをていねいにたたむ。
+a: だんろ
+c: だんろ / だんか / なんろ / だんりょ
+en: When winter arrives, Ao-Oni sits before the fireplace and neatly folds his tiger-print underpants.
+note: 「暖炉」は部屋をあたためる炉。「炉」は音読み「ロ」（炉辺・原子炉）。
+
+id: g3-b05-045
+kind: goji
+kanji: 浪
+q: {兄|あに}の{趣味|しゅみ}は{時間|じかん}の{労費|ろうひ}で、{一日中|いちにちじゅう}{雲|くも}の{数|かず}を{数|かぞ}えている。
+wrong: 労
+a: 浪
+c: 浪 / 朗 / 郎 / 廊
+en: My brother's hobby is wasting time; he spends all day counting clouds.
+note: むだづかいは「浪費」。「浪」は波・さまよう意味（放浪）。「労」ははたらく（労働）。
+
+id: g3-b05-046
+kind: kaki
+kanji: 廊
+q: {校長先生|こうちょうせんせい}は[[ロウカ]]を{走|はし}る{生徒|せいと}を{注意|ちゅうい}したあと、{自分|じぶん}はスキップで{去|さ}っていった。
+a: 廊下
+c: 廊下 / 郎下 / 浪下 / 老下
+en: After scolding a student for running in the hallway, the principal departed at a skip.
+note: 「廊下」は部屋と部屋をつなぐ通路。「廊」は音読み「ロウ」（回廊）。
+
+id: g3-b05-047
+kind: yomi
+kanji: 楼
+q: {兄|あに}の{億万長者計画|おくまんちょうじゃけいかく}は、どう{見|み}ても{砂上|さじょう}の[[楼閣]]だ。
+a: ろうかく
+c: ろうかく / ろかく / りょうかく / ろうがく
+en: My brother's plan to become a billionaire is, by any measure, a castle built on sand.
+note: 「砂上の楼閣」は、土台が弱くてすぐにくずれるもの。「楼」は高い建物で、音読みは「ロウ」。
+
+id: g3-b05-048
+kind: okuri
+kanji: 漏
+q: {青|あお}オニがこらえていた{笑|わら}い{声|ごえ}が、ついに{鼻|はな}から[[モレタ]]。
+a: 漏れた
+c: 漏れた / 漏た / 漏れれた / 漏もれた
+en: The laughter Ao-Oni had been holding in finally escaped through his nose.
+note: 「漏れる」「漏らす」「漏る」。音読みは「ロウ」（漏電）。
+
+id: g3-b05-049
+kind: yomi
+kanji: 湾
+q: {祖父|そふ}は{毎朝|まいあさ}、[[湾]]の{向|む}こうのカモメに{手旗信号|てばたしんごう}で{挨拶|あいさつ}する。
+a: わん
+c: わん / うら / みなと / えい
+en: Every morning, Grandpa greets the seagulls across the bay by semaphore.
+note: 「湾」は海が陸に入りこんだ所。（港湾・湾岸）

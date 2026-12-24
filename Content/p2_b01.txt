@@ -1,0 +1,551 @@
+# 準2級の問題（追加分 b01）
+
+id: p2-b01-001
+kind: bushu
+kanji: 亜
+q: {祖父|そふ}は{金魚|きんぎょ}の{水槽|すいそう}だけを、{一年中|いちねんじゅう}{亜熱帯|あねったい}の{気温|きおん}に{保|たも}っている。
+a: 二
+c: 二 / 一 / 口 / 亠
+en: Grandpa keeps the goldfish tank, and only the goldfish tank, at a subtropical temperature all year round.
+note: 「亜」の部首は「二（に）」。「亜熱帯」は熱帯に次ぐ暑い地帯。
+
+id: p2-b01-002
+kind: yomi
+kanji: 尉
+q: {近所|きんじょ}のカラスたちは、{一番|いちばん}{声|こえ}の{大|おお}きい{一羽|いちわ}を「[[大尉]]」と{呼|よ}んでいるらしい。
+a: たいい
+c: たいい / たいじょう / たいかん / たいとく
+en: The neighborhood crows apparently refer to their loudest member as "the Captain."
+note: 「尉」の音読みは「イ」（尉官・大尉）。
+
+id: p2-b01-003
+kind: kaki
+kanji: 逸
+q: {校長|こうちょう}には、{遠足|えんそく}で{山|やま}をめざしたのに{海|うみ}に{着|つ}いたという[[イツワ]]がある。
+a: 逸話
+c: 逸話 / 逸和 / 壱話 / 乙話
+en: The principal is the subject of a certain anecdote: he set out for the mountains on a school trip and arrived at the sea.
+note: 「逸話」はあまり知られていない興味深い話。「逸」は「イツ」（逸品・秀逸）。
+
+id: p2-b01-004
+kind: jukugo
+kanji: 姻
+q: カエルと{金魚|きんぎょ}の[[婚姻]]は、{池|いけ}の{決|き}まりではまだ{認|みと}められていない。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Marriage between a frog and a goldfish is not yet recognized under the rules of the pond.
+note: 「婚（結婚）」も「姻（縁組み）」も似た意味の字を重ねている。
+
+id: p2-b01-005
+kind: yomi
+kanji: 韻
+q: {父|ちち}は{大|おお}きなくしゃみのあと、{目|め}を{閉|と}じてその[[余韻]]を{味|あじ}わっている。
+a: よいん
+c: よいん / よおん / じょいん / よいく
+en: After a mighty sneeze, Dad closes his eyes and savors the lingering afterglow.
+note: 「余韻」はあとに残る響きや味わい。「韻」は「イン」（韻律・音韻）。
+
+id: p2-b01-006
+kind: kaki
+kanji: 疫
+q: {祖母|そぼ}は{毎朝|まいあさ}{梅干|うめぼ}しを{三|みっ}つ{食|た}べて、[[メンエキ]]を{鍛|きた}えているつもりだ。
+a: 免疫
+c: 免疫 / 免益 / 面疫 / 免液
+en: Grandma eats three pickled plums every morning, under the impression that she is training her immune system.
+note: 「免疫」は病気にかかりにくくなるしくみ。「疫」は「エキ」（疫病・防疫）。
+
+id: p2-b01-007
+kind: yomi
+kanji: 謁
+q: {金魚|きんぎょ}に[[謁見]]するとき、{兄|あに}は{必|かなら}ずネクタイを{締|し}める。
+a: えっけん
+c: えっけん / かっけん / えつみ / いっけん
+en: Whenever he is granted an audience with the goldfish, my brother always wears a tie.
+note: 「謁見」は身分の高い人にお目にかかること。「謁」は「エツ」。
+
+id: p2-b01-008
+kind: bushu
+kanji: 猿
+q: {動物園|どうぶつえん}の{類人猿|るいじんえん}は、{父|ちち}よりずっと{上手|じょうず}に{傘|かさ}をたたむ。
+a: 犭
+c: 犭 / 衣 / 土 / 口
+en: The great apes at the zoo fold umbrellas far more neatly than Dad does.
+note: 「猿」の部首は「犭（けものへん）」。
+
+id: p2-b01-009
+kind: jukugo
+kanji: 凹
+q: {弟|おとうと}は{祖父|そふ}の{顔|かお}の[[凹凸]]を、{地図|ちず}の{等高線|とうこうせん}で{表|あらわ}した。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: My little brother rendered the contours of Grandpa's face as elevation lines on a map.
+note: 「凹（くぼむ）」と「凸（でっぱる）」で、反対の意味の字を重ねている。
+
+id: p2-b01-010
+kind: yomi
+kanji: 翁
+q: {近所|きんじょ}の[[翁]]は、{毎朝|まいあさ}カラスに{将棋|しょうぎ}を{教|おし}えている。
+a: おきな
+c: おきな / おうな / おさな / おのこ
+en: Every morning, the old gentleman down the street teaches shogi to the crows.
+note: 「翁」は年をとった男の人。音読みは「オウ」（老翁）。
+
+id: p2-b01-011
+kind: yomi
+kanji: 虞
+q: {天気予報|てんきよほう}によると、{明日|あした}は{庭|にわ}にカエルが{大集合|だいしゅうごう}する[[虞]]があるらしい。
+a: おそれ
+c: おそれ / うれい / ためらい / わずらい
+en: According to the forecast, there is a risk of a mass gathering of frogs in the garden tomorrow.
+note: 「虞」はよくないことが起こる心配。ふつうは「恐れ」とも書く。
+
+id: p2-b01-012
+kind: kaki
+kanji: 靴
+q: {青|あお}オニは{晴|は}れの{日|ひ}にも[[ナガグツ]]をはいて、{水|みず}たまりが{現|あらわ}れるのを{待|ま}っている。
+a: 長靴
+c: 長靴 / 長化 / 長鞍 / 永靴
+en: Even on sunny days, Ao-Oni wears rain boots, waiting for a puddle to appear.
+note: 「靴」の訓読みは「くつ」、音読みは「カ」（製靴）。
+
+id: p2-b01-013
+kind: taigi
+kanji: 寡
+given: 寡黙
+relation: 反対
+q: {寡黙|かもく}な{金魚|きんぎょ}も、えさの{時間|じかん}だけは[[□□]]になる。
+a: 多弁
+c: 多弁 / 沈黙 / 無口 / 謙虚
+en: Even the taciturn goldfish becomes rather talkative at feeding time.
+note: 「寡黙（口数が少ない）」の反対は「多弁（よくしゃべる）」。「寡」は少ないという意味。
+
+id: p2-b01-014
+kind: kaki
+kanji: 蚊
+q: {父|ちち}は[[カ]]に{刺|さ}されるたびに、その{場所|ばしょ}と{時刻|じこく}を{日記|にっき}に{記録|きろく}している。
+a: 蚊
+c: 蚊 / 蛾 / 蚕 / 蛍
+en: Every time a mosquito bites him, Dad records the location and time in his diary.
+note: 「蚊」の訓読みは「か」。「蚊柱」「蚊帳（かや）」などにも使う。
+
+id: p2-b01-015
+kind: kaki
+kanji: 拐
+q: {弟|おとうと}は{冷蔵庫|れいぞうこ}のプリンが[[ユウカイ]]されたと{言|い}って、{家族全員|かぞくぜんいん}に{事情聴取|じじょうちょうしゅ}を{始|はじ}めた。
+a: 誘拐
+c: 誘拐 / 融解 / 誘解 / 遊拐
+en: Claiming that his pudding had been abducted from the fridge, my little brother began questioning every member of the family.
+note: 「誘拐」は人をだまして連れ去ること。「拐」は「カイ」。同じ読みの「融解（とけること）」と書き分ける。
+
+id: p2-b01-016
+kind: kaki
+kanji: 劾
+q: {金魚|きんぎょ}たちは、えさを{忘|わす}れた{父|ちち}を[[ダンガイ]]する{会議|かいぎ}を{開|ひら}いた。
+a: 弾劾
+c: 弾劾 / 断崖 / 弾該 / 団劾
+en: The goldfish convened a meeting to impeach Dad for forgetting to feed them.
+note: 「弾劾」は罪や不正をあばいて責任を問うこと。同じ読みの「断崖（がけ）」と書き分ける。
+
+id: p2-b01-017
+kind: yoji
+kanji: 涯
+q: {兄|あに}は[[天□孤独]]を{気取|きど}っているが、{毎晩|まいばん}{母|はは}に{電話|でんわ}している。
+a: 涯
+c: 涯 / 害 / 街 / 該
+en: My brother likes to pose as a man utterly alone in the world, yet he calls Mom every night.
+note: 「天涯孤独」は、身寄りがまったくなく、ひとりぼっちであること。「涯」は果て（生涯・境涯）。
+
+id: p2-b01-018
+kind: yomi
+kanji: 垣
+q: {青|あお}オニは{毎朝|まいあさ}、{隣|となり}の{家|いえ}の[[生垣]]の{形|かたち}を{整|ととの}えている。
+a: いけがき
+c: いけがき / なまがき / せいえん / いけかき
+en: Every morning, Ao-Oni tidies the shape of the neighbor's hedge.
+note: 「生垣（生け垣）」は木を植えて作った垣根。「垣」の訓読みは「かき」。
+
+id: p2-b01-019
+kind: kaki
+kanji: 核
+q: {祖母|そぼ}の{話|はなし}は、{三十分|さんじゅっぷん}たってもまだ[[カクシン]]に{触|ふ}れない。
+a: 核心
+c: 核心 / 確信 / 革新 / 角心
+en: Thirty minutes in, Grandma's story has yet to touch upon the heart of the matter.
+note: 「核心」は物事のいちばん大事なところ。「核」は「カク」（中核・結核）。
+
+id: p2-b01-020
+kind: bushu
+kanji: 殻
+q: {兄|あに}は{貝殻|かいがら}を{耳|みみ}に{当|あ}てて、{海|うみ}からの{留守電|るすでん}を{聞|き}いている。
+a: 殳
+c: 殳 / 士 / 冖 / 几
+en: My brother holds a seashell to his ear, listening to a voicemail from the sea.
+note: 「殻」の部首は「殳（ほこづくり・るまた）」。
+
+id: p2-b01-021
+kind: kaki
+kanji: 嚇
+q: {金魚|きんぎょ}は{水槽|すいそう}をのぞきこむ{猫|ねこ}を、{口|くち}をぱくぱくさせて[[イカク]]した。
+a: 威嚇
+c: 威嚇 / 威革 / 異嚇 / 威郭
+en: The goldfish intimidated the cat peering into the tank by opening and closing its mouth.
+note: 「威嚇」は力を見せておどすこと。「嚇」は「カク」。
+
+id: p2-b01-022
+kind: goji
+kanji: 括
+q: {母|はは}は{一年分|いちねんぶん}の{納豆|なっとう}を{一活|いっかつ}で{注文|ちゅうもん}した。
+wrong: 活
+a: 括
+c: 括 / 喝 / 渇 / 割
+en: Mom ordered a whole year's supply of natto in one lump sum.
+note: まとめてひとつにするのは「一括」。「括」は「くくる」とも読む。
+
+id: p2-b01-023
+kind: yoji
+kanji: 喝
+q: カラスが{電線|でんせん}に{一列|いちれつ}に{並|なら}ぶと、{祖父|そふ}は[[拍手□采]]を{送|おく}った。
+a: 喝
+c: 喝 / 渇 / 褐 / 活
+en: When the crows lined up in a neat row on the power line, Grandpa gave them a standing ovation.
+note: 「拍手喝采」は、手をたたいて大いにほめそやすこと。
+
+id: p2-b01-024
+kind: okuri
+kanji: 渇
+q: のどが[[カワイテ]]、{青|あお}オニは{金魚|きんぎょ}の{水槽|すいそう}をじっと{見|み}つめている。
+a: 渇いて
+c: 渇いて / 渇わいて / 渇て / 渇かいて
+en: Parched, Ao-Oni stares intently at the goldfish tank.
+note: のどがかわくのは「渇く」。音読みは「カツ」（渇望・枯渇）。
+
+id: p2-b01-025
+kind: kaki
+kanji: 褐
+q: {庭|にわ}にいる[[カッショク]]のカエルは、{落|お}ち{葉|ば}のふりがとてもうまい。
+a: 褐色
+c: 褐色 / 渇色 / 喝色 / 活色
+en: The brown frog in the garden does a remarkably convincing impression of a fallen leaf.
+note: 「褐色」は黒っぽい茶色。「褐」は「カツ」。
+
+id: p2-b01-026
+kind: yomi
+kanji: 轄
+q: {我|わ}が{家|や}では、{冷蔵庫|れいぞうこ}のプリンは{父|ちち}の[[管轄]]である。
+a: かんかつ
+c: かんかつ / かんがい / かんけい / かんかい
+en: In our household, the pudding in the fridge falls under Dad's jurisdiction.
+note: 「管轄」は権限をもって取りしきる範囲。「轄」は「カツ」（直轄・所轄）。
+
+id: p2-b01-027
+kind: yomi
+kanji: 且
+q: {校長|こうちょう}のあいさつは{短|みじか}く、[[且つ]]{意味|いみ}がよく{分|わ}からない。
+a: かつ
+c: かつ / また / なお / さらに
+en: The principal's address was brief, and moreover, rather incomprehensible.
+note: 「且つ」は「その上」「同時に」という意味。
+
+id: p2-b01-028
+kind: kaki
+kanji: 缶
+q: {青|あお}オニは{締|し}め{切|き}りの{前|まえ}になると、{押|お}し{入|い}れに[[カンヅメ]]になる。
+a: 缶詰
+c: 缶詰 / 缶積 / 館詰 / 巻詰
+en: Whenever a deadline looms, Ao-Oni shuts himself away in the closet.
+note: 「缶詰になる」は、ある場所にこもって仕事などをすること。「缶」は「カン」。
+
+id: p2-b01-029
+kind: okuri
+kanji: 陥
+q: {迷路|めいろ}の{入|い}り{口|ぐち}に{立|た}っただけで、{青|あお}オニはもう{混乱|こんらん}に[[オチイッタ]]。
+a: 陥った
+c: 陥った / 陥いった / 陥ちいった / 陥いた
+en: Ao-Oni had merely stepped up to the entrance of the maze when he fell into confusion.
+note: 「陥る」「陥れる」。音読みは「カン」（欠陥・陥落）。
+
+id: p2-b01-030
+kind: doukun
+kanji: 患
+q: {病院|びょういん}ごっこで、{金魚|きんぎょ}はいつも[[カン]]{者|じゃ}の{役|やく}をさせられる。
+a: 患
+c: 患 / 換 / 喚 / 勘
+en: Whenever we play hospital, the goldfish is always cast as the patient.
+note: 「患者」は病気やけがの手当てを受ける人。「患」は「わずらう」とも読む。
+
+id: p2-b01-031
+kind: yomi
+kanji: 棺
+q: {博物館|はくぶつかん}の[[石棺]]を{見|み}た{弟|おとうと}は、「{大|おお}きなお{弁当箱|べんとうばこ}だ」と{言|い}った。
+a: せっかん
+c: せっかん / いしかん / せきかん / しゃっかん
+en: Upon seeing the stone sarcophagus at the museum, my little brother remarked, "What a big lunch box."
+note: 「石棺」は石で作ったひつぎ。「棺」は「カン」、訓読みは「ひつぎ」。
+
+id: p2-b01-032
+kind: yomi
+kanji: 款
+q: {青|あお}オニは、{携帯電話|けいたいでんわ}の[[約款]]を{最後|さいご}まで{読|よ}んだ{世界初|せかいはつ}のオニだ。
+a: やっかん
+c: やっかん / やくかん / やっこう / やくけん
+en: Ao-Oni is the first ogre in history to read a mobile phone contract's terms and conditions all the way to the end.
+note: 「約款」は契約で定められた一つ一つの条項。「款」は「カン」（定款・借款）。
+
+id: p2-b01-033
+kind: kaki
+kanji: 憾
+q: {金魚|きんぎょ}は{水槽|すいそう}の{掃除|そうじ}が{遅|おく}れたことについて、{父|ちち}に[[イカン]]の{意|い}を{表|ひょう}した。
+a: 遺憾
+c: 遺憾 / 遺感 / 異憾 / 以憾
+en: The goldfish expressed its deep regret to Dad regarding the delay in cleaning the tank.
+note: 「遺憾の意を表する」は、残念に思う気持ちを示すこと。「憾」は「カン」。
+
+id: p2-b01-034
+kind: goji
+kanji: 還
+q: {祖父|そふ}は{環暦|かんれき}のお{祝|いわ}いに、{赤|あか}いちゃんちゃんこではなく{赤|あか}いスケボーをねだった。
+wrong: 環
+a: 還
+c: 還 / 完 / 巻 / 甘
+en: For his sixtieth-birthday celebration, Grandpa asked not for the traditional red vest but for a red skateboard.
+note: 数え年61歳の祝いは「還暦」。暦がひと回りして元に「還る」こと。
+
+id: p2-b01-035
+kind: doukun
+kanji: 艦
+q: {池|いけ}のアヒルが{一列|いちれつ}になって{進|すす}むさまは、まるで[[カン]]{隊|たい}だ。
+a: 艦
+c: 艦 / 監 / 館 / 鑑
+en: The ducks advancing across the pond in single file look exactly like a naval fleet.
+note: 「艦隊」は軍艦の集まり。「艦」は大きな船（軍艦・艦長）。
+
+id: p2-b01-036
+kind: okuri
+kanji: 飢
+q: {青|あお}オニは{知識|ちしき}に[[ウエテ]]いて、{冷蔵庫|れいぞうこ}の{説明書|せつめいしょ}まで{読|よ}みこんでいる。
+a: 飢えて
+c: 飢えて / 飢て / 飢うえて / 飢いて
+en: Ao-Oni is so hungry for knowledge that he has studied the refrigerator manual cover to cover.
+note: 「飢える」は食べ物がなくて苦しむこと。強くほしがる意味にも使う。音読みは「キ」（飢餓）。
+
+id: p2-b01-037
+kind: goji
+kanji: 宜
+q: {祖母|そぼ}はカエルの{便義|べんぎ}をはかって、{庭|にわ}の{池|いけ}に{小|ちい}さな{階段|かいだん}を{作|つく}った。
+wrong: 義
+a: 宜
+c: 宜 / 疑 / 儀 / 議
+en: For the frogs' convenience, Grandma built a tiny staircase into the garden pond.
+note: 都合のよいようにはからうのは「便宜」。「宜」は「ギ」（適宜）。
+
+id: p2-b01-038
+kind: kaki
+kanji: 糾
+q: {家族会議|かぞくかいぎ}は、{金魚|きんぎょ}の{名前|なまえ}をめぐって[[フンキュウ]]した。
+a: 紛糾
+c: 紛糾 / 粉糾 / 紛究 / 憤糾
+en: The family meeting descended into chaos over what to name the goldfish.
+note: 「紛糾」は意見がもつれてまとまらないこと。「糾」は「キュウ」（糾弾・糾明）。
+
+id: p2-b01-039
+kind: taigi
+kanji: 拒
+given: 拒絶
+relation: 反対
+q: カエルは{三回|さんかい}{拒絶|きょぜつ}したが、{四回目|よんかいめ}の{誘|さそ}いでついに{合唱団|がっしょうだん}への{入団|にゅうだん}を[[□□]]した。
+a: 承諾
+c: 承諾 / 拒否 / 謝絶 / 却下
+en: The frog refused three times, but on the fourth invitation, it finally consented to join the choir.
+note: 「拒絶（ことわる）」の反対は「承諾（聞き入れる）」。「拒」は「こばむ」とも読む。
+
+id: p2-b01-040
+kind: yomi
+kanji: 享
+q: {猫|ねこ}は{一日|いちにち}じゅう{日|ひ}なたで{寝|ね}そべり、{平和|へいわ}を[[享受]]している。
+a: きょうじゅ
+c: きょうじゅ / こうじゅ / きょうじゅう / ていじゅ
+en: The cat lounges in the sun all day long, fully enjoying the blessings of peace.
+note: 「享受」は受け入れて味わい楽しむこと。「享」は「キョウ」（享楽・享年）。
+
+id: p2-b01-041
+kind: kaki
+kanji: 矯
+q: {弟|おとうと}は{歯|は}の[[キョウセイ]]をしていて、{笑|わら}うとキラッと{光|ひか}るのが{自慢|じまん}だ。
+a: 矯正
+c: 矯正 / 強制 / 共生 / 嬌正
+en: My little brother wears braces, and he is proud of the way they sparkle when he smiles.
+note: 「矯正」は悪いところを直すこと。「矯」は「ためる」とも読む。同じ読みの「強制」と書き分ける。
+
+id: p2-b01-042
+kind: yomi
+kanji: 暁
+q: {弟|おとうと}は、テストで{百点|ひゃくてん}を{取|と}った[[暁]]には{金魚|きんぎょ}に{敬語|けいご}を{使|つか}うと{宣言|せんげん}した。
+a: あかつき
+c: あかつき / あけぼの / あさひ / よあけ
+en: My little brother has declared that, should he ever score a perfect hundred on a test, he will address the goldfish in honorific language.
+note: 「〜の暁には」は「それが実現したときには」。もとは夜明けのこと。音読みは「ギョウ」（暁天）。
+
+id: p2-b01-043
+kind: bushu
+kanji: 琴
+q: {祖母|そぼ}が{琴|こと}を{弾|ひ}きはじめると、{庭|にわ}のカエルが{合唱|がっしょう}で{伴奏|ばんそう}をつける。
+a: 王
+c: 王 / 今 / 一 / 人
+en: When Grandma begins to play the koto, the frogs in the garden provide a choral accompaniment.
+note: 「琴」の部首は「王（おう・たまへん）」。音読みは「キン」（木琴・琴線）。
+
+id: p2-b01-044
+kind: yomi
+kanji: 吟
+q: {青|あお}オニは{一時間|いちじかん}かけて、{今日|きょう}のおやつのどら{焼|や}きを[[吟味]]した。
+a: ぎんみ
+c: ぎんみ / きんみ / ぎんあじ / ごんみ
+en: Ao-Oni spent a full hour scrutinizing today's dorayaki before eating it.
+note: 「吟味」はよく調べて選ぶこと。「吟」は「ギン」（詩吟）。
+
+id: p2-b01-045
+kind: goji
+kanji: 隅
+q: {父|ちち}は{部屋|へや}の{一偶|いちぐう}で、{観葉植物|かんようしょくぶつ}に{人生相談|じんせいそうだん}をしている。
+wrong: 偶
+a: 隅
+c: 隅 / 遇 / 愚 / 宮
+en: In a corner of the room, Dad is seeking life advice from a potted plant.
+note: かたすみのことは「一隅」。「隅」は「すみ」とも読む。「偶」は偶然・偶数の「グウ」。
+
+id: p2-b01-046
+kind: bushu
+kanji: 勲
+q: {金魚|きんぎょ}の{世話|せわ}を{十年|じゅうねん}{続|つづ}けた{父|ちち}に、{弟|おとうと}は{折|お}り{紙|がみ}の{勲章|くんしょう}を{授|さず}けた。
+a: 力
+c: 力 / 灬 / 里 / 十
+en: My little brother bestowed an origami medal upon Dad for ten years of devoted goldfish care.
+note: 「勲」の部首は「力（ちから）」。下の「灬」ではないので注意。
+
+id: p2-b01-047
+kind: yomi
+kanji: 薫
+q: [[薫風]]が{吹|ふ}くと、{青|あお}オニは{窓|まど}を{開|あ}けて{深呼吸|しんこきゅう}を{三十回|さんじゅっかい}する。
+a: くんぷう
+c: くんぷう / かおりかぜ / とうふう / くんふう
+en: When the fragrant early-summer breeze blows, Ao-Oni opens the window and takes thirty deep breaths.
+note: 「薫風」は初夏に若葉の香りを運んでくる風。「薫」は「かおる」とも読む。
+
+id: p2-b01-048
+kind: bushu
+kanji: 茎
+q: {祖母|そぼ}は、ブロッコリーは{茎|くき}こそが{本体|ほんたい}だと{言|い}い{張|は}っている。
+a: 艹
+c: 艹 / 土 / 又 / 工
+en: Grandma insists that the stem is the true essence of broccoli.
+note: 「茎」の部首は「艹（くさかんむり）」。音読みは「ケイ」（地下茎）。
+
+id: p2-b01-049
+kind: jukugo
+kanji: 渓
+q: {金魚|きんぎょ}は、{一度|いちど}でいいから[[渓谷]]の{清流|せいりゅう}を{泳|およ}いでみたいらしい。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: The goldfish, it seems, would like just once to swim in the clear stream of a mountain gorge.
+note: 「渓（たに）」も「谷（たに）」も同じような意味の字を重ねている。
+
+id: p2-b01-050
+kind: jukugo
+kanji: 慶
+q: {祖父|そふ}は[[慶弔]]{用|よう}のネクタイを、{金魚|きんぎょ}の{誕生日|たんじょうび}にも{締|し}める。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: Grandpa wears his ceremonial tie even for the goldfish's birthday.
+note: 「慶（よろこびごと）」と「弔（とむらい）」で、対になる意味の字を重ねている。
+
+id: p2-b01-051
+kind: taigi
+kanji: 顕
+given: 顕在
+relation: 反対
+q: {兄|あに}の{寝坊|ねぼう}{癖|ぐせ}はすでに{顕在|けんざい}しているが、{弟|おとうと}の{寝坊|ねぼう}{癖|ぐせ}はまだ[[□□]]しているだけだ。
+a: 潜在
+c: 潜在 / 存在 / 健在 / 実在
+en: My older brother's habit of oversleeping has fully manifested; my younger brother's remains merely latent.
+note: 「顕在（はっきり表に出ている）」の反対は「潜在（内にひそんでいる）」。
+
+id: p2-b01-052
+kind: doukun
+kanji: 弦
+q: {青|あお}オニがギターの[[ゲン]]を{一本|いっぽん}だけはじくと、{金魚|きんぎょ}がそろってふり{向|む}いた。
+a: 弦
+c: 弦 / 玄 / 幻 / 源
+en: When Ao-Oni plucked a single guitar string, the goldfish all turned around in unison.
+note: 楽器に張る糸は「弦」（弦楽器・管弦楽）。「弦」は「つる」とも読む。
+
+id: p2-b01-053
+kind: yomi
+kanji: 呉
+q: {祖母|そぼ}は[[呉服]]{店|てん}で、{猫|ねこ}の{着物|きもの}を{仕立|した}ててもらった。
+a: ごふく
+c: ごふく / くれふく / ごぶく / ござふく
+en: Grandma had a kimono tailored for the cat at the kimono shop.
+note: 「呉服」は和服用の織物。「呉」は「ゴ」（呉越同舟）。
+
+id: p2-b01-054
+kind: kaki
+kanji: 碁
+q: {祖父|そふ}とカラスは、{毎朝|まいあさ}[[ゴバン]]をはさんでにらみ{合|あ}っている。
+a: 碁盤
+c: 碁盤 / 碁板 / 基盤 / 期盤
+en: Every morning, Grandpa and a crow glare at each other across a go board.
+note: 「碁盤」は囲碁を打つための台。「碁」は「ゴ」（囲碁・碁石）。形の似た「基」と区別する。
+
+id: p2-b01-055
+kind: yomi
+kanji: 江
+q: カエルは[[入り江]]の{岩|いわ}の{上|うえ}で、{夕日|ゆうひ}に{向|む}かって{詩|し}を{朗読|ろうどく}している。
+a: いりえ
+c: いりえ / いりこう / はいりえ / いりかわ
+en: Perched on a rock in the inlet, the frog recites poetry to the setting sun.
+note: 「入り江」は海や湖が陸に入りこんだところ。「江」の訓読みは「え」、音読みは「コウ」。
+
+id: p2-b01-056
+kind: yoji
+kanji: 侯
+q: {金魚|きんぎょ}は[[王□貴族]]のような{顔|かお}をして、{高級|こうきゅう}なえさしか{食|た}べない。
+a: 侯
+c: 侯 / 候 / 后 / 公
+en: With the air of royalty and nobility, the goldfish deigns to eat only premium food.
+note: 「王侯貴族」は、王や大名、身分の高い人々。形の似た「候」と区別する。
+
+id: p2-b01-057
+kind: doukun
+kanji: 洪
+q: {弟|おとうと}がシャンプーを{一本|いっぽん}{全部|ぜんぶ}{使|つか}ったせいで、{風呂場|ふろば}は{泡|あわ}の[[コウ]]{水|ずい}になった。
+a: 洪
+c: 洪 / 江 / 溝 / 侯
+en: Because my little brother used an entire bottle of shampoo, the bathroom was engulfed in a flood of bubbles.
+note: 「洪水」は大水のこと。物があふれるほど多いことのたとえにも使う。
+
+id: p2-b01-058
+kind: yomi
+kanji: 溝
+q: {兄|あに}と{弟|おとうと}の{間|あいだ}には、{最後|さいご}のいちごをめぐって{深|ふか}い[[溝]]ができた。
+a: みぞ
+c: みぞ / ほり / あぜ / ふち
+en: A deep rift has opened between my two brothers over the last strawberry.
+note: 「溝ができる」は、仲がうまくいかなくなること。音読みは「コウ」（排水溝・海溝）。
+
+id: p2-b01-059
+kind: yomi
+kanji: 衡
+q: {青|あお}オニは{両手|りょうて}にどら{焼|や}きを{一|ひと}つずつ{持|も}って、{心|こころ}の[[均衡]]を{保|たも}っている。
+a: きんこう
+c: きんこう / きんぎょう / きんかん / ぎんこう
+en: Holding a dorayaki in each hand, Ao-Oni maintains his inner equilibrium.
+note: 「均衡」はつり合いがとれていること。「衡」は「コウ」（平衡・度量衡）。
+
+id: p2-b01-060
+kind: kaki
+kanji: 拷
+q: {夏|なつ}の{体育館|たいいくかん}で{聞|き}く{校長|こうちょう}の{長話|ながばなし}は、ほとんど[[ゴウモン]]だ。
+a: 拷問
+c: 拷問 / 拷門 / 剛問 / 号問
+en: Listening to the principal's long speech in a sweltering summer gym is practically torture.
+note: 「拷問」は、ひどく苦しいことのたとえにも使う。「拷」は「ゴウ」。

@@ -1,0 +1,467 @@
+# 2級の問題（追加分 b02）
+
+id: g2-b02-001
+kind: kaki
+kanji: 喉
+q: カエルは{毎朝|まいあさ}[[ノド]]の{調子|ちょうし}を{確|たし}かめてから、{一声|ひとこえ}だけ{鳴|な}く。
+a: 喉
+c: 喉 / 候 / 侯 / 唯
+en: Every morning, the frog checks the condition of its throat, then croaks exactly once.
+note: 「喉」の音読みは「コウ」（喉頭）。形の似た「候」「侯」に注意。
+
+id: g2-b02-002
+kind: yomi
+kanji: 乞
+q: {祖父|そふ}は{庭|にわ}のミニトマトのために、{毎朝|まいあさ}{一人|ひとり}で[[雨乞い]]の{踊|おど}りをしている。
+a: あまごい
+c: あまごい / あめこい / うこい / あまこい
+en: For the sake of his cherry tomatoes, Grandpa performs a rain dance alone every morning.
+note: 「雨乞い」は雨が降るように祈ること。「乞う」はたのみ求めること（命乞い）。
+
+id: g2-b02-003
+kind: kaki
+kanji: 駒
+q: {祖父|そふ}は{将棋|しょうぎ}の[[コマ]]に{一枚|いちまい}ずつ{名前|なまえ}をつけていて、{王将|おうしょう}だけは「さん」をつけて{呼|よ}ぶ。
+a: 駒
+c: 駒 / 駆 / 駐 / 騎
+en: Grandpa has named every one of his shogi pieces, and only the king does he address with an honorific.
+note: 「駒」の読みは「こま」（持ち駒・駒を進める）。
+
+id: g2-b02-004
+kind: yomi
+kanji: 頃
+q: {兄|あに}は[[日頃]]の{感謝|かんしゃ}をこめて、{炊飯器|すいはんき}に{手紙|てがみ}を{書|か}いた。
+a: ひごろ
+c: ひごろ / にちごろ / ひころ / にっこう
+en: To express his gratitude for its everyday service, my brother wrote a letter to the rice cooker.
+note: 「日頃」はふだん。「頃」の読みは「ころ」（年頃・手頃）。
+
+id: g2-b02-005
+kind: jukugo
+kanji: 痕
+q: テーブルには、{父|ちち}がケーキをつまみ{食|ぐ}いした[[痕跡]]はない。{口|くち}のまわりにクリームがついているだけだ。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: There is no trace on the table of Dad sneaking a bite of cake. There is merely cream around his mouth.
+note: 「痕（あと）」も「跡（あと）」も、のこったしるしの意味の字。「痕」は「あと」とも読む。
+
+id: g2-b02-006
+kind: yomi
+kanji: 沙
+q: {冬眠|とうみん}から{覚|さ}めたカエルは、「ご[[無沙汰]]しております」と{池|いけ}に{頭|あたま}を{下|さ}げた。
+a: ぶさた
+c: ぶさた / むさた / ぶしゃた / むさだ
+en: Upon waking from hibernation, the frog bowed to the pond: "It has been far too long."
+note: 「無沙汰」は長いあいだ便りや訪問をしないこと。「沙」は「サ」（沙汰）。
+
+id: g2-b02-007
+kind: yomi
+kanji: 挫
+q: {弟|おとうと}の{家出|いえで}{計画|けいかく}は、{靴|くつ}ひもが{結|むす}べずに{玄関|げんかん}で[[挫折]]した。
+a: ざせつ
+c: ざせつ / させつ / ざおり / ちせつ
+en: My little brother's plan to run away from home collapsed at the front door, as he could not tie his shoelaces.
+note: 「挫折」は計画や仕事が途中でだめになること。「挫」は「ザ」（捻挫・頓挫）。
+
+id: g2-b02-008
+kind: kaki
+kanji: 采
+q: {運動会|うんどうかい}で{祖母|そぼ}が[[サイハイ]]を{振|ふ}った{結果|けっか}、{全員|ぜんいん}が{綱引|つなひ}きの{綱|つな}の{同|おな}じ{側|がわ}を{引|ひ}っぱった。
+a: 采配
+c: 采配 / 才配 / 菜配 / 彩配
+en: Under Grandma's command at sports day, everyone pulled on the same end of the tug-of-war rope.
+note: 「采配を振る」は、先に立ってさしずをすること。「采」は「サイ」（喝采）。
+
+id: g2-b02-009
+kind: jukugo
+kanji: 塞
+q: {大|おお}きな{冷蔵庫|れいぞうこ}を{買|か}ったら{台所|だいどころ}の{入|い}り{口|ぐち}が[[閉塞]]し、{母|はは}は{今|いま}、{窓|まど}から{出入|でい}りしている。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: After we bought a large refrigerator, the kitchen entrance became blocked; Mom now comes and goes through the window.
+note: 「閉（とじる）」も「塞（ふさぐ）」も、似た意味の字。「塞」は「ふさぐ」とも読む。
+
+id: g2-b02-010
+kind: kaki
+kanji: 柵
+q: {牧場|ぼくじょう}のヤギは[[サク]]の{外|そと}に{出|で}たがらない。{外|そと}の{草|くさ}は{信用|しんよう}していないらしい。
+a: 柵
+c: 柵 / 策 / 索 / 冊
+en: The goat on the farm refuses to leave the fence. It apparently does not trust the grass outside.
+note: 「柵」は「サク」（鉄柵）。
+
+id: g2-b02-011
+kind: yomi
+kanji: 刹
+q: {祖父|そふ}は[[古刹]]めぐりが{趣味|しゅみ}だが、{写真|しゃしん}には{毎回|まいかい}{自分|じぶん}の{指|ゆび}しか{写|うつ}っていない。
+a: こさつ
+c: こさつ / こせつ / ふるさつ / こせち
+en: Grandpa's hobby is touring ancient temples, yet every photo he takes shows only his own finger.
+note: 「古刹」は古くて由緒のある寺。「刹」は「セツ」とも読む（刹那）。
+
+id: g2-b02-012
+kind: taigi
+kanji: 斬
+given: 斬新
+relation: 反対
+q: {校長先生|こうちょうせんせい}の{髪型|かみがた}は{昔|むかし}{斬新|ざんしん}だと{評判|ひょうばん}だったが、{三十年|さんじゅうねん}{変|か}わらないので、{今|いま}では[[□□]]だと{言|い}われている。
+a: 陳腐
+c: 陳腐 / 新鮮 / 独創 / 奇抜
+en: The principal's hairstyle was once hailed as groundbreaking; unchanged for thirty years, it is now considered hackneyed.
+note: 「斬新（とても新しい）」の反対は「陳腐（ありふれて古くさい）」。
+
+id: g2-b02-013
+kind: yomi
+kanji: 恣
+q: {弟|おとうと}のおやつの{分|わ}け{方|かた}はきわめて[[恣意的]]で、{必|かなら}ず{自分|じぶん}の{皿|さら}が{一番|いちばん}{多|おお}い。
+a: しいてき
+c: しいてき / じいてき / しいれき / ほしいてき
+en: My little brother divides the snacks in a thoroughly arbitrary manner; his own plate is invariably the fullest.
+note: 「恣意的」は、自分の思うままで筋道が通っていないようす。「恣」は「シ」。
+
+id: g2-b02-014
+kind: goji
+kanji: 摯
+q: {試合|しあい}に{負|ま}けたカエルは、{真志|しんし}な{態度|たいど}で{相手|あいて}に{水|みず}かきを{差|さ}し{出|だ}した。
+wrong: 志
+a: 摯
+c: 摯 / 師 / 至 / 旨
+en: Having lost the match, the frog sincerely extended a webbed hand to its opponent.
+note: まじめでひたむきなのは「真摯」。「志」はこころざし（意志）。
+
+id: g2-b02-015
+kind: kaki
+kanji: 餌
+q: {金魚|きんぎょ}に[[エサ]]をやると、{毎回|まいかい}{小|ちい}さくおじぎをしてから{食|た}べる。
+a: 餌
+c: 餌 / 飼 / 飴 / 餅
+en: Whenever I feed the goldfish, it gives a small bow before eating.
+note: 「餌」は「え」とも読む（餌食）。音読みは「ジ」。形の似た「飼」に注意。
+
+id: g2-b02-016
+kind: okuri
+kanji: 𠮟
+q: {祖母|そぼ}は、{転|ころ}んだ{孫|まご}ではなく{道|みち}の{石|いし}を[[シカッタ]]。
+a: 𠮟った
+c: 𠮟った / 𠮟かった / 𠮟た / 𠮟らった
+en: Grandma scolded not the grandchild who tripped, but the stone in the road.
+note: 「𠮟る」の音読みは「シツ」（𠮟責）。「叱」と書くこともある。
+
+id: g2-b02-017
+kind: yomi
+kanji: 腫
+q: {兄|あに}は{映画|えいが}の{予告編|よこくへん}を{見|み}ただけで、{目|め}を{泣|な}き[[腫らした]]。
+a: はらした
+c: はらした / ふくらした / しゅらした / はれらした
+en: My brother cried his eyes puffy over nothing more than a movie trailer.
+note: 「腫らす」「腫れる」。音読みは「シュ」。
+
+id: g2-b02-018
+kind: kaki
+kanji: 呪
+q: {祖父|そふ}は{毎朝|まいあさ}、{開|あ}かないジャムのふたに[[ジュモン]]を{唱|とな}えている。
+a: 呪文
+c: 呪文 / 祝文 / 呪紋 / 呪問
+en: Every morning, Grandpa recites an incantation over a jar of jam that refuses to open.
+note: 「呪」は「のろう」とも読む。形の似た「祝」に注意。
+
+id: g2-b02-019
+kind: yoji
+kanji: 袖
+q: {父|ちち}と{青|あお}オニのにらめっこが{三時間|さんじかん}{続|つづ}いても、{母|はは}は[[□手傍観]]を{決|き}めこんでいる。
+a: 袖
+c: 袖 / 拾 / 収 / 修
+en: Though Dad and Ao-Oni's staring contest has gone on for three hours, Mom remains a resolute bystander.
+note: 「袖手傍観」は、手を袖に入れたまま、そばで見ているだけで何もしないこと。
+
+id: g2-b02-020
+kind: jukugo
+kanji: 羞
+q: {兄|あに}は[[羞恥]]{心|しん}のかけらもなく、{金魚|きんぎょ}の{着|き}ぐるみで{買|か}い{物|もの}に{行|い}く。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Without a shred of shame, my brother goes shopping in a goldfish costume.
+note: 「羞」も「恥」も、はじる意味の字。
+
+id: g2-b02-021
+kind: doukun
+kanji: 拭
+q: {窓|まど}をぴかぴかに[[フ]]きすぎて、{父|ちち}は{窓|まど}があることを{忘|わす}れた。
+a: 拭
+c: 拭 / 吹 / 噴 / 服
+en: Dad polished the window so thoroughly that he forgot there was a window.
+note: よごれをとるのは「拭く」。風や笛は「吹く」。「拭」は「ぬぐう」とも読む。
+
+id: g2-b02-022
+kind: bushu
+kanji: 尻
+q: {祖父|そふ}は{盆栽|ぼんさい}をほめられると、{目尻|めじり}が{床|ゆか}につきそうなほど{下|さ}がる。
+a: 尸
+c: 尸 / 九 / 丿 / 匕
+en: When someone praises his bonsai, the corners of Grandpa's eyes droop nearly to the floor.
+note: 「尻」の部首は「尸（しかばね・かばね）」。
+
+id: g2-b02-023
+kind: kaki
+kanji: 芯
+q: {青|あお}オニはリンゴを[[シン]]まで{食|た}べ、{種|たね}には{手|て}を{振|ふ}って{別|わか}れを{告|つ}げた。
+a: 芯
+c: 芯 / 芽 / 若 / 苦
+en: Ao-Oni ate the apple down to the core, then waved farewell to the seeds.
+note: 「芯」は「シン」（鉛筆の芯・芯が強い）。
+
+id: g2-b02-024
+kind: yomi
+kanji: 腎
+q: {父|ちち}は{豪華|ごうか}な{弁当|べんとう}を{作|つく}ったが、[[肝腎]]のご{飯|はん}を{入|い}れ{忘|わす}れた。
+a: かんじん
+c: かんじん / かんけん / かんぞう / きもじん
+en: Dad made a lavish bento, but forgot to put in the most essential part: the rice.
+note: 「肝腎」は最も大切なこと。「肝心」とも書く。「腎」は「ジン」（腎臓）。
+
+id: g2-b02-025
+kind: bushu
+kanji: 須
+q: {祖母|そぼ}によると、{旅行|りょこう}に{必須|ひっす}の{持|も}ち{物|もの}は{梅干|うめぼ}しだけらしい。
+a: 頁
+c: 頁 / 彡 / 貝 / 一
+en: According to Grandma, the only essential item for travel is pickled plums.
+note: 「須」の部首は右の「頁（おおがい）」。左の「彡」ではない。
+
+id: g2-b02-026
+kind: kaki
+kanji: 裾
+q: {兄|あに}のズボンの[[スソ]]は、{晴|は}れの{日|ひ}でもなぜか{少|すこ}しだけ{濡|ぬ}れている。
+a: 裾
+c: 裾 / 据 / 居 / 補
+en: The hems of my brother's trousers are, for some reason, always slightly damp, even on sunny days.
+note: 「裾」は「すそ」（山裾）。形の似た「据（すえる）」に注意。
+
+id: g2-b02-027
+kind: yomi
+kanji: 凄
+q: {兄|あに}と{弟|おとうと}による{最後|さいご}のプリンの{奪|うば}い{合|あ}いは、[[凄絶]]をきわめた。
+a: せいぜつ
+c: せいぜつ / さいぜつ / すごぜつ / せいせつ
+en: The battle between my brothers over the last pudding was ferocious in the extreme.
+note: 「凄絶」は、たとえようもなくすさまじいこと。「凄」の読みは「セイ」。
+
+id: g2-b02-028
+kind: doukun
+kanji: 醒
+q: {冬眠|とうみん}から{覚|かく}[[セイ]]したクマは、{春|はる}の{空|そら}を{見|み}て「まだ{早|はや}い」と{言|い}い、また{寝|ね}た。
+a: 醒
+c: 醒 / 清 / 静 / 精
+en: Roused from hibernation, the bear looked up at the spring sky, said, "Too early," and went back to sleep.
+note: 「覚醒」は目がさめること。「醒」も「さめる」意味の字。
+
+id: g2-b02-029
+kind: kaki
+kanji: 脊
+q: カエルは[[セキツイ]]{動物|どうぶつ}だが、{本人|ほんにん}はまだそのことを{知|し}らない。
+a: 脊椎
+c: 脊椎 / 背椎 / 脊推 / 積椎
+en: The frog is a vertebrate, though it has not yet been informed.
+note: 「脊椎」は背骨のこと。「脊」は「セキ」。形の似た「背」に注意。
+
+id: g2-b02-030
+kind: taigi
+kanji: 戚
+given: 親戚
+relation: 同じ
+q: {親戚|しんせき}が{集|あつ}まるお{正月|しょうがつ}、カエルも{自分|じぶん}の[[□□]]を{池|いけ}に{呼|よ}んだ。
+a: 親類
+c: 親類 / 他人 / 知人 / 隣人
+en: At New Year's, when the relatives gather, the frog invited its own kin to the pond.
+note: 「親戚」も「親類」も、血筋や結婚でつながっている人たち。
+
+id: g2-b02-031
+kind: yomi
+kanji: 煎
+q: {祖父|そふ}はゴマを[[煎り]]ながら、ゴマに{昔話|むかしばなし}を{聞|き}かせている。
+a: いり
+c: いり / せんり / にり / あぶり
+en: While roasting sesame seeds, Grandpa tells them old folktales.
+note: 「煎る」はなべなどで水分をとばすこと。音読みは「セン」（煎茶）。
+
+id: g2-b02-032
+kind: doukun
+kanji: 腺
+q: {父|ちち}は{年|とし}のせいか{涙|るい}[[セン]]がゆるくなり、{天気予報|てんきよほう}を{見|み}ても{泣|な}く。
+a: 腺
+c: 腺 / 線 / 泉 / 栓
+en: Perhaps it is his age, but Dad's tear ducts have loosened; he now weeps at the weather forecast.
+note: 「涙腺」は涙を出すところ。「腺」は体の中で液を出す器官を表す字。
+
+id: g2-b02-033
+kind: yomi
+kanji: 詮
+q: {青|あお}オニいわく、プリンも[[所詮]]は{卵|たまご}と{牛乳|ぎゅうにゅう}と{夢|ゆめ}でできている。
+a: しょせん
+c: しょせん / しょぜん / じょせん / ところせん
+en: According to Ao-Oni, pudding is, after all, merely eggs, milk, and dreams.
+note: 「所詮」は、結局のところ。「詮」は「セン」（詮索）。
+
+id: g2-b02-034
+kind: goji
+kanji: 箋
+q: {祖母|そぼ}は{金魚|きんぎょ}への{手紙|てがみ}を、{毎回|まいかい}{三枚|さんまい}の{便浅|びんせん}に{書|か}く。
+wrong: 浅
+a: 箋
+c: 箋 / 線 / 先 / 船
+en: Grandma writes her letters to the goldfish on three sheets of stationery every time.
+note: 手紙を書く紙は「便箋」。「浅」はあさい（浅瀬）。
+
+id: g2-b02-035
+kind: jukugo
+kanji: 膳
+q: {給食|きゅうしょく}の[[配膳]]{係|がかり}になった{青|あお}オニは、{自分|じぶん}の{皿|さら}にだけプリンを{三個|さんこ}のせた。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Appointed to serve school lunch, Ao-Oni placed three puddings on his own plate alone.
+note: 「膳を配る」で、下の字が上の字の目的語になっている。
+
+id: g2-b02-036
+kind: okuri
+kanji: 狙
+q: カラスは{毎朝|まいあさ}、{電線|でんせん}の{上|うえ}から{祖父|そふ}のおにぎりを[[ネラッテ]]いる。
+a: 狙って
+c: 狙って / 狙らって / 狙て / 狙うって
+en: Every morning, from atop the power line, the crow has its eye on Grandpa's rice ball.
+note: 「狙う」の音読みは「ソ」。
+
+id: g2-b02-037
+kind: yomi
+kanji: 曽
+q: {運動会|うんどうかい}は、{校長先生|こうちょうせんせい}が{全種目|ぜんしゅもく}に{出場|しゅつじょう}するという[[未曽有]]の{事態|じたい}となった。
+a: みぞう
+c: みぞう / みぞうう / みそうゆう / みぞゆう
+en: Sports day became an unprecedented affair when the principal entered every single event.
+note: 「未曽有」は、今までに一度もなかったこと。「曽」は「ソウ」とも読む（曽祖父）。
+
+id: g2-b02-038
+kind: okuri
+kanji: 痩
+q: {祖父|そふ}によると、{畑|はたけ}の{大根|だいこん}は{毎朝|まいあさ}ほめないと[[ヤセル]]らしい。
+a: 痩せる
+c: 痩せる / 痩る / 痩える / 痩せせる
+en: According to Grandpa, the daikon in the field will grow thin unless praised every morning.
+note: 「痩せる」の音読みは「ソウ」（痩身）。
+
+id: g2-b02-039
+kind: yomi
+kanji: 捉
+q: {金魚|きんぎょ}は{水槽|すいそう}のガラス{越|ご}しに、{猫|ねこ}の{動|うご}きを{完全|かんぜん}に[[捉えて]]いる。
+a: とらえて
+c: とらえて / ささえて / そくえて / とがえて
+en: From behind the glass of its tank, the goldfish tracks the cat's every movement.
+note: 「捉える」の音読みは「ソク」（捕捉）。
+
+id: g2-b02-040
+kind: goji
+kanji: 汰
+q: 「{旅|たび}に{出|で}る」と{言|い}って{池|いけ}を{去|さ}ったカエルからは、{三年|さんねん}たっても{何|なん}の{音沙太|おとさた}もない。
+wrong: 太
+a: 汰
+c: 汰 / 多 / 他 / 田
+en: Three years have passed since the frog left the pond to "go on a journey," and not a word has been heard from it.
+note: 便りや知らせのことは「音沙汰」。「汰」は「沙汰」に使う字。
+
+id: g2-b02-041
+kind: yomi
+kanji: 唾
+q: {祖父|そふ}の「{若|わか}いころはクマと{相撲|すもう}をとった」という{話|はなし}は、{家族|かぞく}{全員|ぜんいん}が[[眉唾]]だと{思|おも}っている。
+a: まゆつば
+c: まゆつば / まゆだ / びだ / まゆづば
+en: Grandpa's story about wrestling a bear in his youth is regarded by the whole family as highly dubious.
+note: 「眉唾」は、だまされないよう用心したほうがよい、うたがわしいこと。音読みは「ダ」（唾液）。
+
+id: g2-b02-042
+kind: kaki
+kanji: 堆
+q: {兄|あに}の{机|つくえ}には、{一度|いちど}も{読|よ}んでいない{説明書|せつめいしょ}が[[タイセキ]]している。
+a: 堆積
+c: 堆積 / 推積 / 堆績 / 帯積
+en: On my brother's desk, a sediment of never-read instruction manuals has accumulated.
+note: 「堆積」は、幾重にも積み重なること。「堆」は「タイ」。形の似た「推」に注意。
+
+id: g2-b02-043
+kind: kaki
+kanji: 誰
+q: {夜中|よなか}に{冷蔵庫|れいぞうこ}を{開|あ}けたのは[[ダレ]]かと{聞|き}くと、{青|あお}オニは「{冷蔵庫|れいぞうこ}{自身|じしん}です」と{答|こた}えた。
+a: 誰
+c: 誰 / 唯 / 推 / 准
+en: When asked who had opened the refrigerator in the middle of the night, Ao-Oni replied, "The refrigerator itself."
+note: 「誰」の読みは「だれ」。形の似た「唯」「推」に注意。
+
+id: g2-b02-044
+kind: yomi
+kanji: 旦
+q: {祖父|そふ}は[[元旦]]に、{今年|ことし}の{目標|もくひょう}を{盆栽|ぼんさい}に{向|む}かって{発表|はっぴょう}した。
+a: がんたん
+c: がんたん / げんたん / がんだん / もとたん
+en: On New Year's morning, Grandpa announced his goals for the year to his bonsai.
+note: 「元旦」は元日の朝（元日）。「旦」は「ダン」とも読む（旦那）。
+
+id: g2-b02-045
+kind: bushu
+kanji: 酎
+q: {祖父|そふ}は{焼酎|しょうちゅう}の{空|あ}き{瓶|びん}にタンポポを{一輪|いちりん}{生|い}けて、「{春|はる}の{新作|しんさく}」と{名|な}づけた。
+a: 酉
+c: 酉 / 寸 / 西 / 一
+en: Grandpa placed a single dandelion in an empty shochu bottle and titled it "Spring's New Work."
+note: 「酎」の部首は左の「酉（とりへん）」。
+
+id: g2-b02-046
+kind: bushu
+kanji: 椎
+q: {祖父|そふ}は{椎間板|ついかんばん}を{大切|たいせつ}にするあまり、{重|おも}い{物|もの}はすべて{孫|まご}に{持|も}たせている。
+a: 木
+c: 木 / 隹 / 十 / 亻
+en: Grandpa cherishes his spinal discs so dearly that he has his grandchildren carry everything heavy.
+note: 「椎」の部首は左の「木（きへん）」。
+
+id: g2-b02-047
+kind: okuri
+kanji: 諦
+q: {弟|おとうと}は{逆上|さかあ}がりを[[アキラメ]]ず、{鉄棒|てつぼう}と{三時間|さんじかん}{話|はな}し{合|あ}った。
+a: 諦め
+c: 諦め / 諦らめ / 諦きらめ / 諦あめ
+en: Refusing to give up on the back hip circle, my little brother held a three-hour discussion with the horizontal bar.
+note: 「諦める」の音読みは「テイ」（諦念）。
+
+id: g2-b02-048
+kind: yomi
+kanji: 溺
+q: {祖母|そぼ}は{金魚|きんぎょ}を[[溺愛]]するあまり、{毎晩|まいばん}{水槽|すいそう}に{向|む}かって{子守歌|こもりうた}を{歌|うた}う。
+a: できあい
+c: できあい / じゃくあい / おぼあい / にゃくあい
+en: Grandma dotes on the goldfish so excessively that she sings it a lullaby every night.
+note: 「溺愛」は、むやみにかわいがること。「溺」は「おぼれる」とも読む。
+
+id: g2-b02-049
+kind: kaki
+kanji: 塡
+q: {青|あお}オニは{冷蔵庫|れいぞうこ}のプリンを{食|た}べてしまった{分|ぶん}を、{手作|てづく}りの{茶碗蒸|ちゃわんむ}しで[[ホテン]]した。
+a: 補塡
+c: 補塡 / 補添 / 補典 / 補転
+en: To make up for the pudding he ate from the fridge, Ao-Oni replaced it with homemade chawanmushi.
+note: 「補塡」は、足りない分をおぎなうこと。「填」と書くこともある。
+
+id: g2-b02-050
+kind: okuri
+kanji: 妬
+q: {金魚|きんぎょ}は、{自分|じぶん}より{目立|めだ}つ{水草|みずくさ}を[[ネタンデ]]いる。
+a: 妬んで
+c: 妬んで / 妬たんで / 妬ねたんで / 妬で
+en: The goldfish is envious of the water plant, which is more eye-catching than itself.
+note: 「妬む」の音読みは「ト」（嫉妬）。
+
+id: g2-b02-051
+kind: doukun
+kanji: 賭
+q: {兄|あに}と{弟|おとうと}は{最後|さいご}のプリンを[[カ]]けて、じゃんけんを{百回|ひゃっかい}した。
+a: 賭
+c: 賭 / 掛 / 駆 / 架
+en: With the last pudding at stake, my brothers played rock-paper-scissors a hundred times.
+note: 勝負で何かを出し合うのは「賭ける」。「賭」は「ト」とも読む（賭博）。

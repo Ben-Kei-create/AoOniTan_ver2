@@ -1,0 +1,451 @@
+# 2級の問題（追加 b03）
+
+id: g2-b03-001
+kind: yomi
+kanji: 藤
+q: {兄|あに}は{朝|あさ}ごはんをパンにするかごはんにするかで、{毎朝|まいあさ}{三十分|さんじっぷん}[[葛藤]]している。
+a: かっとう
+c: かっとう / かつふじ / がっとう / かいとう
+en: Every morning, my brother wrestles with himself for thirty minutes over bread versus rice.
+note: 「葛藤」は、心の中で迷い争うこと。「藤」の訓読みは「ふじ」。
+
+id: g2-b03-002
+kind: kaki
+kanji: 瞳
+q: {金魚|きんぎょ}はつぶらな[[ヒトミ]]で、{父|ちち}の{夕食|ゆうしょく}をじっと{見守|みまも}っている。
+a: 瞳
+c: 瞳 / 憧 / 童 / 動
+en: With round, innocent eyes, the goldfish keeps a silent watch over Dad's dinner.
+note: 「瞳」の音読みは「ドウ」（瞳孔）。形の似た「憧（あこがれる）」に注意。
+
+id: g2-b03-003
+kind: yomi
+kanji: 那
+q: {青|あお}オニはくしゃみをした[[刹那]]、{自分|じぶん}の{名前|なまえ}を{忘|わす}れた。
+a: せつな
+c: せつな / さつな / せつだ / さつだ
+en: In the very instant he sneezed, Ao-Oni forgot his own name.
+note: 「刹那」は、きわめて短い時間。「那」は「ナ」（旦那）。
+
+id: g2-b03-004
+kind: kaki
+kanji: 鍋
+q: {冬|ふゆ}になると、{父|ちち}は[[ナベ]]の{中|なか}の{具|ぐ}に{一|ひと}つずつ{名前|なまえ}をつける。
+a: 鍋
+c: 鍋 / 渦 / 禍 / 鍛
+en: Every winter, Dad gives a name to each ingredient in the hot pot.
+note: 「鍋」は訓読みの「なべ」。右側は「渦（うず）」「禍（わざわい）」と同じ形。
+
+id: g2-b03-005
+kind: okuri
+kanji: 匂
+q: {青|あお}オニの{部屋|へや}は、なぜかいつも{新品|しんぴん}の{消|け}しゴムのように[[ニオウ]]。
+a: 匂う
+c: 匂う / 匂おう / 匂る / 匂いう
+en: For reasons unknown, Ao-Oni's room always smells like a brand-new eraser.
+note: 「匂う」は訓読みだけの字。よいにおいは「匂う」、いやなにおいは「臭う」と書き分けることが多い。
+
+id: g2-b03-006
+kind: kaki
+kanji: 虹
+q: {弟|おとうと}は[[ニジ]]の{根元|ねもと}を{探|さが}しに{出|で}かけ、{夕方|ゆうがた}に{大根|だいこん}を{一本|いっぽん}{持|も}って{帰|かえ}ってきた。
+a: 虹
+c: 虹 / 紅 / 江 / 項
+en: My little brother set out to find the end of the rainbow and came home at dusk carrying a single daikon radish.
+note: 「虹」は訓読みの「にじ」。虫へんに「工」。
+
+id: g2-b03-007
+kind: yomi
+kanji: 捻
+q: {父|ちち}はお{小遣|こづか}いの{中|なか}から、{金魚|きんぎょ}の{誕生日|たんじょうび}プレゼントの{代金|だいきん}を[[捻出]]した。
+a: ねんしゅつ
+c: ねんしゅつ / れんしゅつ / ねんすい / じょうしゅつ
+en: Out of his own allowance, Dad scraped together the money for the goldfish's birthday present.
+note: 「捻出」は、やりくりしてお金や時間を作り出すこと。「捻」は「ネン」（捻挫）。
+
+id: g2-b03-008
+kind: yomi
+kanji: 罵
+q: カエルは{雨|あめ}を{降|ふ}らせない{空|そら}を、{一晩中|ひとばんじゅう}[[罵った]]。
+a: ののしった
+c: ののしった / ばった / のろった / なじった
+en: All night long, the frog hurled abuse at the sky for withholding the rain.
+note: 「罵る」は、大声で悪く言うこと。音読みは「バ」（罵倒・罵声）。
+
+id: g2-b03-009
+kind: okuri
+kanji: 剝
+q: {祖父|そふ}は{盆栽|ぼんさい}に{貼|は}った{名札|なふだ}を、{毎晩|まいばん}そっと[[ハガス]]。{盆栽|ぼんさい}が{照|て}れるらしい。
+a: 剝がす
+c: 剝がす / 剝す / 剝ぐす / 剝がる
+en: Every night, Grandpa quietly peels the name tag off his bonsai. The bonsai gets embarrassed, apparently.
+note: 「剝がす」「剝ぐ」「剝がれる」「剝げる」。音読みは「ハク」（剝製）。
+
+id: g2-b03-010
+kind: kaki
+kanji: 箸
+q: {青|あお}オニは[[ハシ]]の{持|も}ち{方|かた}がとても{美|うつく}しいが、{食|た}べているのはいつもスープだ。
+a: 箸
+c: 箸 / 著 / 緒 / 署
+en: Ao-Oni holds his chopsticks with exquisite grace, though what he eats is invariably soup.
+note: 「箸」は竹かんむり。形の似た「著（あらわす）」に注意。
+
+id: g2-b03-011
+kind: doukun
+kanji: 氾
+q: {兄|あに}の{部屋|へや}には、{一度|いちど}も{読|よ}まないマンガが[[ハン]]{濫|らん}している。
+a: 氾
+c: 氾 / 汎 / 範 / 販
+en: My brother's room is overflowing with comics he has never once read.
+note: 「氾濫」は、水があふれること。物があふれて出回ることにも使う。
+
+id: g2-b03-012
+kind: doukun
+kanji: 汎
+q: {祖母|そぼ}によると、{輪|わ}ゴムはこの{世|よ}でいちばん[[ハン]]{用|よう}{性|せい}の{高|たか}い{道具|どうぐ}らしい。
+a: 汎
+c: 氾 / 汎 / 範 / 販
+en: According to Grandma, the rubber band is the most versatile tool in the world.
+note: 「汎用」は、ひろくいろいろな用途に使えること。「汎」はひろい意味。
+
+id: g2-b03-013
+kind: bushu
+kanji: 斑
+q: カエルの{背中|せなか}の{斑点|はんてん}を、{祖父|そふ}は{星座|せいざ}に{見立|みた}てて{一|ひと}つずつ{名前|なまえ}をつけている。
+a: 文
+c: 文 / 王 / 玉 / 刀
+en: Grandpa treats the spots on the frog's back as constellations and has named every one of them.
+note: 「斑」の部首は真ん中の「文（ぶん）」。両側の「王」ではない。
+
+id: g2-b03-014
+kind: kaki
+kanji: 膝
+q: {猫|ねこ}は{僕|ぼく}の[[ヒザ]]に{乗|の}る{前|まえ}に、{必|かなら}ず{面接官|めんせつかん}のような{顔|かお}で{僕|ぼく}を{見|み}る。
+a: 膝
+c: 膝 / 漆 / 腰 / 脚
+en: Before climbing onto my lap, the cat always looks me over like a job interviewer.
+note: 「膝」は月（にくづき）に、「漆（うるし）」の右側と同じ形。
+
+id: g2-b03-015
+kind: kaki
+kanji: 肘
+q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}の{話|はなし}が{長|なが}くなると、{台|だい}に[[ヒジ]]をついて{語|かた}り{出|だ}す。
+a: 肘
+c: 肘 / 肝 / 討 / 封
+en: When his morning-assembly speech runs long, the principal props an elbow on the podium and settles in.
+note: 「肘」は月（にくづき）に「寸」。形の似た「肝（きも）」に注意。
+
+id: g2-b03-016
+kind: bushu
+kanji: 訃
+q: {祖父|そふ}は{新聞|しんぶん}を{訃報|ふほう}{欄|らん}から{読|よ}み{始|はじ}め、{最後|さいご}に{四|よん}コマ{漫画|まんが}で{笑|わら}う。
+a: 言
+c: 言 / 卜 / 口 / 二
+en: Grandpa begins the newspaper with the obituaries and finishes it laughing at the four-panel comic.
+note: 「訃」の部首は「言（ごんべん）」。「訃報」は、人が亡くなった知らせ。
+
+id: g2-b03-017
+kind: yomi
+kanji: 蔽
+q: {弟|おとうと}は{零点|れいてん}のテストを{植木鉢|うえきばち}の{下|した}に[[隠蔽]]したが、{三日後|みっかご}に{芽|め}が{出|で}た。
+a: いんぺい
+c: いんぺい / いんへい / おんぺい / いんぱい
+en: My brother hid his zero-point test under a flowerpot. Three days later, it sprouted.
+note: 「隠蔽」は、都合の悪いことをおおいかくすこと。「蔽」は「ヘイ」（遮蔽）。
+
+id: g2-b03-018
+kind: yomi
+kanji: 餅
+q: {祖母|そぼ}は[[煎餅]]をかじる{音|おと}の{大|おお}きさで、その{日|ひ}の{機嫌|きげん}を{家族|かぞく}に{知|し}らせる。
+a: せんべい
+c: せんべい / せんぺい / いりもち / せんもち
+en: Grandma announces her mood for the day by how loudly she crunches her rice cracker.
+note: 「餅」は「もち」「ヘイ」。「煎餅」で「せんべい」と読む。
+
+id: g2-b03-019
+kind: goji
+kanji: 璧
+q: {兄|あに}の{変装|へんそう}は{完壁|かんぺき}だったが、{声|こえ}で{金魚|きんぎょ}にばれた。
+wrong: 壁
+a: 璧
+c: 璧 / 癖 / 弊 / 陛
+en: My brother's disguise was flawless, but the goldfish recognized his voice.
+note: 「完璧」の「璧」は、下が「玉」（宝の玉）。「壁（かべ）」とまちがえやすい。
+
+id: g2-b03-020
+kind: taigi
+kanji: 蔑
+given: 軽蔑
+relation: 反対
+q: {軽蔑|けいべつ}のまなざしで{僕|ぼく}を{見|み}ていた{猫|ねこ}が、{缶詰|かんづめ}を{開|あ}けた{瞬間|しゅんかん}、[[□□]]のまなざしに{変|か}わった。
+a: 尊敬
+c: 尊敬 / 侮辱 / 冷笑 / 嫌悪
+en: The cat that had been eyeing me with contempt switched to a look of deep respect the moment I opened a can.
+note: 「軽蔑（見下す）」の反対は「尊敬」。「蔑」は「さげすむ」とも読む。
+
+id: g2-b03-021
+kind: jukugo
+kanji: 哺
+q: {青|あお}オニは{図鑑|ずかん}を{読|よ}んで、{自分|じぶん}が[[哺乳]]{類|るい}かどうかを{三時間|さんじかん}{考|かんが}えた。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: After reading a field guide, Ao-Oni spent three hours pondering whether he is a mammal.
+note: 「乳を哺（ふく）ませる」で、下の字が上の字の目的語になっている。
+
+id: g2-b03-022
+kind: kaki
+kanji: 蜂
+q: {祖父|そふ}は{庭|にわ}に{来|く}る[[ハチ]]に、{一匹|いっぴき}ずつ{丁寧|ていねい}にあいさつをしている。
+a: 蜂
+c: 蜂 / 峰 / 縫 / 豊
+en: Grandpa greets each bee that visits the garden, politely and one at a time.
+note: 「蜂」の音読みは「ホウ」（養蜂）。形の似た「峰（みね）」に注意。
+
+id: g2-b03-023
+kind: yomi
+kanji: 貌
+q: {髪|かみ}を{切|き}った{兄|あに}の[[変貌]]ぶりに、{飼|か}い{犬|いぬ}が{玄関|げんかん}で{自己紹介|じこしょうかい}を{始|はじ}めた。
+a: へんぼう
+c: へんぼう / へんみょう / へんかん / へんばく
+en: My brother came back from the barber so transformed that our dog greeted him at the door with a self-introduction.
+note: 「変貌」は、姿やようすがすっかり変わること。「貌」は「ボウ」（容貌・全貌）。
+
+id: g2-b03-024
+kind: kaki
+kanji: 頰
+q: {金魚|きんぎょ}にじっと{見|み}つめられて、{父|ちち}は{少|すこ}し[[ホオ]]を{赤|あか}らめた。
+a: 頰
+c: 頰 / 頃 / 須 / 領
+en: Under the goldfish's steady gaze, Dad blushed ever so slightly.
+note: 「頰」は訓読みの「ほお」。「頰を赤らめる」は、照れて顔を赤くすること。
+
+id: g2-b03-025
+kind: jukugo
+kanji: 睦
+q: {青|あお}オニとカエルの[[親睦]]{会|かい}は、{今年|ことし}も{無言|むごん}のまま{終|お}わった。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Once again this year, the friendship gathering between Ao-Oni and the frogs ended in complete silence.
+note: 「親（したしい）」も「睦（むつまじい）」も、仲がよい意味の字。
+
+id: g2-b03-026
+kind: yomi
+kanji: 勃
+q: {最後|さいご}の{一個|いっこ}のプリンをめぐって、{兄|あに}と{弟|おとうと}の{間|あいだ}に{冷戦|れいせん}が[[勃発]]した。
+a: ぼっぱつ
+c: ぼっぱつ / ぼつはつ / ほっぱつ / ぼうはつ
+en: Over the last remaining pudding, a cold war broke out between my older and younger brothers.
+note: 「勃発」は、事件などが急に起こること。「勃」は「ボツ」（勃興）。
+
+id: g2-b03-027
+kind: taigi
+kanji: 昧
+given: 曖昧
+relation: 反対
+q: {父|ちち}の{返事|へんじ}はいつも{曖昧|あいまい}だが、「おかわり」と{言|い}うときだけは{実|じつ}に[[□□]]だ。
+a: 明瞭
+c: 明瞭 / 漠然 / 不明 / 微妙
+en: Dad's answers are always vague, except when he asks for seconds; then he is perfectly clear.
+note: 「曖昧（はっきりしない）」の反対は「明瞭」。「昧」は「マイ」（三昧）。
+
+id: g2-b03-028
+kind: yomi
+kanji: 冥
+q: {教|おし}え{子|ご}のカエルが{跳|と}び{箱|ばこ}を{十段|じゅうだん}{跳|と}んだ。{校長先生|こうちょうせんせい}は「{教師|きょうし}[[冥利]]に{尽|つ}きる」と{泣|な}いた。
+a: みょうり
+c: みょうり / めいり / みょうに / めいに
+en: His former pupil, a frog, cleared a ten-tier vaulting box. "This is what makes teaching worthwhile," said the principal, weeping.
+note: 「冥利に尽きる」は、その立場にいてこの上なく幸せだということ。「冥」は「メイ」（冥福）とも読む。
+
+id: g2-b03-029
+kind: kaki
+kanji: 麺
+q: {青|あお}オニは{一本|いっぽん}の[[メン]]を、{十分間|じっぷんかん}かけてすする。
+a: 麺
+c: 麺 / 綿 / 免 / 面
+en: Ao-Oni takes ten full minutes to slurp a single noodle.
+note: 「麺」は「麦（むぎ）」に「面」。同じ音の「綿（わた）」「面」に注意。
+
+id: g2-b03-030
+kind: yomi
+kanji: 冶
+q: {祖父|そふ}は{人格|じんかく}を[[陶冶]]するため、{毎朝|まいあさ}{盆栽|ぼんさい}に{敬語|けいご}で{話|はな}しかけている。
+a: とうや
+c: とうや / とうじ / とうち / とや
+en: To refine his character, Grandpa addresses his bonsai in honorific language every morning.
+note: 「陶冶」は、才能や人柄をきたえて育てること。「冶」は「ヤ」（冶金）。形の似た「治（ジ）」に注意。
+
+id: g2-b03-031
+kind: yomi
+kanji: 弥
+q: {弟|おとうと}は{三月|さんがつ}を「[[弥生]]」と{呼|よ}ぶようになってから、{急|きゅう}に{和服|わふく}で{登校|とうこう}しはじめた。
+a: やよい
+c: やよい / みよい / やせい / びせい
+en: Ever since my little brother began calling March by its old name, Yayoi, he has been going to school in a kimono.
+note: 「弥生」は陰暦三月の呼び名で、特別な読み方。「弥」は「や」と読む。
+
+id: g2-b03-032
+kind: kaki
+kanji: 闇
+q: {夜|よる}の[[ヤミ]]にまぎれて、{祖母|そぼ}は{青|あお}オニの{分|ぶん}のおはぎを{食|た}べた。
+a: 闇
+c: 闇 / 暗 / 闘 / 閑
+en: Under cover of night, Grandma ate Ao-Oni's share of the sweet rice cakes.
+note: 「闇」は門がまえに「音」。「暗（くらい）」とまちがえやすい。
+
+id: g2-b03-033
+kind: goji
+kanji: 喩
+q: {父|ちち}の{比諭|ひゆ}はいつも{分|わ}かりにくい。「{人生|じんせい}は{冷|ひ}えたおでんだ」と{言|い}われても{困|こま}る。
+wrong: 諭
+a: 喩
+c: 喩 / 愉 / 癒 / 輸
+en: Dad's metaphors are always hard to follow. "Life is cold oden," he says, and we have no idea what to do with that.
+note: たとえることは「比喩」。「諭（さとす）」は教えさとすこと（説諭）。
+
+id: g2-b03-034
+kind: okuri
+kanji: 湧
+q: {校長先生|こうちょうせんせい}の{長|なが}い{話|はなし}を{聞|き}いていたら、なぜか{勇気|ゆうき}が[[ワイテ]]きた。
+a: 湧いて
+c: 湧いて / 湧て / 湧わいて / 湧くて
+en: Listening to the principal's long speech, I somehow felt courage welling up inside me.
+note: 「湧く」は、水などがわき出ること。気持ちが生まれることにも使う。音読みは「ユウ」（湧水）。
+
+id: g2-b03-035
+kind: bushu
+kanji: 瘍
+q: {心配性|しんぱいしょう}の{青|あお}オニは、{胃潰瘍|いかいよう}にならないかを{毎晩|まいばん}{心配|しんぱい}している。
+a: 疒
+c: 疒 / 日 / 勿 / 一
+en: Ao-Oni, a natural worrier, lies awake every night worrying that he might get a stomach ulcer.
+note: 「瘍」の部首は「疒（やまいだれ）」。病気に関係する字につく。
+
+id: g2-b03-036
+kind: taigi
+kanji: 沃
+given: 肥沃
+relation: 反対
+q: {祖父|そふ}の{畑|はたけ}は{肥沃|ひよく}な{土|つち}だが、{隣|となり}の{青|あお}オニの{畑|はたけ}は[[□□]]の{地|ち}で、なぜかサボテンだけが{元気|げんき}だ。
+a: 不毛
+c: 不毛 / 豊富 / 肥満 / 良質
+en: Grandpa's field has rich, fertile soil; the neighboring Ao-Oni's field is barren land where, oddly, only cacti thrive.
+note: 「肥沃（土地がこえている）」の反対は「不毛」。
+
+id: g2-b03-037
+kind: bushu
+kanji: 拉
+q: カラスは{祖父|そふ}の{帽子|ぼうし}を{拉致|らち}し、{三日後|みっかご}にきれいにたたんで{返|かえ}しに{来|き}た。
+a: 扌
+c: 扌 / 立 / 亠 / 丶
+en: A crow abducted Grandpa's hat, then came back three days later to return it, neatly folded.
+note: 「拉」の部首は「扌（てへん）」。「拉致」は、むりに連れ去ること。
+
+id: g2-b03-038
+kind: yomi
+kanji: 辣
+q: {金魚|きんぎょ}の{品評会|ひんぴょうかい}で、{祖母|そぼ}は{審査員|しんさいん}よりも[[辛辣]]なコメントをした。
+a: しんらつ
+c: しんらつ / しんれつ / からつ / しんさつ
+en: At the goldfish show, Grandma's remarks were more scathing than the judges'.
+note: 「辛辣」は、言い方がとても手きびしいこと。「辣」は「ラツ」（辣腕）。
+
+id: g2-b03-039
+kind: bushu
+kanji: 藍
+q: {父|ちち}は{藍染|あいぞ}めの{作務衣|さむえ}を{着|き}ると、{急|きゅう}に{陶芸家|とうげいか}のような{口調|くちょう}になる。
+a: 艹
+c: 艹 / 臣 / 皿 / 宀
+en: Whenever Dad puts on his indigo-dyed work robe, he suddenly starts talking like a master potter.
+note: 「藍」の部首は「艹（くさかんむり）」。藍は、青い染料をとる草。
+
+id: g2-b03-040
+kind: bushu
+kanji: 璃
+q: {弟|おとうと}は{道|みち}で{拾|ひろ}ったビー{玉|だま}を「{瑠璃|るり}の{宝石|ほうせき}」と{呼|よ}んで、{金庫|きんこ}にしまった。
+a: 王
+c: 王 / 亠 / 凵 / 冂
+en: My little brother picked up a marble on the street, named it "the lapis jewel," and locked it in the safe.
+note: 「璃」の部首は「王（おうへん・たまへん）」。玉に関係する字につく。
+
+id: g2-b03-041
+kind: yomi
+kanji: 慄
+q: {水槽|すいそう}をのぞいた{父|ちち}は、{金魚|きんぎょ}のかわりにカエルが{正座|せいざ}しているのを{見|み}て[[戦慄]]した。
+a: せんりつ
+c: せんりつ / せんぞく / せんりく / せんれつ
+en: Peering into the tank, Dad shuddered: in place of the goldfish, a frog sat formally on its knees.
+note: 「戦慄」は、恐ろしさにふるえること。「慄」は「リツ」。
+
+id: g2-b03-042
+kind: jukugo
+kanji: 侶
+q: {祖父|そふ}は{盆栽|ぼんさい}のことを「{人生|じんせい}の[[伴侶]]」と{呼|よ}んでいるが、{祖母|そぼ}は{気|き}にしていない。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Grandpa calls his bonsai "my partner in life." Grandma doesn't mind.
+note: 「伴（つれ）」も「侶（とも・なかま）」も、似た意味の字。
+
+id: g2-b03-043
+kind: yoji
+kanji: 瞭
+q: {台所|だいどころ}の{床|ゆか}に{点々|てんてん}と{続|つづ}くクリームを{見|み}れば、{犯人|はんにん}が{兄|あに}なのは[[一目□然]]だ。
+a: 瞭
+c: 瞭 / 了 / 僚 / 寮
+en: One look at the trail of cream across the kitchen floor makes it plain as day that the culprit is my brother.
+note: 「一目瞭然」は、ひと目見ただけではっきり分かること。「瞭」はあきらか。「了」と書くのはまちがい。
+
+id: g2-b03-044
+kind: kaki
+kanji: 瑠
+q: {青|あお}オニは、{自分|じぶん}の{肌|はだ}の{色|いろ}を「[[ルリ]]{色|いろ}」と{呼|よ}んでほしいらしい。
+a: 瑠璃
+c: 瑠璃 / 流璃 / 瑠離 / 留理
+en: Ao-Oni, it seems, would prefer that the color of his skin be referred to as "lapis lazuli."
+note: 「瑠璃」は青い宝石、またその色。どちらの字も王（たまへん）。
+
+id: g2-b03-045
+kind: yomi
+kanji: 呂
+q: {祖父|そふ}は{電話番号|でんわばんごう}を、すべて[[語呂]]{合|あ}わせの{俳句|はいく}にして{覚|おぼ}えている。
+a: ごろ
+c: ごろ / ごりょ / ごろう / ころ
+en: Grandpa memorizes every phone number by turning it into a mnemonic haiku.
+note: 「語呂合わせ」は、ことばの音を似た別のことばに当てはめる遊び。「呂」は「ロ」（風呂）。
+
+id: g2-b03-046
+kind: goji
+kanji: 賂
+q: {弟|おとうと}は{宿題|しゅくだい}を{手伝|てつだ}ってもらうため、{兄|あに}に{賄路|わいろ}としてシールを{三枚|さんまい}{渡|わた}した。
+wrong: 路
+a: 賂
+c: 賂 / 露 / 炉 / 呂
+en: To get help with his homework, my younger brother slipped my older brother a bribe of three stickers.
+note: 「賄賂」はどちらの字にも「貝」（お金）がつく。「路」はみち。
+
+id: g2-b03-047
+kind: okuri
+kanji: 弄
+q: {猫|ねこ}は{父|ちち}の{一番|いちばん}{高|たか}いネクタイを、{一晩中|ひとばんじゅう}[[モテアソンダ]]。
+a: 弄んだ
+c: 弄んだ / 弄そんだ / 弄あそんだ / 弄だ
+en: The cat toyed with Dad's most expensive necktie all night long.
+note: 「弄ぶ」は、手でいじって遊ぶこと。音読みは「ロウ」（翻弄・愚弄）。
+
+id: g2-b03-048
+kind: kaki
+kanji: 籠
+q: {祖父|そふ}は{鳥|とり}[[カゴ]]の{中|なか}に{入|はい}って、{外|そと}の{鳥|とり}たちを{観察|かんさつ}している。
+a: 籠
+c: 籠 / 竜 / 襲 / 滝
+en: Grandpa sits inside the birdcage, observing the birds outside.
+note: 「籠」は竹かんむりに「竜」。音読みは「ロウ」（籠城）。「こもる」とも読む。
+
+id: g2-b03-049
+kind: bushu
+kanji: 麓
+q: {青|あお}オニは{山|やま}の{麓|ふもと}の{村|むら}で、{毎年|まいとし}{豆|まめ}まき{大会|たいかい}の{審判|しんぱん}をしている。
+a: 鹿
+c: 鹿 / 林 / 木 / 广
+en: Every year, Ao-Oni serves as referee at the bean-throwing tournament in the village at the foot of the mountain.
+note: 「麓」の部首は下の「鹿（しか）」。上の「林」ではない。

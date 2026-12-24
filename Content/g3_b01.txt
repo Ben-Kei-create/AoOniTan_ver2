@@ -1,0 +1,479 @@
+# 3級の問題（追加分 b01）
+# 書き方は Content/README.md を参照
+
+id: g3-b01-001
+kind: yomi
+kanji: 閲
+q: {図書館|としょかん}で{毎朝|まいあさ}{新聞|しんぶん}を[[閲覧]]しているのは、いつも{同|おな}じカラスだ。
+a: えつらん
+c: えつらん / えいらん / ばつらん / えつかん
+en: The one perusing the newspapers at the library every morning is always the same crow.
+note: 「閲覧」は本や書類などを調べながら読むこと。（検閲・校閲）
+
+id: g3-b01-002
+kind: kaki
+kanji: 炎
+q: {青|あお}オニは[[エンテンカ]]でも、{律儀|りちぎ}にネクタイをしめて{盆踊|ぼんおど}りに{出|で}かける。
+a: 炎天下
+c: 炎天下 / 炎転下 / 延天下 / 煙天下
+en: Even under the blazing sun, Ao-Oni dutifully knots his tie before heading to the Bon dance.
+note: 「炎天下」は、夏の焼けつくような日ざしの下。「炎」は「ほのお」とも読む。
+
+id: g3-b01-003
+kind: kaki
+kanji: 欧
+q: {祖父|そふ}は{朝|あさ}だけ[[オウベイ]]{風|ふう}に{握手|あくしゅ}を{求|もと}めてくるが、{昼|ひる}にはお{辞儀|じぎ}に{戻|もど}っている。
+a: 欧米
+c: 欧米 / 殴米 / 応米 / 央米
+en: Grandpa offers a Western-style handshake in the mornings only; by noon he has reverted to bowing.
+note: 「欧米」はヨーロッパとアメリカ。「欧」はヨーロッパのこと（西欧・渡欧）。
+
+id: g3-b01-004
+kind: okuri
+kanji: 殴
+q: {校長室|こうちょうしつ}に{飾|かざ}られた{座右|ざゆう}の{銘|めい}は、{校長先生|こうちょうせんせい}{本人|ほんにん}にも{読|よ}めない[[ナグリ]]{書|が}きだ。
+a: 殴り
+c: 殴り / 殴ぐり / 殴なぐり / 殴りり
+en: The motto framed in the principal's office is a scrawl so wild that even the principal himself cannot read it.
+note: 「殴り書き」は、らんぼうに書きなぐること。「殴る」の送りがなは「る」だけ。音読みは「オウ」（殴打）。
+
+id: g3-b01-005
+kind: yomi
+kanji: 乙
+q: {祖父|そふ}は{冷|さ}めた{味噌汁|みそしる}を「これもまた[[乙]]なものだ」と{言|い}って、{三杯|さんばい}おかわりした。
+a: おつ
+c: おつ / いつ / こう / おと
+en: "This, too, has a certain charm," said Grandpa of the cold miso soup, and had three more bowls.
+note: 「乙な」は、ちょっと変わっていて味わいがあるようす。「甲乙つけがたい」の「乙」も同じ字。
+
+id: g3-b01-006
+kind: yomi
+kanji: 卸
+q: {祖父|そふ}は{定年後|ていねんご}、どんぐりの[[卸売]]を{始|はじ}めた。{取引先|とりひきさき}はリスの{店|みせ}だけだ。
+a: おろしうり
+c: おろしうり / おろしばい / しゃばい / ぎょばい
+en: After retiring, Grandpa went into the acorn wholesale business. His only clients are squirrel-run shops.
+note: 「卸売」は、問屋が品物をまとめて小売店に売ること。「卸す」は「おろす」と読む。
+
+id: g3-b01-007
+kind: yomi
+kanji: 佳
+q: {祖母|そぼ}の{昔話|むかしばなし}は、[[佳境]]に{入|はい}ると{必|かなら}ず{本人|ほんにん}が{先|さき}に{寝|ね}てしまう。
+a: かきょう
+c: かきょう / けいきょう / かいきょう / がきょう
+en: Whenever Grandma's old tales reach the best part, she is invariably the first to fall asleep.
+note: 「佳境」は、話などのいちばんおもしろいところ。「佳」はよい・美しいの意味（佳作・絶佳）。
+
+id: g3-b01-008
+kind: okuri
+kanji: 華
+q: {父|ちち}の{誕生日会|たんじょうびかい}で、なぜか{金魚|きんぎょ}の{水槽|すいそう}だけがいちばん[[ハナヤカ]]だった。
+a: 華やか
+c: 華やか / 華か / 華なやか / 華やかか
+en: At Dad's birthday party, for some reason the goldfish tank was the most glamorous thing in the room.
+note: 「華やか」は、はなばなしく美しいようす。音読みは「カ・ケ」（豪華・華麗・香華）。
+
+id: g3-b01-009
+kind: yomi
+kanji: 嫁
+q: {弟|おとうと}は{割|わ}れた{皿|さら}の{責任|せきにん}を、{庭|にわ}のカエルに[[転嫁]]しようとした。
+a: てんか
+c: てんか / でんか / てんが / てんけ
+en: My little brother tried to shift the blame for the broken plate onto the frog in the garden.
+note: 「転嫁」は、罪や責任を人になすりつけること。「嫁」は「よめ・とつぐ」とも読む。
+
+id: g3-b01-010
+kind: bushu
+kanji: 餓
+q: {弟|おとうと}は{毎日|まいにち}{四時間目|よじかんめ}になると{強|つよ}い{飢餓感|きがかん}を{訴|うった}え、{消|け}しゴムをじっと{見|み}つめ{始|はじ}める。
+a: 食
+c: 食 / 我 / 戈 / 人
+en: Every day in fourth period, my brother complains of an intense sense of starvation and begins gazing at his eraser.
+note: 「餓」の部首は左の「𩙿（しょくへん）」で、部首としては「食」。飢餓感は、ひどくおなかがすいた感じ。
+
+id: g3-b01-011
+kind: kaki
+kanji: 塊
+q: {青|あお}オニの{弟|おとうと}は{好奇心|こうきしん}の[[カタマリ]]で、{冷蔵庫|れいぞうこ}の{電気|でんき}が{消|き}える{瞬間|しゅんかん}を{見|み}ようと、{一日中|いちにちじゅう}{扉|とびら}を{少|すこ}しずつ{閉|し}めている。
+a: 塊
+c: 塊 / 魂 / 怪 / 壊
+en: Ao-Oni's little brother is a bundle of curiosity; he spends all day closing the fridge door inch by inch to catch the moment the light goes off.
+note: 「好奇心の塊」は、好奇心そのもののような人。音読みは「カイ」（金塊・団塊）。
+
+id: g3-b01-012
+kind: yomi
+kanji: 慨
+q: {卒業式|そつぎょうしき}でいちばん[[感慨]]{深|ぶか}そうにしていたのは、{体育館|たいいくかん}に{住|す}みついたスズメだった。
+a: かんがい
+c: かんがい / かんき / かんけい / かんかい
+en: The one who looked most deeply moved at the graduation ceremony was the sparrow that lives in the gym.
+note: 「感慨」は、しみじみと心に深く感じること。（憤慨・慨嘆）
+
+id: g3-b01-013
+kind: kaki
+kanji: 該
+q: 「{角|つの}が{三本|さんぼん}ある{方|かた}は{半額|はんがく}」という{条件|じょうけん}に[[ガイトウ]]する{客|きゃく}は、{青|あお}オニの{叔父|おじ}だけだった。
+a: 該当
+c: 該当 / 該答 / 概当 / 街当
+en: The only customer who qualified for "half price for those with three horns" was Ao-Oni's uncle.
+note: 「該当」は、条件などにあてはまること。（当該）
+
+id: g3-b01-014
+kind: kaki
+kanji: 郭
+q: {美術|びじゅつ}の{時間|じかん}、{弟|おとうと}は{校長先生|こうちょうせんせい}の[[リンカク]]だけを{三時間|さんじかん}かけて{描|か}いた。
+a: 輪郭
+c: 輪郭 / 輪角 / 輪格 / 輪核
+en: In art class, my brother spent three hours drawing only the outline of the principal's face.
+note: 「輪郭」は、ものの外側の線。「郭」は外まわりの囲い（城郭・外郭）。
+
+id: g3-b01-015
+kind: doukun
+kanji: 穫
+q: {祖父|そふ}の{家庭菜園|かていさいえん}の{今年|ことし}の{収|しゅう}[[カク]]は、ミニトマト{一個|いっこ}と{大量|たいりょう}のカエルだった。
+a: 穫
+c: 穫 / 獲 / 確 / 較
+en: This year's harvest from Grandpa's vegetable patch: one cherry tomato and a great many frogs.
+note: 「収穫」は、農作物をとり入れること。「獲」は「獲物」のように動物をとらえること。
+
+id: g3-b01-016
+kind: goji
+kanji: 滑
+q: {会議|かいぎ}を{円活|えんかつ}に{進|すす}めるため、{校長先生|こうちょうせんせい}は{全員|ぜんいん}にアメを{一粒|ひとつぶ}ずつ{配|くば}った。
+wrong: 活
+a: 滑
+c: 滑 / 割 / 渇 / 括
+en: To keep the meeting running smoothly, the principal handed everyone a single piece of candy.
+note: ものごとがすらすら進むのは「円滑」。「滑」は「すべる・なめらか」とも読む。
+
+id: g3-b01-017
+kind: yomi
+kanji: 肝
+q: {青|あお}オニは「{節分|せつぶん}の{夜|よる}は{外|そと}に{出|で}ない」と[[肝]]に{銘|めい}じている。
+a: きも
+c: きも / かん / はら / むね
+en: Ao-Oni has engraved one rule on his heart: never go outside on the night of Setsubun.
+note: 「肝に銘じる」は、心に深くきざんで忘れないようにすること。音読みは「カン」（肝心）。
+
+id: g3-b01-018
+kind: yoji
+kanji: 冠
+q: {祖父|そふ}は[[□婚葬祭]]のすべてに、{同|おな}じ{蝶|ちょう}ネクタイで{出席|しゅっせき}する。
+a: 冠
+c: 冠 / 官 / 換 / 完
+en: Grandpa attends every ceremonial occasion, from weddings to memorials, in the very same bow tie.
+note: 「冠婚葬祭」は、元服（冠）・結婚・葬式・祖先の祭りなど、人生の大切な儀式。
+
+id: g3-b01-019
+kind: kaki
+kanji: 喚
+q: {校長先生|こうちょうせんせい}は{全校集会|ぜんこうしゅうかい}で、「{廊下|ろうか}のカエルを{踏|ふ}まないように」と{注意|ちゅうい}を[[カンキ]]した。
+a: 喚起
+c: 喚起 / 換気 / 歓喜 / 寒気
+en: At the school-wide assembly, the principal urged everyone to take care not to step on the frogs in the hallway.
+note: 「注意を喚起する」は、注意をよびおこすこと。空気を入れかえるのは「換気」。
+
+id: g3-b01-020
+kind: jukugo
+kanji: 敢
+q: {金魚|きんぎょ}は[[勇敢]]にも、{水槽|すいそう}の{中|なか}から{猫|ねこ}をにらみ{返|かえ}した。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Bravely, the goldfish stared the cat down from inside its tank.
+note: 「勇（いさましい）」と「敢（思いきってする）」で、似た意味の字を重ねている。
+
+id: g3-b01-021
+kind: goji
+kanji: 企
+q: {弟|おとうと}の{夏休|なつやす}みの{自由研究|じゆうけんきゅう}は、「{金魚|きんぎょ}に{敬語|けいご}を{教|おし}える」という{壮大|そうだい}な{奇画|きかく}だった。
+wrong: 奇
+a: 企
+c: 企 / 期 / 器 / 机
+en: My brother's summer research project was a grand plan: teaching honorific speech to a goldfish.
+note: 計画を立てることは「企画」。「企」は「くわだてる」とも読む。「奇」はめずらしい（奇妙）。
+
+id: g3-b01-022
+kind: yomi
+kanji: 岐
+q: {青|あお}オニは{今|いま}、{夕飯|ゆうはん}をカレーにするかシチューにするかという{人生|じんせい}の[[岐路]]に{立|た}っている。
+a: きろ
+c: きろ / ぎろ / しろ / きど
+en: Ao-Oni now stands at a crossroads in life: curry or stew for dinner.
+note: 「岐路」は分かれ道。大事な分かれ目のたとえにも使う。（分岐・多岐）
+
+id: g3-b01-023
+kind: okuri
+kanji: 忌
+q: {兄|あに}にとって{月曜日|げつようび}の{朝|あさ}{七時|しちじ}は、{一週間|いっしゅうかん}でもっとも[[イマワシイ]]{時刻|じこく}だ。
+a: 忌まわしい
+c: 忌まわしい / 忌わしい / 忌ましい / 忌いまわしい
+en: To my older brother, seven o'clock on Monday morning is the most detestable hour of the week.
+note: 「忌まわしい」は、いやでたまらないようす。音読みは「キ」（忌避）。
+
+id: g3-b01-024
+kind: kaki
+kanji: 軌
+q: {青|あお}オニの{人生|じんせい}は、{節分|せつぶん}が{来|く}るたびに[[キドウ]]{修正|しゅうせい}を{迫|せま}られる。
+a: 軌道
+c: 軌道 / 起動 / 機動 / 帰道
+en: Every time Setsubun comes around, Ao-Oni's life requires a course correction.
+note: 「軌道」は、ものが通る決まった道すじ。「軌道修正」は方針を正しい方向に直すこと。
+
+id: g3-b01-025
+kind: yomi
+kanji: 既
+q: {青|あお}オニが{冬眠|とうみん}から{目覚|めざ}めたとき、お{正月|しょうがつ}は[[既に]]{終|お}わっていた。
+a: すでに
+c: すでに / とうに / ついに / まさに
+en: By the time Ao-Oni woke from hibernation, New Year's had already come and gone.
+note: 「既に」は、もう・とっくにの意味。音読みは「キ」（既製・既婚）。
+
+id: g3-b01-026
+kind: doukun
+kanji: 棋
+q: {祖父|そふ}は{毎晩|まいばん}、{縁側|えんがわ}でカラスと{将|しょう}[[キ]]を{指|さ}している。
+a: 棋
+c: 棋 / 期 / 旗 / 基
+en: Every evening, Grandpa plays shogi with a crow on the veranda.
+note: 「将棋」は駒を動かして王将をとり合うゲーム。将棋は「指す」、囲碁は「打つ」。
+
+id: g3-b01-027
+kind: jukugo
+kanji: 棄
+q: {運動会|うんどうかい}のパン{食|く}い{競走|きょうそう}を、{青|あお}オニは「パンがかわいそう」と{言|い}って[[棄権]]した。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Ao-Oni withdrew from the bread-snatching race at sports day. "The bread deserves better," he said.
+note: 「権（権利）を棄てる」で、下の字が上の字の目的語になっている。
+
+id: g3-b01-028
+kind: okuri
+kanji: 欺
+q: {兄|あに}の{変装|へんそう}は{家族|かぞく}を[[アザムク]]には{十分|じゅうぶん}だったが、{犬|いぬ}には{一瞬|いっしゅん}でばれた。
+a: 欺く
+c: 欺く / 欺むく / 欺ざむく / 欺くく
+en: My brother's disguise was enough to deceive the family, but the dog saw through it in an instant.
+note: 「欺く」は、うそでだますこと。音読みは「ギ」（詐欺）。
+
+id: g3-b01-029
+kind: kaki
+kanji: 犠
+q: {青|あお}オニは{睡眠|すいみん}を[[ギセイ]]にして、{一晩中|ひとばんじゅう}{金魚|きんぎょ}の{恋|こい}の{相談|そうだん}に{乗|の}った。
+a: 犠牲
+c: 犠牲 / 儀牲 / 犠生 / 議性
+en: Sacrificing his sleep, Ao-Oni spent the entire night counseling a goldfish on matters of the heart.
+note: 「犠牲」は、目的のために大切なものをささげること。「儀」は「儀式」の字。
+
+id: g3-b01-030
+kind: bushu
+kanji: 菊
+q: {祖父|そふ}は{菊|きく}{人形|にんぎょう}の{顔|かお}を、こっそり{自分|じぶん}そっくりに{作|つく}り{変|か}えた。
+a: 艹
+c: 艹 / 米 / 勹 / 木
+en: Grandpa quietly remade the face of the chrysanthemum doll to look exactly like himself.
+note: 「菊」の部首は上の「艹（くさかんむり）」。菊人形は、菊の花で衣装をつくった人形。
+
+id: g3-b01-031
+kind: jukugo
+kanji: 吉
+q: {黒猫|くろねこ}が{前|まえ}を{横切|よこぎ}ると[[不吉]]だと{言|い}うが、うちの{黒猫|くろねこ}は{横切|よこぎ}るたびにきちんとお{辞儀|じぎ}をしていく。
+a: オ
+c: ア / イ / ウ / エ / オ
+en: They say a black cat crossing your path is a bad omen. Ours bows politely every time it crosses.
+note: 「不」が「吉（めでたい）」を打ち消している。音読みは「キチ・キツ」（大吉・吉報）。
+
+id: g3-b01-032
+kind: yomi
+kanji: 虐
+q: {父|ちち}の[[自虐]]ギャグは、{家族|かぞく}にはまったく{受|う}けないが、{金魚|きんぎょ}にだけは{妙|みょう}に{受|う}けている。
+a: じぎゃく
+c: じぎゃく / じしゃく / じぎょく / じがく
+en: Dad's self-deprecating jokes fall completely flat with the family, yet the goldfish finds them oddly hilarious.
+note: 「自虐」は、自分で自分をいじめること。「虐」は「しいたげる」とも読む。
+
+id: g3-b01-033
+kind: taigi
+kanji: 虚
+given: 虚偽
+relation: 反対
+q: {兄|あに}の{日記|にっき}は{虚偽|きょぎ}だらけだが、{天気|てんき}の{欄|らん}にだけは[[□□]]が{書|か}いてある。
+a: 真実
+c: 真実 / 虚構 / 偽造 / 架空
+en: My brother's diary is riddled with falsehoods; only the weather section contains the truth.
+note: 「虚偽（うそ）」の反対は「真実（ほんとう）」。「虚」は「むなしい」の意味もある（空虚）。
+
+id: g3-b01-034
+kind: kaki
+kanji: 峡
+q: うちの{金魚|きんぎょ}の{夢|ゆめ}は、いつか[[カイキョウ]]を{渡|わた}る{大型船|おおがたせん}の{船長|せんちょう}になることだ。
+a: 海峡
+c: 海峡 / 海狭 / 海挟 / 海郷
+en: Our goldfish dreams of one day captaining a great ship across the strait.
+note: 「海峡」は、陸と陸にはさまれたせまい海。「峡」は山にはさまれた谷の意味もある（峡谷）。
+
+id: g3-b01-035
+kind: yomi
+kanji: 凝
+q: {金魚|きんぎょ}は{一日中|いちにちじゅう}、{父|ちち}の{頭|あたま}の{寝癖|ねぐせ}を[[凝視]]している。
+a: ぎょうし
+c: ぎょうし / ぎし / きょうし / ぎょっし
+en: All day long, the goldfish stares intently at Dad's bedhead.
+note: 「凝視」は、じっと見つめること。「凝」は「こる・こらす」とも読む（肩が凝る・工夫を凝らす）。
+
+id: g3-b01-036
+kind: yomi
+kanji: 斤
+q: {青|あお}オニは{毎朝|まいあさ}、{食|しょく}パン[[一斤]]をいったん{帽子|ぼうし}にしてから{食|た}べる。
+a: いっきん
+c: いっきん / いちきん / いっこん / いっせき
+en: Every morning, Ao-Oni wears a whole loaf of bread as a hat before eating it.
+note: 「斤」は食パンの量をはかる単位（一斤・二斤）。字そのものが部首（おのづくり）にもなる。
+
+id: g3-b01-037
+kind: goji
+kanji: 愚
+q: 「なぜ{豆|まめ}をまくのか」という{青|あお}オニの{質問|しつもん}を、{校長先生|こうちょうせんせい}は{偶問|ぐもん}だと{言|い}ってごまかした。
+wrong: 偶
+a: 愚
+c: 愚 / 遇 / 隅 / 具
+en: When Ao-Oni asked why people throw beans, the principal dodged it by calling it a foolish question.
+note: くだらない質問は「愚問」。「愚」は「おろか」とも読む。「偶」は「偶然・偶数」の字。
+
+id: g3-b01-038
+kind: taigi
+kanji: 偶
+given: 偶然
+relation: 反対
+q: {兄|あに}は{寝坊|ねぼう}を{偶然|ぐうぜん}だと{言|い}い{張|は}るが、{毎日|まいにち}なのでどう{見|み}ても[[□□]]だ。
+a: 必然
+c: 必然 / 偶発 / 突然 / 天然
+en: My brother insists his oversleeping is pure chance, but since it happens daily, it is clearly inevitable.
+note: 「偶然（たまたま）」の反対は「必然（かならずそうなる）」。
+
+id: g3-b01-039
+kind: yomi
+kanji: 刑
+q: {祖父|そふ}は[[刑事]]ドラマを{見|み}すぎて、{夕飯|ゆうはん}のおかずを{一品|ひとしな}ずつ{取|と}り{調|しら}べるようになった。
+a: けいじ
+c: けいじ / けいし / ぎょうじ / けんじ
+en: Grandpa has watched so many detective dramas that he now interrogates each dish at dinner, one by one.
+note: 「刑事」は、犯罪を調べる警察官。「刑」は罰の意味（刑罰・処刑）。
+
+id: g3-b01-040
+kind: kaki
+kanji: 啓
+q: {金魚|きんぎょ}から{届|とど}いた{手紙|てがみ}は、[[ハイケイ]]で{始|はじ}まり、{泡|あわ}の{絵|え}で{終|お}わっていた。
+a: 拝啓
+c: 拝啓 / 背景 / 拝敬 / 拝計
+en: The letter from the goldfish began with "Dear Sir" and ended with a drawing of bubbles.
+note: 「拝啓」は手紙の書き出しのあいさつ（結びは「敬具」）。「背景」はうしろの景色。
+
+id: g3-b01-041
+kind: okuri
+kanji: 掲
+q: {青|あお}オニは{今年|ことし}の{目標|もくひょう}として、「{豆|まめ}に{負|ま}けない」を{玄関|げんかん}に[[カカゲタ]]。
+a: 掲げた
+c: 掲げた / 掲た / 掲かげた / 掲がけた
+en: Ao-Oni hung his resolution for the year in the entryway: "Do not lose to beans."
+note: 「掲げる」は、人目につくように高く示すこと。音読みは「ケイ」（掲示・掲載）。
+
+id: g3-b01-042
+kind: kaki
+kanji: 携
+q: {祖母|そぼ}は{散歩|さんぽ}のとき、なぜか{金魚鉢|きんぎょばち}を[[ケイタイ]]している。
+a: 携帯
+c: 携帯 / 継帯 / 携体 / 系帯
+en: For reasons unknown, Grandma carries a goldfish bowl with her on her walks.
+note: 「携帯」は、身につけて持ち歩くこと。「携」は「たずさえる・たずさわる」とも読む。
+
+id: g3-b01-043
+kind: bushu
+kanji: 鶏
+q: {養鶏場|ようけいじょう}のニワトリたちは、{毎朝|まいあさ}{五時|ごじ}に{校長先生|こうちょうせんせい}より{先|さき}に{朝礼|ちょうれい}を{始|はじ}める。
+a: 鳥
+c: 鳥 / 爫 / 幺 / 大
+en: Every morning at five, the chickens at the poultry farm begin their assembly before the principal does.
+note: 「鶏」の部首は右の「鳥（とり）」。訓読みは「にわとり」。
+
+id: g3-b01-044
+kind: yoji
+kanji: 鯨
+q: うちの{金魚|きんぎょ}は{体|からだ}は{小|ちい}さいのに[[□飲馬食]]で、{水槽|すいそう}の{水|みず}まで{減|へ}っている{気|き}がする。
+a: 鯨
+c: 鯨 / 牛 / 竜 / 虎
+en: Our goldfish may be small, but it eats and drinks like a whale—I suspect even the tank water is going down.
+note: 「鯨飲馬食」は、くじらが水を飲み、馬が草を食べるように、たくさん飲み食いすること。
+
+id: g3-b01-045
+kind: taigi
+kanji: 倹
+given: 倹約
+relation: 反対
+q: {祖父|そふ}は{電気代|でんきだい}には{倹約|けんやく}を{貫|つらぬ}くが、{金魚|きんぎょ}の{服|ふく}には{平気|へいき}で[[□□]]する。
+a: 浪費
+c: 浪費 / 節約 / 貯蓄 / 質素
+en: Grandpa is thrifty about the electric bill, yet thinks nothing of squandering money on clothes for the goldfish.
+note: 「倹約（むだづかいしない）」の反対は「浪費（むだにつかう）」。
+
+id: g3-b01-046
+kind: kaki
+kanji: 幻
+q: {商店街|しょうてんがい}には、{月|つき}に{一度|いちど}しか{開|ひら}かない[[マボロシ]]のコロッケ{屋|や}がある。{店主|てんしゅ}はカエルだ。
+a: 幻
+c: 幻 / 幼 / 玄 / 弦
+en: The shopping street has a phantom croquette shop that opens only once a month. The owner is a frog.
+note: 「幻の」は、めったに出あえない、という意味でも使う。音読みは「ゲン」（幻想・幻覚）。
+
+id: g3-b01-047
+kind: doukun
+kanji: 孤
+q: {弟|おとうと}は{雪合戦|ゆきがっせん}で{味方|みかた}{全員|ぜんいん}に{寝返|ねがえ}られ、{完全|かんぜん}に[[コ]]{立|りつ}した。
+a: 孤
+c: 孤 / 弧 / 個 / 故
+en: In the snowball fight, every one of my brother's teammates switched sides, leaving him completely isolated.
+note: 「孤立」は、ひとりだけ仲間からはなれてしまうこと。「孤」はひとりぼっち（孤独）。
+
+id: g3-b01-048
+kind: doukun
+kanji: 弧
+q: {兄|あに}の{投|な}げたボールは{美|うつく}しい[[コ]]を{描|えが}いて、{自分|じぶん}の{頭|あたま}に{戻|もど}ってきた。
+a: 弧
+c: 孤 / 弧 / 個 / 故
+en: The ball my brother threw traced a beautiful arc and came right back down onto his own head.
+note: 「弧」は弓のように曲がった線（円弧・括弧）。「弧を描く」で、弓なりの線をつくること。
+
+id: g3-b01-049
+kind: okuri
+kanji: 雇
+q: {祖父|そふ}は{畑|はたけ}の{見張|みは}り{役|やく}として、{近所|きんじょ}のカラスを{柿|かき}{三個|さんこ}で[[ヤトッタ]]。
+a: 雇った
+c: 雇った / 雇とった / 雇うた / 雇たった
+en: Grandpa hired a neighborhood crow as the field's lookout, for a fee of three persimmons.
+note: 「雇う」の送りがなは「う」（雇った・雇われる）。音読みは「コ」（雇用）。
+
+id: g3-b01-050
+kind: kaki
+kanji: 娯
+q: {何|なに}もない{村|むら}でいちばん{人気|にんき}の[[ゴラク]]は、{祖父|そふ}のくしゃみの{回数|かいすう}を{当|あ}てることだ。
+a: 娯楽
+c: 娯楽 / 誤楽 / 呉楽 / 互楽
+en: In a village with nothing to do, the most popular pastime is guessing how many times Grandpa will sneeze.
+note: 「娯楽」は、心を楽しませるもの。「誤」はあやまる。
+
+id: g3-b01-051
+kind: yomi
+kanji: 悟
+q: {青|あお}オニは{縁側|えんがわ}で{三時間|さんじかん}{座|すわ}って[[悟り]]を{開|ひら}いたが、{夕飯|ゆうはん}のにおいで{全部|ぜんぶ}{忘|わす}れた。
+a: さとり
+c: さとり / ごり / めぐり / さぐり
+en: Ao-Oni sat on the veranda for three hours and attained enlightenment—then forgot all of it at the smell of dinner.
+note: 「悟りを開く」は、迷いがなくなり真理を知ること。音読みは「ゴ」（覚悟）。
+
+id: g3-b01-052
+kind: yomi
+kanji: 孔
+q: {父|ちち}はくしゃみをこらえるとき、[[鼻孔]]が{三倍|さんばい}くらいに{広|ひろ}がる。
+a: びこう
+c: びこう / はなこう / びくう / ひこう
+en: When Dad tries to suppress a sneeze, his nostrils widen to roughly three times their usual size.
+note: 「鼻孔」は鼻のあな。「孔」はあなの意味（気孔・瞳孔）。

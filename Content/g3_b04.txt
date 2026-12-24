@@ -1,0 +1,479 @@
+# 3級の問題（追加分 b04）
+# 書き方は Content/README.md を参照
+
+id: g3-b04-001
+kind: yomi
+kanji: 鋳
+q: その{町工場|まちこうば}では、{校長先生|こうちょうせんせい}の{胸像|きょうぞう}を{鉄|てつ}で[[鋳造]]している。{誰|だれ}も{頼|たの}んでいないのに。
+a: ちゅうぞう
+c: ちゅうぞう / じゅぞう / しゅうぞう / ちゅうそう
+en: That little factory is casting a bust of the principal in iron. Nobody asked them to.
+note: 「鋳造」は、とかした金属を型に流しこんで物をつくること。訓読みは「いる」（鋳物・鋳型）。
+
+id: g3-b04-002
+kind: kaki
+kanji: 駐
+q: {祖父|そふ}は{三輪車|さんりんしゃ}で{買|か}い{物|もの}に{来|き}て、スーパーの[[チュウシャジョウ]]に{堂々|どうどう}と{停|と}めた。
+a: 駐車場
+c: 駐車場 / 注車場 / 柱車場 / 駐者場
+en: Grandpa rode to the supermarket on a tricycle and parked it in the lot with great dignity.
+note: 「駐」はとどまる意味（駐車・駐輪・駐在）。「注」はそそぐ、「柱」ははしら。
+
+id: g3-b04-003
+kind: kaki
+kanji: 彫
+q: {兄|あに}は{夏休|なつやす}みを{全部|ぜんぶ}{使|つか}って、{消|け}しゴムに{自分|じぶん}の{横顔|よこがお}を[[チョウコク]]した。
+a: 彫刻
+c: 彫刻 / 彫告 / 調刻 / 影刻
+en: My brother spent his entire summer vacation carving his own profile into an eraser.
+note: 「彫刻」は、木や石などをほって形をつくること。「彫」は「ほる」とも読む（木彫り）。
+
+id: g3-b04-004
+kind: doukun
+kanji: 超
+q: {青|あお}オニの{荷物|にもつ}は{重量|じゅうりょう}[[チョウ]]{過|か}で、{空港|くうこう}でツノを{一本|いっぽん}だけ{預|あず}けることになった。
+a: 超
+c: 超 / 跳 / 徴 / 兆
+en: Ao-Oni's luggage was over the weight limit, so one horn had to be checked at the airport.
+note: 「超過」は、決められた量をこえること。「超」は「こえる・こす」とも読む。
+
+id: g3-b04-005
+kind: yomi
+kanji: 聴
+q: {青|あお}オニのリサイタルの[[聴衆]]は、カエル{三匹|さんびき}と{電柱|でんちゅう}{一本|いっぽん}だった。
+a: ちょうしゅう
+c: ちょうしゅう / ちょうしゅ / ていしゅう / ちょうじゅう
+en: The audience at Ao-Oni's recital consisted of three frogs and one utility pole.
+note: 「聴衆」は、演説や音楽を聞きに集まった人々。「聴」は「きく」とも読む（音楽を聴く）。
+
+id: g3-b04-006
+kind: yoji
+kanji: 陳
+q: {金魚|きんぎょ}は[[新□代謝]]を{上|あ}げるため、{毎朝|まいあさ}{水槽|すいそう}の{中|なか}でラジオ{体操|たいそう}をしている。
+a: 陳
+c: 陳 / 鎮 / 珍 / 賃
+en: To boost its metabolism, the goldfish does radio calisthenics in its tank every morning.
+note: 「新陳代謝」は、古いものが新しいものと入れかわること。体の中の入れかわりにも使う。
+
+id: g3-b04-007
+kind: taigi
+kanji: 鎮
+given: 鎮静
+relation: 反対
+q: {運動会|うんどうかい}で{一等|いっとう}をとった{祖父|そふ}は、{三日|みっか}たっても[[□□]]が{冷|さ}めず、{鎮静|ちんせい}どころか{庭|にわ}を{走|はし}り{続|つづ}けている。
+a: 興奮
+c: 興奮 / 沈着 / 冷静 / 安静
+en: Three days after winning first place at sports day, Grandpa's excitement has yet to cool; far from calming down, he is still running laps of the garden.
+note: 「鎮静（気持ちが落ち着くこと）」の反対は「興奮」。「鎮」は「しずめる・しずまる」とも読む。
+
+id: g3-b04-008
+kind: jukugo
+kanji: 墜
+q: {兄|あに}の{紙飛行機|かみひこうき}は{飛|と}び{立|た}った{瞬間|しゅんかん}に[[墜落]]したが、{本人|ほんにん}は「{作戦|さくせん}どおり」と{言|い}った。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: My brother's paper airplane crashed the instant it took off. "All according to plan," he said.
+note: 「墜（おちる）」も「落（おちる）」も似た意味の字を重ねた熟語。
+
+id: g3-b04-009
+kind: yomi
+kanji: 帝
+q: {冷蔵庫|れいぞうこ}の{奥|おく}で、{納豆|なっとう}たちが{小|ちい}さな[[帝国]]を{築|きず}いている。
+a: ていこく
+c: ていこく / たいこく / でいこく / ていごく
+en: Deep in the fridge, the natto has been quietly building a small empire.
+note: 「帝国」は、皇帝がおさめる国。「帝」は天子・君主の意味（皇帝・帝王）。
+
+id: g3-b04-010
+kind: goji
+kanji: 訂
+q: {校長先生|こうちょうせんせい}は、{朝礼|ちょうれい}での{言|い}いまちがいを{丁正|ていせい}するのに{四十分|よんじっぷん}かかった。
+wrong: 丁
+a: 訂
+c: 訂 / 定 / 停 / 提
+en: It took the principal forty minutes to correct a slip of the tongue from the morning assembly.
+note: まちがいを直すのは「訂正」。「訂」は正す意味（改訂）。「丁」は丁寧・丁目などに使う。
+
+id: g3-b04-011
+kind: yomi
+kanji: 締
+q: {青|あお}オニとカラスは、{公園|こうえん}のベンチの{使用時間|しようじかん}をめぐって{平和条約|へいわじょうやく}を[[締結]]した。
+a: ていけつ
+c: ていけつ / しめけつ / たいけつ / ていげつ
+en: Ao-Oni and the crow concluded a peace treaty over the hours of use for the park bench.
+note: 「締結」は、条約や契約をむすぶこと。訓読みは「しめる・しまる」（締め切り）。
+
+id: g3-b04-012
+kind: yomi
+kanji: 哲
+q: うちの{金魚|きんぎょ}は{一日中|いちにちじゅう}{水槽|すいそう}の{隅|すみ}で、[[哲学]]{者|しゃ}のような{顔|かお}をしている。
+a: てつがく
+c: てつがく / せつがく / てっかく / とつがく
+en: Our goldfish spends all day in a corner of the tank wearing the expression of a philosopher.
+note: 「哲」は、かしこい・道理に明るい意味（哲学・哲人）。
+
+id: g3-b04-013
+kind: yomi
+kanji: 斗
+q: {青|あお}オニは[[北斗七星]]のことを、ずっと{空|そら}に{浮|う}かんだ{巨大|きょだい}なおたまだと{思|おも}っていた。
+a: ほくとしちせい
+c: ほくとしちせい / ほくとななせい / ほくどしちせい / きたとしちせい
+en: For years, Ao-Oni believed the Big Dipper was a giant ladle floating in the sky.
+note: 「北斗七星」は北の空の七つの星。「斗」はひしゃくの意味で、実際にひしゃくの形に並んでいる。
+
+id: g3-b04-014
+kind: kaki
+kanji: 塗
+q: {父|ちち}は{日曜日|にちようび}に、{犬小屋|いぬごや}の[[トソウ]]を{金色|きんいろ}にやり{直|なお}した。{犬|いぬ}は{困|こま}っている。
+a: 塗装
+c: 塗装 / 途装 / 塗相 / 徒装
+en: On Sunday, Dad repainted the doghouse in gold. The dog is troubled.
+note: 「塗装」は、塗料をぬって仕上げること。「塗」は「ぬる」とも読む。「途」はみち（途中）。
+
+id: g3-b04-015
+kind: okuri
+kanji: 凍
+q: {真冬|まふゆ}の{朝|あさ}、{庭|にわ}の{雪|ゆき}だるまが「{寒|さむ}くて[[コゴエル]]」とつぶやいた{気|き}がした。
+a: 凍える
+c: 凍える / 凍ごえる / 凍こごえる / 凍る
+en: On a midwinter morning, I could have sworn the snowman in the garden muttered, "I'm freezing."
+note: 「凍える」は寒さで体の感覚がなくなること。「凍る（こおる）」とは読みも意味もちがう。音読みは「トウ」（冷凍）。
+
+id: g3-b04-016
+kind: yomi
+kanji: 陶
+q: {兄|あに}は{自分|じぶん}の{歌声|うたごえ}に[[陶酔]]して、{風呂|ふろ}から{三時間|さんじかん}{出|で}てこない。
+a: とうすい
+c: とうすい / とうずい / ようすい / とうさい
+en: Enraptured by his own singing voice, my brother has not emerged from the bath in three hours.
+note: 「陶酔」は、うっとりとその気分にひたること。「陶」は焼き物の意味もある（陶器・陶芸）。
+
+id: g3-b04-017
+kind: yomi
+kanji: 痘
+q: うちの{金魚|きんぎょ}は{図書館|としょかん}で、[[天然痘]]を{根絶|こんぜつ}した{歴史|れきし}の{本|ほん}ばかり{借|か}りてくる。
+a: てんねんとう
+c: てんねんとう / てんねんどう / てんぜんとう / てんねんず
+en: At the library, our goldfish borrows nothing but books on the history of eradicating smallpox.
+note: 「天然痘」は、かつて世界中で流行した感染症。ワクチン（種痘）によって根絶された。
+
+id: g3-b04-018
+kind: goji
+kanji: 匿
+q: {目安箱|めやすばこ}には{毎日|まいにち}、「{給食|きゅうしょく}にもっとプリンを」という{特名|とくめい}の{手紙|てがみ}が{届|とど}く。{字|じ}は{校長先生|こうちょうせんせい}にそっくりだ。
+wrong: 特
+a: 匿
+c: 匿 / 督 / 得 / 篤
+en: Every day, an anonymous letter reading "More pudding at lunch, please" arrives in the suggestion box. The handwriting looks exactly like the principal's.
+note: 名前をかくすのは「匿名」。「匿」はかくす意味（隠匿）。「特」はとくべつ。
+
+id: g3-b04-019
+kind: yoji
+kanji: 篤
+q: {校長先生|こうちょうせんせい}は[[温厚□実]]な{人柄|ひとがら}で、{教室|きょうしつ}に{迷|まよ}いこんだハトにも{敬語|けいご}で{話|はな}しかける。
+a: 篤
+c: 篤 / 督 / 徳 / 特
+en: The principal is so gentle and sincere that even a pigeon that wanders into the classroom is addressed in honorific speech.
+note: 「温厚篤実」は、おだやかでやさしく、誠実なこと。「篤」は心がこもっている意味。
+
+id: g3-b04-020
+kind: kaki
+kanji: 豚
+q: {兄|あに}に{高級|こうきゅう}な{万年筆|まんねんひつ}を{贈|おく}るのは[[ブタ]]に{真珠|しんじゅ}だった。{今|いま}、それで{背中|せなか}をかいている。
+a: 豚
+c: 豚 / 啄 / 塚 / 逐
+en: Giving my brother a fine fountain pen was pearls before swine. He is currently using it to scratch his back.
+note: 「豚に真珠」は、値打ちがわからない人に貴重なものをあたえてもむだだということ。音読みは「トン」（養豚）。
+
+id: g3-b04-021
+kind: bushu
+kanji: 尿
+q: {祖父|そふ}は{緑茶|りょくちゃ}の{利尿|りにょう}{作用|さよう}について、{毎朝|まいあさ}ホワイトボードを{使|つか}って{家族|かぞく}に{講義|こうぎ}する。
+a: 尸
+c: 尸 / 水 / 小 / 厂
+en: Every morning, Grandpa delivers a whiteboard lecture to the family on the diuretic properties of green tea.
+note: 「尿」の部首は「尸（しかばね・かばね）」。利尿は、尿の出をよくすること。
+
+id: g3-b04-022
+kind: okuri
+kanji: 粘
+q: カエルは{青|あお}オニとのにらめっこに、{三時間|さんじかん}[[ネバリヅヨク]]{挑|いど}み{続|つづ}けた。
+a: 粘り強く
+c: 粘り強く / 粘強く / 粘ばり強く / 粘り強よく
+en: The frog persisted in its staring contest with Ao-Oni for three tenacious hours.
+note: 「粘り強い」は、あきらめずに続けるようす。「粘る」の送りがなを残して「粘り」と書く。音読みは「ネン」（粘土）。
+
+id: g3-b04-023
+kind: yomi
+kanji: 婆
+q: {祖母|そぼ}は「[[老婆心]]ながら」と{前置|まえお}きして、{庭|にわ}のカラスに{三時間|さんじかん}{説教|せっきょう}をした。
+a: ろうばしん
+c: ろうばしん / ろうぼしん / ろうはしん / ろうばごころ
+en: Prefacing it with "If I may offer some unsolicited advice," Grandma lectured the crow in the garden for three hours.
+note: 「老婆心」は、必要以上に世話をやこうとする気持ち。「老婆心ながら」は忠告するときの決まった言い方。
+
+id: g3-b04-024
+kind: jukugo
+kanji: 排
+q: {父|ちち}が{発明|はつめい}した{全自動|ぜんじどう}[[排水]]{装置|そうち}は、{水|みず}と{一緒|いっしょ}に{父|ちち}の{靴下|くつした}も{流|なが}していった。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Dad's fully automatic drainage device carried away his socks along with the water.
+note: 「水を排する（おし出す）」で、下の字が上の字の目的語になっている。
+
+id: g3-b04-025
+kind: kaki
+kanji: 陪
+q: {夢|ゆめ}の{中|なか}で、{僕|ぼく}は{金魚|きんぎょ}{十二匹|じゅうにひき}の[[バイシン]]{員|いん}に{裁|さば}かれた。{罪状|ざいじょう}はエサのつまみ{食|ぐ}いだ。
+a: 陪審
+c: 陪審 / 倍審 / 培審 / 賠審
+en: In my dream, I was tried by a jury of twelve goldfish. The charge: sneaking bites of their food.
+note: 「陪審」は、一般の人が裁判に加わること。「陪」はつきしたがう意味（陪席）。
+
+id: g3-b04-026
+kind: yomi
+kanji: 縛
+q: {兄|あに}は「{自由|じゆう}を[[束縛]]されたくない」と{言|い}って、{目覚|めざ}まし{時計|どけい}を{押|お}し{入|い}れにしまった。
+a: そくばく
+c: そくばく / そくはく / たばばく / そくぼく
+en: Declaring that he refused to have his freedom restricted, my brother put his alarm clock away in the closet.
+note: 「束縛」は、行動の自由をしばること。「縛」は「しばる」とも読む。
+
+id: g3-b04-027
+kind: kaki
+kanji: 伐
+q: {期末|きまつ}テストの{前日|ぜんじつ}、{家|いえ}の{中|なか}は[[サツバツ]]としていた。{犬|いぬ}まで{単語帳|たんごちょう}を{見|み}ていた。
+a: 殺伐
+c: 殺伐 / 殺罰 / 殺抜 / 刹伐
+en: The day before finals, the atmosphere at home was grim. Even the dog was studying flashcards.
+note: 「殺伐」は、あらあらしく、うるおいのないようす。「伐」はきる意味もある（伐採）。
+
+id: g3-b04-028
+kind: yoji
+kanji: 帆
+q: {弟|おとうと}の{人生|じんせい}は[[順風満□]]に{見|み}えるが、{自転車|じてんしゃ}の{補助輪|ほじょりん}はまだ{外|はず}れていない。
+a: 帆
+c: 帆 / 版 / 判 / 般
+en: My little brother's life appears to be smooth sailing, though the training wheels have yet to come off his bicycle.
+note: 「順風満帆」は、追い風を帆にいっぱい受けて進むように、物事が順調に進むこと。「帆」は「ほ」とも読む。
+
+id: g3-b04-029
+kind: yomi
+kanji: 伴
+q: {金魚|きんぎょ}の{誕生日会|たんじょうびかい}で、{父|ちち}はリコーダーで[[伴奏]]を{務|つと}めた。
+a: ばんそう
+c: ばんそう / はんそう / ばんぞう / はんぞう
+en: At the goldfish's birthday party, Dad provided accompaniment on the recorder.
+note: 「伴奏」は、歌や楽器に合わせてほかの楽器を演奏すること。「伴」は「ハン」（同伴）、「ともなう」とも読む。
+
+id: g3-b04-030
+kind: yomi
+kanji: 畔
+q: {青|あお}オニは[[湖畔]]の{別荘|べっそう}で、{一人|ひとり}{静|しず}かにシャボン{玉|だま}を{吹|ふ}いて{夏|なつ}を{過|す}ごした。
+a: こはん
+c: こはん / こばん / こへん / こはた
+en: Ao-Oni spent the summer at a lakeside villa, quietly blowing soap bubbles alone.
+note: 「湖畔」は、みずうみのほとり。「畔」はほとりの意味（河畔）。
+
+id: g3-b04-031
+kind: kaki
+kanji: 藩
+q: {近所|きんじょ}のネコは{自分|じぶん}をこの{町内|ちょうない}の[[ハンシュ]]だと{思|おも}っているらしく、{毎朝|まいあさ}{塀|へい}の{上|うえ}を{見回|みまわ}る。
+a: 藩主
+c: 藩主 / 班主 / 番主 / 播主
+en: The neighborhood cat appears to consider itself the feudal lord of our block, and inspects the top of the wall every morning.
+note: 「藩主」は、江戸時代に藩をおさめた大名。「藩」は大名の領地（廃藩置県）。
+
+id: g3-b04-032
+kind: taigi
+kanji: 蛮
+given: 野蛮
+relation: 反対
+q: {兄|あに}は{手|て}づかみでスパゲッティを{食|た}べる{野蛮|やばん}な{暮|く}らしをやめ、ついにフォークという[[□□]]の{利器|りき}を{手|て}に{入|い}れた。
+a: 文明
+c: 文明 / 未開 / 原始 / 粗野
+en: Abandoning his barbaric habit of eating spaghetti by hand, my brother has at last embraced that marvel of civilization: the fork.
+note: 「野蛮」の反対は「文明」。「文明の利器」は、文明が生んだ便利な道具のこと。
+
+id: g3-b04-033
+kind: taigi
+kanji: 卑
+given: 卑下
+relation: 反対
+q: {兄|あに}は{自分|じぶん}の{絵|え}を「{下手|へた}だから」と{卑下|ひげ}しつつ、{玄関|げんかん}に{十枚|じゅうまい}も{飾|かざ}って{客|きゃく}に[[□□]]している。
+a: 自慢
+c: 自慢 / 謙遜 / 卑屈 / 遠慮
+en: My brother belittles his own paintings as "just bad," yet he has hung ten of them in the entryway and shows them off to every guest.
+note: 「卑下（自分を低く見ること）」の反対は「自慢」。「卑」は「いやしい」とも読む。
+
+id: g3-b04-034
+kind: kaki
+kanji: 碑
+q: {町内会|ちょうないかい}は、{祖父|そふ}が{巨大|きょだい}な{大根|だいこん}を{抜|ぬ}いた{場所|ばしょ}に[[キネンヒ]]を{建|た}てた。
+a: 記念碑
+c: 記念碑 / 記念卑 / 記念牌 / 記念披
+en: The neighborhood association erected a monument on the spot where Grandpa pulled up a giant daikon.
+note: 「碑」は、文字をきざんで立てた石（石碑・碑文）。部首は「石（いしへん）」。
+
+id: g3-b04-035
+kind: yomi
+kanji: 泌
+q: {校長先生|こうちょうせんせい}の{前|まえ}に{出|で}ると、カエルは{緊張|きんちょう}のあまり{背中|せなか}から{粘液|ねんえき}を[[分泌]]する。
+a: ぶんぴつ
+c: ぶんぴつ / ぶんぴょう / ふんぴつ / ぶんみつ
+en: When brought before the principal, the frog grows so nervous that it secretes mucus from its back.
+note: 「分泌」は、体の中から液を出すこと。「ぶんぴ」とも読む。
+
+id: g3-b04-036
+kind: bushu
+kanji: 姫
+q: {祖母|そぼ}は{町内|ちょうない}のカラオケ{大会|たいかい}で、{三十年|さんじゅうねん}{連続|れんぞく}で{歌姫|うたひめ}の{座|ざ}を{守|まも}っている。
+a: 女
+c: 女 / 臣 / 匚 / 口
+en: Grandma has defended her title as the neighborhood karaoke diva for thirty consecutive years.
+note: 「姫」の部首は左の「女（おんなへん）」。歌姫は、歌のうまい女性のこと。
+
+id: g3-b04-037
+kind: okuri
+kanji: 漂
+q: {台所|だいどころ}から{謎|なぞ}の{香|かお}りが[[タダヨウ]]。{父|ちち}がまた{新|あたら}しいカレーを{発明|はつめい}したらしい。
+a: 漂う
+c: 漂う / 漂よう / 漂だよう / 漂ただよう
+en: A mysterious aroma drifts from the kitchen. Dad has apparently invented another new curry.
+note: 「漂う」は、空中や水面にただようこと。音読みは「ヒョウ」（漂流・漂白）。
+
+id: g3-b04-038
+kind: kaki
+kanji: 苗
+q: {祖父|そふ}は{誕生日|たんじょうび}のたびに{庭|にわ}に[[ナエギ]]を{一本|いっぽん}{植|う}えてきたので、{今|いま}では{庭|にわ}が{森|もり}になった。
+a: 苗木
+c: 苗木 / 描木 / 猫木 / 苗気
+en: Grandpa has planted one sapling in the garden every birthday; the garden is now a forest.
+note: 「苗木」は、植えかえるために育てた小さな木。「苗」は「なえ・なわ」、音読みは「ビョウ」（種苗）。
+
+id: g3-b04-039
+kind: yomi
+kanji: 赴
+q: {父|ちち}は{単身|たんしん}[[赴任]]{先|さき}から、{毎晩|まいばん}{金魚|きんぎょ}にだけ{電話|でんわ}をかけてくる。
+a: ふにん
+c: ふにん / ふじん / ぶにん / とにん
+en: From his posting far from home, Dad calls every night—but only to talk to the goldfish.
+note: 「赴任」は、仕事のために任地へ行くこと。「赴」は「おもむく」とも読む。
+
+id: g3-b04-040
+kind: kaki
+kanji: 符
+q: {青|あお}オニは{電車|でんしゃ}の[[キップ]]を、{大事|だいじ}にツノの{先|さき}に{刺|さ}して{持|も}ち{歩|ある}く。
+a: 切符
+c: 切符 / 切付 / 切府 / 切附
+en: Ao-Oni carries the train ticket with great care, impaled on the tip of one horn.
+note: 「符」は、しるし・ふだの意味（切符・符号・音符）。
+
+id: g3-b04-041
+kind: doukun
+kanji: 封
+q: {祖母|そぼ}から{届|とど}いた[[フウ]]{筒|とう}を{開|あ}けると、{中|なか}には{手紙|てがみ}ではなく{干|ほ}しシイタケが{一枚|いちまい}{入|はい}っていた。
+a: 封
+c: 封 / 風 / 夫 / 富
+en: I opened the envelope from Grandma. Inside, instead of a letter, was a single dried shiitake mushroom.
+note: 「封筒」は、手紙などを入れる紙のふくろ。「封」は「ホウ」とも読む（封建）。
+
+id: g3-b04-042
+kind: jukugo
+kanji: 伏
+q: {兄|あに}は{感情|かんじょう}の[[起伏]]が{激|はげ}しく、{晩|ばん}ご{飯|はん}のメニューを{聞|き}くたびに{泣|な}いたり{笑|わら}ったりする。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: My brother's emotions swing wildly; every time he hears what's for dinner, he either weeps or laughs.
+note: 「起（おきる）」と「伏（ふせる）」で、反対の意味の字を重ねている。
+
+id: g3-b04-043
+kind: okuri
+kanji: 覆
+q: {新入|しんい}りの{金魚|きんぎょ}が、{水槽|すいそう}の{上下関係|じょうげかんけい}をたった{一晩|ひとばん}で[[クツガエシタ]]。
+a: 覆した
+c: 覆した / 覆えした / 覆がえした / 覆つがえした
+en: In a single night, the newcomer goldfish overturned the entire pecking order of the tank.
+note: 「覆す」は、ひっくりかえすこと。「覆う（おおう）」とも読む。音読みは「フク」（転覆）。
+
+id: g3-b04-044
+kind: kaki
+kanji: 紛
+q: {兄|あに}は{家|いえ}の{鍵|かぎ}を[[フンシツ]]したと{大騒|おおさわ}ぎしたが、{鍵|かぎ}は{自分|じぶん}の{口|くち}にくわえていた。
+a: 紛失
+c: 紛失 / 粉失 / 分失 / 紛室
+en: My brother made a huge fuss about losing the house key. It was in his mouth.
+note: 「紛失」は、物をなくすこと。「紛」は「まぎれる」とも読む。「粉」はこな。
+
+id: g3-b04-045
+kind: yomi
+kanji: 墳
+q: {社会科見学|しゃかいかけんがく}で[[古墳]]を{見|み}た{弟|おとうと}は、{家|いえ}の{砂場|すなば}に{鍵穴|かぎあな}の{形|かたち}の{山|やま}を{作|つく}り{始|はじ}めた。
+a: こふん
+c: こふん / こぶん / ごふん / こうふん
+en: After seeing an ancient burial mound on a field trip, my little brother began building keyhole-shaped mounds in the sandbox at home.
+note: 「古墳」は、昔の有力者の墓として土をもり上げたもの。「墳」は土をもった墓の意味。
+
+id: g3-b04-046
+kind: bushu
+kanji: 癖
+q: {青|あお}オニは{潔癖|けっぺき}すぎて、{節分|せつぶん}の{豆|まめ}を{一粒|ひとつぶ}ずつ{洗|あら}ってから{投|な}げてもらっている。
+a: 疒
+c: 疒 / 辛 / 尸 / 广
+en: Ao-Oni is so fastidious about cleanliness that the Setsubun beans must be washed one by one before being thrown at it.
+note: 「癖」の部首は「疒（やまいだれ）」。潔癖は、きたないものを極端にきらうこと。
+
+id: g3-b04-047
+kind: goji
+kanji: 募
+q: {弟|おとうと}は{雑誌|ざっし}の{懸賞|けんしょう}に{毎週|まいしゅう}{応慕|おうぼ}しているが、{当|あ}たったのは{一度|いちど}だけで、{謎|なぞ}の{木|き}のカエルだった。
+wrong: 慕
+a: 募
+c: 募 / 暮 / 墓 / 模
+en: My little brother enters magazine sweepstakes every week. He has won exactly once: a mysterious wooden frog.
+note: 呼びかけに申しこむのは「応募」。「募」はつのる意味（募集）。「慕」はしたう。
+
+id: g3-b04-048
+kind: okuri
+kanji: 慕
+q: {近所|きんじょ}のカラスは{祖父|そふ}を{師匠|ししょう}として[[シタイ]]、{毎朝|まいあさ}{玄関|げんかん}の{前|まえ}で{待|ま}っている。
+a: 慕い
+c: 慕い / 慕たい / 慕しい / 慕したい
+en: The neighborhood crow reveres Grandpa as its master and waits at the front door every morning.
+note: 「慕う」は、尊敬して心ひかれること。音読みは「ボ」（思慕・敬慕）。
+
+id: g3-b04-049
+kind: kaki
+kanji: 簿
+q: {母|はは}の[[カケイボ]]には、{毎月|まいつき}「{父|ちち}のプラモデル」という{謎|なぞ}の{項目|こうもく}がある。
+a: 家計簿
+c: 家計簿 / 家計募 / 家計模 / 家系簿
+en: Every month, Mom's household ledger contains a mysterious line item: "Dad's plastic models."
+note: 「簿」は、書きこむための帳面（名簿・帳簿）。部首は「竹（たけかんむり）」。
+
+id: g3-b04-050
+kind: yomi
+kanji: 芳
+q: {弟|おとうと}のテストの{結果|けっか}は[[芳しく]]なかったが、{名前|なまえ}の{字|じ}だけは{先生|せんせい}にほめられた。
+a: かんばしく
+c: かんばしく / こうばしく / いさましく / うるわしく
+en: My little brother's test results were less than stellar, but the teacher did praise the handwriting of his name.
+note: 「芳しくない」は、よくない・思わしくないこと。音読みは「ホウ」（芳香）。「香ばしい（こうばしい）」とまちがえやすい。
+
+id: g3-b04-051
+kind: jukugo
+kanji: 邦
+q: {祖父|そふ}は[[邦画]]しか{見|み}ないが、なぜか{必|かなら}ず{字幕|じまく}をつけて{見|み}る。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: Grandpa watches only Japanese films, yet for some reason always turns on the subtitles.
+note: 「邦（日本の）画（映画）」で、上の字が下の字を修飾している。
+
+id: g3-b04-052
+kind: kaki
+kanji: 奉
+q: {青|あお}オニは{地域|ちいき}[[ホウシ]]の{日|ひ}に、{公園|こうえん}のハトの{羽|はね}を{一羽|いちわ}ずつ{整|ととの}えて{回|まわ}った。
+a: 奉仕
+c: 奉仕 / 奉士 / 方仕 / 法仕
+en: On community service day, Ao-Oni went around the park smoothing the feathers of each pigeon, one by one.
+note: 「奉仕」は、人や社会のためにつくすこと。「奉」は「たてまつる」とも読む（奉納）。

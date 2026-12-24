@@ -1,0 +1,521 @@
+# 準2級の問題（担当 b05）
+
+id: p2-b05-001
+kind: kaki
+kanji: 雰
+q: {青|あお}オニが{部屋|へや}に{入|はい}ってきたとたん、{会議|かいぎ}の[[フンイキ]]が{急|きゅう}にお{花見|はなみ}っぽくなった。
+a: 雰囲気
+c: 雰囲気 / 紛囲気 / 噴囲気 / 雰意気
+en: The moment Ao-Oni walked in, the meeting's atmosphere turned suspiciously like a cherry-blossom picnic.
+note: 「雰囲気」はその場にただよう気分。「雰」はほぼこの語で使う。
+
+id: p2-b05-002
+kind: doukun
+kanji: 憤
+q: {金魚|きんぎょ}は{水槽|すいそう}の{水草|みずくさ}が{作|つく}り{物|もの}だと{知|し}って、[[フン]]{慨|がい}した。
+a: 憤
+c: 憤 / 噴 / 奮 / 墳
+en: Upon learning that the water plants in its tank were fake, the goldfish was most indignant.
+note: 「憤慨」はひどく腹を立てること。「憤」は「いきどおる」とも読む（義憤）。
+
+id: p2-b05-003
+kind: bushu
+kanji: 丙
+q: {青|あお}オニのおでん{審査|しんさ}は{甲|こう}・{乙|おつ}・{丙|へい}の{三段階|さんだんかい}で、ちくわぶは{毎年|まいとし}{丙|へい}だ。
+a: 一
+c: 一 / 冂 / 人 / 大
+en: Ao-Oni grades oden on a three-tier scale, and the chikuwabu receives the lowest mark every single year.
+note: 「丙」の部首は「一（いち）」。甲・乙・丙は、ものの順番や等級を表す。
+
+id: p2-b05-004
+kind: yomi
+kanji: 併
+q: {町内|ちょうない}のカラスの{会|かい}とハトの{会|かい}が、ついに[[合併]]した。{新|しん}{会長|かいちょう}はスズメだ。
+a: がっぺい
+c: がっぺい / ごうへい / がっへい / ごうぺい
+en: The neighborhood crow society and pigeon society have finally merged. The new chairman is a sparrow.
+note: 「合併」は二つ以上のものが一つになること。「併」は「あわせる」とも読む（併用・併記）。
+
+id: p2-b05-005
+kind: doukun
+kanji: 塀
+q: {祖父|そふ}は{毎朝|まいあさ}、{近所|きんじょ}の[[ヘイ]]の{上|うえ}にいる{猫|ねこ}に{天気予報|てんきよほう}を{聞|き}いている。
+a: 塀
+c: 塀 / 柄 / 併 / 兵
+en: Every morning, Grandpa consults the cat atop the neighbor's wall for the weather forecast.
+note: 家や土地のさかいにある囲いは「塀」。部首は「土」。
+
+id: p2-b05-006
+kind: kaki
+kanji: 幣
+q: {青|あお}オニの{財布|さいふ}には、[[シヘイ]]の{代|か}わりに{落|お}ち{葉|ば}がきっちり{入|はい}っている。
+a: 紙幣
+c: 紙幣 / 紙弊 / 紙蔽 / 紙併
+en: Ao-Oni's wallet is neatly stocked with fallen leaves instead of banknotes.
+note: 「紙幣」はお札のこと。「幣」はお金の意味（貨幣・造幣）。「弊」と書き分ける。
+
+id: p2-b05-007
+kind: yomi
+kanji: 弊
+q: かくれんぼで{三時間|さんじかん}{鬼|おに}を{続|つづ}けた{青|あお}オニは、すっかり[[疲弊]]した。
+a: ひへい
+c: ひへい / ひかい / ひべい / はへい
+en: After three straight hours of being "it" in hide-and-seek, Ao-Oni was utterly exhausted.
+note: 「疲弊」はひどくつかれて弱ること。「弊」の音読みは「ヘイ」（弊害・旧弊）。
+
+id: p2-b05-008
+kind: okuri
+kanji: 偏
+q: {弟|おとうと}の{給食|きゅうしょく}の{好|この}みは、{揚|あ}げパンに{大|おお}きく[[カタヨッテ]]いる。
+a: 偏って
+c: 偏って / 偏よって / 偏たよって / 偏て
+en: My little brother's school-lunch preferences lean heavily toward fried bread.
+note: 「偏る」はかたよること。音読みは「ヘン」（偏食・偏見）。
+
+id: p2-b05-009
+kind: jukugo
+kanji: 遍
+q: {父|ちち}は「{二度寝|にどね}の{誘惑|ゆうわく}は{人類|じんるい}[[普遍]]のテーマだ」と{言|い}って、{二度寝|にどね}した。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Declaring that the lure of going back to sleep is a universal human theme, Dad went back to sleep.
+note: 「普（あまねく）」も「遍（あまねく）」も、広くゆきわたる意味。似た意味の字を重ねている。
+
+id: p2-b05-010
+kind: yomi
+kanji: 泡
+q: {弟|おとうと}が{三時間|さんじかん}かけた{砂|すな}の{城|しろ}は、{波|なみ}{一回|いっかい}で{水|みず}の[[泡]]となった。
+a: あわ
+c: あわ / うず / しお / つゆ
+en: The sandcastle my brother spent three hours building came to nothing with a single wave.
+note: 「水の泡」は努力がむだになること。音読みは「ホウ」（気泡・発泡）。
+
+id: p2-b05-011
+kind: goji
+kanji: 俸
+q: {招|まね}き{猫|ねこ}は{来年|らいねん}の{年棒|ねんぽう}として、{煮干|にぼ}し{三袋|みふくろ}を{要求|ようきゅう}した。
+wrong: 棒
+a: 俸
+c: 俸 / 奉 / 峰 / 報
+en: For next year's salary, the beckoning cat demanded three bags of dried sardines.
+note: 一年あたりの給料は「年俸」。「俸」は給料の意味（俸給）。「棒」はぼうのこと。
+
+id: p2-b05-012
+kind: okuri
+kanji: 褒
+q: {校長|こうちょう}は{朝礼|ちょうれい}で、{池|いけ}のカエルの{姿勢|しせい}の{良|よ}さを{熱心|ねっしん}に[[ホメタ]]。
+a: 褒めた
+c: 褒めた / 褒た / 褒ほめた / 褒めった
+en: At the morning assembly, the principal earnestly praised the excellent posture of the frog in the pond.
+note: 「褒める」はほめること。音読みは「ホウ」（褒美・褒賞）。
+
+id: p2-b05-013
+kind: bushu
+kanji: 剖
+q: {弟|おとうと}は{自由研究|じゆうけんきゅう}で{大根|だいこん}を{解剖|かいぼう}し、{断面図|だんめんず}を{百枚|ひゃくまい}{描|か}いた。
+a: 刂
+c: 刂 / 立 / 口 / 亠
+en: For his summer science project, my little brother dissected a daikon radish and drew a hundred cross-sections.
+note: 「剖」の部首は右の「刂（りっとう）」。「解剖」は、生物のからだを切りひらいて中を調べること。
+
+id: p2-b05-014
+kind: yomi
+kanji: 紡
+q: {祖母|そぼ}は{毎晩|まいばん}、{猫|ねこ}の{抜|ぬ}け{毛|げ}から{毛糸|けいと}を[[紡いで]]いる。もうすぐ{猫|ねこ}がもう{一匹|いっぴき}できる。
+a: つむいで
+c: つむいで / つないで / かついで / ぬいで
+en: Every night, Grandma spins yarn from the cat's shed fur. Soon she will have enough for a second cat.
+note: 「紡ぐ」は綿や毛をよって糸にすること。音読みは「ボウ」（紡績）。
+
+id: p2-b05-015
+kind: yomi
+kanji: 朴
+q: {青|あお}オニは「なぜ{空|そら}は{青|あお}いのか」という[[素朴]]な{疑問|ぎもん}を、{鏡|かがみ}の{前|まえ}で{口|くち}にした。
+a: そぼく
+c: そぼく / そはく / すぼく / そぼう
+en: Standing before the mirror, Ao-Oni voiced a simple question: why is the sky blue?
+note: 「素朴」は飾りけがなく、ありのままなこと。「朴」の音読みは「ボク」（純朴・質朴）。
+
+id: p2-b05-016
+kind: doukun
+kanji: 僕
+q: {我|わ}が{家|や}の{猫|ねこ}は、{父|ちち}のことを{下|げ}[[ボク]]だと{思|おも}っている。
+a: 僕
+c: 僕 / 撲 / 朴 / 牧
+en: Our cat is under the impression that Dad is its servant.
+note: 「下僕」は召し使いのこと。「僕」は自分をさす「ぼく」にも使う（公僕）。
+
+id: p2-b05-017
+kind: goji
+kanji: 撲
+q: {母|はは}は、{洗濯|せんたく}すると{靴下|くつした}が{片方|かたほう}だけ{消|き}える{現象|げんしょう}の{僕滅|ぼくめつ}を{誓|ちか}った。
+wrong: 僕
+a: 撲
+c: 撲 / 朴 / 牧 / 墨
+en: Mom has vowed to eradicate the phenomenon of socks vanishing one at a time in the wash.
+note: 根こそぎなくすのは「撲滅」。「撲」はうつ意味（打撲・相撲）。
+
+id: p2-b05-018
+kind: yomi
+kanji: 堀
+q: {父|ちち}は{旅行|りょこう}の{許可|きょか}をもらうため、まず{猫|ねこ}を{味方|みかた}につけて{母|はは}の[[外堀]]を{埋|う}めた。
+a: そとぼり
+c: そとぼり / そとほり / がいほり / そとくつ
+en: To secure permission for his trip, Dad began by winning over the cat—filling in the outer moat before approaching Mom.
+note: 「外堀を埋める」は、目的をとげるために、まわりから先に片づけていくこと。「堀」は「ほり」と読む（釣り堀）。
+
+id: p2-b05-019
+kind: yoji
+kanji: 奔
+q: {祖母|そぼ}の{俳句|はいく}は[[自由□放]]すぎて、{季語|きご}が{七|なな}つも{入|はい}っている。
+a: 奔
+c: 奔 / 本 / 奉 / 豊
+en: Grandma's haiku are so free-spirited that each one contains seven seasonal words.
+note: 「自由奔放」は、まわりを気にせず思うままにふるまうこと。「奔」は「ホン」（奔走・出奔）。
+
+id: p2-b05-020
+kind: yomi
+kanji: 麻
+q: {祖父|そふ}は{夏|なつ}になると[[麻]]のスーツを{着|き}て、{金魚|きんぎょ}にだけ{見|み}せびらかす。
+a: あさ
+c: あさ / きぬ / わた / ぬの
+en: Every summer, Grandpa dons a linen suit and shows it off—exclusively to the goldfish.
+note: 「麻」は茎の繊維から布を作る植物。音読みは「マ」（麻酔）。
+
+id: p2-b05-021
+kind: kaki
+kanji: 摩
+q: {兄|あに}と{弟|おとうと}のあいだで、{最後|さいご}のプリンをめぐる[[マサツ]]が{起|お}きている。
+a: 摩擦
+c: 摩擦 / 磨擦 / 魔擦 / 摩察
+en: Friction has broken out between my older and younger brothers over the last pudding.
+note: 「摩擦」はこすれ合うこと。また、意見がぶつかり合うこと。（摩天楼）
+
+id: p2-b05-022
+kind: yoji
+kanji: 磨
+q: {兄|あに}と{弟|おとうと}は{毎晩|まいばん}、どちらが{先|さき}に{寝|ね}つけるかで[[切磋琢□]]している。
+a: 磨
+c: 磨 / 摩 / 魔 / 麻
+en: Every night, my brothers spur each other on in a contest to see who can fall asleep first.
+note: 「切磋琢磨」は、仲間どうしで励まし合い、競い合ってみがきあうこと。「磨」は「みがく」。
+
+id: p2-b05-023
+kind: yomi
+kanji: 抹
+q: {変装|へんそう}は{完璧|かんぺき}だったが、ツノが{帽子|ぼうし}から{出|で}ていることに、{青|あお}オニは[[一抹]]の{不安|ふあん}を{覚|おぼ}えた。
+a: いちまつ
+c: いちまつ / いちまい / ひとまつ / いっさつ
+en: His disguise was flawless, yet Ao-Oni felt a faint unease about his horns poking out of his hat.
+note: 「一抹」はほんの少し。「抹」はこすって消す意味もある（抹消・抹茶）。
+
+id: p2-b05-024
+kind: kaki
+kanji: 岬
+q: カラスは{毎夕|まいゆう}、[[ミサキ]]の{先|さき}で{夕日|ゆうひ}に{向|む}かって{一句|いっく}{詠|よ}む。
+a: 岬
+c: 岬 / 峠 / 崎 / 岸
+en: Every evening, the crow stands at the tip of the cape and composes a haiku to the setting sun.
+note: 「岬」は海につき出た陸地の先。「峠（とうげ）」と書き分ける。
+
+id: p2-b05-025
+kind: goji
+kanji: 銘
+q: {祖父|そふ}の{座右|ざゆう}の{名|めい}は「{昼寝|ひるね}こそ{仕事|しごと}」だ。
+wrong: 名
+a: 銘
+c: 銘 / 命 / 明 / 鳴
+en: Grandpa's personal motto: "Napping is the real work."
+note: いつも心にとめておく言葉は「座右の銘」。（感銘・銘柄）
+
+id: p2-b05-026
+kind: kaki
+kanji: 妄
+q: {弟|おとうと}は{授業中|じゅぎょうちゅう}、{校庭|こうてい}に{円盤|えんばん}が{着陸|ちゃくりく}する[[モウソウ]]で{忙|いそが}しい。
+a: 妄想
+c: 妄想 / 盲想 / 猛想 / 妄相
+en: During class, my little brother is kept busy imagining a flying saucer landing in the schoolyard.
+note: 「妄想」は根拠のないことを思いえがくこと。「妄」はでたらめの意味（妄言）。
+
+id: p2-b05-027
+kind: jukugo
+kanji: 盲
+q: {祖母|そぼ}が{家|いえ}じゅう{探|さが}した{眼鏡|めがね}は、{自分|じぶん}の{頭|あたま}の{上|うえ}という[[盲点]]にあった。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: The glasses Grandma searched the entire house for were in her blind spot: on top of her own head.
+note: 「盲（見えない）→点」で、上の字が下の字を修飾している。「盲点」はうっかり見落としているところ。
+
+id: p2-b05-028
+kind: yomi
+kanji: 耗
+q: {青|あお}オニは{金魚|きんぎょ}とのにらめっこで、{一日分|いちにちぶん}の{体力|たいりょく}を[[消耗]]した。
+a: しょうもう
+c: しょうもう / しょうこう / しょうぼう / しょうも
+en: A staring contest with the goldfish used up a whole day's worth of Ao-Oni's stamina.
+note: 「消耗」は使ってへらすこと。「耗」は「モウ」のほか「コウ」とも読む（摩耗）。
+
+id: p2-b05-029
+kind: kaki
+kanji: 厄
+q: {父|ちち}が{連|つ}れて{帰|かえ}ったオウムは{母|はは}の{口癖|くちぐせ}ばかり{覚|おぼ}えて、なかなか[[ヤッカイ]]だ。
+a: 厄介
+c: 厄介 / 役介 / 厄界 / 約介
+en: The parrot Dad brought home has learned nothing but Mom's pet phrases. It is quite a nuisance.
+note: 「厄介」は手数がかかってめんどうなこと。「厄」はわざわいの意味（厄年・災厄）。
+
+id: p2-b05-030
+kind: kaki
+kanji: 愉
+q: {校長|こうちょう}の{誕生会|たんじょうかい}で、カエルの{合唱団|がっしょうだん}が[[ユカイ]]な{歌|うた}を{三時間|さんじかん}{歌|うた}い{続|つづ}けた。
+a: 愉快
+c: 愉快 / 諭快 / 癒快 / 輸快
+en: At the principal's birthday party, a frog choir sang a jolly tune for three hours straight.
+note: 「愉快」は楽しく気持ちがよいこと。（愉悦）
+
+id: p2-b05-031
+kind: yomi
+kanji: 諭
+q: {泣|な}きわめく{兄|あに}を、{金魚|きんぎょ}は{泡|あわ}を{一|ひと}つ{吐|は}いて{静|しず}かに[[諭した]]。
+a: さとした
+c: さとした / ただした / とかした / ゆした
+en: As my brother wailed, the goldfish blew a single bubble and quietly reasoned with him.
+note: 「諭す」は道理を言い聞かせること。音読みは「ユ」（教諭・説諭）。
+
+id: p2-b05-032
+kind: jukugo
+kanji: 癒
+q: {転|ころ}んだカエルのすり{傷|きず}は、{校長|こうちょう}の{長|なが}い{励|はげ}ましの{言葉|ことば}だけで[[治癒]]した。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: The frog's scrape healed on nothing but the principal's lengthy words of encouragement.
+note: 「治（なおる）」も「癒（いえる）」も、病気やけがが治る意味。似た意味の字を重ねている。
+
+id: p2-b05-033
+kind: yoji
+kanji: 唯
+q: {兄|あに}の{寝癖|ねぐせ}は{毎朝|まいあさ}ちがう{形|かたち}で、まさに[[□一無二]]の{芸術|げいじゅつ}だ。
+a: 唯
+c: 唯 / 維 / 遺 / 委
+en: My brother's bed hair takes a different shape every morning—truly a one-of-a-kind work of art.
+note: 「唯一無二」は、ただ一つだけでほかにないこと。「唯」は「ユイ」と読む。
+
+id: p2-b05-034
+kind: yomi
+kanji: 悠
+q: {遅刻|ちこく}{寸前|すんぜん}なのに、{兄|あに}は[[悠長]]に{盆栽|ぼんさい}の{手入|てい}れをしている。
+a: ゆうちょう
+c: ゆうちょう / ゆうなが / しゅうちょう / ゆちょう
+en: On the verge of being late, my brother is leisurely tending his bonsai.
+note: 「悠長」は、のんびりして気が長いこと。（悠然・悠久）
+
+id: p2-b05-035
+kind: kaki
+kanji: 猶
+q: {夏休|なつやす}みの{宿題|しゅくだい}について、{弟|おとうと}は{母|はは}に{三日|みっか}の[[ユウヨ]]を{願|ねが}い{出|で}た。{八月|はちがつ}{三十一日|さんじゅういちにち}の{夜|よる}に。
+a: 猶予
+c: 猶予 / 猶余 / 優予 / 有予
+en: My brother requested a three-day grace period on his summer homework. On the night of August 31st.
+note: 「猶予」は、決められた日時を先にのばすこと。
+
+id: p2-b05-036
+kind: taigi
+kanji: 裕
+given: 裕福
+relation: 反対
+q: {裕福|ゆうふく}だったカエルは、{全財産|ぜんざいさん}で{金|きん}のハエたたきを{買|か}い、{一晩|ひとばん}で[[□□]]になった。
+a: 貧乏
+c: 貧乏 / 富裕 / 豊富 / 潤沢
+en: The once-wealthy frog spent its entire fortune on a golden flyswatter and became poor overnight.
+note: 「裕福（豊かでお金がある）」の反対は「貧乏」。（余裕）
+
+id: p2-b05-037
+kind: taigi
+kanji: 融
+given: 融解
+relation: 反対
+q: {冷凍庫|れいとうこ}を{何度|なんど}も{開|あ}け{閉|し}めされた{青|あお}オニのアイスは、{融解|ゆうかい}と[[□□]]をくり{返|かえ}して{謎|なぞ}の{塊|かたまり}になった。
+a: 凝固
+c: 凝固 / 溶解 / 解凍 / 分解
+en: After countless trips in and out of the freezer, Ao-Oni's ice cream melted and solidified again and again until it became a mysterious lump.
+note: 「融解（とける）」の反対は「凝固（かたまる）」。（融通・金融）
+
+id: p2-b05-038
+kind: yomi
+kanji: 庸
+q: {父|ちち}は「{何事|なにごと}も[[中庸]]が{大切|たいせつ}だ」と{言|い}いながら、ケーキを{三|みっ}つ{食|た}べた。
+a: ちゅうよう
+c: ちゅうよう / ちゅうこう / ちゅうよ / なかよう
+en: "Moderation in all things," said Dad, while eating three slices of cake.
+note: 「中庸」は、かたよらず、ほどよいこと。「庸」の音読みは「ヨウ」（凡庸）。
+
+id: p2-b05-039
+kind: kaki
+kanji: 窯
+q: {青|あお}オニは[[カマモト]]で、ツノの{形|かたち}をした{湯|ゆ}のみを{特注|とくちゅう}した。
+a: 窯元
+c: 窯元 / 釜元 / 鎌元 / 窪元
+en: At the pottery workshop, Ao-Oni had a teacup custom-made in the shape of his horn.
+note: 「窯元」は焼き物を窯で焼いて作るところ。「窯」は「ヨウ」とも読む（窯業）。「釜」はご飯をたく道具。
+
+id: p2-b05-040
+kind: kaki
+kanji: 羅
+q: {兄|あに}は{近所|きんじょ}の{自動販売機|じどうはんばいき}をすべて[[モウラ]]した{地図|ちず}を、{誰|だれ}にも{頼|たの}まれずに{作|つく}った。
+a: 網羅
+c: 網羅 / 綱羅 / 網裸 / 網螺
+en: Unasked by anyone, my brother produced a map covering every vending machine in the neighborhood.
+note: 「網羅」は残らず集めること。（羅列・羅針盤）
+
+id: p2-b05-041
+kind: bushu
+kanji: 酪
+q: {酪農家|らくのうか}の{祖父|そふ}は、{牛|うし}たちに{毎朝|まいあさ}{演歌|えんか}を{聞|き}かせている。
+a: 酉
+c: 酉 / 各 / 口 / 夂
+en: Grandpa, a dairy farmer, plays enka ballads for his cows every morning.
+note: 「酪」の部首は「酉（とりへん）」。酪農は、牛などを飼って乳や乳製品をとる仕事。
+
+id: p2-b05-042
+kind: bushu
+kanji: 痢
+q: {青|あお}オニはかき{氷|ごおり}を{十杯|じゅっぱい}{食|た}べても{下痢|げり}をしない、{鉄|てつ}の{胃袋|いぶくろ}の{持|も}ち{主|ぬし}だ。
+a: 疒
+c: 疒 / 广 / 禾 / 刂
+en: Ao-Oni can eat ten bowls of shaved ice without the slightest stomach trouble. He has a stomach of iron.
+note: 「痢」の部首は「疒（やまいだれ）」。病気に関係する字につく。
+
+id: p2-b05-043
+kind: yomi
+kanji: 履
+q: カラスは[[履歴]]{書|しょ}の{特技|とくぎ}の{欄|らん}に「{光|ひか}り{物|もの}{集|あつ}め」と{書|か}いた。
+a: りれき
+c: りれき / ふくれき / りえき / ふれき
+en: In the "special skills" section of its résumé, the crow wrote: "Collecting shiny things."
+note: 「履歴」はこれまでの経歴。「履」は「はく」とも読む（履物）。
+
+id: p2-b05-044
+kind: yomi
+kanji: 柳
+q: {母|はは}の{長|なが}いお{説教|せっきょう}を、{父|ちち}は[[柳]]に{風|かぜ}と{受|う}け{流|なが}している。
+a: やなぎ
+c: やなぎ / かえで / すぎ / やぶ
+en: Dad lets Mom's long lectures pass through him like wind through a willow.
+note: 「柳に風」は、さからわずにうまく受け流すこと。音読みは「リュウ」（川柳）。
+
+id: p2-b05-045
+kind: yoji
+kanji: 竜
+q: {兄|あに}の{新年|しんねん}の{抱負|ほうふ}は{毎年|まいとし}[[□頭蛇尾]]で、{一月|いちがつ}{二日|ふつか}にはもう{終|お}わっている。
+a: 竜
+c: 竜 / 流 / 立 / 柳
+en: Every year, my brother's New Year's resolutions begin with a roar and end with a whimper—by January 2nd.
+note: 「竜頭蛇尾」は、はじめは勢いがよいが、終わりはふるわないこと。「竜」は「たつ」とも読む（竜巻）。
+
+id: p2-b05-046
+kind: yomi
+kanji: 硫
+q: {温泉|おんせん}から{上|あ}がった{青|あお}オニは、{三日間|みっかかん}ほのかに[[硫黄]]のにおいがした。
+a: いおう
+c: いおう / りゅうおう / ゆおう / いこう
+en: After his hot-spring bath, Ao-Oni smelled faintly of sulfur for three days.
+note: 「硫黄」は特別な読み方。「硫」の音読みは「リュウ」（硫酸）。
+
+id: p2-b05-047
+kind: yomi
+kanji: 虜
+q: {祖母|そぼ}は{一口|ひとくち}{食|た}べたとたん、{駄菓子屋|だがしや}のきなこ{棒|ぼう}の[[虜]]になった。
+a: とりこ
+c: とりこ / とりい / とらえ / ほとり
+en: One bite was all it took: Grandma became a captive of the candy shop's kinako sticks.
+note: 「虜」は心をうばわれた状態。音読みは「リョ」（捕虜）。
+
+id: p2-b05-048
+kind: jukugo
+kanji: 涼
+q: {町内|ちょうない}の[[納涼]]{祭|まつ}りで、{校長|こうちょう}はなぜか{雪|ゆき}だるまの{着|き}ぐるみを{着|き}ていた。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: At the neighborhood summer evening festival, the principal was, for some reason, dressed as a snowman.
+note: 「涼を納める（とり入れる）」で、下の字が上の字の目的語になっている。「涼」は「すずしい」とも読む。
+
+id: p2-b05-049
+kind: kaki
+kanji: 僚
+q: {父|ちち}の[[ドウリョウ]]は、{会社|かいしゃ}の{観葉植物|かんようしょくぶつ}に{毎朝|まいあさ}{名前|なまえ}で{呼|よ}びかけているらしい。
+a: 同僚
+c: 同僚 / 同寮 / 同療 / 同了
+en: Apparently Dad's coworker greets each of the office's potted plants by name every morning.
+note: 「同僚」は同じ職場の仲間。（官僚・閣僚）
+
+id: p2-b05-050
+kind: doukun
+kanji: 寮
+q: {兄|あに}が{入|はい}った{学生|がくせい}[[リョウ]]には、{門限|もんげん}をきちんと{守|まも}るカラスが{住|す}みついている。
+a: 寮
+c: 寮 / 僚 / 療 / 涼
+en: The student dormitory my brother moved into is home to a crow that strictly observes curfew.
+note: 「寮」は学生や社員が共同で暮らす建物（寮生・独身寮）。
+
+id: p2-b05-051
+kind: kaki
+kanji: 倫
+q: {青|あお}オニは{節分|せつぶん}の{豆|まめ}まきについて、[[リンリ]]{的|てき}に{問題|もんだい}があると{訴|うった}えた。
+a: 倫理
+c: 倫理 / 輪理 / 論理 / 林理
+en: Ao-Oni has raised ethical concerns about the bean-throwing ritual of Setsubun.
+note: 「倫理」は人として守るべき道。（人倫・倫理観）
+
+id: p2-b05-052
+kind: kaki
+kanji: 累
+q: {祖父|そふ}が{電車|でんしゃ}に{置|お}き{忘|わす}れた{傘|かさ}は、[[ルイケイ]]で{三百本|さんびゃっぽん}を{超|こ}えた。
+a: 累計
+c: 累計 / 塁計 / 類計 / 涙計
+en: The umbrellas Grandpa has left on trains now exceed three hundred in total.
+note: 「累計」は全部を合計すること。「累」は重なる意味（累積・累進）。
+
+id: p2-b05-053
+kind: kaki
+kanji: 塁
+q: {九回裏|きゅうかいうら}{二死|にし}[[マンルイ]]、{打席|だせき}に{立|た}ったのはカエルだった。
+a: 満塁
+c: 満塁 / 満累 / 満涙 / 万塁
+en: Bottom of the ninth, two outs, bases loaded—and stepping up to the plate was a frog.
+note: 「満塁」はすべての塁にランナーがいること。（本塁・盗塁）
+
+id: p2-b05-054
+kind: okuri
+kanji: 戻
+q: {家出|いえで}した{猫|ねこ}は、{晩|ばん}ごはんの{時間|じかん}にだけ{家|いえ}に[[モドッテ]]くる。
+a: 戻って
+c: 戻って / 戻どって / 戻もどって / 戻て
+en: The cat that ran away from home returns only at dinnertime.
+note: 「戻る」はもとの所に帰ること。音読みは「レイ」（返戻）。
+
+id: p2-b05-055
+kind: bushu
+kanji: 鈴
+q: {青|あお}オニはツノに{風鈴|ふうりん}をつるして、{夏|なつ}を{全身|ぜんしん}で{表現|ひょうげん}している。
+a: 金
+c: 金 / 令 / 人 / 卩
+en: Ao-Oni hangs a wind chime from his horn, expressing summer with his entire being.
+note: 「鈴」の部首は「金（かねへん）」。「鈴」は「すず」とも読む。
+
+id: p2-b05-056
+kind: okuri
+kanji: 賄
+q: {祖母|そぼ}は{年金|ねんきん}で、{庭|にわ}に{来|く}るスズメ{三十羽|さんじゅうわ}の{食費|しょくひ}を[[マカナッテ]]いる。
+a: 賄って
+c: 賄って / 賄なって / 賄かなって / 賄て
+en: Out of her pension, Grandma covers the food budget for the thirty sparrows that visit her garden.
+note: 「賄う」は必要なお金や物を用意すること。音読みは「ワイ」（収賄）。
+
+id: p2-b05-057
+kind: bushu
+kanji: 枠
+q: {父|ちち}は{窓枠|まどわく}に、カラス{専用|せんよう}の{小|ちい}さな{座布団|ざぶとん}を{置|お}いている。
+a: 木
+c: 木 / 九 / 十 / 亠
+en: Dad keeps a tiny cushion on the window frame, reserved exclusively for crows.
+note: 「枠」の部首は「木（きへん）」。「枠」は日本で作られた字（国字）。

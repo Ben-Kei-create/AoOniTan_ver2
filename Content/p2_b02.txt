@@ -1,0 +1,548 @@
+# 準2級の問題（追加分 b02）
+
+id: p2-b02-001
+kind: yoji
+kanji: 剛
+q: {祖父|そふ}は[[質実□健]]をモットーに、{真冬|まふゆ}でも{半|はん}ズボンで{雪|ゆき}だるまと{握手|あくしゅ}する。
+a: 剛
+c: 剛 / 豪 / 強 / 業
+en: Living by the motto "simple and sturdy," Grandpa shakes hands with snowmen in shorts, even in midwinter.
+note: 「質実剛健」は、飾り気がなくまじめで、心も体も強くたくましいこと。「剛」は「つよい・かたい」意味（剛健・剛直）。
+
+id: p2-b02-002
+kind: kaki
+kanji: 酷
+q: {父|ちち}の{寝顔|ねがお}は、{玄関|げんかん}に{置|お}いてあるカエルの{置物|おきもの}に[[コクジ]]している。
+a: 酷似
+c: 酷似 / 告似 / 黒似 / 刻似
+en: Dad's sleeping face bears a striking resemblance to the frog figurine by the front door.
+note: 「酷似」はひどくよく似ていること。「酷」は「むごい・はなはだしい」意味（残酷・酷暑）。
+
+id: p2-b02-003
+kind: yomi
+kanji: 昆
+q: {弟|おとうと}は{夏休|なつやす}みの{自由研究|じゆうけんきゅう}で、[[昆虫]]に{敬語|けいご}を{教|おし}えている。
+a: こんちゅう
+c: こんちゅう / こんじゅう / かんちゅう / こんちょう
+en: For his summer research project, my little brother is teaching insects to use honorific speech.
+note: 「昆虫」は虫のなかま。「昆」は「コン」と読む（昆布）。
+
+id: p2-b02-004
+kind: okuri
+kanji: 唆
+q: {弟|おとうと}はカラスに[[ソソノカサレテ]]、{給食|きゅうしょく}のパンをベランダに{一列|いちれつ}に{並|なら}べた。
+a: 唆されて
+c: 唆されて / 唆のかされて / 唆かされて / 唆そのかされて
+en: Egged on by a crow, my little brother lined up his school-lunch bread in a neat row on the balcony.
+note: 「唆す（そそのかす）」は、その気になるようにさそいかけること。音読みは「サ」（示唆）。
+
+id: p2-b02-005
+kind: jukugo
+kanji: 詐
+q: カラスが{光|ひか}るビー{玉|だま}を「ダイヤです」と{言|い}って{売|う}りに{来|き}た。{完全|かんぜん}に[[詐欺]]だ。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: A crow came by trying to sell a shiny marble, insisting it was a diamond. A total scam.
+note: 「詐（いつわる）」も「欺（あざむく）」も、だますという似た意味の字。
+
+id: p2-b02-006
+kind: yoji
+kanji: 砕
+q: {父|ちち}は{町内会|ちょうないかい}の{綱引|つなひ}き{大会|たいかい}のため、[[粉骨□身]]の{覚悟|かくご}で{庭|にわ}の{柿|かき}の{木|き}と{練習|れんしゅう}している。
+a: 砕
+c: 砕 / 細 / 際 / 採
+en: For the neighborhood tug-of-war, Dad is training against the persimmon tree in the yard, prepared to give it everything he has.
+note: 「粉骨砕身」は、骨を粉にし身を砕くほど力のかぎりつくすこと。「砕」は「くだく・くだける」と読む。
+
+id: p2-b02-007
+kind: yomi
+kanji: 宰
+q: {祖母|そぼ}は、{会員|かいいん}が{金魚|きんぎょ}だけの{俳句|はいく}の{会|かい}を[[主宰]]している。
+a: しゅさい
+c: しゅさい / しゅざい / しゅうさい / しゅさつ
+en: Grandma presides over a haiku society whose only members are goldfish.
+note: 「主宰」は、中心となって会などをまとめること。「宰」は「サイ」と読む（宰相）。
+
+id: p2-b02-008
+kind: doukun
+kanji: 栽
+q: {父|ちち}は{毎朝|まいあさ}、{盆|ぼん}[[サイ]]に{天気予報|てんきよほう}を{読|よ}み{聞|き}かせている。
+a: 栽
+c: 栽 / 斎 / 裁 / 載
+en: Every morning, Dad reads the weather forecast aloud to his bonsai.
+note: 「盆栽」は鉢で育てて形を楽しむ木。「栽」は植物を植えて育てる意味（栽培）。「裁」は布をたつ（裁縫）、「載」はのせる（掲載）。
+
+id: p2-b02-009
+kind: doukun
+kanji: 斎
+q: {兄|あに}は「{書|しょ}[[サイ]]で{考|かんが}えごとをする」と{言|い}って{押|お}し{入|い}れに{入|はい}り、{三分|さんぷん}で{寝息|ねいき}を{立|た}てた。
+a: 斎
+c: 栽 / 斎 / 裁 / 載
+en: Announcing he would ponder things in his study, my big brother climbed into the closet and was snoring within three minutes.
+note: 「書斎」は本を読んだり書きものをしたりする部屋。「斎」は「サイ」と読む（斎場）。
+
+id: p2-b02-010
+kind: kaki
+kanji: 索
+q: {祖母|そぼ}は「{孫|まご}が{喜|よろこ}ぶプレゼント」を[[ケンサク]]して、なぜか{特大|とくだい}の{木魚|もくぎょ}を{注文|ちゅうもん}した。
+a: 検索
+c: 検索 / 検策 / 険索 / 献索
+en: Grandma searched online for "gifts grandkids will love" and, for some reason, ordered an extra-large wooden temple drum.
+note: 「検索」は調べてさがし出すこと。「索」はさがし求める意味（模索・索引）。
+
+id: p2-b02-011
+kind: yomi
+kanji: 酢
+q: {祖父|そふ}は{健康|けんこう}のために{毎朝|まいあさ}[[酢]]を{飲|の}み、{毎朝|まいあさ}むせている。
+a: す
+c: す / さく / しゅ / そ
+en: For his health, Grandpa drinks vinegar every morning. And every morning, he chokes on it.
+note: 「酢」は訓読みで「す」。音読みは「サク」（酢酸）。
+
+id: p2-b02-012
+kind: yomi
+kanji: 桟
+q: {青|あお}オニは{毎朝|まいあさ}[[桟橋]]の{先|さき}に{立|た}って、カモメと{朝|あさ}のあいさつを{交|か}わす。
+a: さんばし
+c: さんばし / せんばし / ざんばし / さんきょう
+en: Every morning, Ao-Oni stands at the end of the pier and exchanges morning greetings with the seagulls.
+note: 「桟橋」は船をつけるために水の上につき出した足場。「桟」は「サン」と読む（桟敷）。
+
+id: p2-b02-013
+kind: yomi
+kanji: 傘
+q: {近所|きんじょ}のカラスはみな、{電柱|でんちゅう}の{上|うえ}にいる{大|おお}ガラスの[[傘下]]にある。
+a: さんか
+c: さんか / かさした / さんげ / かさか
+en: Every crow in the neighborhood falls under the umbrella of the big crow atop the utility pole.
+note: 「傘下」は、大きな勢力の下にあること。「傘」は訓読みで「かさ」。
+
+id: p2-b02-014
+kind: kaki
+kanji: 肢
+q: {兄|あに}の{夕食|ゆうしょく}の[[センタクシ]]は、カレーか{大盛|おおも}りカレーしかない。
+a: 選択肢
+c: 選択肢 / 選択枝 / 選択支 / 選択氏
+en: My big brother's dinner options are limited to curry or a large curry.
+note: 「選択肢」は、選ぶための答えの候補。「肢」は手足の意味（四肢・肢体）。「枝」と書かないように。
+
+id: p2-b02-015
+kind: yomi
+kanji: 嗣
+q: {殿様|とのさま}ガエルには[[嗣子]]がおらず、{池|いけ}の{跡継|あとつ}ぎはオタマジャクシの{投票|とうひょう}で{決|き}まった。
+a: しし
+c: しし / ちし / じし / しじ
+en: Lord Frog had no heir, so his successor at the pond was chosen by a vote of the tadpoles.
+note: 「嗣子」は家をつぐ子、あとつぎ。「嗣」は「シ」と読む（後嗣）。
+
+id: p2-b02-016
+kind: yomi
+kanji: 賜
+q: {全校集会|ぜんこうしゅうかい}で、{校長先生|こうちょうせんせい}から{世界一|せかいいち}{長|なが}いお{言葉|ことば}を[[賜った]]。
+a: たまわった
+c: たまわった / うけたまわった / たまった / さずかった
+en: At the school assembly, we were bestowed with the world's longest words of wisdom by the principal.
+note: 「賜る」は目上の人からいただくこと。音読みは「シ」（下賜・賜杯）。
+
+id: p2-b02-017
+kind: bushu
+kanji: 璽
+q: {弟|おとうと}は{消|け}しゴムで{作|つく}ったはんこを「{国璽|こくじ}」と{呼|よ}び、{宿題|しゅくだい}のプリントにだけ{押|お}している。
+a: 玉
+c: 玉 / 一 / 冂 / 爻
+en: My little brother calls his eraser-carved stamp "the Great Seal of State" and presses it only on his homework sheets.
+note: 「璽」の部首は下の「玉（たま）」。「国璽」は国のしるしとしておす印。
+
+id: p2-b02-018
+kind: jukugo
+kanji: 漆
+q: {夜|よる}のカラスは[[漆黒]]すぎて、{鳴|な}くまでだれも{気|き}づかない。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: A crow at night is so jet-black that no one notices it until it caws.
+note: 「漆（うるし）のように黒い」で、上の字が下の字を修飾している。
+
+id: p2-b02-019
+kind: okuri
+kanji: 遮
+q: {校長先生|こうちょうせんせい}の{長話|ながばなし}を、{一羽|いちわ}のカラスの{鳴|な}き{声|ごえ}が[[サエギッタ]]。
+a: 遮った
+c: 遮った / 遮ぎった / 遮えぎった / 遮さった
+en: The principal's endless speech was interrupted by the caw of a single crow.
+note: 「遮る（さえぎる）」は、間に入ってじゃまをすること。音読みは「シャ」（遮断）。
+
+id: p2-b02-020
+kind: yoji
+kanji: 蛇
+q: {兄|あに}の{夏休|なつやす}みの{計画|けいかく}は{毎年|まいとし}[[竜頭□尾]]で、{初日|しょにち}の{寝坊|ねぼう}で{終|お}わる。
+a: 蛇
+c: 蛇 / 打 / 舵 / 駄
+en: Every year, my big brother's summer vacation plans start with a bang and end with oversleeping on day one.
+note: 「竜頭蛇尾」は、始めはいきおいがよいが終わりはふるわないこと。「蛇」は「へび」、音読みは「ジャ・ダ」。
+
+id: p2-b02-021
+kind: yoji
+kanji: 酌
+q: {宿題|しゅくだい}を{犬|いぬ}が{食|た}べたという{弟|おとうと}の{言|い}い{分|ぶん}に、{先生|せんせい}は[[情状□量]]の{余地|よち}を{認|みと}めなかった。
+a: 酌
+c: 酌 / 借 / 尺 / 釈
+en: The teacher found no extenuating circumstances in my little brother's claim that the dog ate his homework.
+note: 「情状酌量」は、事情をくみとって罰などを軽くすること。「酌」は「くむ」とも読む（晩酌）。
+
+id: p2-b02-022
+kind: yomi
+kanji: 爵
+q: {祖母|そぼ}は[[男爵]]いもを{一個|いっこ}ずつ「{閣下|かっか}」と{呼|よ}んでいる。
+a: だんしゃく
+c: だんしゃく / なんしゃく / だんじゃく / おとこしゃく
+en: Grandma addresses each of her Baron potatoes as "Your Excellency."
+note: 「男爵」は昔の貴族の位のひとつ。「爵」は「シャク」と読む（爵位・伯爵）。
+
+id: p2-b02-023
+kind: kaki
+kanji: 珠
+q: カエルが{池|いけ}の{底|そこ}から{拾|ひろ}ってきた[[シンジュ]]は、ただのビー{玉|だま}だった。
+a: 真珠
+c: 真珠 / 真殊 / 新珠 / 神珠
+en: The pearl the frog retrieved from the bottom of the pond turned out to be an ordinary marble.
+note: 「珠」は丸い玉の意味（珠玉・数珠）。「殊」（特殊）と書き分ける。
+
+id: p2-b02-024
+kind: yomi
+kanji: 儒
+q: {祖父|そふ}は[[儒学]]の{分厚|ぶあつ}い{本|ほん}を{枕|まくら}にして、{昼寝|ひるね}するのが{日課|にっか}だ。
+a: じゅがく
+c: じゅがく / じゅうがく / ぶがく / にゅがく
+en: Grandpa's daily routine is a nap, using a thick volume of Confucian studies as his pillow.
+note: 「儒学」は孔子の教えをもとにした学問。「儒」は「ジュ」と読む（儒教）。
+
+id: p2-b02-025
+kind: yomi
+kanji: 囚
+q: {水槽|すいそう}の{金魚|きんぎょ}は、{自分|じぶん}のことを[[囚人]]だと{思|おも}ったことが{一度|いちど}もないらしい。
+a: しゅうじん
+c: しゅうじん / しゅじん / とらわれびと / しゅうにん
+en: The goldfish in the tank has apparently never once thought of itself as a prisoner.
+note: 「囚人」はとらえられて牢に入れられている人。「囚」は「シュウ」と読む。
+
+id: p2-b02-026
+kind: doukun
+kanji: 臭
+q: {兄|あに}の{靴下|くつした}が[[ニオ]]うので、{金魚|きんぎょ}が{水草|みずくさ}の{陰|かげ}に{隠|かく}れた。
+a: 臭
+c: 臭 / 匂 / 似 / 煮
+en: My big brother's socks smelled so bad that the goldfish hid behind the waterweed.
+note: いやなにおいは「臭う」、よいかおりは「匂う」。「臭」は「くさい」とも読む。
+
+id: p2-b02-027
+kind: kaki
+kanji: 愁
+q: {雨|あめ}の{日|ひ}のカエルの{背中|せなか}には、なぜか[[アイシュウ]]がただよっている。
+a: 哀愁
+c: 哀愁 / 哀秋 / 愛愁 / 哀襲
+en: On rainy days, an air of melancholy hangs about the frog's back for some reason.
+note: 「哀愁」は、もの悲しい感じ。「愁」は「うれえる・うれい」とも読む（郷愁）。
+
+id: p2-b02-028
+kind: kaki
+kanji: 酬
+q: {弟|おとうと}は{肩|かた}たたき{一時間|いちじかん}の[[ホウシュウ]]として、{十円|じゅうえん}を{要求|ようきゅう}した。
+a: 報酬
+c: 報酬 / 報州 / 報酒 / 豊酬
+en: As remuneration for one hour of shoulder-tapping, my little brother demanded ten yen.
+note: 「報酬」は働いたことへのお礼。「酬」はむくいる意味（応酬）。
+
+id: p2-b02-029
+kind: bushu
+kanji: 醜
+q: {父|ちち}は{結婚式|けっこんしき}のスピーチで{緊張|きんちょう}のあまり{醜態|しゅうたい}をさらし、{金魚|きんぎょ}の{話|はなし}を{十分|じっぷん}も{続|つづ}けた。
+a: 酉
+c: 酉 / 鬼 / 西 / 厶
+en: Overcome with nerves during his wedding speech, Dad made a spectacle of himself, talking about goldfish for ten whole minutes.
+note: 「醜」の部首は左の「酉（とりへん・ひよみのとり）」。「鬼」ではない。「醜態」はみっともないようす。
+
+id: p2-b02-030
+kind: yomi
+kanji: 汁
+q: このジュースは[[果汁]]{一|いち}パーセントで、{残|のこ}りの{九十九|きゅうじゅうきゅう}パーセントは{夢|ゆめ}でできている。
+a: かじゅう
+c: かじゅう / かしる / かじる / かしゅう
+en: This juice is one percent fruit juice; the remaining ninety-nine percent is made of dreams.
+note: 「果汁」は果物のしぼりじる。「汁」は訓読みで「しる」（みそ汁）。
+
+id: p2-b02-031
+kind: kaki
+kanji: 充
+q: {祖父|そふ}は{昼寝|ひるね}のことを「[[ジュウデン]]」と{呼|よ}び、{一日|いちにち}に{五回|ごかい}する。
+a: 充電
+c: 充電 / 住電 / 充殿 / 銃電
+en: Grandpa calls his naps "recharging," and does it five times a day.
+note: 「充」はみちる・みたす意味（充実・補充）。訓読みは「あてる」。
+
+id: p2-b02-032
+kind: okuri
+kanji: 渋
+q: {兄|あに}は{歯医者|はいしゃ}に{行|い}くのを[[シブッテ]]、{一時間|いちじかん}も{玄関|げんかん}で{靴|くつ}ひもを{結|むす}び{直|なお}していた。
+a: 渋って
+c: 渋って / 渋ぶって / 渋しぶって / 渋ぶて
+en: Reluctant to go to the dentist, my big brother spent a full hour retying his shoelaces at the front door.
+note: 「渋る」は、いやがってなかなかしないこと。「渋い」とも使う。音読みは「ジュウ」（渋滞）。
+
+id: p2-b02-033
+kind: bushu
+kanji: 銃
+q: {青|あお}オニのくしゃみは{銃声|じゅうせい}のように{大|おお}きく、{校庭|こうてい}のハトが{一斉|いっせい}に{飛|と}び{立|た}つ。
+a: 金
+c: 金 / 儿 / 亠 / 厶
+en: Ao-Oni's sneeze is as loud as a gunshot; every pigeon in the schoolyard takes flight at once.
+note: 「銃」の部首は左の「金（かねへん）」。
+
+id: p2-b02-034
+kind: yomi
+kanji: 叔
+q: [[叔母]]は{毎年|まいとし}、{飼|か}っているカメの{名前|なまえ}で{年賀状|ねんがじょう}を{送|おく}ってくる。
+a: おば
+c: おば / おじ / しゅくぼ / そぼ
+en: Every year, my aunt sends New Year's cards under the name of her pet turtle.
+note: 「叔母」は父や母の妹。父や母の姉は「伯母」と書く。「叔」の音読みは「シュク」。
+
+id: p2-b02-035
+kind: yomi
+kanji: 淑
+q: {祖母|そぼ}は「{紳士|しんし}[[淑女]]の{皆様|みなさま}」とあいさつしてから、{金魚|きんぎょ}にえさをやる。
+a: しゅくじょ
+c: しゅくじょ / しゅくにょ / じゅくじょ / しゅうじょ
+en: Grandma opens with "Ladies and gentlemen" before feeding the goldfish.
+note: 「淑女」は、しとやかで品のある女性。「淑」は「シュク」と読む（私淑）。
+
+id: p2-b02-036
+kind: kaki
+kanji: 粛
+q: {校長先生|こうちょうせんせい}が「ご[[セイシュク]]に」と{言|い}った{瞬間|しゅんかん}、{本人|ほんにん}のおなかが{鳴|な}った。
+a: 静粛
+c: 静粛 / 静縮 / 清粛 / 静宿
+en: The instant the principal called for silence, his own stomach growled.
+note: 「静粛」は、しんとしずかにしていること。「粛」はつつしむ意味（自粛・厳粛）。
+
+id: p2-b02-037
+kind: bushu
+kanji: 塾
+q: {青|あお}オニは{塾|じゅく}で、{人間|にんげん}にこわがられない{笑顔|えがお}の{作|つく}り{方|かた}を{習|なら}っている。
+a: 土
+c: 土 / 丸 / 亠 / 子
+en: At cram school, Ao-Oni is learning how to smile without frightening humans.
+note: 「塾」の部首は下の「土（つち）」。
+
+id: p2-b02-038
+kind: kaki
+kanji: 俊
+q: {祖父|そふ}は[[シュンソク]]だが、その{速|はや}さを{見|み}せるのは{特売|とくばい}のチラシを{見|み}たときだけだ。
+a: 俊足
+c: 俊足 / 旬足 / 春足 / 俊速
+en: Grandpa is fleet-footed, but he only displays this speed when he spots a sale flyer.
+note: 「俊足」は足が速いこと。「俊」はすぐれている意味（俊敏・俊才）。
+
+id: p2-b02-039
+kind: yomi
+kanji: 准
+q: {池|いけ}のカエルたちは、{雨|あま}ごいの{条約|じょうやく}をようやく[[批准]]した。
+a: ひじゅん
+c: ひじゅん / ひしゅん / ひじゅう / ひいじゅん
+en: The frogs of the pond have finally ratified the rain-dance treaty.
+note: 「批准」は、結んだ条約を国として最終的に認めること。「准」は「ジュン」と読む（准教授）。
+
+id: p2-b02-040
+kind: bushu
+kanji: 殉
+q: {祖父|そふ}は{盆栽|ぼんさい}への{愛|あい}に{殉|じゅん}じる{覚悟|かくご}で、{台風|たいふう}の{夜|よる}は{鉢|はち}を{抱|だ}いて{寝|ね}た。
+a: 歹
+c: 歹 / 日 / 勹 / 夕
+en: Prepared to give his all for his love of bonsai, Grandpa slept hugging the pot on the night of the typhoon.
+note: 「殉」の部首は左の「歹（がつへん・かばねへん）」。「殉じる」は、あることのために身をささげること。
+
+id: p2-b02-041
+kind: kaki
+kanji: 循
+q: {金魚|きんぎょ}の{水槽|すいそう}の{水|みず}は[[ジュンカン]]しているが、{金魚|きんぎょ}の{考|かんが}えも{同|おな}じところを{回|まわ}っている。
+a: 循環
+c: 循環 / 巡環 / 循還 / 純環
+en: The water in the goldfish tank circulates—and so, it seems, do the goldfish's thoughts.
+note: 「循環」は、ひとまわりしてもとにもどることをくり返すこと。「環」を「還」と書かないように。
+
+id: p2-b02-042
+kind: yomi
+kanji: 庶
+q: {青|あお}オニは{王様|おうさま}ごっこの{最中|さいちゅう}も、{特売|とくばい}の{卵|たまご}が{気|き}になる[[庶民]]だ。
+a: しょみん
+c: しょみん / しゅみん / しょうみん / じょみん
+en: Even in the middle of playing king, Ao-Oni is a commoner at heart, preoccupied with discount eggs.
+note: 「庶民」はふつうの人々。「庶」は「ショ」と読む（庶務）。
+
+id: p2-b02-043
+kind: goji
+kanji: 緒
+q: {祖母|そぼ}の{家|いえ}には、{江戸時代|えどじだい}から{伝|つた}わる{由諸|ゆいしょ}ある{漬物石|つけものいし}がある。
+wrong: 諸
+a: 緒
+c: 緒 / 書 / 署 / 暑
+en: At Grandma's house, there is a pickling stone of distinguished lineage, handed down since the Edo period.
+note: 古くから伝わるいわれは「由緒」。「緒」は「お」とも読む（鼻緒）。「諸」はもろもろ（諸国）。
+
+id: p2-b02-044
+kind: kaki
+kanji: 叙
+q: {三歳|さんさい}の{弟|おとうと}が、クレヨンで[[ジジョデン]]を{書|か}き{始|はじ}めた。
+a: 自叙伝
+c: 自叙伝 / 自序伝 / 自除伝 / 自徐伝
+en: My three-year-old brother has begun writing his autobiography in crayon.
+note: 「自叙伝」は自分の人生を自分で書いたもの。「叙」はのべる意味（叙述）。
+
+id: p2-b02-045
+kind: yomi
+kanji: 升
+q: {一歳|いっさい}の{誕生日|たんじょうび}、{弟|おとうと}は[[一升]]{餅|もち}を{背負|せお}ったまま{一歩|いっぽ}も{動|うご}かずに{眠|ねむ}った。
+a: いっしょう
+c: いっしょう / いちしょう / いっしょ / ひとます
+en: On his first birthday, my little brother fell asleep under his celebratory rice cake without taking a single step.
+note: 「升」は昔の量の単位、または量をはかる「ます」。一升は約1.8リットル。
+
+id: p2-b02-046
+kind: yomi
+kanji: 抄
+q: {役所|やくしょ}で{戸籍|こせき}の[[抄本]]を{頼|たの}んだら、{窓口|まどぐち}の{人|ひと}が{青|あお}オニのツノを{二度見|にどみ}した。
+a: しょうほん
+c: しょうほん / しょほん / さほん / しょうぼん
+en: When Ao-Oni requested an abstract of his family register at city hall, the clerk did a double take at his horns.
+note: 「抄本」は、もとの書類の一部をぬき書きしたもの。「抄」は「ショウ」と読む（抄録）。
+
+id: p2-b02-047
+kind: doukun
+kanji: 肖
+q: {校長室|こうちょうしつ}には{歴代校長|れきだいこうちょう}の[[ショウ]]{像画|ぞうが}と、なぜかカエルの{絵|え}が{一枚|いちまい}かかっている。
+a: 肖
+c: 肖 / 粧 / 抄 / 硝
+en: In the principal's office hang portraits of every past principal—and, for some reason, one painting of a frog.
+note: 「肖像」は人の顔や姿をうつした絵や写真。「肖」はにる意味（不肖）。
+
+id: p2-b02-048
+kind: taigi
+kanji: 尚
+given: 高尚
+relation: 反対
+q: {兄|あに}は{高尚|こうしょう}な{趣味|しゅみ}を{目指|めざ}したが、{三日|みっか}で[[□□]]なダジャレ{集|しゅう}を{作|つく}り{始|はじ}めた。
+a: 低俗
+c: 低俗 / 上品 / 高貴 / 優雅
+en: My big brother aspired to a refined hobby, but within three days he had started compiling a vulgar collection of puns.
+note: 「高尚（上品で程度が高い）」の反対は「低俗（下品で程度が低い）」。「尚」は「ショウ」と読む（尚早）。
+
+id: p2-b02-049
+kind: yomi
+kanji: 宵
+q: まだ[[宵]]の{口|くち}なのに、{祖父|そふ}はもうパジャマで{歯|は}をみがいている。
+a: よい
+c: よい / よる / ゆう / しょう
+en: It's barely evening, yet Grandpa is already brushing his teeth in his pajamas.
+note: 「宵の口」は日が暮れて間もないころ。音読みは「ショウ」（春宵）。
+
+id: p2-b02-050
+kind: kaki
+kanji: 症
+q: {青|あお}オニは「{月曜日|げつようび}になるとツノがかゆくなる」という[[ショウジョウ]]を{訴|うった}えている。
+a: 症状
+c: 症状 / 賞状 / 症条 / 傷状
+en: Ao-Oni complains of a symptom: his horns get itchy every Monday.
+note: 「症状」は病気などのときにあらわれるようす。「症」は病気のようすの意味（重症・炎症）。
+
+id: p2-b02-051
+kind: goji
+kanji: 祥
+q: この{公園|こうえん}は、{祖父|そふ}が{考|かんが}えた「{後|うし}ろ{歩|ある}き{体操|たいそう}」{発症|はっしょう}の{地|ち}である。
+wrong: 症
+a: 祥
+c: 祥 / 詳 / 床 / 昇
+en: This park is the birthplace of Grandpa's invention, "backward-walking calisthenics."
+note: 物事が初めて起こるのは「発祥」。「発症」は病気の症状が出ること。
+
+id: p2-b02-052
+kind: taigi
+kanji: 渉
+given: 干渉
+relation: 反対
+q: {母|はは}は{兄|あに}の{部屋|へや}のそうじには{干渉|かんしょう}するが、{父|ちち}の{盆栽|ぼんさい}には[[□□]]{主義|しゅぎ}だ。
+a: 放任
+c: 放任 / 介入 / 束縛 / 監督
+en: Mom meddles in how my big brother cleans his room, but takes a hands-off approach to Dad's bonsai.
+note: 「干渉（よけいな口出しをする）」の反対は「放任（したいようにさせておく）」。「渉」は「ショウ」と読む（交渉）。
+
+id: p2-b02-053
+kind: kaki
+kanji: 紹
+q: {転校初日|てんこうしょにち}、{青|あお}オニは{自己|じこ}[[ショウカイ]]で「{好|す}きな{食|た}べ{物|もの}は{豆|まめ}です」と{言|い}って{教室|きょうしつ}をざわつかせた。
+a: 紹介
+c: 紹介 / 招介 / 照介 / 紹会
+en: On his first day at the new school, Ao-Oni stirred the classroom by saying, "My favorite food is beans."
+note: 「紹介」は人や物を知らせ、引き合わせること。
+
+id: p2-b02-054
+kind: jukugo
+kanji: 訟
+q: カエルたちは、{池|いけ}に{石|いし}を{投|な}げこむ{弟|おとうと}を{相手|あいて}に[[訴訟]]を{起|お}こす{準備|じゅんび}をしている。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: The frogs are preparing to file a lawsuit against my little brother for throwing stones into their pond.
+note: 「訴（うったえる）」も「訟（うったえる）」も似た意味の字。
+
+id: p2-b02-055
+kind: bushu
+kanji: 硝
+q: {祖母|そぼ}の{家|いえ}の{戸棚|とだな}には、{明治時代|めいじじだい}の{硝子|がらす}でできた{金魚鉢|きんぎょばち}が{飾|かざ}ってある。
+a: 石
+c: 石 / 月 / 小 / 口
+en: In Grandma's cupboard, there is a goldfish bowl made of Meiji-era glass on display.
+note: 「硝」の部首は左の「石（いしへん）」。「硝子」は「ガラス」と読む。
+
+id: p2-b02-056
+kind: doukun
+kanji: 粧
+q: {雪|ゆき}が{積|つ}もり、{校庭|こうてい}のタヌキの{置物|おきもの}がうっすらと{化|け}[[ショウ]]をした。
+a: 粧
+c: 肖 / 粧 / 抄 / 硝
+en: Snow settled overnight, and the raccoon-dog statue in the schoolyard wore a light dusting of makeup.
+note: 「化粧」は顔などを美しくよそおうこと。「粧」はよそおう意味。
+
+id: p2-b02-057
+kind: yomi
+kanji: 詔
+q: {青|あお}オニの{家|いえ}では、{祖母|そぼ}の「おやつにしましょう」が[[詔]]のように{重|おも}い。
+a: みことのり
+c: みことのり / みことば / のりと / おおせ
+en: In Ao-Oni's household, Grandma's "Let's have a snack" carries the weight of an imperial decree.
+note: 「詔」は天皇のおことば。音読みは「ショウ」（詔書）。
+
+id: p2-b02-058
+kind: kaki
+kanji: 奨
+q: {祖父|そふ}は{健康|けんこう}のため、{金魚|きんぎょ}にもラジオ{体操|たいそう}を[[スイショウ]]している。
+a: 推奨
+c: 推奨 / 推将 / 推唱 / 推章
+en: For the sake of health, Grandpa recommends radio calisthenics—even to the goldfish.
+note: 「推奨」はよいものとしてすすめること。「奨」はすすめる意味（奨励・奨学金）。
+
+id: p2-b02-059
+kind: goji
+kanji: 彰
+q: {毎朝|まいあさ}{校門|こうもん}であいさつをするカラスが、{校長先生|こうちょうせんせい}から{表賞|ひょうしょう}された。
+wrong: 賞
+a: 彰
+c: 彰 / 晶 / 唱 / 掌
+en: The crow that greets everyone at the school gate each morning received a commendation from the principal.
+note: よい行いをほめたたえるのは「表彰」。「彰」はあきらかにする意味（顕彰）。
+
+id: p2-b02-060
+kind: okuri
+kanji: 償
+q: {弟|おとうと}は{兄|あに}のプリンを{食|た}べた{罪|つみ}を、{肩|かた}もみ{三十分|さんじゅっぷん}で[[ツグナッタ]]。
+a: 償った
+c: 償った / 償なった / 償ぐなった / 償のった
+en: My little brother atoned for eating his big brother's pudding with thirty minutes of shoulder massage.
+note: 「償う（つぐなう）」は、うめあわせをすること。音読みは「ショウ」（弁償・賠償）。
