@@ -148,21 +148,21 @@ struct HandwritingPad: View {
             image.draw(at: .zero)
         }
         guard let cg = flattened.cgImage else { return "" }
-        return await withCheckedContinuation { continuation in
-            let request = VNRecognizeTextRequest { request, _ in
-                let best = (request.results as? [VNRecognizedTextObservation])?
-                    .compactMap { $0.topCandidates(1).first?.string }
-                    .joined() ?? ""
-                continuation.resume(returning: best)
-            }
-            request.recognitionLevel = .accurate
-            request.recognitionLanguages = ["ja-JP"]
-            request.usesLanguageCorrection = false
-            let handler = VNImageRequestHandler(cgImage: cg, options: [:])
-            DispatchQueue.global(qos: .userInitiated).async {
-                do { try handler.perform([request]) } catch { continuation.resume(returning: "") }
-            }
-        }
+        return await Task.detached(priority: .userInitiated) {
+            Self.readText(cg)
+        }.value
+    }
+
+    nonisolated private static func readText(_ cg: CGImage) -> String {
+        let request = VNRecognizeTextRequest()
+        request.recognitionLevel = .accurate
+        request.recognitionLanguages = ["ja-JP"]
+        request.usesLanguageCorrection = false
+        let handler = VNImageRequestHandler(cgImage: cg, options: [:])
+        do { try handler.perform([request]) } catch { return "" }
+        return (request.results ?? [])
+            .compactMap { $0.topCandidates(1).first?.string }
+            .joined()
     }
 }
 
@@ -183,7 +183,10 @@ private struct CanvasView: UIViewRepresentable {
     }
 
     func updateUIView(_ canvas: PKCanvasView, context: Context) {
-        if canvas.drawing != drawing { canvas.drawing = drawing }
+        // 「書きなおす」で空にしたときだけ反映する
+        if drawing.strokes.isEmpty && !canvas.drawing.strokes.isEmpty {
+            canvas.drawing = drawing
+        }
     }
 
     func makeCoordinator() -> Coordinator { Coordinator(drawing: $drawing) }

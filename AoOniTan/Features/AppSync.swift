@@ -1,4 +1,4 @@
-import Foundation
+import SwiftUI
 
 /// ウィジェットと夜の通知を、いまの記録にそろえる。
 /// アプリを開いたとき・今日の青オニ戦を終えたとき・級や通知の設定を変えたときに呼ぶ。
@@ -19,5 +19,3 @@ enum AppSync {
         return ShareImage.render(record: record, streak: store.currentStreak(), nickname: store.nickname, featured: featured)
     }
 }
-
-import SwiftUI

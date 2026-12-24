@@ -47,7 +47,11 @@ enum WidgetBridge {
             doneToday: record != nil,
             score: record?.score,
             kindTitle: first?.kind.title ?? "",
-            instruction: first?.instruction ?? "",
+            instruction: {
+                guard let q = first else { return "" }
+                if q.kind == .bushu, let k = q.kanji { return "「\(k)」の部首は？" }
+                return q.instruction
+            }(),
             sentence: sentence
         )
         if let data = try? JSONEncoder().encode(snapshot) {

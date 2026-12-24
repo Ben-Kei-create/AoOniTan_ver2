@@ -57,7 +57,34 @@ python3 Scripts/build_content.py --check
 - 同意（ヨーロッパ向けの同意画面など）は Google の UMP で出します。AdMob の管理画面の「プライバシーとメッセージ」で、GDPR のメッセージを作っておくと表示されます。
 - 公開前に、AdMob の管理画面でこのアプリをストアのアプリとリンクし、開発者サイトに app-ads.txt を置く必要があります。
 
-## 6. 申請前に本人がすること
+## 6. ウィジェット（ホーム画面の「今日の1問」）
+
+1. Xcode の File > New > Target… > **Widget Extension**。Product Name は `AoOniTanWidget`、「Include Configuration App Intent」と「Include Live Activity」はチェックを外す。「Activate」は Activate でよい。
+2. ターミナルで、自動で作られたファイルを差しかえる：
+   ```
+   cd ~/AoOniTan_ver2
+   rm AoOniTanWidget/*.swift
+   cp WidgetExtension/AoOniTanWidget.swift AoOniTanWidget/
+   ```
+3. ターゲット AoOniTanWidget の General > Minimum Deployments を **iOS 17.0**、Supported Destinations を iPhone だけにする。
+4. Signing & Capabilities で、**AoOniTan と AoOniTanWidget の両方**に「App Groups」を足し、`group.com.fumiakiMogi777.AoOniTan` にチェック。
+5. アプリを一度開くと、ウィジェットに今日の1問と連続日数が出る。
+
+## 7. 夜の通知
+
+設定 →「夜に青オニがせかしてくる」をオンにすると、通知の許可を聞く。Xcode 側の作業はなし。その日の青オニ戦を終えた日は来ない。
+
+## 8. 広告を消す（買い切り）
+
+- App Store Connect の「アプリ内課金」で、**非消耗型**の商品を作る。製品IDは `com.fumiakiMogi777.AoOniTan.removeads`（変えるときは `AoOniTan/Features/Purchases.swift` の `removeAdsID` も同じに）。値段と表示名は本人が決める。
+- シミュレーターで試すとき：File > New > File… > StoreKit Configuration File で同じ製品IDの非消耗型を足し、Product > Scheme > Edit Scheme > Run > Options の StoreKit Configuration にそのファイルを選ぶ。
+- 設定画面に「広告を消す（値段）」と「購入を復元」が出る。買うと広告バーが消える。
+
+## 9. 書き取りの手書き
+
+追加の作業はなし。書き取りの問題で「手で書く」を選ぶと、指で書いた字をiPhoneが読み取って判定する。読み取れないときは答えと見くらべて自分で○×をつける。設定で「えらぶ」を標準にもできる。
+
+## 10. 申請前に本人がすること
 - `PRODUCT_BUNDLE_IDENTIFIER` が仮（devplaceholder…）なので、正式なものに変える（例：`com.fumiakiMogi777.AoOniTan`）。
 - アプリアイコンを入れる（`ArtworkPrompts/IMAGE_LIST.md` の1）。
 - 問題の照合（`docs/KANJI_TO_CHECK.md`）。級の配当は記憶をもとに入れてあり、公的資料で確かめていません。
