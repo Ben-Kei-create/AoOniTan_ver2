@@ -80,7 +80,7 @@ python3 Scripts/build_content.py --check
 - シミュレーターで試すとき：File > New > File… > StoreKit Configuration File で同じ製品IDの非消耗型を足し、Product > Scheme > Edit Scheme > Run > Options の StoreKit Configuration にそのファイルを選ぶ。
 - 設定画面に「広告を消す（値段）」、「記録と問題について」の中に「購入を復元」が出る。買うと広告バーが消える。
 
-## 10. 申請前に本人がすること
+## 9. 申請前に本人がすること
 - `PRODUCT_BUNDLE_IDENTIFIER` が仮（devplaceholder…）なので、正式なものに変える（例：`com.fumiakiMogi777.AoOniTan`）。
 - アプリアイコンを入れる（`ArtworkPrompts/IMAGE_LIST.md` の1）。
 - 問題の照合（`docs/KANJI_TO_CHECK.md`）。級ごとの配当漢字の一覧は、公式の級別漢字表（2020年2月発表）と一覧サイトで照合済み。問題文そのもの（読み・部首・熟語の構成など）は未照合。
