@@ -1,0 +1,2128 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-24T13:24:40Z",
+ "questions": [
+  {
+   "id": "g3-yomi-01",
+   "grade": "3",
+   "kind": "yomi",
+   "prompt": "{青|あお}オニは{泣|な}いているブロッコリーを[[慰める]]ため、{一晩中|ひとばんじゅう}ラップを{歌|うた}った。",
+   "answer": "なぐさめる",
+   "choices": [
+    "なぐさめる",
+    "いさめる",
+    "なだめる",
+    "からめる"
+   ],
+   "en": "To console a weeping broccoli, Ao-Oni rapped until dawn. Very gently.",
+   "note": "「慰める」はつらい気持ちをやわらげること。音読みは「イ」（慰問・慰安）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yomi-02",
+   "grade": "3",
+   "kind": "yomi",
+   "prompt": "{校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{自分|じぶん}の{靴下|くつした}について{和歌|わか}を[[詠んだ]]。",
+   "answer": "よんだ",
+   "choices": [
+    "よんだ",
+    "えいだ",
+    "うたった",
+    "ながめた"
+   ],
+   "en": "At the morning assembly, the principal composed a tanka about his own socks. It was quite moving.",
+   "note": "「詠む」は詩や歌をつくること。音読みは「エイ」（詠嘆・朗詠）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yomi-03",
+   "grade": "3",
+   "kind": "yomi",
+   "prompt": "{冷蔵庫|れいぞうこ}のプリンは、{自分|じぶん}だけよく{冷|ひ}えていることに[[悦]]に{入|い}っていた。",
+   "answer": "えつ",
+   "choices": [
+    "えつ",
+    "よろこ",
+    "えい",
+    "だつ"
+   ],
+   "en": "The pudding in the fridge was quietly delighted to be the only thing properly chilled.",
+   "note": "「悦に入る」は、思いどおりになって一人で満足すること。（喜悦・満悦）",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yomi-04",
+   "grade": "3",
+   "kind": "yomi",
+   "prompt": "{嵐|あらし}の{夜|よる}でも、{青|あお}オニの{寝顔|ねがお}だけは[[穏やか]]だった。{角|つの}は{光|ひか}っていたが。",
+   "answer": "おだやか",
+   "choices": [
+    "おだやか",
+    "すこやか",
+    "にこやか",
+    "なごやか"
+   ],
+   "en": "Even on a stormy night, Ao-Oni's sleeping face remained serene. His horns, however, were glowing.",
+   "note": "「穏やか」は静かで落ち着いているようす。音読みは「オン」（平穏・穏便）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yomi-05",
+   "grade": "3",
+   "kind": "yomi",
+   "prompt": "{兄|あに}は[[架空]]の{彼女|かのじょ}と、{毎朝|まいあさ}{本気|ほんき}でケンカしている。",
+   "answer": "かくう",
+   "choices": [
+    "かくう",
+    "かそう",
+    "がくう",
+    "かこう"
+   ],
+   "en": "Every morning, my brother has a sincere argument with his imaginary girlfriend.",
+   "note": "「架空」は、実際にはなく想像でつくったもの。訓読みは「かける・かかる」（橋を架ける）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yomi-06",
+   "grade": "3",
+   "kind": "yomi",
+   "prompt": "うちのハトは[[隔週]]で{帰|かえ}ってきて、{玄関|げんかん}で{一礼|いちれい}して{去|さ}っていく。",
+   "answer": "かくしゅう",
+   "choices": [
+    "かくしゅう",
+    "げきしゅう",
+    "らくしゅう",
+    "かいしゅう"
+   ],
+   "en": "Our pigeon returns every other week, bows once at the door, and leaves.",
+   "note": "「隔週」は一週おき。訓読みは「へだてる・へだたる」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yomi-07",
+   "grade": "3",
+   "kind": "yomi",
+   "prompt": "{先生|せんせい}は[[慌てて]]{黒板|こくばん}を{消|け}したが、{消|け}したのは{窓|まど}の{外|そと}の{雲|くも}だった。",
+   "answer": "あわてて",
+   "choices": [
+    "あわてて",
+    "あせって",
+    "おそれて",
+    "ふるえて"
+   ],
+   "en": "The teacher hurriedly wiped the blackboard. What he wiped, it turned out, was a cloud outside the window.",
+   "note": "「慌てる」は急なことにうろたえること。音読みは「コウ」（恐慌）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yomi-08",
+   "grade": "3",
+   "kind": "yomi",
+   "prompt": "{工事中|こうじちゅう}のロボットは、{三時|さんじ}になると{必|かなら}ず[[休憩]]して{緑茶|りょくちゃ}を{飲|の}む。",
+   "answer": "きゅうけい",
+   "choices": [
+    "きゅうけい",
+    "きゅうそく",
+    "きゅうこう",
+    "きゅうかい"
+   ],
+   "en": "At three sharp, the construction robot always takes a break for green tea.",
+   "note": "「憩」は「いこい・いこう」とも読む（憩いの場）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-kaki-01",
+   "grade": "3",
+   "kind": "kaki",
+   "prompt": "{夕暮|ゆうぐ}れの{公園|こうえん}で、{青|あお}オニの{背中|せなか}は[[アイシュウ]]に{満|み}ちていた。{原因|げんいん}は{財布|さいふ}だ。",
+   "answer": "哀愁",
+   "choices": [
+    "哀愁",
+    "愛集",
+    "哀秋",
+    "愛愁"
+   ],
+   "en": "In the park at dusk, Ao-Oni's back was full of melancholy. The cause: his wallet.",
+   "note": "「哀愁」はもの悲しい感じ。「哀」は「あわれ・あわれむ」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-kaki-02",
+   "grade": "3",
+   "kind": "kaki",
+   "prompt": "{冷蔵庫|れいぞうこ}の{奥|おく}では、{賞味期限切|しょうみきげんぎ}れの{調味料|ちょうみりょう}たちが{毎晩|まいばん}[[エンカイ]]を{開|ひら}いている。",
+   "answer": "宴会",
+   "choices": [
+    "宴会",
+    "延会",
+    "演会",
+    "宴開"
+   ],
+   "en": "Deep in the fridge, the expired condiments throw a banquet every night.",
+   "note": "「宴」は「うたげ」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-kaki-03",
+   "grade": "3",
+   "kind": "kaki",
+   "prompt": "{祖母|そぼ}は[[キッサテン]]で、{三時間|さんじかん}かけてナポリタンを{一本|いっぽん}ずつ{食|た}べる。",
+   "answer": "喫茶店",
+   "choices": [
+    "喫茶店",
+    "吉茶店",
+    "喫差店",
+    "契茶店"
+   ],
+   "en": "At the café, Grandma eats her spaghetti napolitan one noodle at a time, over three hours.",
+   "note": "「喫」は飲む・味わうの意味（喫茶・満喫）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-kaki-04",
+   "grade": "3",
+   "kind": "kaki",
+   "prompt": "{弟|おとうと}にとって{最大|さいだい}の[[キョウイ]]は、{宿題|しゅくだい}ではなく{母|はは}の{鼻歌|はなうた}だ。",
+   "answer": "脅威",
+   "choices": [
+    "脅威",
+    "驚異",
+    "強威",
+    "脅異"
+   ],
+   "en": "To my little brother, the greatest threat is not homework but our mother's humming.",
+   "note": "「脅威」はおびやかすもの。「驚異」はおどろくべきこと。意味で書き分ける。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-kaki-05",
+   "grade": "3",
+   "kind": "kaki",
+   "prompt": "{初|はじ}めてのお{見合|みあ}いで、{青|あお}オニは[[キンチョウ]]のあまり{自分|じぶん}のツノにお{茶|ちゃ}をかけた。",
+   "answer": "緊張",
+   "choices": [
+    "緊張",
+    "緊帳",
+    "近張",
+    "謹張"
+   ],
+   "en": "At his first matchmaking meeting, Ao-Oni was so nervous he poured tea on his own horn.",
+   "note": "「緊」はきつくしめる意味（緊急・緊密）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-kaki-06",
+   "grade": "3",
+   "kind": "kaki",
+   "prompt": "{雨|あめ}の{日|ひ}に{傘|かさ}ではなくフライパンを{持|も}って{出|で}かけるのは、あまり[[ケンメイ]]とは{言|い}えない。",
+   "answer": "賢明",
+   "choices": [
+    "賢明",
+    "懸命",
+    "賢命",
+    "県明"
+   ],
+   "en": "Leaving the house on a rainy day with a frying pan instead of an umbrella is not, strictly speaking, wise.",
+   "note": "「賢明」はかしこく正しい判断ができること。「懸命」は力をつくすこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-kaki-07",
+   "grade": "3",
+   "kind": "kaki",
+   "prompt": "その{八百屋|やおや}の[[コキャク]]は、ほとんどが{近所|きんじょ}のカラスである。",
+   "answer": "顧客",
+   "choices": [
+    "顧客",
+    "雇客",
+    "個客",
+    "古客"
+   ],
+   "en": "Most of that greengrocer's clientele are the neighborhood crows.",
+   "note": "「顧」は「かえりみる」とも読む（顧問・回顧）。「雇」はやとう。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-kaki-08",
+   "grade": "3",
+   "kind": "kaki",
+   "prompt": "{父|ちち}はカラオケで{演歌|えんか}を{歌|うた}うとき、[[タマシイ]]が{三|みっ}つくらい{口|くち}から{出|で}ている。",
+   "answer": "魂",
+   "choices": [
+    "魂",
+    "塊",
+    "魅",
+    "鬼"
+   ],
+   "en": "When Dad sings enka at karaoke, about three souls leave through his mouth.",
+   "note": "音読みは「コン」（商魂・霊魂）。部首は「鬼（おに）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-okuri-01",
+   "grade": "3",
+   "kind": "okuri",
+   "prompt": "{青|あお}オニは{毎朝|まいあさ}、{自分|じぶん}のツノにタオルを[[カケル]]。",
+   "answer": "掛ける",
+   "choices": [
+    "掛ける",
+    "掛る",
+    "掛かける",
+    "掛けける"
+   ],
+   "en": "Every morning, Ao-Oni hangs a towel on his horn.",
+   "note": "「掛ける」「掛かる」。送りがなは活用する部分から。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-okuri-02",
+   "grade": "3",
+   "kind": "okuri",
+   "prompt": "{満腹|まんぷく}になった{校長|こうちょう}は、{会議中|かいぎちゅう}にベルトを[[ユルメタ]]。",
+   "answer": "緩めた",
+   "choices": [
+    "緩めた",
+    "緩るめた",
+    "緩た",
+    "緩めめた"
+   ],
+   "en": "Having eaten his fill, the principal loosened his belt mid-meeting.",
+   "note": "「緩める」「緩む」「緩い」。音読みは「カン」（緩和・緩慢）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-okuri-03",
+   "grade": "3",
+   "kind": "okuri",
+   "prompt": "{近所|きんじょ}の{猫|ねこ}が、{家|いえ}で{一番|いちばん}の{昼寝名人|ひるねめいじん}という{僕|ぼく}の{地位|ちい}を[[オビヤカス]]。",
+   "answer": "脅かす",
+   "choices": [
+    "脅かす",
+    "脅す",
+    "脅やかす",
+    "脅びやかす"
+   ],
+   "en": "The neighbor's cat threatens my standing as the household's champion napper.",
+   "note": "「脅かす」は「おびやかす」とも「おどかす」とも読む。「脅す」は「おどす」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-doukun-01",
+   "grade": "3",
+   "kind": "doukun",
+   "prompt": "{先生|せんせい}の[[カン]]はよく{当|あ}たる。{特|とく}に{給食|きゅうしょく}のおかわりについては。",
+   "answer": "勘",
+   "choices": [
+    "勘",
+    "貫",
+    "冠",
+    "肝"
+   ],
+   "en": "The teacher's hunches are always right, especially about second helpings at lunch.",
+   "note": "「勘」は直感のこと（勘がいい・勘定）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-doukun-02",
+   "grade": "3",
+   "kind": "doukun",
+   "prompt": "{兄|あに}は{一度|いちど}{決|き}めたことを{最後|さいご}まで[[カン]]{徹|てつ}する。{三日坊主|みっかぼうず}という{決意|けつい}を。",
+   "answer": "貫",
+   "choices": [
+    "勘",
+    "貫",
+    "冠",
+    "肝"
+   ],
+   "en": "Once my brother decides something, he sees it through to the end: quitting after three days.",
+   "note": "「貫徹」はやりとおすこと。「貫」は「つらぬく」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-doukun-03",
+   "grade": "3",
+   "kind": "doukun",
+   "prompt": "{青|あお}オニは[[カイ]]{談|だん}を{話|はな}すのが{下手|へた}で、{最後|さいご}はいつも{自分|じぶん}が{泣|な}く。",
+   "answer": "怪",
+   "choices": [
+    "怪",
+    "悔",
+    "塊",
+    "皆"
+   ],
+   "en": "Ao-Oni is terrible at telling ghost stories. He's always the one crying at the end.",
+   "note": "「怪談」はおばけの話。「怪」は「あやしい」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-doukun-04",
+   "grade": "3",
+   "kind": "doukun",
+   "prompt": "{昨日|きのう}のカレーを{全部|ぜんぶ}{食|た}べてしまったことを、{今|いま}さら[[カイ]]{恨|こん}の{念|ねん}とともに{思|おも}い{出|だ}す。",
+   "answer": "悔",
+   "choices": [
+    "怪",
+    "悔",
+    "塊",
+    "皆"
+   ],
+   "en": "I now recall, with deep remorse, having eaten all of yesterday's curry.",
+   "note": "「悔恨」は自分のしたことを悔やむこと。「悔」は「くいる・くやむ」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-jukugo-01",
+   "grade": "3",
+   "kind": "jukugo",
+   "prompt": "{青|あお}オニの{日記|にっき}は、たった{三行|さんぎょう}で{人生|じんせい}の[[哀歓]]を{語|かた}る。",
+   "answer": "イ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "Ao-Oni's diary captures life's joys and sorrows in just three lines.",
+   "note": "「哀（かなしみ）」と「歓（よろこび）」で、反対の意味の字を重ねた熟語。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-jukugo-02",
+   "grade": "3",
+   "kind": "jukugo",
+   "prompt": "{教室|きょうしつ}を[[換気]]したら、{先生|せんせい}の{寝言|ねごと}も{外|そと}へ{出|で}ていった。",
+   "answer": "エ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "When we aired out the classroom, the teacher's sleep-talking drifted out with the breeze.",
+   "note": "「気を換える」で、下の字が上の字の目的語になっている。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-jukugo-03",
+   "grade": "3",
+   "kind": "jukugo",
+   "prompt": "{祖父|そふ}の{昔話|むかしばなし}は[[緩急]]が{激|はげ}しく、{途中|とちゅう}で{三回|さんかい}{寝|ね}る。",
+   "answer": "イ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "Grandpa's old tales vary wildly in pace; he falls asleep three times along the way.",
+   "note": "「緩（ゆるやか）」と「急（はやい）」で、反対の意味の字を重ねている。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-jukugo-04",
+   "grade": "3",
+   "kind": "jukugo",
+   "prompt": "{給食室|きゅうしょくしつ}のほうから、[[不穏]]な{歌声|うたごえ}が{聞|き}こえてくる。",
+   "answer": "オ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "An ominous singing voice drifts over from the school kitchen.",
+   "note": "「不」が「穏（おだやか）」を打ち消している。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-jukugo-05",
+   "grade": "3",
+   "kind": "jukugo",
+   "prompt": "{弟|おとうと}はカブトムシと、「{夏休|なつやす}みの{間|あいだ}だけ」という[[契約]]を{結|むす}んだ。",
+   "answer": "ア",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "My brother signed a summer-only contract with a rhinoceros beetle.",
+   "note": "「契（ちぎる）」も「約（約束する）」も似た意味の字。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yoji-01",
+   "grade": "3",
+   "kind": "yoji",
+   "prompt": "{青|あお}オニは{一分間|いっぷんかん}で[[喜怒□楽]]をすべて{見|み}せてくれる。",
+   "answer": "哀",
+   "choices": [
+    "哀",
+    "愛",
+    "相",
+    "悲"
+   ],
+   "en": "In a single minute, Ao-Oni will show you joy, anger, sorrow, and pleasure. All of them.",
+   "note": "「喜怒哀楽」は、喜び・怒り・哀しみ・楽しみのさまざまな感情。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yoji-02",
+   "grade": "3",
+   "kind": "yoji",
+   "prompt": "{学級委員|がっきゅういいん}の{田中|たなか}さんは、{掃除|そうじ}の{時間|じかん}だけ[[一□当千]]になる。",
+   "answer": "騎",
+   "choices": [
+    "騎",
+    "機",
+    "気",
+    "器"
+   ],
+   "en": "Tanaka, our class rep, becomes a one-person army—but only during cleaning time.",
+   "note": "「一騎当千」は、一人で千人を相手にできるほど強いこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yoji-03",
+   "grade": "3",
+   "kind": "yoji",
+   "prompt": "{自販機|じはんき}の{当|あ}たりが{出|で}た。[[千載一□]]のチャンスに、{僕|ぼく}は{白湯|さゆ}を{選|えら}んだ。",
+   "answer": "遇",
+   "choices": [
+    "遇",
+    "偶",
+    "隅",
+    "宮"
+   ],
+   "en": "The vending machine hit the jackpot. A once-in-a-lifetime chance—and I chose hot water.",
+   "note": "「千載一遇」は、千年に一度しか出あえないほどの好機。「遇」は出あうこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-yoji-04",
+   "grade": "3",
+   "kind": "yoji",
+   "prompt": "{公園|こうえん}の{砂場|すなば}にも、{王国|おうこく}の[[栄□盛衰]]がある。",
+   "answer": "枯",
+   "choices": [
+    "枯",
+    "古",
+    "固",
+    "個"
+   ],
+   "en": "Even the park sandbox has witnessed the rise and fall of kingdoms.",
+   "note": "「栄枯盛衰」は、栄えたり衰えたりをくり返すこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-taigi-01",
+   "grade": "3",
+   "kind": "taigi",
+   "prompt": "{校長|こうちょう}の{話|はなし}は[[概略]]だけで{一時間|いちじかん}かかる。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "詳細",
+   "choices": [
+    "詳細",
+    "簡略",
+    "概要",
+    "省略"
+   ],
+   "en": "Even the principal's summary takes a full hour.",
+   "note": "「概略（おおまか）」の反対は「詳細（くわしい）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-taigi-02",
+   "grade": "3",
+   "kind": "taigi",
+   "prompt": "{兄|あに}の{武勇伝|ぶゆうでん}は、ほぼ[[虚構]]だ。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "架空",
+   "choices": [
+    "架空",
+    "事実",
+    "現実",
+    "実在"
+   ],
+   "en": "My brother's tales of heroism are, for the most part, fiction.",
+   "note": "「虚構」も「架空」も、事実ではなくつくったもの。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-taigi-03",
+   "grade": "3",
+   "kind": "taigi",
+   "prompt": "{青|あお}オニは{朝|あさ}だけ[[緩慢]]な{動|うご}きになる。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "敏速",
+   "choices": [
+    "敏速",
+    "緩和",
+    "怠慢",
+    "鈍重"
+   ],
+   "en": "Ao-Oni moves sluggishly only in the mornings.",
+   "note": "「緩慢（のろい）」の反対は「敏速（すばやい）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-bushu-01",
+   "grade": "3",
+   "kind": "bushu",
+   "prompt": "[[岳]]　{父|ちち}は{洗濯物|せんたくもの}の{山|やま}を「{北|きた}アルプス」と{呼|よ}んでいる。",
+   "answer": "山",
+   "choices": [
+    "山",
+    "丘",
+    "斤",
+    "土"
+   ],
+   "en": "Dad calls the mountain of laundry \"the Northern Alps.\"",
+   "note": "「岳」の部首は「山（やま）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-bushu-02",
+   "grade": "3",
+   "kind": "bushu",
+   "prompt": "[[慰]]　{青|あお}オニの{心|こころ}は、なぐさめられると{二倍|にばい}に{広|ひろ}がる。",
+   "answer": "心",
+   "choices": [
+    "心",
+    "尸",
+    "寸",
+    "示"
+   ],
+   "en": "When comforted, Ao-Oni's heart expands to twice its size.",
+   "note": "「慰」の部首は下の「心（こころ）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-bushu-03",
+   "grade": "3",
+   "kind": "bushu",
+   "prompt": "[[魂]]　{右半分|みぎはんぶん}に{鬼|おに}が{住|す}んでいる。{青|あお}いかどうかは{不明|ふめい}。",
+   "answer": "鬼",
+   "choices": [
+    "鬼",
+    "云",
+    "田",
+    "儿"
+   ],
+   "en": "There's an oni living in its right half. Whether it's blue remains unknown.",
+   "note": "「魂」の部首は「鬼（おに）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g3-goji-01",
+   "grade": "3",
+   "kind": "goji",
+   "prompt": "{寒|さむ}いからといって{教室|きょうしつ}の{喚気|かんき}をしないと、{先生|せんせい}の{眠気|ねむけ}が{全員|ぜんいん}にうつる。",
+   "answer": "換",
+   "choices": [
+    "換",
+    "観",
+    "環",
+    "還"
+   ],
+   "en": "Skip airing out the classroom because it's cold, and the teacher's drowsiness spreads to everyone.",
+   "note": "空気を入れかえるのは「換気」。「喚」はさけぶ（喚声）。",
+   "wrong": "喚",
+   "verified": false
+  },
+  {
+   "id": "g3-goji-02",
+   "grade": "3",
+   "kind": "goji",
+   "prompt": "{発表会|はっぴょうかい}で{緊帳|きんちょう}した{青|あお}オニは、{台本|だいほん}を{逆|さか}さまのまま{最後|さいご}まで{読|よ}みきった。",
+   "answer": "張",
+   "choices": [
+    "張",
+    "長",
+    "丁",
+    "頂"
+   ],
+   "en": "Nervous at the recital, Ao-Oni read his entire script upside down—flawlessly.",
+   "note": "「緊張」の「張」は、はりつめること。「帳」はノート（手帳）。",
+   "wrong": "帳",
+   "verified": false
+  },
+  {
+   "id": "g3-goji-03",
+   "grade": "3",
+   "kind": "goji",
+   "prompt": "{三時|さんじ}の{休継|きゅうけい}になると、{工事|こうじ}ロボットは{必|かなら}ず{俳句|はいく}を{詠|よ}む。",
+   "answer": "憩",
+   "choices": [
+    "憩",
+    "係",
+    "契",
+    "掲"
+   ],
+   "en": "At the three o'clock break, the construction robot always composes a haiku.",
+   "note": "「休憩」の「憩」は、いこうこと。「継」はつぐ（継続）。",
+   "wrong": "継",
+   "verified": false
+  },
+  {
+   "id": "g3-goji-04",
+   "grade": "3",
+   "kind": "goji",
+   "prompt": "{雇客満足度|こきゃくまんぞくど}を{上|あ}げるため、その{店|みせ}では{店長|てんちょう}が{踊|おど}る。",
+   "answer": "顧",
+   "choices": [
+    "顧",
+    "個",
+    "固",
+    "古"
+   ],
+   "en": "To boost customer satisfaction, the manager of that shop dances.",
+   "note": "お客さんは「顧客」。「雇」はやとう（雇用）。",
+   "wrong": "雇",
+   "verified": false
+  },
+  {
+   "id": "p2-yomi-01",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{青|あお}オニは{冷凍|れいとう}ギョーザを{見|み}ると、なぜか[[懐かしい]]{顔|かお}をする。",
+   "answer": "なつかしい",
+   "choices": [
+    "なつかしい",
+    "ふところしい",
+    "いとおしい",
+    "うらめしい"
+   ],
+   "en": "Whenever Ao-Oni sees frozen gyoza, he gets a strangely nostalgic look.",
+   "note": "「懐」は「ふところ」とも読む。音読みは「カイ」（懐古・懐中）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yomi-02",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{祖父|そふ}は{盆栽|ぼんさい}に{話|はな}しかける{動画|どうが}で、{再生回数|さいせいかいすう}を[[稼ぐ]]。",
+   "answer": "かせぐ",
+   "choices": [
+    "かせぐ",
+    "かぐ",
+    "いそぐ",
+    "さわぐ"
+   ],
+   "en": "Grandpa racks up views with videos of himself talking to his bonsai.",
+   "note": "「稼ぐ」は働いてお金などを得ること。音読みは「カ」（稼働）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yomi-03",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{洗濯機|せんたくき}の[[渦]]を{見|み}つめていると、{宇宙|うちゅう}の{答|こた}えが{分|わ}かりそうになる。",
+   "answer": "うず",
+   "choices": [
+    "うず",
+    "かわ",
+    "なみ",
+    "あわ"
+   ],
+   "en": "Stare into the washing machine's whirlpool long enough, and the answer to the universe almost becomes clear.",
+   "note": "音読みは「カ」（渦中）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yomi-04",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{校長|こうちょう}は{三分間|さんぷんかん}、{窓|まど}の{外|そと}の{雲|くも}を[[堪能]]した。{会議中|かいぎちゅう}に。",
+   "answer": "たんのう",
+   "choices": [
+    "たんのう",
+    "かんのう",
+    "じんのう",
+    "たいのう"
+   ],
+   "en": "The principal spent three full minutes savoring the clouds outside the window. During a meeting.",
+   "note": "「堪能」は十分に満足すること。「堪」の音読みは「カン」だが、この熟語は「たんのう」と読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yomi-05",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{優勝|ゆうしょう}したカエルは「{全部|ぜんぶ}ハエのおかげです」と[[謙虚]]に{語|かた}った。",
+   "answer": "けんきょ",
+   "choices": [
+    "けんきょ",
+    "けんこ",
+    "れんきょ",
+    "けんぎょ"
+   ],
+   "en": "The champion frog humbly credited everything to the flies.",
+   "note": "「謙虚」はひかえめで素直なこと。（謙遜・謙譲）",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yomi-06",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{平日|へいじつ}の{遊園地|ゆうえんち}は[[閑散]]としていて、{観覧車|かんらんしゃ}が{自分|じぶん}のためだけに{回|まわ}っていた。",
+   "answer": "かんさん",
+   "choices": [
+    "かんさん",
+    "かんぜん",
+    "げんさん",
+    "もんさん"
+   ],
+   "en": "The amusement park on a weekday was deserted; the Ferris wheel was turning just for itself.",
+   "note": "「閑散」はひっそりしているようす。（閑静・農閑期）",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yomi-07",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{青|あお}オニは{年齢|ねんれい}を[[偽って]]、{子|こ}ども{料金|りょうきん}でプールに{入|はい}ろうとした。",
+   "answer": "いつわって",
+   "choices": [
+    "いつわって",
+    "にせって",
+    "きどって",
+    "よそおって"
+   ],
+   "en": "Ao-Oni lied about his age to get into the pool at the children's rate.",
+   "note": "「偽る」はうそをつくこと。「にせ」とも読む（偽物）。音読みは「ギ」（偽造）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yomi-08",
+   "grade": "p2",
+   "kind": "yomi",
+   "prompt": "{父|ちち}は{大事|だいじ}な{会議|かいぎ}の{前|まえ}に、{必|かなら}ず{猫|ねこ}の[[襟]]を{正|ただ}す。",
+   "answer": "えり",
+   "choices": [
+    "えり",
+    "そで",
+    "すそ",
+    "ひも"
+   ],
+   "en": "Before every important meeting, Dad straightens the cat's collar.",
+   "note": "「襟を正す」は気持ちを引きしめること。音読みは「キン」（胸襟）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-kaki-01",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "{顕微鏡|けんびきょう}をのぞいたら、[[サイキン]]がこっちに{手|て}を{振|ふ}っていた。",
+   "answer": "細菌",
+   "choices": [
+    "細菌",
+    "細均",
+    "最菌",
+    "再菌"
+   ],
+   "en": "When I looked into the microscope, the bacteria were waving at me.",
+   "note": "「菌」は「キン」（殺菌・菌類）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-kaki-02",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "{母|はは}は{通販|つうはん}で{巨大|きょだい}なカニのぬいぐるみを[[コウニュウ]]した。{二体目|にたいめ}だ。",
+   "answer": "購入",
+   "choices": [
+    "購入",
+    "講入",
+    "構入",
+    "購乳"
+   ],
+   "en": "Mom purchased a giant crab plushie online. It's her second.",
+   "note": "「購」はお金を出して買うこと（購読・購買）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-kaki-03",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "{弟|おとうと}が{描|か}いた{自画像|じがぞう}は、なぜか{母|はは}にそっくりな[[ケッサク]]だ。",
+   "answer": "傑作",
+   "choices": [
+    "傑作",
+    "結作",
+    "潔作",
+    "決作"
+   ],
+   "en": "My brother's self-portrait is a masterpiece—though for some reason it looks exactly like Mom.",
+   "note": "「傑」はすぐれていること（傑出・豪傑）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-kaki-04",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "{朝礼|ちょうれい}でラップを{披露|ひろう}した{校長|こうちょう}は、{三日間|みっかかん}の[[キンシン]]になった。",
+   "answer": "謹慎",
+   "choices": [
+    "謹慎",
+    "近親",
+    "緊身",
+    "謹心"
+   ],
+   "en": "The principal who performed a rap at morning assembly was suspended for three days.",
+   "note": "「謹慎」は反省して行いをつつしむこと。「謹」は「つつしむ」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-kaki-05",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "うちのWi-Fiは[[ガンコ]]で、{雨|あめ}の{日|ひ}は{絶対|ぜったい}につながらない。",
+   "answer": "頑固",
+   "choices": [
+    "頑固",
+    "岩固",
+    "頑個",
+    "眼固"
+   ],
+   "en": "Our Wi-Fi is stubborn. On rainy days, it refuses to connect. On principle.",
+   "note": "「頑」はかたくなな意味（頑強・頑丈）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-kaki-06",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "{青|あお}オニにとって、{新幹線|しんかんせん}の{座席|ざせき}はツノのせいで[[キュウクツ]]だ。",
+   "answer": "窮屈",
+   "choices": [
+    "窮屈",
+    "究屈",
+    "窮掘",
+    "級屈"
+   ],
+   "en": "For Ao-Oni, bullet-train seats are cramped. It's the horns.",
+   "note": "「窮」はきわまる・行きづまる意味（窮地・困窮）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-kaki-07",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "カイコの[[マユ]]を{見|み}た{祖母|そぼ}は「{高級|こうきゅう}な{枕|まくら}ね」と{言|い}った。",
+   "answer": "繭",
+   "choices": [
+    "繭",
+    "眉",
+    "絹",
+    "綿"
+   ],
+   "en": "Upon seeing a silkworm's cocoon, Grandma declared it a luxury pillow.",
+   "note": "「繭」の音読みは「ケン」。同じ読みの「眉（まゆ）」と書き分ける。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-kaki-08",
+   "grade": "p2",
+   "kind": "kaki",
+   "prompt": "{教室|きょうしつ}の{後|うし}ろで、{青|あお}オニがロッカーに[[ギタイ]]して{隠|かく}れている。",
+   "answer": "擬態",
+   "choices": [
+    "擬態",
+    "疑態",
+    "義態",
+    "偽態"
+   ],
+   "en": "Ao-Oni is hiding at the back of the classroom, camouflaged as a locker.",
+   "note": "「擬」はにせる・まねる意味（擬人法・模擬）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-okuri-01",
+   "grade": "p2",
+   "kind": "okuri",
+   "prompt": "{給食|きゅうしょく}のソフト{麺|めん}が[[ナツカシイ]]と、{父|ちち}は{少|すこ}し{泣|な}いた。",
+   "answer": "懐かしい",
+   "choices": [
+    "懐かしい",
+    "懐しい",
+    "懐つかしい",
+    "懐かい"
+   ],
+   "en": "Dad shed a small tear, overcome with nostalgia for the soft noodles of his school lunches.",
+   "note": "「懐かしい」「懐かしむ」。「懐く（なつく）」も同じ字。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-okuri-02",
+   "grade": "p2",
+   "kind": "okuri",
+   "prompt": "{満員電車|まんいんでんしゃ}で、{青|あお}オニのツノに{知|し}らない{人|ひと}の{傘|かさ}が[[ハサマッタ]]。",
+   "answer": "挟まった",
+   "choices": [
+    "挟まった",
+    "挟った",
+    "挟さまった",
+    "挟ままった"
+   ],
+   "en": "On a packed train, a stranger's umbrella got wedged in Ao-Oni's horn.",
+   "note": "「挟む」「挟まる」。音読みは「キョウ」（挟撃）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-okuri-03",
+   "grade": "p2",
+   "kind": "okuri",
+   "prompt": "{執事|しつじ}は[[ウヤウヤシク]]{頭|あたま}を{下|さ}げ、{主人|しゅじん}の{金魚|きんぎょ}にあいさつした。",
+   "answer": "恭しく",
+   "choices": [
+    "恭しく",
+    "恭やしく",
+    "恭うやしく",
+    "恭く"
+   ],
+   "en": "The butler bowed with great reverence and greeted his master's goldfish.",
+   "note": "「恭しい」はていねいで礼儀正しいようす。音読みは「キョウ」（恭順）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-doukun-01",
+   "grade": "p2",
+   "kind": "doukun",
+   "prompt": "{町内会|ちょうないかい}に[[コウ]]{献|けん}するため、{祖父|そふ}は{毎朝|まいあさ}カラスと{会議|かいぎ}している。",
+   "answer": "貢",
+   "choices": [
+    "貢",
+    "購",
+    "溝",
+    "肯"
+   ],
+   "en": "To contribute to the neighborhood association, Grandpa holds a meeting with the crows every morning.",
+   "note": "「貢献」は役に立つこと。「貢」は「みつぐ」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-doukun-02",
+   "grade": "p2",
+   "kind": "doukun",
+   "prompt": "{青|あお}オニの{意見|いけん}を、{先生|せんせい}は{三秒|さんびょう}だけ[[コウ]]{定|てい}した。",
+   "answer": "肯",
+   "choices": [
+    "貢",
+    "購",
+    "溝",
+    "肯"
+   ],
+   "en": "The teacher affirmed Ao-Oni's opinion—for exactly three seconds.",
+   "note": "「肯定」はそのとおりだと認めること。反対は「否定」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-doukun-03",
+   "grade": "p2",
+   "kind": "doukun",
+   "prompt": "{兄|あに}は{一生|いっしょう}[[ケン]]{命|めい}に{寝|ね}ている。",
+   "answer": "懸",
+   "choices": [
+    "献",
+    "謙",
+    "顕",
+    "懸"
+   ],
+   "en": "My brother is sleeping with every fiber of his being.",
+   "note": "「一生懸命」は、命がけで物事をすること。「懸」は「かける」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-doukun-04",
+   "grade": "p2",
+   "kind": "doukun",
+   "prompt": "{優勝|ゆうしょう}したのに[[ケン]]{遜|そん}しすぎて、{表彰台|ひょうしょうだい}の{下|した}に{立|た}った。",
+   "answer": "謙",
+   "choices": [
+    "献",
+    "謙",
+    "顕",
+    "懸"
+   ],
+   "en": "Despite winning, he was so modest that he stood underneath the podium.",
+   "note": "「謙遜」はへりくだること。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-jukugo-01",
+   "grade": "p2",
+   "kind": "jukugo",
+   "prompt": "{人生|じんせい}の[[禍福]]は、たいてい{冷蔵庫|れいぞうこ}のプリンが{残|のこ}っているかどうかで{決|き}まる。",
+   "answer": "イ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "Fortune and misfortune in life are mostly determined by whether there's any pudding left in the fridge.",
+   "note": "「禍（わざわい）」と「福（しあわせ）」で、反対の意味の字を重ねている。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-jukugo-02",
+   "grade": "p2",
+   "kind": "jukugo",
+   "prompt": "{祖父|そふ}は[[懐古]]{趣味|しゅみ}がすぎて、スマホをダイヤル{式|しき}に{改造|かいぞう}した。",
+   "answer": "エ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "Grandpa is so nostalgic that he converted his smartphone to a rotary dial.",
+   "note": "「古を懐かしむ」で、下の字が上の字の目的語になっている。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-jukugo-03",
+   "grade": "p2",
+   "kind": "jukugo",
+   "prompt": "{青|あお}オニの{食欲|しょくよく}は[[無窮]]である。",
+   "answer": "オ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "Ao-Oni's appetite is infinite.",
+   "note": "「無」が「窮（きわまる）」を打ち消している。「無窮」は果てしないこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-jukugo-04",
+   "grade": "p2",
+   "kind": "jukugo",
+   "prompt": "{兄|あに}は[[謙譲]]の{精神|せいしん}で、{最後|さいご}の{唐揚|からあ}げを{犬|いぬ}にゆずった。",
+   "answer": "ア",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "In a spirit of humility, my brother yielded the last piece of fried chicken to the dog.",
+   "note": "「謙（へりくだる）」も「譲（ゆずる）」も似た意味の字。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-jukugo-05",
+   "grade": "p2",
+   "kind": "jukugo",
+   "prompt": "{青|あお}オニのツノは、{夜|よる}になると[[蛍光]]{色|しょく}に{光|ひか}る。",
+   "answer": "ウ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "Ao-Oni's horns glow a fluorescent hue at night.",
+   "note": "「蛍の光」で、上の字が下の字を修飾している。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yoji-01",
+   "grade": "p2",
+   "kind": "yoji",
+   "prompt": "{店員|てんいん}さんは[[□切丁寧]]に、{何|なに}もない{棚|たな}まで{案内|あんない}してくれた。",
+   "answer": "懇",
+   "choices": [
+    "懇",
+    "根",
+    "混",
+    "今"
+   ],
+   "en": "The clerk very courteously guided me all the way to an empty shelf.",
+   "note": "「懇切丁寧」は、細かいところまで行き届いて親切なこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yoji-02",
+   "grade": "p2",
+   "kind": "yoji",
+   "prompt": "{祖母|そぼ}は[[□固一徹]]で、{真冬|まふゆ}でもアイスを{外|そと}で{食|た}べる。",
+   "answer": "頑",
+   "choices": [
+    "頑",
+    "岩",
+    "元",
+    "眼"
+   ],
+   "en": "Grandma is unshakably stubborn; even in midwinter, she eats her ice cream outdoors.",
+   "note": "「頑固一徹」は、自分の考えを最後まで押し通すこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yoji-03",
+   "grade": "p2",
+   "kind": "yoji",
+   "prompt": "その{時代劇|じだいげき}は[[勧善□悪]]だが、{悪役|あくやく}のほうが{人気|にんき}がある。",
+   "answer": "懲",
+   "choices": [
+    "懲",
+    "徴",
+    "超",
+    "調"
+   ],
+   "en": "The period drama is a classic tale of good triumphing over evil—though the villain is far more popular.",
+   "note": "「勧善懲悪」は、善いことをすすめ悪いことをこらしめること。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-yoji-04",
+   "grade": "p2",
+   "kind": "yoji",
+   "prompt": "{執事|しつじ}は[[□厳実直]]だが、{金魚|きんぎょ}の{前|まえ}でだけ{笑|わら}う。",
+   "answer": "謹",
+   "choices": [
+    "謹",
+    "勤",
+    "近",
+    "均"
+   ],
+   "en": "The butler is upright and austere—except in front of the goldfish, where he smiles.",
+   "note": "「謹厳実直」は、まじめで正直なこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-taigi-01",
+   "grade": "p2",
+   "kind": "taigi",
+   "prompt": "{母|はは}はおやつには[[寛容]]だが、{歯|は}みがきには{一切|いっさい}{容赦|ようしゃ}がない。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "厳格",
+   "choices": [
+    "厳格",
+    "寛大",
+    "温厚",
+    "許容"
+   ],
+   "en": "Mom is tolerant about snacks, but utterly merciless about brushing teeth.",
+   "note": "「寛容（心が広くゆるす）」の反対は「厳格（きびしい）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-taigi-02",
+   "grade": "p2",
+   "kind": "taigi",
+   "prompt": "{兄|あに}の{寝相|ねぞう}の{悪|わる}さは、{町内|ちょうない}でも[[傑出]]している。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "卓越",
+   "choices": [
+    "卓越",
+    "平凡",
+    "凡庸",
+    "普通"
+   ],
+   "en": "My brother's sleeping posture is outstandingly bad, even by neighborhood standards.",
+   "note": "「傑出」も「卓越」も、ほかよりずばぬけてすぐれていること。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-taigi-03",
+   "grade": "p2",
+   "kind": "taigi",
+   "prompt": "{優勝|ゆうしょう}したとたん、カエルは[[謙虚]]さを{忘|わす}れた。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "尊大",
+   "choices": [
+    "尊大",
+    "謙譲",
+    "素直",
+    "寛大"
+   ],
+   "en": "The moment it won, the frog forgot all about humility.",
+   "note": "「謙虚（ひかえめ）」の反対は「尊大（えらそう）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-bushu-01",
+   "grade": "p2",
+   "kind": "bushu",
+   "prompt": "[[繭]]　{虫|むし}も{草|くさ}も{糸|いと}も{入|はい}っている、{欲張|よくば}りな{字|じ}。",
+   "answer": "糸",
+   "choices": [
+    "糸",
+    "艹",
+    "虫",
+    "冂"
+   ],
+   "en": "Bugs, grass, and thread, all in one character. Greedy.",
+   "note": "「繭」の部首は「糸（いと）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-bushu-02",
+   "grade": "p2",
+   "kind": "bushu",
+   "prompt": "[[献]]　{犬|いぬ}がいるのに「ささげる」という{意味|いみ}。{何|なに}をささげたのかは{犬|いぬ}しか{知|し}らない。",
+   "answer": "犬",
+   "choices": [
+    "犬",
+    "南",
+    "大",
+    "十"
+   ],
+   "en": "There's a dog in it, yet it means \"to offer.\" What exactly was offered, only the dog knows.",
+   "note": "「献」の部首は「犬（いぬ）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-bushu-03",
+   "grade": "p2",
+   "kind": "bushu",
+   "prompt": "[[嫌]]　{青|あお}オニがピーマンを{見|み}たときの{顔|かお}。",
+   "answer": "女",
+   "choices": [
+    "女",
+    "兼",
+    "八",
+    "又"
+   ],
+   "en": "The face Ao-Oni makes upon seeing a green pepper.",
+   "note": "「嫌」の部首は「女（おんなへん）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "p2-goji-01",
+   "grade": "p2",
+   "kind": "goji",
+   "prompt": "{祖父|そふ}は{岩固|がんこ}で、{雨|あめ}の{日|ひ}もサングラスを{外|はず}さない。",
+   "answer": "頑",
+   "choices": [
+    "頑",
+    "顔",
+    "眼",
+    "丸"
+   ],
+   "en": "Grandpa is so stubborn he won't take off his sunglasses, even when it rains.",
+   "note": "かたくななのは「頑固」。",
+   "wrong": "岩",
+   "verified": false
+  },
+  {
+   "id": "p2-goji-02",
+   "grade": "p2",
+   "kind": "goji",
+   "prompt": "{校長|こうちょう}は{朝礼|ちょうれい}でのラップが{原因|げんいん}で、{自宅謹真|じたくきんしん}となった。",
+   "answer": "慎",
+   "choices": [
+    "慎",
+    "心",
+    "身",
+    "新"
+   ],
+   "en": "The principal was confined to his home as punishment for his morning-assembly rap.",
+   "note": "行いをつつしむのは「謹慎」。「慎」は「つつしむ」と読む。",
+   "wrong": "真",
+   "verified": false
+  },
+  {
+   "id": "p2-goji-03",
+   "grade": "p2",
+   "kind": "goji",
+   "prompt": "{母|はは}は{夜中|よなか}の{通販番組|つうはんばんぐみ}で、{伸|の}びる{孫|まご}の{手|て}を{講入|こうにゅう}した。",
+   "answer": "購",
+   "choices": [
+    "購",
+    "構",
+    "溝",
+    "項"
+   ],
+   "en": "In the middle of the night, Mom purchased an extendable back scratcher from a shopping channel.",
+   "note": "買い入れるのは「購入」。「講」は話して聞かせる（講義）。",
+   "wrong": "講",
+   "verified": false
+  },
+  {
+   "id": "p2-goji-04",
+   "grade": "p2",
+   "kind": "goji",
+   "prompt": "ツノのある{青|あお}オニには、{遊園地|ゆうえんち}の{乗|の}り{物|もの}はどれも{究屈|きゅうくつ}だ。",
+   "answer": "窮",
+   "choices": [
+    "窮",
+    "急",
+    "級",
+    "求"
+   ],
+   "en": "For a horned Ao-Oni, every ride at the amusement park is a tight squeeze.",
+   "note": "せまくて自由がきかないのは「窮屈」。「究」はきわめる（研究）。",
+   "wrong": "究",
+   "verified": false
+  },
+  {
+   "id": "g2-yomi-01",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "{青|あお}オニは{新|あたら}しい{本|ほん}を{買|か}うと、まず{三分間|さんぷんかん}においを[[嗅ぐ]]。",
+   "answer": "かぐ",
+   "choices": [
+    "かぐ",
+    "きゅうぐ",
+    "すぐ",
+    "なぐ"
+   ],
+   "en": "Whenever Ao-Oni buys a new book, he spends the first three minutes sniffing it.",
+   "note": "音読みは「キュウ」（嗅覚）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yomi-02",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "{兄|あに}の[[憧れ]]は、{毎朝|まいあさ}{駅前|えきまえ}でハトに{演説|えんぜつ}しているおじさんだ。",
+   "answer": "あこがれ",
+   "choices": [
+    "あこがれ",
+    "しょうがれ",
+    "どうけい",
+    "こがれ"
+   ],
+   "en": "My brother's idol is the man who gives speeches to pigeons in front of the station every morning.",
+   "note": "音読みは「ショウ」（憧憬は「しょうけい」とも「どうけい」とも読む）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yomi-03",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "{祖母|そぼ}は{試食|ししょく}コーナーに{対|たい}してだけ[[貪欲]]である。",
+   "answer": "どんよく",
+   "choices": [
+    "どんよく",
+    "ひんよく",
+    "たんよく",
+    "とんよく"
+   ],
+   "en": "Grandma is ravenous only when it comes to free-sample counters.",
+   "note": "「貪欲」はひどく欲が深いこと。「貪」は「むさぼる」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yomi-04",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "{弟|おとうと}の{部屋|へや}は{整理|せいり}[[整頓]]されているが、{全部|ぜんぶ}{天井|てんじょう}に{貼|は}ってある。",
+   "answer": "せいとん",
+   "choices": [
+    "せいとん",
+    "せいどん",
+    "せいとう",
+    "せいしん"
+   ],
+   "en": "My brother's room is perfectly neat and tidy. Everything is taped to the ceiling.",
+   "note": "「頓」は「トン」（頓着・頓挫）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yomi-05",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "{青|あお}オニは{宿題|しゅくだい}がまったく[[捗らない]]ので、{鉛筆|えんぴつ}に{名前|なまえ}をつけた。",
+   "answer": "はかどらない",
+   "choices": [
+    "はかどらない",
+    "すすまらない",
+    "ちょくらない",
+    "はかばらない"
+   ],
+   "en": "Making zero progress on his homework, Ao-Oni decided to name his pencil.",
+   "note": "音読みは「チョク」（進捗）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yomi-06",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "{水槽|すいそう}の{金魚|きんぎょ}は、{自由|じゆう}に{動|うご}き{回|まわ}れるロボット{掃除機|そうじき}が[[羨ましい]]らしい。",
+   "answer": "うらやましい",
+   "choices": [
+    "うらやましい",
+    "ねたましい",
+    "あさましい",
+    "いまいましい"
+   ],
+   "en": "The goldfish in the tank, apparently, envies the robot vacuum's freedom of movement.",
+   "note": "音読みは「セン」（羨望）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yomi-07",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "{毎朝|まいあさ}{玄関|げんかん}に{置|お}かれている{一本|いっぽん}のネギは、{今|いま}も[[謎]]のままだ。",
+   "answer": "なぞ",
+   "choices": [
+    "なぞ",
+    "めい",
+    "なに",
+    "みち"
+   ],
+   "en": "The single leek left at our front door every morning remains a mystery.",
+   "note": "「謎」は訓読みの「なぞ」だけを覚えればよい。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yomi-08",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "{青|あお}オニは{鏡|かがみ}の{前|まえ}で、[[妖艶]]なポーズの{研究|けんきゅう}をしている。",
+   "answer": "ようえん",
+   "choices": [
+    "ようえん",
+    "ようしょく",
+    "ばいえん",
+    "ようえい"
+   ],
+   "en": "In front of the mirror, Ao-Oni is researching bewitching poses.",
+   "note": "「妖艶」はなまめかしく美しいこと。「妖」は「あやしい」、「艶」は「つや」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-kaki-01",
+   "grade": "2",
+   "kind": "kaki",
+   "prompt": "{猫|ねこ}は[[ツメ]]を{研|と}ぐたびに、{僕|ぼく}の{顔|かお}をじっと{見|み}る。{何|なに}かの{予告|よこく}だろうか。",
+   "answer": "爪",
+   "choices": [
+    "爪",
+    "瓜",
+    "牙",
+    "斥"
+   ],
+   "en": "Each time the cat sharpens its claws, it looks me in the eye. A warning, perhaps.",
+   "note": "「爪」は「つま」とも読む（爪先）。形の似た「瓜（うり）」に注意。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-kaki-02",
+   "grade": "2",
+   "kind": "kaki",
+   "prompt": "{父|ちち}は{家|いえ}の[[カギ]]を{冷凍庫|れいとうこ}で{保管|ほかん}している。{冷|ひ}えたほうが{開|あ}けやすいらしい。",
+   "answer": "鍵",
+   "choices": [
+    "鍵",
+    "健",
+    "鍋",
+    "錠"
+   ],
+   "en": "Dad keeps the house key in the freezer. He says it opens more easily when chilled.",
+   "note": "音読みは「ケン」（鍵盤）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-kaki-03",
+   "grade": "2",
+   "kind": "kaki",
+   "prompt": "{修学旅行|しゅうがくりょこう}の{夜|よる}、[[マクラ]]{投|な}げに{先生|せんせい}が{本気|ほんき}で{参加|さんか}した。",
+   "answer": "枕",
+   "choices": [
+    "枕",
+    "沈",
+    "杭",
+    "机"
+   ],
+   "en": "On the night of the school trip, our teacher joined the pillow fight in earnest.",
+   "note": "形の似た「沈（しずむ）」に注意。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-kaki-04",
+   "grade": "2",
+   "kind": "kaki",
+   "prompt": "{逆立|さかだ}ちで{登校|とうこう}した{兄|あに}を、カラスだけが[[チョウショウ]]した。",
+   "answer": "嘲笑",
+   "choices": [
+    "嘲笑",
+    "潮笑",
+    "朝笑",
+    "嘲消"
+   ],
+   "en": "When my brother walked to school on his hands, only the crows sneered.",
+   "note": "「嘲」は「あざける」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-kaki-05",
+   "grade": "2",
+   "kind": "kaki",
+   "prompt": "{青|あお}オニは[[コブシ]]をぐっと{握|にぎ}りしめ、{静|しず}かにおにぎりを{作|つく}った。",
+   "answer": "拳",
+   "choices": [
+    "拳",
+    "券",
+    "巻",
+    "挙"
+   ],
+   "en": "Clenching his fist with resolve, Ao-Oni quietly made a rice ball.",
+   "note": "音読みは「ケン」（拳法）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-kaki-06",
+   "grade": "2",
+   "kind": "kaki",
+   "prompt": "{祖父|そふ}は[[ドンブリ]]に{入|い}れた{金魚|きんぎょ}を「{今日|きょう}の{主役|しゅやく}」と{呼|よ}んでいる。",
+   "answer": "丼",
+   "choices": [
+    "丼",
+    "井",
+    "弁",
+    "丹"
+   ],
+   "en": "Grandpa calls the goldfish in the rice bowl \"today's star.\"",
+   "note": "「丼」は「どん」とも読む（天丼）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-kaki-07",
+   "grade": "2",
+   "kind": "kaki",
+   "prompt": "サケは{川|かわ}を[[サカノボ]]り、ついでに{僕|ぼく}の{夢|ゆめ}にも{出|で}てきた。",
+   "answer": "遡",
+   "choices": [
+    "遡",
+    "逆",
+    "塑",
+    "朔"
+   ],
+   "en": "The salmon swam upstream, and while they were at it, swam into my dreams.",
+   "note": "「遡る」の音読みは「ソ」（遡及）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-kaki-08",
+   "grade": "2",
+   "kind": "kaki",
+   "prompt": "{弟|おとうと}はサンタに「{本物|ほんもの}のパンダを[[チョウダイ]]」と{手紙|てがみ}を{書|か}いた。",
+   "answer": "頂戴",
+   "choices": [
+    "頂戴",
+    "頂載",
+    "丁戴",
+    "頂代"
+   ],
+   "en": "My little brother wrote to Santa: \"Please send one genuine panda.\"",
+   "note": "「戴」は頭にのせていただくこと。形の似た「載（のせる）」に注意。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-okuri-01",
+   "grade": "2",
+   "kind": "okuri",
+   "prompt": "{父|ちち}はおでこに{冷却|れいきゃく}シートを[[ハッテ]]、そのまま{会社|かいしゃ}に{行|い}った。",
+   "answer": "貼って",
+   "choices": [
+    "貼って",
+    "貼て",
+    "貼っって",
+    "貼らって"
+   ],
+   "en": "Dad stuck a cooling patch to his forehead and went straight to the office like that.",
+   "note": "「貼る」の音読みは「チョウ」（貼付）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-okuri-02",
+   "grade": "2",
+   "kind": "okuri",
+   "prompt": "{青|あお}オニがボールを[[ケッタ]]ら、{隣町|となりまち}の{町長|ちょうちょう}がキャッチした。",
+   "answer": "蹴った",
+   "choices": [
+    "蹴った",
+    "蹴けった",
+    "蹴た",
+    "蹴るった"
+   ],
+   "en": "Ao-Oni kicked the ball, and it was caught by the mayor of the next town.",
+   "note": "「蹴る」の音読みは「シュウ」（一蹴）。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-okuri-03",
+   "grade": "2",
+   "kind": "okuri",
+   "prompt": "{隣|となり}の{犬|いぬ}が{散歩|さんぽ}に{行|い}くたび、うちの{亀|かめ}がそれを[[ウラヤム]]。",
+   "answer": "羨む",
+   "choices": [
+    "羨む",
+    "羨やむ",
+    "羨らやむ",
+    "羨うむ"
+   ],
+   "en": "Every time the neighbor's dog goes for a walk, our turtle envies it.",
+   "note": "「羨む」「羨ましい」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-doukun-01",
+   "grade": "2",
+   "kind": "doukun",
+   "prompt": "{窓|まど}の{外|そと}の{池|いけ}に、{冬|ふゆ}の{氷|こおり}が[[ハ]]る。",
+   "answer": "張",
+   "choices": [
+    "張",
+    "貼",
+    "春",
+    "晴"
+   ],
+   "en": "Winter ice spreads across the pond outside the window.",
+   "note": "氷やテントは「張る」。紙などをくっつけるのは「貼る」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-doukun-02",
+   "grade": "2",
+   "kind": "doukun",
+   "prompt": "{冷蔵庫|れいぞうこ}に「{冷蔵庫|れいぞうこ}を{開|あ}けるな」というメモを[[ハ]]る。",
+   "answer": "貼",
+   "choices": [
+    "張",
+    "貼",
+    "春",
+    "晴"
+   ],
+   "en": "I stick a note on the fridge. It reads, \"Do not open the fridge.\"",
+   "note": "紙などをくっつけるのは「貼る」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-doukun-03",
+   "grade": "2",
+   "kind": "doukun",
+   "prompt": "{朝|あさ}の[[ソウ]]{快|かい}な{空気|くうき}の{中|なか}、{祖父|そふ}は{盆栽|ぼんさい}と{握手|あくしゅ}した。",
+   "answer": "爽",
+   "choices": [
+    "爽",
+    "痩",
+    "曽",
+    "踪"
+   ],
+   "en": "In the refreshing morning air, Grandpa shook hands with his bonsai.",
+   "note": "「爽快」はさわやかで気持ちがよいこと。「爽」は「さわやか」とも読む。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-doukun-04",
+   "grade": "2",
+   "kind": "doukun",
+   "prompt": "{失|しっ}[[ソウ]]した{青|あお}オニは、{三日後|みっかご}に{近所|きんじょ}のサウナで{見|み}つかった。",
+   "answer": "踪",
+   "choices": [
+    "爽",
+    "痩",
+    "曽",
+    "踪"
+   ],
+   "en": "Ao-Oni vanished without a trace, then turned up three days later at the local sauna.",
+   "note": "「失踪」はゆくえが分からなくなること。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-jukugo-01",
+   "grade": "2",
+   "kind": "jukugo",
+   "prompt": "{金魚|きんぎょ}はロボット{掃除機|そうじき}に[[嫉妬]]している。",
+   "answer": "ア",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "The goldfish is jealous of the robot vacuum.",
+   "note": "「嫉」も「妬」も、ねたむ意味の字。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-jukugo-02",
+   "grade": "2",
+   "kind": "jukugo",
+   "prompt": "{青|あお}オニの[[臼歯]]は、{一本|いっぽん}だけ{金色|きんいろ}だ。",
+   "answer": "ウ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "One of Ao-Oni's molars is solid gold.",
+   "note": "「臼のような歯」で、上の字が下の字を修飾している。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-jukugo-03",
+   "grade": "2",
+   "kind": "jukugo",
+   "prompt": "{毎年|まいとし}{冬|ふゆ}になると、うちのこたつのリモコンが[[失踪]]する。",
+   "answer": "エ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "Every winter without fail, the remote for our kotatsu disappears.",
+   "note": "「踪（あしあと）を失う」で、下の字が上の字の目的語になっている。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-jukugo-04",
+   "grade": "2",
+   "kind": "jukugo",
+   "prompt": "{自分|じぶん}を「{宇宙一|うちゅういち}」と{呼|よ}ぶ{猫|ねこ}は、{少|すこ}し[[不遜]]だ。",
+   "answer": "オ",
+   "choices": [
+    "ア",
+    "イ",
+    "ウ",
+    "エ",
+    "オ"
+   ],
+   "en": "The cat that calls itself the greatest in the universe is a touch presumptuous.",
+   "note": "「不」が「遜（へりくだる）」を打ち消している。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yoji-01",
+   "grade": "2",
+   "kind": "yoji",
+   "prompt": "{兄|あに}は{自分|じぶん}のことを[[□目秀麗]]と{言|い}うが、{目|め}は{前髪|まえがみ}で{見|み}えない。",
+   "answer": "眉",
+   "choices": [
+    "眉",
+    "美",
+    "尾",
+    "微"
+   ],
+   "en": "My brother describes himself as strikingly handsome, though his eyes are hidden behind his bangs.",
+   "note": "「眉目秀麗」は、顔立ちがすぐれて美しいこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yoji-02",
+   "grade": "2",
+   "kind": "yoji",
+   "prompt": "{宇宙一|うちゅういち}を{名乗|なの}る{猫|ねこ}の{態度|たいど}は、まさに[[□岸不遜]]だ。",
+   "answer": "傲",
+   "choices": [
+    "傲",
+    "豪",
+    "剛",
+    "強"
+   ],
+   "en": "The cat that calls itself the greatest in the universe is the very picture of haughty arrogance.",
+   "note": "「傲岸不遜」は、えらそうにして人を見下すこと。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-yoji-03",
+   "grade": "2",
+   "kind": "yoji",
+   "prompt": "ハトの{群|む}れの{中|なか}に{青|あお}オニが{一人|ひとり}。「これぞ[[群鶏一□]]」と{本人|ほんにん}は{言|い}っている。",
+   "answer": "鶴",
+   "choices": [
+    "鶴",
+    "鷹",
+    "鶏",
+    "鴨"
+   ],
+   "en": "One Ao-Oni amid a flock of pigeons. \"A crane among chickens,\" he says of himself.",
+   "note": "「群鶏一鶴」は、多くの凡人の中に一人だけすぐれた人がいること。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-taigi-01",
+   "grade": "2",
+   "kind": "taigi",
+   "prompt": "{優勝|ゆうしょう}してから、カエルは{少|すこ}し[[傲慢]]になった。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "謙虚",
+   "choices": [
+    "謙虚",
+    "尊大",
+    "横柄",
+    "高慢"
+   ],
+   "en": "Since its victory, the frog has grown a little arrogant.",
+   "note": "「傲慢（おごりたかぶる）」の反対は「謙虚」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-taigi-02",
+   "grade": "2",
+   "kind": "taigi",
+   "prompt": "{夏休|なつやす}みの{計画|けいかく}は、{初日|しょにち}の{昼寝|ひるね}で[[破綻]]した。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "崩壊",
+   "choices": [
+    "崩壊",
+    "成功",
+    "完成",
+    "維持"
+   ],
+   "en": "My summer vacation plan collapsed on day one, during my first nap.",
+   "note": "「破綻」も「崩壊」も、こわれてだめになること。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-taigi-03",
+   "grade": "2",
+   "kind": "taigi",
+   "prompt": "{学芸会|がくげいかい}で{僕|ぼく}は「{木|き}」の[[脇役]]を{演|えん}じた。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）",
+   "answer": "主役",
+   "choices": [
+    "主役",
+    "端役",
+    "配役",
+    "助演"
+   ],
+   "en": "In the school play, I portrayed \"Tree,\" in a supporting role.",
+   "note": "「脇役」の反対は「主役」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-bushu-01",
+   "grade": "2",
+   "kind": "bushu",
+   "prompt": "[[亀]]　{部首|ぶしゅ}も{亀|かめ}。{自分|じぶん}の{家|いえ}は{自分|じぶん}で{背負|せお}うタイプ。",
+   "answer": "亀",
+   "choices": [
+    "亀",
+    "田",
+    "乙",
+    "口"
+   ],
+   "en": "Its radical is a turtle, too. It carries its own house, as it were.",
+   "note": "「亀」はそれ自体が部首。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-bushu-02",
+   "grade": "2",
+   "kind": "bushu",
+   "prompt": "[[韓]]　{青|あお}オニが{書|か}くのを{一番|いちばん}{面倒|めんどう}くさがる{字|じ}。",
+   "answer": "韋",
+   "choices": [
+    "韋",
+    "十",
+    "日",
+    "卓"
+   ],
+   "en": "The character Ao-Oni finds most tedious to write.",
+   "note": "「韓」の部首は「韋（なめしがわ）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-bushu-03",
+   "grade": "2",
+   "kind": "bushu",
+   "prompt": "[[蜜]]　ハチミツの「ミツ」。{部首|ぶしゅ}は{屋根|やね}ではない。",
+   "answer": "虫",
+   "choices": [
+    "虫",
+    "宀",
+    "必",
+    "山"
+   ],
+   "en": "The \"mitsu\" in honey. Its radical is not the roof.",
+   "note": "「蜜」の部首は下の「虫（むし）」。",
+   "wrong": null,
+   "verified": false
+  },
+  {
+   "id": "g2-goji-01",
+   "grade": "2",
+   "kind": "goji",
+   "prompt": "{弟|おとうと}は{初詣|はつもうで}で「お{年玉|としだま}を{十倍|じゅうばい}{頂載|ちょうだい}」と{祈|いの}った。",
+   "answer": "戴",
+   "choices": [
+    "戴",
+    "待",
+    "題",
+    "台"
+   ],
+   "en": "At the New Year's shrine visit, my brother prayed: \"Ten times the New Year's money, please.\"",
+   "note": "「頂戴」の「戴」は、いただくこと。「載」はのせる（記載）。",
+   "wrong": "載",
+   "verified": false
+  },
+  {
+   "id": "g2-goji-02",
+   "grade": "2",
+   "kind": "goji",
+   "prompt": "{兄|あに}の{寝坊|ねぼう}の{言|い}い{訳|わけ}は、いつも{妙|みょう}に{致密|ちみつ}だ。",
+   "answer": "緻",
+   "choices": [
+    "緻",
+    "知",
+    "恥",
+    "置"
+   ],
+   "en": "My brother's excuses for oversleeping are always oddly meticulous.",
+   "note": "きめ細かいのは「緻密」。「致」はいたす（一致）。",
+   "wrong": "致",
+   "verified": false
+  },
+  {
+   "id": "g2-goji-03",
+   "grade": "2",
+   "kind": "goji",
+   "prompt": "{祖父|そふ}は{宇宙|うちゅう}への{憧景|しょうけい}が{強|つよ}すぎて、{庭|にわ}にロケットの{模型|もけい}を{埋|う}めた。",
+   "answer": "憬",
+   "choices": [
+    "憬",
+    "敬",
+    "警",
+    "渓"
+   ],
+   "en": "Grandpa yearns for outer space so deeply that he buried a model rocket in the garden.",
+   "note": "あこがれる気持ちは「憧憬」。「景」はけしき（風景）。",
+   "wrong": "景",
+   "verified": false
+  },
+  {
+   "id": "g2-goji-04",
+   "grade": "2",
+   "kind": "goji",
+   "prompt": "{青|あお}オニは{毎朝|まいあさ}、{冷蔵庫|れいぞうこ}に{挨殺|あいさつ}してから{扉|とびら}を{開|あ}ける。",
+   "answer": "拶",
+   "choices": [
+    "拶",
+    "察",
+    "札",
+    "刷"
+   ],
+   "en": "Every morning, Ao-Oni greets the refrigerator before opening its door.",
+   "note": "「挨拶」の「拶」は、せまる・近づく意味。「殺」とは形も意味もちがう。",
+   "wrong": "殺",
+   "verified": false
+  }
+ ]
+}

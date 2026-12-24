@@ -1,0 +1,384 @@
+# 3級の問題（grade: 3）
+# 書き方は Content/README.md を参照
+
+id: g3-yomi-01
+kind: yomi
+kanji: 慰
+q: {青|あお}オニは{泣|な}いているブロッコリーを[[慰める]]ため、{一晩中|ひとばんじゅう}ラップを{歌|うた}った。
+a: なぐさめる
+c: なぐさめる / いさめる / なだめる / からめる
+en: To console a weeping broccoli, Ao-Oni rapped until dawn. Very gently.
+note: 「慰める」はつらい気持ちをやわらげること。音読みは「イ」（慰問・慰安）。
+
+id: g3-yomi-02
+kind: yomi
+kanji: 詠
+q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{自分|じぶん}の{靴下|くつした}について{和歌|わか}を[[詠んだ]]。
+a: よんだ
+c: よんだ / えいだ / うたった / ながめた
+en: At the morning assembly, the principal composed a tanka about his own socks. It was quite moving.
+note: 「詠む」は詩や歌をつくること。音読みは「エイ」（詠嘆・朗詠）。
+
+id: g3-yomi-03
+kind: yomi
+kanji: 悦
+q: {冷蔵庫|れいぞうこ}のプリンは、{自分|じぶん}だけよく{冷|ひ}えていることに[[悦]]に{入|い}っていた。
+a: えつ
+c: えつ / よろこ / えい / だつ
+en: The pudding in the fridge was quietly delighted to be the only thing properly chilled.
+note: 「悦に入る」は、思いどおりになって一人で満足すること。（喜悦・満悦）
+
+id: g3-yomi-04
+kind: yomi
+kanji: 穏
+q: {嵐|あらし}の{夜|よる}でも、{青|あお}オニの{寝顔|ねがお}だけは[[穏やか]]だった。{角|つの}は{光|ひか}っていたが。
+a: おだやか
+c: おだやか / すこやか / にこやか / なごやか
+en: Even on a stormy night, Ao-Oni's sleeping face remained serene. His horns, however, were glowing.
+note: 「穏やか」は静かで落ち着いているようす。音読みは「オン」（平穏・穏便）。
+
+id: g3-yomi-05
+kind: yomi
+kanji: 架
+q: {兄|あに}は[[架空]]の{彼女|かのじょ}と、{毎朝|まいあさ}{本気|ほんき}でケンカしている。
+a: かくう
+c: かくう / かそう / がくう / かこう
+en: Every morning, my brother has a sincere argument with his imaginary girlfriend.
+note: 「架空」は、実際にはなく想像でつくったもの。訓読みは「かける・かかる」（橋を架ける）。
+
+id: g3-yomi-06
+kind: yomi
+kanji: 隔
+q: うちのハトは[[隔週]]で{帰|かえ}ってきて、{玄関|げんかん}で{一礼|いちれい}して{去|さ}っていく。
+a: かくしゅう
+c: かくしゅう / げきしゅう / らくしゅう / かいしゅう
+en: Our pigeon returns every other week, bows once at the door, and leaves.
+note: 「隔週」は一週おき。訓読みは「へだてる・へだたる」。
+
+id: g3-yomi-07
+kind: yomi
+kanji: 慌
+q: {先生|せんせい}は[[慌てて]]{黒板|こくばん}を{消|け}したが、{消|け}したのは{窓|まど}の{外|そと}の{雲|くも}だった。
+a: あわてて
+c: あわてて / あせって / おそれて / ふるえて
+en: The teacher hurriedly wiped the blackboard. What he wiped, it turned out, was a cloud outside the window.
+note: 「慌てる」は急なことにうろたえること。音読みは「コウ」（恐慌）。
+
+id: g3-yomi-08
+kind: yomi
+kanji: 憩
+q: {工事中|こうじちゅう}のロボットは、{三時|さんじ}になると{必|かなら}ず[[休憩]]して{緑茶|りょくちゃ}を{飲|の}む。
+a: きゅうけい
+c: きゅうけい / きゅうそく / きゅうこう / きゅうかい
+en: At three sharp, the construction robot always takes a break for green tea.
+note: 「憩」は「いこい・いこう」とも読む（憩いの場）。
+
+id: g3-kaki-01
+kind: kaki
+kanji: 哀
+q: {夕暮|ゆうぐ}れの{公園|こうえん}で、{青|あお}オニの{背中|せなか}は[[アイシュウ]]に{満|み}ちていた。{原因|げんいん}は{財布|さいふ}だ。
+a: 哀愁
+c: 哀愁 / 愛集 / 哀秋 / 愛愁
+en: In the park at dusk, Ao-Oni's back was full of melancholy. The cause: his wallet.
+note: 「哀愁」はもの悲しい感じ。「哀」は「あわれ・あわれむ」とも読む。
+
+id: g3-kaki-02
+kind: kaki
+kanji: 宴
+q: {冷蔵庫|れいぞうこ}の{奥|おく}では、{賞味期限切|しょうみきげんぎ}れの{調味料|ちょうみりょう}たちが{毎晩|まいばん}[[エンカイ]]を{開|ひら}いている。
+a: 宴会
+c: 宴会 / 延会 / 演会 / 宴開
+en: Deep in the fridge, the expired condiments throw a banquet every night.
+note: 「宴」は「うたげ」とも読む。
+
+id: g3-kaki-03
+kind: kaki
+kanji: 喫
+q: {祖母|そぼ}は[[キッサテン]]で、{三時間|さんじかん}かけてナポリタンを{一本|いっぽん}ずつ{食|た}べる。
+a: 喫茶店
+c: 喫茶店 / 吉茶店 / 喫差店 / 契茶店
+en: At the café, Grandma eats her spaghetti napolitan one noodle at a time, over three hours.
+note: 「喫」は飲む・味わうの意味（喫茶・満喫）。
+
+id: g3-kaki-04
+kind: kaki
+kanji: 脅
+q: {弟|おとうと}にとって{最大|さいだい}の[[キョウイ]]は、{宿題|しゅくだい}ではなく{母|はは}の{鼻歌|はなうた}だ。
+a: 脅威
+c: 脅威 / 驚異 / 強威 / 脅異
+en: To my little brother, the greatest threat is not homework but our mother's humming.
+note: 「脅威」はおびやかすもの。「驚異」はおどろくべきこと。意味で書き分ける。
+
+id: g3-kaki-05
+kind: kaki
+kanji: 緊
+q: {初|はじ}めてのお{見合|みあ}いで、{青|あお}オニは[[キンチョウ]]のあまり{自分|じぶん}のツノにお{茶|ちゃ}をかけた。
+a: 緊張
+c: 緊張 / 緊帳 / 近張 / 謹張
+en: At his first matchmaking meeting, Ao-Oni was so nervous he poured tea on his own horn.
+note: 「緊」はきつくしめる意味（緊急・緊密）。
+
+id: g3-kaki-06
+kind: kaki
+kanji: 賢
+q: {雨|あめ}の{日|ひ}に{傘|かさ}ではなくフライパンを{持|も}って{出|で}かけるのは、あまり[[ケンメイ]]とは{言|い}えない。
+a: 賢明
+c: 賢明 / 懸命 / 賢命 / 県明
+en: Leaving the house on a rainy day with a frying pan instead of an umbrella is not, strictly speaking, wise.
+note: 「賢明」はかしこく正しい判断ができること。「懸命」は力をつくすこと。
+
+id: g3-kaki-07
+kind: kaki
+kanji: 顧
+q: その{八百屋|やおや}の[[コキャク]]は、ほとんどが{近所|きんじょ}のカラスである。
+a: 顧客
+c: 顧客 / 雇客 / 個客 / 古客
+en: Most of that greengrocer's clientele are the neighborhood crows.
+note: 「顧」は「かえりみる」とも読む（顧問・回顧）。「雇」はやとう。
+
+id: g3-kaki-08
+kind: kaki
+kanji: 魂
+q: {父|ちち}はカラオケで{演歌|えんか}を{歌|うた}うとき、[[タマシイ]]が{三|みっ}つくらい{口|くち}から{出|で}ている。
+a: 魂
+c: 魂 / 塊 / 魅 / 鬼
+en: When Dad sings enka at karaoke, about three souls leave through his mouth.
+note: 音読みは「コン」（商魂・霊魂）。部首は「鬼（おに）」。
+
+id: g3-okuri-01
+kind: okuri
+kanji: 掛
+q: {青|あお}オニは{毎朝|まいあさ}、{自分|じぶん}のツノにタオルを[[カケル]]。
+a: 掛ける
+c: 掛ける / 掛る / 掛かける / 掛けける
+en: Every morning, Ao-Oni hangs a towel on his horn.
+note: 「掛ける」「掛かる」。送りがなは活用する部分から。
+
+id: g3-okuri-02
+kind: okuri
+kanji: 緩
+q: {満腹|まんぷく}になった{校長|こうちょう}は、{会議中|かいぎちゅう}にベルトを[[ユルメタ]]。
+a: 緩めた
+c: 緩めた / 緩るめた / 緩た / 緩めめた
+en: Having eaten his fill, the principal loosened his belt mid-meeting.
+note: 「緩める」「緩む」「緩い」。音読みは「カン」（緩和・緩慢）。
+
+id: g3-okuri-03
+kind: okuri
+kanji: 脅
+q: {近所|きんじょ}の{猫|ねこ}が、{家|いえ}で{一番|いちばん}の{昼寝名人|ひるねめいじん}という{僕|ぼく}の{地位|ちい}を[[オビヤカス]]。
+a: 脅かす
+c: 脅かす / 脅す / 脅やかす / 脅びやかす
+en: The neighbor's cat threatens my standing as the household's champion napper.
+note: 「脅かす」は「おびやかす」とも「おどかす」とも読む。「脅す」は「おどす」。
+
+id: g3-doukun-01
+kind: doukun
+kanji: 勘
+q: {先生|せんせい}の[[カン]]はよく{当|あ}たる。{特|とく}に{給食|きゅうしょく}のおかわりについては。
+a: 勘
+c: 勘 / 貫 / 冠 / 肝
+en: The teacher's hunches are always right, especially about second helpings at lunch.
+note: 「勘」は直感のこと（勘がいい・勘定）。
+
+id: g3-doukun-02
+kind: doukun
+kanji: 貫
+q: {兄|あに}は{一度|いちど}{決|き}めたことを{最後|さいご}まで[[カン]]{徹|てつ}する。{三日坊主|みっかぼうず}という{決意|けつい}を。
+a: 貫
+c: 勘 / 貫 / 冠 / 肝
+en: Once my brother decides something, he sees it through to the end: quitting after three days.
+note: 「貫徹」はやりとおすこと。「貫」は「つらぬく」とも読む。
+
+id: g3-doukun-03
+kind: doukun
+kanji: 怪
+q: {青|あお}オニは[[カイ]]{談|だん}を{話|はな}すのが{下手|へた}で、{最後|さいご}はいつも{自分|じぶん}が{泣|な}く。
+a: 怪
+c: 怪 / 悔 / 塊 / 皆
+en: Ao-Oni is terrible at telling ghost stories. He's always the one crying at the end.
+note: 「怪談」はおばけの話。「怪」は「あやしい」とも読む。
+
+id: g3-doukun-04
+kind: doukun
+kanji: 悔
+q: {昨日|きのう}のカレーを{全部|ぜんぶ}{食|た}べてしまったことを、{今|いま}さら[[カイ]]{恨|こん}の{念|ねん}とともに{思|おも}い{出|だ}す。
+a: 悔
+c: 怪 / 悔 / 塊 / 皆
+en: I now recall, with deep remorse, having eaten all of yesterday's curry.
+note: 「悔恨」は自分のしたことを悔やむこと。「悔」は「くいる・くやむ」とも読む。
+
+id: g3-jukugo-01
+kind: jukugo
+kanji: 哀
+q: {青|あお}オニの{日記|にっき}は、たった{三行|さんぎょう}で{人生|じんせい}の[[哀歓]]を{語|かた}る。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: Ao-Oni's diary captures life's joys and sorrows in just three lines.
+note: 「哀（かなしみ）」と「歓（よろこび）」で、反対の意味の字を重ねた熟語。
+
+id: g3-jukugo-02
+kind: jukugo
+kanji: 換
+q: {教室|きょうしつ}を[[換気]]したら、{先生|せんせい}の{寝言|ねごと}も{外|そと}へ{出|で}ていった。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: When we aired out the classroom, the teacher's sleep-talking drifted out with the breeze.
+note: 「気を換える」で、下の字が上の字の目的語になっている。
+
+id: g3-jukugo-03
+kind: jukugo
+kanji: 緩
+q: {祖父|そふ}の{昔話|むかしばなし}は[[緩急]]が{激|はげ}しく、{途中|とちゅう}で{三回|さんかい}{寝|ね}る。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: Grandpa's old tales vary wildly in pace; he falls asleep three times along the way.
+note: 「緩（ゆるやか）」と「急（はやい）」で、反対の意味の字を重ねている。
+
+id: g3-jukugo-04
+kind: jukugo
+kanji: 穏
+q: {給食室|きゅうしょくしつ}のほうから、[[不穏]]な{歌声|うたごえ}が{聞|き}こえてくる。
+a: オ
+c: ア / イ / ウ / エ / オ
+en: An ominous singing voice drifts over from the school kitchen.
+note: 「不」が「穏（おだやか）」を打ち消している。
+
+id: g3-jukugo-05
+kind: jukugo
+kanji: 契
+q: {弟|おとうと}はカブトムシと、「{夏休|なつやす}みの{間|あいだ}だけ」という[[契約]]を{結|むす}んだ。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: My brother signed a summer-only contract with a rhinoceros beetle.
+note: 「契（ちぎる）」も「約（約束する）」も似た意味の字。
+
+id: g3-yoji-01
+kind: yoji
+kanji: 哀
+q: {青|あお}オニは{一分間|いっぷんかん}で[[喜怒□楽]]をすべて{見|み}せてくれる。
+a: 哀
+c: 哀 / 愛 / 相 / 悲
+en: In a single minute, Ao-Oni will show you joy, anger, sorrow, and pleasure. All of them.
+note: 「喜怒哀楽」は、喜び・怒り・哀しみ・楽しみのさまざまな感情。
+
+id: g3-yoji-02
+kind: yoji
+kanji: 騎
+q: {学級委員|がっきゅういいん}の{田中|たなか}さんは、{掃除|そうじ}の{時間|じかん}だけ[[一□当千]]になる。
+a: 騎
+c: 騎 / 機 / 気 / 器
+en: Tanaka, our class rep, becomes a one-person army—but only during cleaning time.
+note: 「一騎当千」は、一人で千人を相手にできるほど強いこと。
+
+id: g3-yoji-03
+kind: yoji
+kanji: 遇
+q: {自販機|じはんき}の{当|あ}たりが{出|で}た。[[千載一□]]のチャンスに、{僕|ぼく}は{白湯|さゆ}を{選|えら}んだ。
+a: 遇
+c: 遇 / 偶 / 隅 / 宮
+en: The vending machine hit the jackpot. A once-in-a-lifetime chance—and I chose hot water.
+note: 「千載一遇」は、千年に一度しか出あえないほどの好機。「遇」は出あうこと。
+
+id: g3-yoji-04
+kind: yoji
+kanji: 枯
+q: {公園|こうえん}の{砂場|すなば}にも、{王国|おうこく}の[[栄□盛衰]]がある。
+a: 枯
+c: 枯 / 古 / 固 / 個
+en: Even the park sandbox has witnessed the rise and fall of kingdoms.
+note: 「栄枯盛衰」は、栄えたり衰えたりをくり返すこと。
+
+id: g3-taigi-01
+kind: taigi
+kanji: 概
+q: {校長|こうちょう}の{話|はなし}は[[概略]]だけで{一時間|いちじかん}かかる。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+a: 詳細
+c: 詳細 / 簡略 / 概要 / 省略
+en: Even the principal's summary takes a full hour.
+note: 「概略（おおまか）」の反対は「詳細（くわしい）」。
+
+id: g3-taigi-02
+kind: taigi
+kanji: 架
+q: {兄|あに}の{武勇伝|ぶゆうでん}は、ほぼ[[虚構]]だ。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）
+a: 架空
+c: 架空 / 事実 / 現実 / 実在
+en: My brother's tales of heroism are, for the most part, fiction.
+note: 「虚構」も「架空」も、事実ではなくつくったもの。
+
+id: g3-taigi-03
+kind: taigi
+kanji: 緩
+q: {青|あお}オニは{朝|あさ}だけ[[緩慢]]な{動|うご}きになる。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+a: 敏速
+c: 敏速 / 緩和 / 怠慢 / 鈍重
+en: Ao-Oni moves sluggishly only in the mornings.
+note: 「緩慢（のろい）」の反対は「敏速（すばやい）」。
+
+id: g3-bushu-01
+kind: bushu
+kanji: 岳
+q: [[岳]]　{父|ちち}は{洗濯物|せんたくもの}の{山|やま}を「{北|きた}アルプス」と{呼|よ}んでいる。
+a: 山
+c: 山 / 丘 / 斤 / 土
+en: Dad calls the mountain of laundry "the Northern Alps."
+note: 「岳」の部首は「山（やま）」。
+
+id: g3-bushu-02
+kind: bushu
+kanji: 慰
+q: [[慰]]　{青|あお}オニの{心|こころ}は、なぐさめられると{二倍|にばい}に{広|ひろ}がる。
+a: 心
+c: 心 / 尸 / 寸 / 示
+en: When comforted, Ao-Oni's heart expands to twice its size.
+note: 「慰」の部首は下の「心（こころ）」。
+
+id: g3-bushu-03
+kind: bushu
+kanji: 魂
+q: [[魂]]　{右半分|みぎはんぶん}に{鬼|おに}が{住|す}んでいる。{青|あお}いかどうかは{不明|ふめい}。
+a: 鬼
+c: 鬼 / 云 / 田 / 儿
+en: There's an oni living in its right half. Whether it's blue remains unknown.
+note: 「魂」の部首は「鬼（おに）」。
+
+id: g3-goji-01
+kind: goji
+kanji: 換
+q: {寒|さむ}いからといって{教室|きょうしつ}の{喚気|かんき}をしないと、{先生|せんせい}の{眠気|ねむけ}が{全員|ぜんいん}にうつる。
+wrong: 喚
+a: 換
+c: 換 / 観 / 環 / 還
+en: Skip airing out the classroom because it's cold, and the teacher's drowsiness spreads to everyone.
+note: 空気を入れかえるのは「換気」。「喚」はさけぶ（喚声）。
+
+id: g3-goji-02
+kind: goji
+kanji: 緊
+q: {発表会|はっぴょうかい}で{緊帳|きんちょう}した{青|あお}オニは、{台本|だいほん}を{逆|さか}さまのまま{最後|さいご}まで{読|よ}みきった。
+wrong: 帳
+a: 張
+c: 張 / 長 / 丁 / 頂
+en: Nervous at the recital, Ao-Oni read his entire script upside down—flawlessly.
+note: 「緊張」の「張」は、はりつめること。「帳」はノート（手帳）。
+
+id: g3-goji-03
+kind: goji
+kanji: 憩
+q: {三時|さんじ}の{休継|きゅうけい}になると、{工事|こうじ}ロボットは{必|かなら}ず{俳句|はいく}を{詠|よ}む。
+wrong: 継
+a: 憩
+c: 憩 / 係 / 契 / 掲
+en: At the three o'clock break, the construction robot always composes a haiku.
+note: 「休憩」の「憩」は、いこうこと。「継」はつぐ（継続）。
+
+id: g3-goji-04
+kind: goji
+kanji: 顧
+q: {雇客満足度|こきゃくまんぞくど}を{上|あ}げるため、その{店|みせ}では{店長|てんちょう}が{踊|おど}る。
+wrong: 雇
+a: 顧
+c: 顧 / 個 / 固 / 古
+en: To boost customer satisfaction, the manager of that shop dances.
+note: お客さんは「顧客」。「雇」はやとう（雇用）。

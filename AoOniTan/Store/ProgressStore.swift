@@ -1,0 +1,189 @@
+import Foundation
+import Observation
+
+/// 1日ぶんの「青オニ戦」の記録
+struct DailyRecord: Codable, Hashable {
+    var day: String
+    var grade: Grade
+    var marks: [Bool]
+    var oniLine: String
+
+    var score: Int { marks.filter { $0 }.count }
+}
+
+/// 学習の記録。iCloud（キー値ストア）で複数の端末にそろえる。
+struct ProgressSnapshot: Codable {
+    /// 問題ごとの習熟の箱（0〜5）
+    var boxes: [String: Int] = [:]
+    /// 次に出す日時（1970年からの秒）
+    var due: [String: Double] = [:]
+    /// まちがえた回数
+    var misses: [String: Int] = [:]
+    var answeredTotal = 0
+    var correctTotal = 0
+    var streak = 0
+    var bestStreak = 0
+    var lastDailyDay: String?
+    var history: [String: DailyRecord] = [:]
+    var updatedAt: Double = 0
+}
+
+@Observable
+final class ProgressStore {
+    private(set) var snap: ProgressSnapshot
+
+    var grade: Grade {
+        didSet { defaults.set(grade.rawValue, forKey: Keys.grade) }
+    }
+    var nickname: String {
+        didSet { defaults.set(nickname, forKey: Keys.nickname) }
+    }
+    var showRuby: Bool {
+        didSet { defaults.set(showRuby, forKey: Keys.ruby) }
+    }
+    var showEnglish: Bool {
+        didSet { defaults.set(showEnglish, forKey: Keys.english) }
+    }
+
+    @ObservationIgnored private let defaults: UserDefaults
+    @ObservationIgnored private let cloud = NSUbiquitousKeyValueStore.default
+    @ObservationIgnored private var observer: NSObjectProtocol?
+
+    private enum Keys {
+        static let snapshot = "ao.progress.v1"
+        static let grade = "ao.grade"
+        static let nickname = "ao.nickname"
+        static let ruby = "ao.showRuby"
+        static let english = "ao.showEnglish"
+    }
+
+    /// 箱ごとの次の出題までの日数
+    static let intervals: [Double] = [0, 1, 2, 4, 8, 16]
+
+    init(defaults: UserDefaults = .standard) {
+        self.defaults = defaults
+        self.grade = Grade(rawValue: defaults.string(forKey: Keys.grade) ?? "") ?? .g3
+        self.nickname = defaults.string(forKey: Keys.nickname) ?? ""
+        self.showRuby = defaults.object(forKey: Keys.ruby) as? Bool ?? true
+        self.showEnglish = defaults.object(forKey: Keys.english) as? Bool ?? true
+
+        var local = ProgressSnapshot()
+        if let data = defaults.data(forKey: Keys.snapshot),
+           let decoded = try? JSONDecoder().decode(ProgressSnapshot.self, from: data) {
+            local = decoded
+        }
+        self.snap = local
+
+        cloud.synchronize()
+        pullCloud()
+        observer = NotificationCenter.default.addObserver(
+            forName: NSUbiquitousKeyValueStore.didChangeExternallyNotification,
+            object: cloud,
+            queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor in self?.pullCloud() }
+        }
+    }
+
+    // MARK: - 記録
+
+    func record(_ question: Question, correct: Bool, now: Date = Date()) {
+        let id = question.id
+        var box = snap.boxes[id] ?? 0
+        if correct {
+            box = min(box + 1, 5)
+            snap.correctTotal += 1
+            snap.due[id] = now.addingTimeInterval(Self.intervals[box] * 86_400).timeIntervalSince1970
+        } else {
+            box = 0
+            snap.misses[id, default: 0] += 1
+            snap.due[id] = now.addingTimeInterval(10 * 60).timeIntervalSince1970
+        }
+        snap.boxes[id] = box
+        snap.answeredTotal += 1
+        save()
+    }
+
+    /// 今日の青オニ戦を終えたとき。連続日数を進める。
+    func finishDaily(grade: Grade, marks: [Bool], oniLine: String, now: Date = Date()) {
+        let today = DayKey.string(for: now)
+        if snap.lastDailyDay != today {
+            if snap.lastDailyDay == DayKey.string(for: now.addingTimeInterval(-86_400)) {
+                snap.streak += 1
+            } else {
+                snap.streak = 1
+            }
+            snap.bestStreak = max(snap.bestStreak, snap.streak)
+            snap.lastDailyDay = today
+        }
+        snap.history[today] = DailyRecord(day: today, grade: grade, marks: marks, oniLine: oniLine)
+        save()
+    }
+
+    func todayRecord(now: Date = Date()) -> DailyRecord? {
+        snap.history[DayKey.string(for: now)]
+    }
+
+    /// 昨日やっていなければ 0 として見せる
+    func currentStreak(now: Date = Date()) -> Int {
+        guard let last = snap.lastDailyDay else { return 0 }
+        let today = DayKey.string(for: now)
+        let yesterday = DayKey.string(for: now.addingTimeInterval(-86_400))
+        return (last == today || last == yesterday) ? snap.streak : 0
+    }
+
+    func box(of id: String) -> Int { snap.boxes[id] ?? 0 }
+    func isSeen(_ id: String) -> Bool { snap.boxes[id] != nil }
+    func misses(of id: String) -> Int { snap.misses[id] ?? 0 }
+
+    func isDue(_ id: String, now: Date = Date()) -> Bool {
+        guard let due = snap.due[id] else { return false }
+        return due <= now.timeIntervalSince1970
+    }
+
+    /// 箱3以上を「身についた」とした割合
+    func mastery(of questions: [Question]) -> Double {
+        guard !questions.isEmpty else { return 0 }
+        let learned = questions.filter { box(of: $0.id) >= 3 }.count
+        return Double(learned) / Double(questions.count)
+    }
+
+    func resetAll() {
+        snap = ProgressSnapshot()
+        save()
+    }
+
+    // MARK: - 保存と iCloud
+
+    private func save() {
+        snap.updatedAt = Date().timeIntervalSince1970
+        guard let data = try? JSONEncoder().encode(snap) else { return }
+        defaults.set(data, forKey: Keys.snapshot)
+        // キー値ストアは1キー1MBまで。記録はこれより十分小さい。
+        cloud.set(data, forKey: Keys.snapshot)
+    }
+
+    /// 他の端末の記録のほうが新しければ取りこむ
+    private func pullCloud() {
+        guard let data = cloud.data(forKey: Keys.snapshot),
+              let remote = try? JSONDecoder().decode(ProgressSnapshot.self, from: data),
+              remote.updatedAt > snap.updatedAt else { return }
+        snap = remote
+        if let local = try? JSONEncoder().encode(remote) {
+            defaults.set(local, forKey: Keys.snapshot)
+        }
+    }
+}
+
+enum DayKey {
+    static func string(for date: Date) -> String {
+        let c = Calendar.current.dateComponents([.year, .month, .day], from: date)
+        return String(format: "%04d-%02d-%02d", c.year ?? 0, c.month ?? 0, c.day ?? 0)
+    }
+
+    /// 12/24 のような短い表示
+    static func short(for date: Date) -> String {
+        let c = Calendar.current.dateComponents([.month, .day], from: date)
+        return "\(c.month ?? 0)/\(c.day ?? 0)"
+    }
+}

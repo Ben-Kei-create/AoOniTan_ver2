@@ -1,0 +1,365 @@
+# 2級の問題（grade: 2）
+
+id: g2-yomi-01
+kind: yomi
+kanji: 嗅
+q: {青|あお}オニは{新|あたら}しい{本|ほん}を{買|か}うと、まず{三分間|さんぷんかん}においを[[嗅ぐ]]。
+a: かぐ
+c: かぐ / きゅうぐ / すぐ / なぐ
+en: Whenever Ao-Oni buys a new book, he spends the first three minutes sniffing it.
+note: 音読みは「キュウ」（嗅覚）。
+
+id: g2-yomi-02
+kind: yomi
+kanji: 憧
+q: {兄|あに}の[[憧れ]]は、{毎朝|まいあさ}{駅前|えきまえ}でハトに{演説|えんぜつ}しているおじさんだ。
+a: あこがれ
+c: あこがれ / しょうがれ / どうけい / こがれ
+en: My brother's idol is the man who gives speeches to pigeons in front of the station every morning.
+note: 音読みは「ショウ」（憧憬は「しょうけい」とも「どうけい」とも読む）。
+
+id: g2-yomi-03
+kind: yomi
+kanji: 貪
+q: {祖母|そぼ}は{試食|ししょく}コーナーに{対|たい}してだけ[[貪欲]]である。
+a: どんよく
+c: どんよく / ひんよく / たんよく / とんよく
+en: Grandma is ravenous only when it comes to free-sample counters.
+note: 「貪欲」はひどく欲が深いこと。「貪」は「むさぼる」とも読む。
+
+id: g2-yomi-04
+kind: yomi
+kanji: 頓
+q: {弟|おとうと}の{部屋|へや}は{整理|せいり}[[整頓]]されているが、{全部|ぜんぶ}{天井|てんじょう}に{貼|は}ってある。
+a: せいとん
+c: せいとん / せいどん / せいとう / せいしん
+en: My brother's room is perfectly neat and tidy. Everything is taped to the ceiling.
+note: 「頓」は「トン」（頓着・頓挫）。
+
+id: g2-yomi-05
+kind: yomi
+kanji: 捗
+q: {青|あお}オニは{宿題|しゅくだい}がまったく[[捗らない]]ので、{鉛筆|えんぴつ}に{名前|なまえ}をつけた。
+a: はかどらない
+c: はかどらない / すすまらない / ちょくらない / はかばらない
+en: Making zero progress on his homework, Ao-Oni decided to name his pencil.
+note: 音読みは「チョク」（進捗）。
+
+id: g2-yomi-06
+kind: yomi
+kanji: 羨
+q: {水槽|すいそう}の{金魚|きんぎょ}は、{自由|じゆう}に{動|うご}き{回|まわ}れるロボット{掃除機|そうじき}が[[羨ましい]]らしい。
+a: うらやましい
+c: うらやましい / ねたましい / あさましい / いまいましい
+en: The goldfish in the tank, apparently, envies the robot vacuum's freedom of movement.
+note: 音読みは「セン」（羨望）。
+
+id: g2-yomi-07
+kind: yomi
+kanji: 謎
+q: {毎朝|まいあさ}{玄関|げんかん}に{置|お}かれている{一本|いっぽん}のネギは、{今|いま}も[[謎]]のままだ。
+a: なぞ
+c: なぞ / めい / なに / みち
+en: The single leek left at our front door every morning remains a mystery.
+note: 「謎」は訓読みの「なぞ」だけを覚えればよい。
+
+id: g2-yomi-08
+kind: yomi
+kanji: 妖
+q: {青|あお}オニは{鏡|かがみ}の{前|まえ}で、[[妖艶]]なポーズの{研究|けんきゅう}をしている。
+a: ようえん
+c: ようえん / ようしょく / ばいえん / ようえい
+en: In front of the mirror, Ao-Oni is researching bewitching poses.
+note: 「妖艶」はなまめかしく美しいこと。「妖」は「あやしい」、「艶」は「つや」とも読む。
+
+id: g2-kaki-01
+kind: kaki
+kanji: 爪
+q: {猫|ねこ}は[[ツメ]]を{研|と}ぐたびに、{僕|ぼく}の{顔|かお}をじっと{見|み}る。{何|なに}かの{予告|よこく}だろうか。
+a: 爪
+c: 爪 / 瓜 / 牙 / 斥
+en: Each time the cat sharpens its claws, it looks me in the eye. A warning, perhaps.
+note: 「爪」は「つま」とも読む（爪先）。形の似た「瓜（うり）」に注意。
+
+id: g2-kaki-02
+kind: kaki
+kanji: 鍵
+q: {父|ちち}は{家|いえ}の[[カギ]]を{冷凍庫|れいとうこ}で{保管|ほかん}している。{冷|ひ}えたほうが{開|あ}けやすいらしい。
+a: 鍵
+c: 鍵 / 健 / 鍋 / 錠
+en: Dad keeps the house key in the freezer. He says it opens more easily when chilled.
+note: 音読みは「ケン」（鍵盤）。
+
+id: g2-kaki-03
+kind: kaki
+kanji: 枕
+q: {修学旅行|しゅうがくりょこう}の{夜|よる}、[[マクラ]]{投|な}げに{先生|せんせい}が{本気|ほんき}で{参加|さんか}した。
+a: 枕
+c: 枕 / 沈 / 杭 / 机
+en: On the night of the school trip, our teacher joined the pillow fight in earnest.
+note: 形の似た「沈（しずむ）」に注意。
+
+id: g2-kaki-04
+kind: kaki
+kanji: 嘲
+q: {逆立|さかだ}ちで{登校|とうこう}した{兄|あに}を、カラスだけが[[チョウショウ]]した。
+a: 嘲笑
+c: 嘲笑 / 潮笑 / 朝笑 / 嘲消
+en: When my brother walked to school on his hands, only the crows sneered.
+note: 「嘲」は「あざける」とも読む。
+
+id: g2-kaki-05
+kind: kaki
+kanji: 拳
+q: {青|あお}オニは[[コブシ]]をぐっと{握|にぎ}りしめ、{静|しず}かにおにぎりを{作|つく}った。
+a: 拳
+c: 拳 / 券 / 巻 / 挙
+en: Clenching his fist with resolve, Ao-Oni quietly made a rice ball.
+note: 音読みは「ケン」（拳法）。
+
+id: g2-kaki-06
+kind: kaki
+kanji: 丼
+q: {祖父|そふ}は[[ドンブリ]]に{入|い}れた{金魚|きんぎょ}を「{今日|きょう}の{主役|しゅやく}」と{呼|よ}んでいる。
+a: 丼
+c: 丼 / 井 / 弁 / 丹
+en: Grandpa calls the goldfish in the rice bowl "today's star."
+note: 「丼」は「どん」とも読む（天丼）。
+
+id: g2-kaki-07
+kind: kaki
+kanji: 遡
+q: サケは{川|かわ}を[[サカノボ]]り、ついでに{僕|ぼく}の{夢|ゆめ}にも{出|で}てきた。
+a: 遡
+c: 遡 / 逆 / 塑 / 朔
+en: The salmon swam upstream, and while they were at it, swam into my dreams.
+note: 「遡る」の音読みは「ソ」（遡及）。
+
+id: g2-kaki-08
+kind: kaki
+kanji: 戴
+q: {弟|おとうと}はサンタに「{本物|ほんもの}のパンダを[[チョウダイ]]」と{手紙|てがみ}を{書|か}いた。
+a: 頂戴
+c: 頂戴 / 頂載 / 丁戴 / 頂代
+en: My little brother wrote to Santa: "Please send one genuine panda."
+note: 「戴」は頭にのせていただくこと。形の似た「載（のせる）」に注意。
+
+id: g2-okuri-01
+kind: okuri
+kanji: 貼
+q: {父|ちち}はおでこに{冷却|れいきゃく}シートを[[ハッテ]]、そのまま{会社|かいしゃ}に{行|い}った。
+a: 貼って
+c: 貼って / 貼て / 貼っって / 貼らって
+en: Dad stuck a cooling patch to his forehead and went straight to the office like that.
+note: 「貼る」の音読みは「チョウ」（貼付）。
+
+id: g2-okuri-02
+kind: okuri
+kanji: 蹴
+q: {青|あお}オニがボールを[[ケッタ]]ら、{隣町|となりまち}の{町長|ちょうちょう}がキャッチした。
+a: 蹴った
+c: 蹴った / 蹴けった / 蹴た / 蹴るった
+en: Ao-Oni kicked the ball, and it was caught by the mayor of the next town.
+note: 「蹴る」の音読みは「シュウ」（一蹴）。
+
+id: g2-okuri-03
+kind: okuri
+kanji: 羨
+q: {隣|となり}の{犬|いぬ}が{散歩|さんぽ}に{行|い}くたび、うちの{亀|かめ}がそれを[[ウラヤム]]。
+a: 羨む
+c: 羨む / 羨やむ / 羨らやむ / 羨うむ
+en: Every time the neighbor's dog goes for a walk, our turtle envies it.
+note: 「羨む」「羨ましい」。
+
+id: g2-doukun-01
+kind: doukun
+kanji: 張
+q: {窓|まど}の{外|そと}の{池|いけ}に、{冬|ふゆ}の{氷|こおり}が[[ハ]]る。
+a: 張
+c: 張 / 貼 / 春 / 晴
+en: Winter ice spreads across the pond outside the window.
+note: 氷やテントは「張る」。紙などをくっつけるのは「貼る」。
+
+id: g2-doukun-02
+kind: doukun
+kanji: 貼
+q: {冷蔵庫|れいぞうこ}に「{冷蔵庫|れいぞうこ}を{開|あ}けるな」というメモを[[ハ]]る。
+a: 貼
+c: 張 / 貼 / 春 / 晴
+en: I stick a note on the fridge. It reads, "Do not open the fridge."
+note: 紙などをくっつけるのは「貼る」。
+
+id: g2-doukun-03
+kind: doukun
+kanji: 爽
+q: {朝|あさ}の[[ソウ]]{快|かい}な{空気|くうき}の{中|なか}、{祖父|そふ}は{盆栽|ぼんさい}と{握手|あくしゅ}した。
+a: 爽
+c: 爽 / 痩 / 曽 / 踪
+en: In the refreshing morning air, Grandpa shook hands with his bonsai.
+note: 「爽快」はさわやかで気持ちがよいこと。「爽」は「さわやか」とも読む。
+
+id: g2-doukun-04
+kind: doukun
+kanji: 踪
+q: {失|しっ}[[ソウ]]した{青|あお}オニは、{三日後|みっかご}に{近所|きんじょ}のサウナで{見|み}つかった。
+a: 踪
+c: 爽 / 痩 / 曽 / 踪
+en: Ao-Oni vanished without a trace, then turned up three days later at the local sauna.
+note: 「失踪」はゆくえが分からなくなること。
+
+id: g2-jukugo-01
+kind: jukugo
+kanji: 嫉
+q: {金魚|きんぎょ}はロボット{掃除機|そうじき}に[[嫉妬]]している。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: The goldfish is jealous of the robot vacuum.
+note: 「嫉」も「妬」も、ねたむ意味の字。
+
+id: g2-jukugo-02
+kind: jukugo
+kanji: 臼
+q: {青|あお}オニの[[臼歯]]は、{一本|いっぽん}だけ{金色|きんいろ}だ。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: One of Ao-Oni's molars is solid gold.
+note: 「臼のような歯」で、上の字が下の字を修飾している。
+
+id: g2-jukugo-03
+kind: jukugo
+kanji: 踪
+q: {毎年|まいとし}{冬|ふゆ}になると、うちのこたつのリモコンが[[失踪]]する。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Every winter without fail, the remote for our kotatsu disappears.
+note: 「踪（あしあと）を失う」で、下の字が上の字の目的語になっている。
+
+id: g2-jukugo-04
+kind: jukugo
+kanji: 遜
+q: {自分|じぶん}を「{宇宙一|うちゅういち}」と{呼|よ}ぶ{猫|ねこ}は、{少|すこ}し[[不遜]]だ。
+a: オ
+c: ア / イ / ウ / エ / オ
+en: The cat that calls itself the greatest in the universe is a touch presumptuous.
+note: 「不」が「遜（へりくだる）」を打ち消している。
+
+id: g2-yoji-01
+kind: yoji
+kanji: 眉
+q: {兄|あに}は{自分|じぶん}のことを[[□目秀麗]]と{言|い}うが、{目|め}は{前髪|まえがみ}で{見|み}えない。
+a: 眉
+c: 眉 / 美 / 尾 / 微
+en: My brother describes himself as strikingly handsome, though his eyes are hidden behind his bangs.
+note: 「眉目秀麗」は、顔立ちがすぐれて美しいこと。
+
+id: g2-yoji-02
+kind: yoji
+kanji: 傲
+q: {宇宙一|うちゅういち}を{名乗|なの}る{猫|ねこ}の{態度|たいど}は、まさに[[□岸不遜]]だ。
+a: 傲
+c: 傲 / 豪 / 剛 / 強
+en: The cat that calls itself the greatest in the universe is the very picture of haughty arrogance.
+note: 「傲岸不遜」は、えらそうにして人を見下すこと。
+
+id: g2-yoji-03
+kind: yoji
+kanji: 鶴
+q: ハトの{群|む}れの{中|なか}に{青|あお}オニが{一人|ひとり}。「これぞ[[群鶏一□]]」と{本人|ほんにん}は{言|い}っている。
+a: 鶴
+c: 鶴 / 鷹 / 鶏 / 鴨
+en: One Ao-Oni amid a flock of pigeons. "A crane among chickens," he says of himself.
+note: 「群鶏一鶴」は、多くの凡人の中に一人だけすぐれた人がいること。
+
+id: g2-taigi-01
+kind: taigi
+kanji: 傲
+q: {優勝|ゆうしょう}してから、カエルは{少|すこ}し[[傲慢]]になった。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+a: 謙虚
+c: 謙虚 / 尊大 / 横柄 / 高慢
+en: Since its victory, the frog has grown a little arrogant.
+note: 「傲慢（おごりたかぶる）」の反対は「謙虚」。
+
+id: g2-taigi-02
+kind: taigi
+kanji: 綻
+q: {夏休|なつやす}みの{計画|けいかく}は、{初日|しょにち}の{昼寝|ひるね}で[[破綻]]した。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）
+a: 崩壊
+c: 崩壊 / 成功 / 完成 / 維持
+en: My summer vacation plan collapsed on day one, during my first nap.
+note: 「破綻」も「崩壊」も、こわれてだめになること。
+
+id: g2-taigi-03
+kind: taigi
+kanji: 脇
+q: {学芸会|がくげいかい}で{僕|ぼく}は「{木|き}」の[[脇役]]を{演|えん}じた。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+a: 主役
+c: 主役 / 端役 / 配役 / 助演
+en: In the school play, I portrayed "Tree," in a supporting role.
+note: 「脇役」の反対は「主役」。
+
+id: g2-bushu-01
+kind: bushu
+kanji: 亀
+q: [[亀]]　{部首|ぶしゅ}も{亀|かめ}。{自分|じぶん}の{家|いえ}は{自分|じぶん}で{背負|せお}うタイプ。
+a: 亀
+c: 亀 / 田 / 乙 / 口
+en: Its radical is a turtle, too. It carries its own house, as it were.
+note: 「亀」はそれ自体が部首。
+
+id: g2-bushu-02
+kind: bushu
+kanji: 韓
+q: [[韓]]　{青|あお}オニが{書|か}くのを{一番|いちばん}{面倒|めんどう}くさがる{字|じ}。
+a: 韋
+c: 韋 / 十 / 日 / 卓
+en: The character Ao-Oni finds most tedious to write.
+note: 「韓」の部首は「韋（なめしがわ）」。
+
+id: g2-bushu-03
+kind: bushu
+kanji: 蜜
+q: [[蜜]]　ハチミツの「ミツ」。{部首|ぶしゅ}は{屋根|やね}ではない。
+a: 虫
+c: 虫 / 宀 / 必 / 山
+en: The "mitsu" in honey. Its radical is not the roof.
+note: 「蜜」の部首は下の「虫（むし）」。
+
+id: g2-goji-01
+kind: goji
+kanji: 戴
+q: {弟|おとうと}は{初詣|はつもうで}で「お{年玉|としだま}を{十倍|じゅうばい}{頂載|ちょうだい}」と{祈|いの}った。
+wrong: 載
+a: 戴
+c: 戴 / 待 / 題 / 台
+en: At the New Year's shrine visit, my brother prayed: "Ten times the New Year's money, please."
+note: 「頂戴」の「戴」は、いただくこと。「載」はのせる（記載）。
+
+id: g2-goji-02
+kind: goji
+kanji: 緻
+q: {兄|あに}の{寝坊|ねぼう}の{言|い}い{訳|わけ}は、いつも{妙|みょう}に{致密|ちみつ}だ。
+wrong: 致
+a: 緻
+c: 緻 / 知 / 恥 / 置
+en: My brother's excuses for oversleeping are always oddly meticulous.
+note: きめ細かいのは「緻密」。「致」はいたす（一致）。
+
+id: g2-goji-03
+kind: goji
+kanji: 憬
+q: {祖父|そふ}は{宇宙|うちゅう}への{憧景|しょうけい}が{強|つよ}すぎて、{庭|にわ}にロケットの{模型|もけい}を{埋|う}めた。
+wrong: 景
+a: 憬
+c: 憬 / 敬 / 警 / 渓
+en: Grandpa yearns for outer space so deeply that he buried a model rocket in the garden.
+note: あこがれる気持ちは「憧憬」。「景」はけしき（風景）。
+
+id: g2-goji-04
+kind: goji
+kanji: 拶
+q: {青|あお}オニは{毎朝|まいあさ}、{冷蔵庫|れいぞうこ}に{挨殺|あいさつ}してから{扉|とびら}を{開|あ}ける。
+wrong: 殺
+a: 拶
+c: 拶 / 察 / 札 / 刷
+en: Every morning, Ao-Oni greets the refrigerator before opening its door.
+note: 「挨拶」の「拶」は、せまる・近づく意味。「殺」とは形も意味もちがう。

@@ -1,0 +1,79 @@
+import SwiftUI
+
+/// フリガナつきの文。出題箇所は青く強調し、誤字訂正では字をタップできる。
+struct RubyText: View {
+    let markup: String
+    var showRuby: Bool = true
+    var size: CGFloat = 22
+    /// 読み問題の答え合わせ後に、出題箇所の上に出す読み
+    var targetReading: String? = nil
+    var tappable: Bool = false
+    var selectedID: Int? = nil
+    var correctID: Int? = nil
+    var onTap: ((RubyUnit) -> Void)? = nil
+
+    var body: some View {
+        let units = RubyMarkup.units(markup)
+        FlowLayout(spacing: 0, lineSpacing: 6) {
+            ForEach(units) { unit in
+                if tappable && !isPunctuation(unit.base) {
+                    Button { onTap?(unit) } label: { cell(unit) }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel(unit.reading.map { "\(unit.base)、\($0)" } ?? unit.base)
+                } else {
+                    cell(unit)
+                }
+            }
+        }
+        .accessibilityElement(children: tappable ? .contain : .ignore)
+        .accessibilityLabel(tappable ? "" : RubyMarkup.plainText(markup))
+    }
+
+    @ViewBuilder
+    private func cell(_ unit: RubyUnit) -> some View {
+        let reading: String = {
+            if unit.isTarget { return targetReading ?? "" }
+            return showRuby ? (unit.reading ?? "") : ""
+        }()
+        VStack(spacing: 0) {
+            Text(reading.isEmpty ? " " : reading)
+                .font(.system(size: size * 0.42, weight: .semibold, design: .rounded))
+                .foregroundStyle(unit.isTarget ? Ao.blue : Ao.sky)
+                .lineLimit(1)
+                .fixedSize()
+            Text(unit.base)
+                .font(.system(size: size, weight: unit.isTarget ? .heavy : .medium))
+                .foregroundStyle(unit.isTarget ? Ao.blue : Ao.ink)
+                .fixedSize()
+                .padding(.horizontal, unit.isTarget ? 4 : 0)
+                .background {
+                    if unit.isTarget {
+                        RoundedRectangle(cornerRadius: 6, style: .continuous)
+                            .fill(Ao.ice)
+                    }
+                }
+                .overlay(alignment: .bottom) {
+                    if unit.isTarget {
+                        Rectangle().fill(Ao.blue).frame(height: 2)
+                    }
+                }
+        }
+        .padding(.horizontal, tappable ? 1 : 0)
+        .background {
+            if unit.id == correctID {
+                RoundedRectangle(cornerRadius: 6).fill(Ao.hit.opacity(0.25))
+            } else if unit.id == selectedID {
+                RoundedRectangle(cornerRadius: 6).fill(Ao.miss.opacity(0.25))
+            }
+        }
+    }
+
+    private func isPunctuation(_ s: String) -> Bool {
+        "、。！？「」（）・…ー 　".contains(s)
+    }
+}
+
+#Preview {
+    RubyText(markup: "{青|あお}オニが[[ナグサ]]めてくれたが、{目|め}は{笑|わら}っていなかった。")
+        .padding()
+}

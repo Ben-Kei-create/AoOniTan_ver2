@@ -1,0 +1,383 @@
+# 準2級の問題（grade: p2）
+
+id: p2-yomi-01
+kind: yomi
+kanji: 懐
+q: {青|あお}オニは{冷凍|れいとう}ギョーザを{見|み}ると、なぜか[[懐かしい]]{顔|かお}をする。
+a: なつかしい
+c: なつかしい / ふところしい / いとおしい / うらめしい
+en: Whenever Ao-Oni sees frozen gyoza, he gets a strangely nostalgic look.
+note: 「懐」は「ふところ」とも読む。音読みは「カイ」（懐古・懐中）。
+
+id: p2-yomi-02
+kind: yomi
+kanji: 稼
+q: {祖父|そふ}は{盆栽|ぼんさい}に{話|はな}しかける{動画|どうが}で、{再生回数|さいせいかいすう}を[[稼ぐ]]。
+a: かせぐ
+c: かせぐ / かぐ / いそぐ / さわぐ
+en: Grandpa racks up views with videos of himself talking to his bonsai.
+note: 「稼ぐ」は働いてお金などを得ること。音読みは「カ」（稼働）。
+
+id: p2-yomi-03
+kind: yomi
+kanji: 渦
+q: {洗濯機|せんたくき}の[[渦]]を{見|み}つめていると、{宇宙|うちゅう}の{答|こた}えが{分|わ}かりそうになる。
+a: うず
+c: うず / かわ / なみ / あわ
+en: Stare into the washing machine's whirlpool long enough, and the answer to the universe almost becomes clear.
+note: 音読みは「カ」（渦中）。
+
+id: p2-yomi-04
+kind: yomi
+kanji: 堪
+q: {校長|こうちょう}は{三分間|さんぷんかん}、{窓|まど}の{外|そと}の{雲|くも}を[[堪能]]した。{会議中|かいぎちゅう}に。
+a: たんのう
+c: たんのう / かんのう / じんのう / たいのう
+en: The principal spent three full minutes savoring the clouds outside the window. During a meeting.
+note: 「堪能」は十分に満足すること。「堪」の音読みは「カン」だが、この熟語は「たんのう」と読む。
+
+id: p2-yomi-05
+kind: yomi
+kanji: 謙
+q: {優勝|ゆうしょう}したカエルは「{全部|ぜんぶ}ハエのおかげです」と[[謙虚]]に{語|かた}った。
+a: けんきょ
+c: けんきょ / けんこ / れんきょ / けんぎょ
+en: The champion frog humbly credited everything to the flies.
+note: 「謙虚」はひかえめで素直なこと。（謙遜・謙譲）
+
+id: p2-yomi-06
+kind: yomi
+kanji: 閑
+q: {平日|へいじつ}の{遊園地|ゆうえんち}は[[閑散]]としていて、{観覧車|かんらんしゃ}が{自分|じぶん}のためだけに{回|まわ}っていた。
+a: かんさん
+c: かんさん / かんぜん / げんさん / もんさん
+en: The amusement park on a weekday was deserted; the Ferris wheel was turning just for itself.
+note: 「閑散」はひっそりしているようす。（閑静・農閑期）
+
+id: p2-yomi-07
+kind: yomi
+kanji: 偽
+q: {青|あお}オニは{年齢|ねんれい}を[[偽って]]、{子|こ}ども{料金|りょうきん}でプールに{入|はい}ろうとした。
+a: いつわって
+c: いつわって / にせって / きどって / よそおって
+en: Ao-Oni lied about his age to get into the pool at the children's rate.
+note: 「偽る」はうそをつくこと。「にせ」とも読む（偽物）。音読みは「ギ」（偽造）。
+
+id: p2-yomi-08
+kind: yomi
+kanji: 襟
+q: {父|ちち}は{大事|だいじ}な{会議|かいぎ}の{前|まえ}に、{必|かなら}ず{猫|ねこ}の[[襟]]を{正|ただ}す。
+a: えり
+c: えり / そで / すそ / ひも
+en: Before every important meeting, Dad straightens the cat's collar.
+note: 「襟を正す」は気持ちを引きしめること。音読みは「キン」（胸襟）。
+
+id: p2-kaki-01
+kind: kaki
+kanji: 菌
+q: {顕微鏡|けんびきょう}をのぞいたら、[[サイキン]]がこっちに{手|て}を{振|ふ}っていた。
+a: 細菌
+c: 細菌 / 細均 / 最菌 / 再菌
+en: When I looked into the microscope, the bacteria were waving at me.
+note: 「菌」は「キン」（殺菌・菌類）。
+
+id: p2-kaki-02
+kind: kaki
+kanji: 購
+q: {母|はは}は{通販|つうはん}で{巨大|きょだい}なカニのぬいぐるみを[[コウニュウ]]した。{二体目|にたいめ}だ。
+a: 購入
+c: 購入 / 講入 / 構入 / 購乳
+en: Mom purchased a giant crab plushie online. It's her second.
+note: 「購」はお金を出して買うこと（購読・購買）。
+
+id: p2-kaki-03
+kind: kaki
+kanji: 傑
+q: {弟|おとうと}が{描|か}いた{自画像|じがぞう}は、なぜか{母|はは}にそっくりな[[ケッサク]]だ。
+a: 傑作
+c: 傑作 / 結作 / 潔作 / 決作
+en: My brother's self-portrait is a masterpiece—though for some reason it looks exactly like Mom.
+note: 「傑」はすぐれていること（傑出・豪傑）。
+
+id: p2-kaki-04
+kind: kaki
+kanji: 謹
+q: {朝礼|ちょうれい}でラップを{披露|ひろう}した{校長|こうちょう}は、{三日間|みっかかん}の[[キンシン]]になった。
+a: 謹慎
+c: 謹慎 / 近親 / 緊身 / 謹心
+en: The principal who performed a rap at morning assembly was suspended for three days.
+note: 「謹慎」は反省して行いをつつしむこと。「謹」は「つつしむ」とも読む。
+
+id: p2-kaki-05
+kind: kaki
+kanji: 頑
+q: うちのWi-Fiは[[ガンコ]]で、{雨|あめ}の{日|ひ}は{絶対|ぜったい}につながらない。
+a: 頑固
+c: 頑固 / 岩固 / 頑個 / 眼固
+en: Our Wi-Fi is stubborn. On rainy days, it refuses to connect. On principle.
+note: 「頑」はかたくなな意味（頑強・頑丈）。
+
+id: p2-kaki-06
+kind: kaki
+kanji: 窮
+q: {青|あお}オニにとって、{新幹線|しんかんせん}の{座席|ざせき}はツノのせいで[[キュウクツ]]だ。
+a: 窮屈
+c: 窮屈 / 究屈 / 窮掘 / 級屈
+en: For Ao-Oni, bullet-train seats are cramped. It's the horns.
+note: 「窮」はきわまる・行きづまる意味（窮地・困窮）。
+
+id: p2-kaki-07
+kind: kaki
+kanji: 繭
+q: カイコの[[マユ]]を{見|み}た{祖母|そぼ}は「{高級|こうきゅう}な{枕|まくら}ね」と{言|い}った。
+a: 繭
+c: 繭 / 眉 / 絹 / 綿
+en: Upon seeing a silkworm's cocoon, Grandma declared it a luxury pillow.
+note: 「繭」の音読みは「ケン」。同じ読みの「眉（まゆ）」と書き分ける。
+
+id: p2-kaki-08
+kind: kaki
+kanji: 擬
+q: {教室|きょうしつ}の{後|うし}ろで、{青|あお}オニがロッカーに[[ギタイ]]して{隠|かく}れている。
+a: 擬態
+c: 擬態 / 疑態 / 義態 / 偽態
+en: Ao-Oni is hiding at the back of the classroom, camouflaged as a locker.
+note: 「擬」はにせる・まねる意味（擬人法・模擬）。
+
+id: p2-okuri-01
+kind: okuri
+kanji: 懐
+q: {給食|きゅうしょく}のソフト{麺|めん}が[[ナツカシイ]]と、{父|ちち}は{少|すこ}し{泣|な}いた。
+a: 懐かしい
+c: 懐かしい / 懐しい / 懐つかしい / 懐かい
+en: Dad shed a small tear, overcome with nostalgia for the soft noodles of his school lunches.
+note: 「懐かしい」「懐かしむ」。「懐く（なつく）」も同じ字。
+
+id: p2-okuri-02
+kind: okuri
+kanji: 挟
+q: {満員電車|まんいんでんしゃ}で、{青|あお}オニのツノに{知|し}らない{人|ひと}の{傘|かさ}が[[ハサマッタ]]。
+a: 挟まった
+c: 挟まった / 挟った / 挟さまった / 挟ままった
+en: On a packed train, a stranger's umbrella got wedged in Ao-Oni's horn.
+note: 「挟む」「挟まる」。音読みは「キョウ」（挟撃）。
+
+id: p2-okuri-03
+kind: okuri
+kanji: 恭
+q: {執事|しつじ}は[[ウヤウヤシク]]{頭|あたま}を{下|さ}げ、{主人|しゅじん}の{金魚|きんぎょ}にあいさつした。
+a: 恭しく
+c: 恭しく / 恭やしく / 恭うやしく / 恭く
+en: The butler bowed with great reverence and greeted his master's goldfish.
+note: 「恭しい」はていねいで礼儀正しいようす。音読みは「キョウ」（恭順）。
+
+id: p2-doukun-01
+kind: doukun
+kanji: 貢
+q: {町内会|ちょうないかい}に[[コウ]]{献|けん}するため、{祖父|そふ}は{毎朝|まいあさ}カラスと{会議|かいぎ}している。
+a: 貢
+c: 貢 / 購 / 溝 / 肯
+en: To contribute to the neighborhood association, Grandpa holds a meeting with the crows every morning.
+note: 「貢献」は役に立つこと。「貢」は「みつぐ」とも読む。
+
+id: p2-doukun-02
+kind: doukun
+kanji: 肯
+q: {青|あお}オニの{意見|いけん}を、{先生|せんせい}は{三秒|さんびょう}だけ[[コウ]]{定|てい}した。
+a: 肯
+c: 貢 / 購 / 溝 / 肯
+en: The teacher affirmed Ao-Oni's opinion—for exactly three seconds.
+note: 「肯定」はそのとおりだと認めること。反対は「否定」。
+
+id: p2-doukun-03
+kind: doukun
+kanji: 懸
+q: {兄|あに}は{一生|いっしょう}[[ケン]]{命|めい}に{寝|ね}ている。
+a: 懸
+c: 献 / 謙 / 顕 / 懸
+en: My brother is sleeping with every fiber of his being.
+note: 「一生懸命」は、命がけで物事をすること。「懸」は「かける」とも読む。
+
+id: p2-doukun-04
+kind: doukun
+kanji: 謙
+q: {優勝|ゆうしょう}したのに[[ケン]]{遜|そん}しすぎて、{表彰台|ひょうしょうだい}の{下|した}に{立|た}った。
+a: 謙
+c: 献 / 謙 / 顕 / 懸
+en: Despite winning, he was so modest that he stood underneath the podium.
+note: 「謙遜」はへりくだること。
+
+id: p2-jukugo-01
+kind: jukugo
+kanji: 禍
+q: {人生|じんせい}の[[禍福]]は、たいてい{冷蔵庫|れいぞうこ}のプリンが{残|のこ}っているかどうかで{決|き}まる。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: Fortune and misfortune in life are mostly determined by whether there's any pudding left in the fridge.
+note: 「禍（わざわい）」と「福（しあわせ）」で、反対の意味の字を重ねている。
+
+id: p2-jukugo-02
+kind: jukugo
+kanji: 懐
+q: {祖父|そふ}は[[懐古]]{趣味|しゅみ}がすぎて、スマホをダイヤル{式|しき}に{改造|かいぞう}した。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Grandpa is so nostalgic that he converted his smartphone to a rotary dial.
+note: 「古を懐かしむ」で、下の字が上の字の目的語になっている。
+
+id: p2-jukugo-03
+kind: jukugo
+kanji: 窮
+q: {青|あお}オニの{食欲|しょくよく}は[[無窮]]である。
+a: オ
+c: ア / イ / ウ / エ / オ
+en: Ao-Oni's appetite is infinite.
+note: 「無」が「窮（きわまる）」を打ち消している。「無窮」は果てしないこと。
+
+id: p2-jukugo-04
+kind: jukugo
+kanji: 謙
+q: {兄|あに}は[[謙譲]]の{精神|せいしん}で、{最後|さいご}の{唐揚|からあ}げを{犬|いぬ}にゆずった。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: In a spirit of humility, my brother yielded the last piece of fried chicken to the dog.
+note: 「謙（へりくだる）」も「譲（ゆずる）」も似た意味の字。
+
+id: p2-jukugo-05
+kind: jukugo
+kanji: 蛍
+q: {青|あお}オニのツノは、{夜|よる}になると[[蛍光]]{色|しょく}に{光|ひか}る。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: Ao-Oni's horns glow a fluorescent hue at night.
+note: 「蛍の光」で、上の字が下の字を修飾している。
+
+id: p2-yoji-01
+kind: yoji
+kanji: 懇
+q: {店員|てんいん}さんは[[□切丁寧]]に、{何|なに}もない{棚|たな}まで{案内|あんない}してくれた。
+a: 懇
+c: 懇 / 根 / 混 / 今
+en: The clerk very courteously guided me all the way to an empty shelf.
+note: 「懇切丁寧」は、細かいところまで行き届いて親切なこと。
+
+id: p2-yoji-02
+kind: yoji
+kanji: 頑
+q: {祖母|そぼ}は[[□固一徹]]で、{真冬|まふゆ}でもアイスを{外|そと}で{食|た}べる。
+a: 頑
+c: 頑 / 岩 / 元 / 眼
+en: Grandma is unshakably stubborn; even in midwinter, she eats her ice cream outdoors.
+note: 「頑固一徹」は、自分の考えを最後まで押し通すこと。
+
+id: p2-yoji-03
+kind: yoji
+kanji: 懲
+q: その{時代劇|じだいげき}は[[勧善□悪]]だが、{悪役|あくやく}のほうが{人気|にんき}がある。
+a: 懲
+c: 懲 / 徴 / 超 / 調
+en: The period drama is a classic tale of good triumphing over evil—though the villain is far more popular.
+note: 「勧善懲悪」は、善いことをすすめ悪いことをこらしめること。
+
+id: p2-yoji-04
+kind: yoji
+kanji: 謹
+q: {執事|しつじ}は[[□厳実直]]だが、{金魚|きんぎょ}の{前|まえ}でだけ{笑|わら}う。
+a: 謹
+c: 謹 / 勤 / 近 / 均
+en: The butler is upright and austere—except in front of the goldfish, where he smiles.
+note: 「謹厳実直」は、まじめで正直なこと。
+
+id: p2-taigi-01
+kind: taigi
+kanji: 寛
+q: {母|はは}はおやつには[[寛容]]だが、{歯|は}みがきには{一切|いっさい}{容赦|ようしゃ}がない。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+a: 厳格
+c: 厳格 / 寛大 / 温厚 / 許容
+en: Mom is tolerant about snacks, but utterly merciless about brushing teeth.
+note: 「寛容（心が広くゆるす）」の反対は「厳格（きびしい）」。
+
+id: p2-taigi-02
+kind: taigi
+kanji: 傑
+q: {兄|あに}の{寝相|ねぞう}の{悪|わる}さは、{町内|ちょうない}でも[[傑出]]している。（{同|おな}じような{意味|いみ}の{熟語|じゅくご}は？）
+a: 卓越
+c: 卓越 / 平凡 / 凡庸 / 普通
+en: My brother's sleeping posture is outstandingly bad, even by neighborhood standards.
+note: 「傑出」も「卓越」も、ほかよりずばぬけてすぐれていること。
+
+id: p2-taigi-03
+kind: taigi
+kanji: 謙
+q: {優勝|ゆうしょう}したとたん、カエルは[[謙虚]]さを{忘|わす}れた。（{反対|はんたい}の{意味|いみ}の{熟語|じゅくご}は？）
+a: 尊大
+c: 尊大 / 謙譲 / 素直 / 寛大
+en: The moment it won, the frog forgot all about humility.
+note: 「謙虚（ひかえめ）」の反対は「尊大（えらそう）」。
+
+id: p2-bushu-01
+kind: bushu
+kanji: 繭
+q: [[繭]]　{虫|むし}も{草|くさ}も{糸|いと}も{入|はい}っている、{欲張|よくば}りな{字|じ}。
+a: 糸
+c: 糸 / 艹 / 虫 / 冂
+en: Bugs, grass, and thread, all in one character. Greedy.
+note: 「繭」の部首は「糸（いと）」。
+
+id: p2-bushu-02
+kind: bushu
+kanji: 献
+q: [[献]]　{犬|いぬ}がいるのに「ささげる」という{意味|いみ}。{何|なに}をささげたのかは{犬|いぬ}しか{知|し}らない。
+a: 犬
+c: 犬 / 南 / 大 / 十
+en: There's a dog in it, yet it means "to offer." What exactly was offered, only the dog knows.
+note: 「献」の部首は「犬（いぬ）」。
+
+id: p2-bushu-03
+kind: bushu
+kanji: 嫌
+q: [[嫌]]　{青|あお}オニがピーマンを{見|み}たときの{顔|かお}。
+a: 女
+c: 女 / 兼 / 八 / 又
+en: The face Ao-Oni makes upon seeing a green pepper.
+note: 「嫌」の部首は「女（おんなへん）」。
+
+id: p2-goji-01
+kind: goji
+kanji: 頑
+q: {祖父|そふ}は{岩固|がんこ}で、{雨|あめ}の{日|ひ}もサングラスを{外|はず}さない。
+wrong: 岩
+a: 頑
+c: 頑 / 顔 / 眼 / 丸
+en: Grandpa is so stubborn he won't take off his sunglasses, even when it rains.
+note: かたくななのは「頑固」。
+
+id: p2-goji-02
+kind: goji
+kanji: 慎
+q: {校長|こうちょう}は{朝礼|ちょうれい}でのラップが{原因|げんいん}で、{自宅謹真|じたくきんしん}となった。
+wrong: 真
+a: 慎
+c: 慎 / 心 / 身 / 新
+en: The principal was confined to his home as punishment for his morning-assembly rap.
+note: 行いをつつしむのは「謹慎」。「慎」は「つつしむ」と読む。
+
+id: p2-goji-03
+kind: goji
+kanji: 購
+q: {母|はは}は{夜中|よなか}の{通販番組|つうはんばんぐみ}で、{伸|の}びる{孫|まご}の{手|て}を{講入|こうにゅう}した。
+wrong: 講
+a: 購
+c: 購 / 構 / 溝 / 項
+en: In the middle of the night, Mom purchased an extendable back scratcher from a shopping channel.
+note: 買い入れるのは「購入」。「講」は話して聞かせる（講義）。
+
+id: p2-goji-04
+kind: goji
+kanji: 窮
+q: ツノのある{青|あお}オニには、{遊園地|ゆうえんち}の{乗|の}り{物|もの}はどれも{究屈|きゅうくつ}だ。
+wrong: 究
+a: 窮
+c: 窮 / 急 / 級 / 求
+en: For a horned Ao-Oni, every ride at the amusement park is a tight squeeze.
+note: せまくて自由がきかないのは「窮屈」。「究」はきわめる（研究）。

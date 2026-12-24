@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""AoOniTan の問題原稿（Content/*.txt）を検証して、アプリ用の JSON を作る。
+
+使い方:
+  python3 Scripts/build_content.py          # 検証して AoOniTan/Resources/questions.json を書き出す
+  python3 Scripts/build_content.py --check  # 検証だけ（書き出さない）
+
+書き出すもの:
+  AoOniTan/Resources/questions.json  … アプリが読む問題データ
+  docs/KANJI_TO_CHECK.md             … 公的資料と照らし合わせる漢字の一覧
+"""
+import json
+import re
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+CONTENT = ROOT / "Content"
+OUT_JSON = ROOT / "AoOniTan" / "Resources" / "questions.json"
+OUT_CHECK = ROOT / "docs" / "KANJI_TO_CHECK.md"
+VERIFIED = CONTENT / "verified.txt"
+
+FILES = {"g3.txt": "3", "p2.txt": "p2", "g2.txt": "2"}
+GRADE_TITLE = {"3": "3級", "p2": "準2級", "2": "2級"}
+KINDS = ["yomi", "kaki", "okuri", "doukun", "jukugo", "yoji", "taigi", "bushu", "goji"]
+JUKUGO_CHOICES = ["ア", "イ", "ウ", "エ", "オ"]
+KANA = re.compile(r"^[\u3041-\u309F\u30A0-\u30FFー]+$")
+HIRA = re.compile(r"^[\u3041-\u309Fー]+$")
+KANJI = re.compile(r"[\u4E00-\u9FFF\u3400-\u4DBF々]")
+RUBY = re.compile(r"\{([^{}|]+)\|([^{}|]+)\}")
+TARGET = re.compile(r"\[\[(.+?)\]\]")
+VERSION = 1
+
+
+def parse_file(path: Path, grade: str):
+    blocks, cur = [], {}
+    for lineno, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        line = raw.rstrip()
+        if line.startswith("#"):
+            continue
+        if not line.strip():
+            if cur:
+                blocks.append(cur)
+                cur = {}
+            continue
+        if ":" not in line:
+            raise SystemExit(f"{path.name}:{lineno}: 「キー: 値」の形になっていない: {line}")
+        key, value = line.split(":", 1)
+        key = key.strip()
+        if key in cur:
+            raise SystemExit(f"{path.name}:{lineno}: キー {key} が重複")
+        cur[key] = value.strip()
+        cur.setdefault("_line", lineno)
+    if cur:
+        blocks.append(cur)
+    for b in blocks:
+        b["grade"] = grade
+        b["_file"] = path.name
+    return blocks
+
+
+def plain(text: str) -> str:
+    text = RUBY.sub(lambda m: m.group(1), text)
+    return TARGET.sub(lambda m: m.group(1), text)
+
+
+def validate(b, errors):
+    where = f"{b['_file']}:{b['_line']} ({b.get('id', '?')})"
+
+    def err(msg):
+        errors.append(f"{where}: {msg}")
+
+    for key in ["id", "kind", "kanji", "q", "a", "c", "en", "note"]:
+        if not b.get(key):
+            err(f"{key} がない")
+    if errors and errors[-1].startswith(where):
+        return
+    kind = b["kind"]
+    if kind not in KINDS:
+        err(f"kind が不正: {kind}")
+        return
+    q, a = b["q"], b["a"]
+    choices = [c.strip() for c in b["c"].split("/")]
+    b["choices"] = choices
+
+    # ルビ記法
+    stripped = RUBY.sub("", q)
+    stripped = TARGET.sub("", stripped)
+    if any(ch in stripped for ch in "{}|"):
+        err("ルビ記法 {漢字|かな} の形がくずれている")
+    for base, reading in RUBY.findall(q):
+        if not KANJI.search(base):
+            err(f"ルビの土台に漢字がない: {base}")
+        if not KANA.match(reading):
+            err(f"ルビがかなでない: {base}|{reading}")
+    # フリガナの振り忘れ（出題箇所・ルビ以外に漢字が残っていないか）
+    leftover = KANJI.findall(TARGET.sub("", RUBY.sub("", q)))
+    if leftover:
+        err(f"フリガナがない漢字: {''.join(leftover)}")
+
+    targets = TARGET.findall(q)
+    if kind == "goji":
+        if targets:
+            err("誤字訂正に [[ ]] は使わない")
+        wrong = b.get("wrong", "")
+        if len(wrong) != 1:
+            err("wrong（まちがった字）を1字で書く")
+        elif plain(q).count(wrong) != 1:
+            err(f"まちがった字「{wrong}」が文中にちょうど1回ない")
+        if wrong == a:
+            err("wrong と答えが同じ")
+        if wrong in choices:
+            err("選択肢にまちがった字が入っている")
+    else:
+        if len(targets) != 1:
+            err(f"出題箇所 [[ ]] がちょうど1つでない（{len(targets)}）")
+        if b.get("wrong"):
+            err("wrong は誤字訂正だけ")
+
+    if kind == "jukugo":
+        if choices != JUKUGO_CHOICES:
+            err("熟語の構成の選択肢は「ア / イ / ウ / エ / オ」")
+    else:
+        if len(choices) != 4:
+            err(f"選択肢は4つ（今は{len(choices)}）")
+    if a not in choices:
+        err(f"答え「{a}」が選択肢にない")
+    if len(set(choices)) != len(choices):
+        err("選択肢が重複")
+    if kind == "yomi":
+        for c in choices:
+            if not HIRA.match(c):
+                err(f"読みの選択肢がひらがなでない: {c}")
+    if kind in ("kaki", "okuri", "doukun", "yoji", "taigi") and targets:
+        t = targets[0]
+        if kind in ("kaki", "okuri", "doukun") and not KANA.match(t):
+            err(f"出題箇所はカタカナで: {t}")
+        if kind == "yoji" and (len(t) != 4 or "□" not in t):
+            err(f"四字熟語は□を含む4字: {t}")
+    if kind in ("kaki", "doukun", "yoji", "bushu", "goji") and kind != "okuri":
+        for c in choices:
+            if kind in ("doukun", "yoji", "goji", "bushu") and len(c) != 1:
+                err(f"選択肢は1字: {c}")
+    if b["kanji"] and len(b["kanji"]) != 1:
+        err("kanji は出題の中心になる1字")
+    if not re.search(r"[A-Za-z]", b["en"]):
+        err("英語の例文がない")
+
+
+def main():
+    check_only = "--check" in sys.argv
+    verified = set()
+    if VERIFIED.exists():
+        verified = {l.strip() for l in VERIFIED.read_text(encoding="utf-8").splitlines()
+                    if l.strip() and not l.startswith("#")}
+
+    blocks = []
+    for name, grade in FILES.items():
+        path = CONTENT / name
+        if path.exists():
+            blocks += parse_file(path, grade)
+
+    errors, ids = [], set()
+    for b in blocks:
+        validate(b, errors)
+        if b.get("id") in ids:
+            errors.append(f"{b['_file']}: id が重複: {b['id']}")
+        ids.add(b.get("id"))
+    if errors:
+        print("エラー:")
+        for e in errors:
+            print("  " + e)
+        sys.exit(1)
+
+    questions = [{
+        "id": b["id"], "grade": b["grade"], "kind": b["kind"], "prompt": b["q"],
+        "answer": b["a"], "choices": b["choices"], "en": b["en"], "note": b["note"],
+        "wrong": b.get("wrong") or None, "verified": b["id"] in verified,
+    } for b in blocks]
+
+    counts = {}
+    for b in blocks:
+        counts.setdefault(b["grade"], {}).setdefault(b["kind"], 0)
+        counts[b["grade"]][b["kind"]] += 1
+    for g, per in counts.items():
+        total = sum(per.values())
+        detail = "、".join(f"{k} {v}" for k, v in per.items())
+        print(f"{GRADE_TITLE[g]}: {total}問（{detail}）")
+    print(f"合計 {len(questions)}問、照合済み {sum(q['verified'] for q in questions)}問")
+
+    if check_only:
+        return
+
+    OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
+    data = {"version": VERSION,
+            "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "questions": questions}
+    OUT_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    lines = ["# 公的資料と照らし合わせる漢字の一覧", "",
+             "`Scripts/build_content.py` が自動で作る一覧です。手で直さないでください。", "",
+             "問題の中心になる漢字（kanji）が、その級の配当漢字か、読み・送りがな・部首が",
+             "常用漢字表と合っているかを確かめます。確かめた問題の id を `Content/verified.txt` に1行ずつ書くと、",
+             "ここから消えます。", ""]
+    for g in ["3", "p2", "2"]:
+        todo = [b for b in blocks if b["grade"] == g and b["id"] not in verified]
+        lines.append(f"## {GRADE_TITLE[g]}（未照合 {len(todo)}問）")
+        lines.append("")
+        lines.append("| id | 漢字 | 形 | 答え | 確かめること |")
+        lines.append("| --- | --- | --- | --- | --- |")
+        for b in todo:
+            what = {"yomi": "級・読み", "kaki": "級・表記", "okuri": "級・送りがな", "doukun": "級・使い分け",
+                    "jukugo": "級・構成の型", "yoji": "級・四字熟語の表記", "taigi": "級・対義/類義の組",
+                    "bushu": "級・部首", "goji": "級・誤字と正字"}[b["kind"]]
+            lines.append(f"| {b['id']} | {b['kanji']} | {b['kind']} | {b['a']} | {what} |")
+        lines.append("")
+    OUT_CHECK.parent.mkdir(parents=True, exist_ok=True)
+    OUT_CHECK.write_text("\n".join(lines), encoding="utf-8")
+    print(f"書き出し: {OUT_JSON.relative_to(ROOT)}、{OUT_CHECK.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()
