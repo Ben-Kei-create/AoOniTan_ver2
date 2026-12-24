@@ -211,7 +211,16 @@ private struct QuestionScreen: View {
 
                 promptCard
 
-                if showChoices {
+                if question.kind == .kaki && session.phase == .answering {
+                    answerModePicker
+                }
+
+                if usesHandwriting && session.phase == .answering {
+                    HandwritingPad(answer: question.answer) { correct in
+                        withAnimation(Motion.panel) { session.answerHandwritten(correct: correct) }
+                    }
+                    .transition(.opacity.combined(with: .offset(y: 12)))
+                } else if showChoices {
                     choiceGrid
                         .transition(.opacity.combined(with: .offset(y: 12)))
                 }
@@ -219,13 +228,43 @@ private struct QuestionScreen: View {
             .padding(.horizontal, 20)
             .padding(.bottom, 24)
             .animation(Motion.panel, value: showChoices)
+            .animation(Motion.panel, value: usesHandwriting)
         }
+        .scrollDisabled(usesHandwriting && session.phase == .answering)
         .scrollIndicators(.hidden)
         .onChange(of: session.phase) { _, new in
             if case .feedback(false) = new {
                 withAnimation(.linear(duration: 0.4)) { shake += 1 }
             }
         }
+    }
+
+    /// 書き取りを手書きで答えるか
+    private var usesHandwriting: Bool {
+        question.kind == .kaki && store.handwriting
+    }
+
+    /// 手書き／選ぶ の切り替え
+    private var answerModePicker: some View {
+        HStack(spacing: 6) {
+            modeButton("手で書く", symbol: "pencil.tip", on: store.handwriting) { store.handwriting = true }
+            modeButton("えらぶ", symbol: "square.grid.2x2", on: !store.handwriting) { store.handwriting = false }
+        }
+        .padding(4)
+        .background(Capsule().fill(Ao.ice))
+    }
+
+    private func modeButton(_ title: String, symbol: String, on: Bool, action: @escaping () -> Void) -> some View {
+        Button {
+            withAnimation(Motion.press) { action() }
+        } label: {
+            Label(title, systemImage: symbol)
+                .font(.system(size: 13, weight: .bold, design: .rounded))
+                .padding(.horizontal, 12).padding(.vertical, 7)
+                .background(Capsule().fill(on ? Color.white : Color.clear))
+                .foregroundStyle(on ? Ao.deep : Ao.inkSoft)
+        }
+        .buttonStyle(.plain)
     }
 
     private var instruction: String {
@@ -244,12 +283,16 @@ private struct QuestionScreen: View {
         let units = RubyMarkup.units(question.prompt)
         return AoCard {
             VStack(alignment: .leading, spacing: 12) {
+                if question.kind == .bushu, let kanji = question.kanji {
+                    bushuTile(kanji)
+                }
                 RubyText(
                     markup: question.prompt,
                     showRuby: store.showRuby,
                     size: 22,
                     targetReading: (question.kind == .yomi && isFeedback) ? question.answer : nil,
                     blankFill: ((question.kind == .yoji || question.kind == .taigi) && isFeedback) ? question.answer : nil,
+                    highlight: question.kind == .bushu ? question.kanji : nil,
                     tappable: question.kind == .goji && session.phase == .answering,
                     selectedID: question.kind == .goji ? session.tappedUnitID : nil,
                     correctID: (question.kind == .goji && session.phase != .answering) ? session.wrongUnitID(in: units) : nil,
@@ -264,6 +307,21 @@ private struct QuestionScreen: View {
                 }
             }
         }
+    }
+
+    /// 部首の問題の漢字。文とは分けて大きく出す。
+    private func bushuTile(_ kanji: String) -> some View {
+        HStack {
+            Spacer()
+            Text(kanji)
+                .font(.system(size: 84, weight: .bold))
+                .foregroundStyle(Ao.deep)
+                .frame(width: 128, height: 128)
+                .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Ao.ice))
+                .accessibilityLabel("漢字 \(kanji)")
+            Spacer()
+        }
+        .padding(.bottom, 4)
     }
 
     private var choiceGrid: some View {

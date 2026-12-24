@@ -10,9 +10,10 @@ import UIKit
 /// 画面の下に出す広告バー
 struct AdBannerView: View {
     @EnvironmentObject private var adConsentManager: AdConsentManager
+    @Environment(Purchases.self) private var purchases
 
     var body: some View {
-        if adConsentManager.canRequestAds {
+        if adConsentManager.canRequestAds && !purchases.isAdFree {
             BannerViewContainer()
                 .frame(height: 50)
                 .frame(maxWidth: .infinity)

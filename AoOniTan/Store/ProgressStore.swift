@@ -7,6 +7,8 @@ struct DailyRecord: Codable, Hashable {
     var grade: Grade
     var marks: [Bool]
     var oniLine: String
+    /// シェア画像に出す例文の問題
+    var featuredID: String? = nil
 
     var score: Int { marks.filter { $0 }.count }
 }
@@ -44,6 +46,18 @@ final class ProgressStore {
     var showEnglish: Bool {
         didSet { defaults.set(showEnglish, forKey: Keys.english) }
     }
+    /// 夜の通知
+    var reminderOn: Bool {
+        didSet { defaults.set(reminderOn, forKey: Keys.reminder) }
+    }
+    /// 通知の時刻（時）
+    var reminderHour: Int {
+        didSet { defaults.set(reminderHour, forKey: Keys.reminderHour) }
+    }
+    /// 書き取りを手書きで答える
+    var handwriting: Bool {
+        didSet { defaults.set(handwriting, forKey: Keys.handwriting) }
+    }
 
     @ObservationIgnored private let defaults: UserDefaults
     @ObservationIgnored private let cloud = NSUbiquitousKeyValueStore.default
@@ -55,6 +69,9 @@ final class ProgressStore {
         static let nickname = "ao.nickname"
         static let ruby = "ao.showRuby"
         static let english = "ao.showEnglish"
+        static let reminder = "ao.reminderOn"
+        static let reminderHour = "ao.reminderHour"
+        static let handwriting = "ao.handwriting"
     }
 
     /// 箱ごとの次の出題までの日数
@@ -66,6 +83,9 @@ final class ProgressStore {
         self.nickname = defaults.string(forKey: Keys.nickname) ?? ""
         self.showRuby = defaults.object(forKey: Keys.ruby) as? Bool ?? true
         self.showEnglish = defaults.object(forKey: Keys.english) as? Bool ?? true
+        self.reminderOn = defaults.object(forKey: Keys.reminder) as? Bool ?? false
+        self.reminderHour = defaults.object(forKey: Keys.reminderHour) as? Int ?? 20
+        self.handwriting = defaults.object(forKey: Keys.handwriting) as? Bool ?? true
 
         var local = ProgressSnapshot()
         if let data = defaults.data(forKey: Keys.snapshot),
@@ -105,7 +125,7 @@ final class ProgressStore {
     }
 
     /// 今日の青オニ戦を終えたとき。連続日数を進める。
-    func finishDaily(grade: Grade, marks: [Bool], oniLine: String, now: Date = Date()) {
+    func finishDaily(grade: Grade, marks: [Bool], oniLine: String, featuredID: String? = nil, now: Date = Date()) {
         let today = DayKey.string(for: now)
         if snap.lastDailyDay != today {
             if snap.lastDailyDay == DayKey.string(for: now.addingTimeInterval(-86_400)) {
@@ -116,7 +136,7 @@ final class ProgressStore {
             snap.bestStreak = max(snap.bestStreak, snap.streak)
             snap.lastDailyDay = today
         }
-        snap.history[today] = DailyRecord(day: today, grade: grade, marks: marks, oniLine: oniLine)
+        snap.history[today] = DailyRecord(day: today, grade: grade, marks: marks, oniLine: oniLine, featuredID: featuredID)
         save()
     }
 

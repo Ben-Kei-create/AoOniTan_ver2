@@ -4,7 +4,9 @@ import SwiftUI
 struct AoOniTanApp: App {
     @State private var bank = QuestionBank()
     @State private var store = ProgressStore()
+    @State private var purchases = Purchases()
     @State private var showSplash = true
+    @Environment(\.scenePhase) private var scenePhase
     @StateObject private var adConsent = AdConsentManager()
 
     var body: some Scene {
@@ -13,6 +15,7 @@ struct AoOniTanApp: App {
                 ContentView()
                     .environment(bank)
                     .environment(store)
+                    .environment(purchases)
                     .environmentObject(adConsent)
                 if showSplash {
                     SplashView()
@@ -27,6 +30,11 @@ struct AoOniTanApp: App {
                 withAnimation(.smooth(duration: 0.6)) { showSplash = false }
                 await adConsent.prepareIfNeeded()
             }
+            .task { await purchases.start() }
+            .onChange(of: scenePhase, initial: true) { _, phase in
+                if phase == .active { AppSync.refresh(bank: bank, store: store) }
+            }
+            .onChange(of: store.grade) { _, _ in AppSync.refresh(bank: bank, store: store) }
         }
     }
 }

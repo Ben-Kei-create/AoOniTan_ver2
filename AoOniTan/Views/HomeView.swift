@@ -4,6 +4,15 @@ struct HomeView: View {
     @Binding var path: [Route]
     @Environment(QuestionBank.self) private var bank
     @Environment(ProgressStore.self) private var store
+    @State private var shareImage: Image?
+
+    private var shareLabel: some View {
+        Label("シェア", systemImage: "square.and.arrow.up")
+            .font(.system(size: 15, weight: .bold, design: .rounded))
+            .padding(.horizontal, 14).padding(.vertical, 10)
+            .background(Capsule().fill(.white))
+            .foregroundStyle(Ao.deep)
+    }
 
     var body: some View {
         @Bindable var store = store
@@ -71,12 +80,17 @@ struct HomeView: View {
                         .foregroundStyle(.white.opacity(0.9))
                         .padding(.trailing, 76)
                     HStack(spacing: 10) {
-                        ShareLink(item: ShareCard.text(record: record, streak: streak, nickname: store.nickname)) {
-                            Label("シェア", systemImage: "square.and.arrow.up")
-                                .font(.system(size: 15, weight: .bold, design: .rounded))
-                                .padding(.horizontal, 14).padding(.vertical, 10)
-                                .background(Capsule().fill(.white))
-                                .foregroundStyle(Ao.deep)
+                        Group {
+                            if let image = shareImage {
+                                ShareLink(item: image,
+                                          message: Text(ShareCard.text(record: record, streak: streak, nickname: store.nickname)),
+                                          preview: SharePreview("今日の青オニ戦", image: image)) { shareLabel }
+                            } else {
+                                ShareLink(item: ShareCard.text(record: record, streak: streak, nickname: store.nickname)) { shareLabel }
+                            }
+                        }
+                        .task(id: record) {
+                            shareImage = AppSync.shareImage(bank: bank, store: store, record: record)
                         }
                         Button {
                             path.append(.quiz(QuizConfig(mode: .practice, grade: store.grade)))

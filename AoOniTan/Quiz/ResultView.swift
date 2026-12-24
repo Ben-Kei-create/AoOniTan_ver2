@@ -4,6 +4,8 @@ struct ResultView: View {
     let session: QuizSession
     @Binding var path: [Route]
     @Environment(ProgressStore.self) private var store
+    @Environment(QuestionBank.self) private var bank
+    @State private var shareImage: Image?
     @State private var line = ""
     @State private var saved = false
 
@@ -40,15 +42,35 @@ struct ResultView: View {
                             Text("なかまに送る")
                                 .font(.system(size: 15, weight: .bold, design: .rounded))
                                 .foregroundStyle(Ao.deep)
-                            Text("答えは入りません。LINEなどで、送りたい人にだけ。")
+                            Text("LINEなどで、送りたい人にだけ。")
                                 .font(.system(size: 13))
                                 .foregroundStyle(Ao.inkSoft)
+                            if let image = shareImage {
+                                image
+                                    .resizable()
+                                    .scaledToFit()
+                                    .frame(maxWidth: 220)
+                                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                                    .shadow(color: Ao.deep.opacity(0.18), radius: 10, y: 6)
+                                    .frame(maxWidth: .infinity)
+                                ShareLink(item: image,
+                                          message: Text(ShareCard.text(record: record,
+                                                                       streak: store.currentStreak(),
+                                                                       nickname: store.nickname)),
+                                          preview: SharePreview("今日の青オニ戦", image: image)) {
+                                    Label("画像でシェア", systemImage: "photo")
+                                }
+                                .buttonStyle(AoPrimaryButtonStyle())
+                            }
                             ShareLink(item: ShareCard.text(record: record,
                                                            streak: store.currentStreak(),
                                                            nickname: store.nickname)) {
-                                Label("結果をシェア", systemImage: "square.and.arrow.up")
+                                Label("文字だけでシェア", systemImage: "square.and.arrow.up")
+                                    .font(.system(size: 15, weight: .bold, design: .rounded))
+                                    .foregroundStyle(Ao.deep)
+                                    .frame(maxWidth: .infinity)
+                                    .padding(.vertical, 8)
                             }
-                            .buttonStyle(AoPrimaryButtonStyle())
                         }
                     }
                     if store.currentStreak() > 0 {
@@ -68,7 +90,12 @@ struct ResultView: View {
             saved = true
             line = session.finalLine()
             if isDaily, store.todayRecord() == nil {
-                store.finishDaily(grade: session.config.grade, marks: session.marks, oniLine: line)
+                store.finishDaily(grade: session.config.grade, marks: session.marks, oniLine: line,
+                                  featuredID: session.questions.first?.id)
+                AppSync.refresh(bank: bank, store: store)
+            }
+            if isDaily, let record = store.todayRecord() {
+                shareImage = AppSync.shareImage(bank: bank, store: store, record: record)
             }
         }
     }

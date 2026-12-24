@@ -68,6 +68,13 @@ final class QuizSession {
         }
     }
 
+    /// 書き取りを手書きで答えたとき（自動判定か自己判定）
+    func answerHandwritten(correct: Bool) {
+        guard let q = current, phase == .answering else { return }
+        selectedChoice = correct ? q.answer : nil
+        finish(q, correct: correct)
+    }
+
     /// 誤字訂正：文の中の字をタップ
     func tap(_ unit: RubyUnit) {
         guard let q = current, q.kind == .goji, phase == .answering else { return }

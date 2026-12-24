@@ -9,6 +9,8 @@ struct RubyText: View {
     var targetReading: String? = nil
     /// 四字熟語の□に、答え合わせのあとで入れる字
     var blankFill: String? = nil
+    /// この字をふくむ言葉を青くする（部首の問題）
+    var highlight: String? = nil
     var tappable: Bool = false
     var selectedID: Int? = nil
     var correctID: Int? = nil
@@ -47,8 +49,8 @@ struct RubyText: View {
                 targetBody(unit.base)
             } else {
                 Text(unit.base)
-                    .font(.system(size: size, weight: .medium))
-                    .foregroundStyle(Ao.ink)
+                    .font(.system(size: size, weight: isHighlighted(unit) ? .bold : .medium))
+                    .foregroundStyle(isHighlighted(unit) ? Ao.blue : Ao.ink)
                     .fixedSize()
             }
         }
@@ -61,6 +63,11 @@ struct RubyText: View {
                 RoundedRectangle(cornerRadius: 6).fill(Ao.miss.opacity(0.25))
             }
         }
+    }
+
+    private func isHighlighted(_ unit: RubyUnit) -> Bool {
+        guard let highlight, !highlight.isEmpty else { return false }
+        return unit.base.contains(highlight)
     }
 
     /// 出題箇所。□は空欄の枠として描く。答え合わせのあとは、□に答えの字を順に入れる。

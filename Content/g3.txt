@@ -24,7 +24,7 @@ kind: yomi
 kanji: 悦
 q: {冷蔵庫|れいぞうこ}のプリンは、{自分|じぶん}だけよく{冷|ひ}えていることに[[悦]]に{入|い}っていた。
 a: えつ
-c: えつ / よろこ / えい / だつ
+c: えつ / えい / だつ / せつ
 en: The pudding in the fridge was quietly delighted to be the only thing properly chilled.
 note: 「悦に入る」は、思いどおりになって一人で満足すること。（喜悦・満悦）
 
@@ -325,29 +325,29 @@ note: 「緩慢（のろい）」の反対は「敏速（すばやい）」。
 id: g3-bushu-01
 kind: bushu
 kanji: 岳
-q: [[岳]]　{父|ちち}は{洗濯物|せんたくもの}の{積|つ}み{重|かさ}なりを「{北|きた}アルプス」と{呼|よ}んでいる。
+q: {岳父|がくふ}は{結婚式|けっこんしき}のスピーチで、{自分|じぶん}の{盆栽|ぼんさい}の{話|はなし}を{四十分|よんじっぷん}した。
 a: 山
 c: 山 / 丘 / 斤 / 土
-en: Dad calls the mountain of laundry "the Northern Alps."
-note: 「岳」の部首は「山（やま）」。
+en: At the wedding, my father-in-law devoted forty minutes of his speech to his bonsai.
+note: 「岳」の部首は「山（やま）」。岳父は妻の父のこと。
 
 id: g3-bushu-02
 kind: bushu
 kanji: 慰
-q: [[慰]]　なぐさめられると、{青|あお}オニのツノは{少|すこ}しだけ{丸|まる}くなる。
+q: {青|あお}オニは{会社|かいしゃ}の{慰安|いあん}{旅行|りょこう}で、{一人|ひとり}だけずっと{滝|たき}に{打|う}たれていた。
 a: 心
 c: 心 / 尸 / 寸 / 示
-en: When comforted, Ao-Oni's horns grow ever so slightly rounder.
-note: 「慰」の部首は下の「心（こころ）」。
+en: On the company's relaxation trip, Ao-Oni alone spent the whole time standing under a waterfall.
+note: 「慰」の部首は下の「心（こころ）」。慰安は、つかれをいやして楽しませること。
 
 id: g3-bushu-03
 kind: bushu
 kanji: 魂
-q: [[魂]]　{父|ちち}がカラオケで{三|みっ}つほど{口|くち}から{出|だ}すもの。
+q: その{駄菓子屋|だがしや}の{店主|てんしゅ}は{商魂|しょうこん}たくましく、{店先|みせさき}の{石|いし}にも{値札|ねふだ}をつけている。
 a: 鬼
 c: 鬼 / 云 / 田 / 儿
-en: What Dad releases from his mouth, roughly three at a time, at karaoke.
-note: 「魂」の部首は「鬼（おに）」。
+en: The candy shop owner is so relentlessly commercial that even the rock out front wears a price tag.
+note: 「魂」の部首は右の「鬼（おに）」。商魂は、もうけようとする気がまえ。
 
 id: g3-goji-01
 kind: goji

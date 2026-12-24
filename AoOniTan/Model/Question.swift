@@ -21,6 +21,8 @@ struct Question: Codable, Identifiable, Hashable {
     let given: String?
     /// 対義語・類義語：「反対」か「同じ」
     let relation: String?
+    /// 問題の中心になる漢字（部首の問題では、文と分けて大きく出す）
+    let kanji: String?
 
     /// 問題の上に出す指示
     var instruction: String {

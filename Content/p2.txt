@@ -324,29 +324,29 @@ note: 「謙虚（ひかえめ）」の反対は「尊大（えらそう）」�
 id: p2-bushu-01
 kind: bushu
 kanji: 繭
-q: [[繭]]　{祖母|そぼ}いわく「{高級|こうきゅう}な{枕|まくら}」。
+q: カイコの{繭|まゆ}を{見|み}た{祖母|そぼ}は、「{高級|こうきゅう}な{枕|まくら}ね」とつぶやいた。
 a: 糸
 c: 糸 / 艹 / 虫 / 冂
-en: According to Grandma, a luxury pillow.
+en: Looking at a silkworm cocoon, Grandma murmured, "What a luxurious pillow."
 note: 「繭」の部首は「糸（いと）」。
 
 id: p2-bushu-02
 kind: bushu
 kanji: 献
-q: [[献]]　{兄|あに}は{毎朝|まいあさ}、{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}にささげている。
+q: {兄|あに}は{毎朝|まいあさ}、トーストの{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}に{献上|けんじょう}している。
 a: 犬
 c: 犬 / 南 / 大 / 十
-en: Every morning, my brother offers his first bite to the goldfish.
-note: 「献」の部首は「犬（いぬ）」。
+en: Every morning, my brother presents the first bite of his toast to the goldfish.
+note: 「献」の部首は右の「犬（いぬ）」。献上は、目上の人にさしあげること。
 
 id: p2-bushu-03
 kind: bushu
 kanji: 嫌
-q: [[嫌]]　{青|あお}オニがピーマンを{見|み}たときの{顔|かお}。
+q: {青|あお}オニはピーマンを{見|み}ると、{世界|せかい}で{一番|いちばん}{機嫌|きげん}の{悪|わる}い{顔|かお}をする。
 a: 女
 c: 女 / 兼 / 八 / 又
-en: The face Ao-Oni makes upon seeing a green pepper.
-note: 「嫌」の部首は「女（おんなへん）」。
+en: Whenever Ao-Oni sees a green pepper, he makes the grumpiest face in the world.
+note: 「嫌」の部首は左の「女（おんなへん）」。
 
 id: p2-goji-01
 kind: goji

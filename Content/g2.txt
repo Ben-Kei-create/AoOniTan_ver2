@@ -306,28 +306,28 @@ note: 「脇役」の反対は「主役」。
 id: g2-bushu-01
 kind: bushu
 kanji: 亀
-q: [[亀]]　{散歩|さんぽ}に{行|い}く{犬|いぬ}を、いつもうらやましそうに{見|み}ている。
+q: {祖父|そふ}と{盆栽|ぼんさい}の{友情|ゆうじょう}に、{初|はじ}めて{亀裂|きれつ}が{入|はい}った。
 a: 亀
 c: 亀 / 田 / 乙 / 口
-en: It always watches the dogs heading out for walks with quiet envy.
-note: 「亀」はそれ自体が部首。
+en: For the first time, a crack has appeared in the friendship between Grandpa and his bonsai.
+note: 「亀」はそれ自体が部首。亀裂は、ひびわれのこと。
 
 id: g2-bushu-02
 kind: bushu
 kanji: 韓
-q: [[韓]]　{青|あお}オニが{書|か}くのを{一番|いちばん}{面倒|めんどう}くさがる{字|じ}。
+q: {青|あお}オニは{韓国|かんこく}{語|ご}の{教室|きょうしつ}で、なぜか{毎回|まいかい}{太鼓|たいこ}の{係|かかり}をしている。
 a: 韋
 c: 韋 / 十 / 日 / 卓
-en: The character Ao-Oni finds most tedious to write.
-note: 「韓」の部首は「韋（なめしがわ）」。
+en: In his Korean class, Ao-Oni somehow always ends up in charge of the drum.
+note: 「韓」の部首は右の「韋（なめしがわ）」。
 
 id: g2-bushu-03
 kind: bushu
 kanji: 蜜
-q: [[蜜]]　ハチミツの「ミツ」。{青|あお}オニはいつもパンに{塗|ぬ}りすぎる。
+q: {青|あお}オニはパンに{蜂蜜|はちみつ}を{塗|ぬ}りすぎて、パンが{見|み}えなくなった。
 a: 虫
 c: 虫 / 宀 / 必 / 山
-en: The "mitsu" in honey. Ao-Oni always spreads far too much of it on his toast.
+en: Ao-Oni spread so much honey on his bread that the bread vanished from sight.
 note: 「蜜」の部首は下の「虫（むし）」。
 
 id: g2-goji-01

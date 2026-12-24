@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T14:26:41Z",
+ "generatedAt": "2026-12-24T15:18:53Z",
  "questions": [
   {
    "id": "g3-yomi-01",
@@ -19,7 +19,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "慰"
   },
   {
    "id": "g3-yomi-02",
@@ -38,7 +39,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "詠"
   },
   {
    "id": "g3-yomi-03",
@@ -48,16 +50,17 @@
    "answer": "えつ",
    "choices": [
     "えつ",
-    "よろこ",
     "えい",
-    "だつ"
+    "だつ",
+    "せつ"
    ],
    "en": "The pudding in the fridge was quietly delighted to be the only thing properly chilled.",
    "note": "「悦に入る」は、思いどおりになって一人で満足すること。（喜悦・満悦）",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "悦"
   },
   {
    "id": "g3-yomi-04",
@@ -76,7 +79,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "穏"
   },
   {
    "id": "g3-yomi-05",
@@ -95,7 +99,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "架"
   },
   {
    "id": "g3-yomi-06",
@@ -114,7 +119,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "隔"
   },
   {
    "id": "g3-yomi-07",
@@ -133,7 +139,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "慌"
   },
   {
    "id": "g3-yomi-08",
@@ -152,7 +159,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "憩"
   },
   {
    "id": "g3-kaki-01",
@@ -171,7 +179,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "哀"
   },
   {
    "id": "g3-kaki-02",
@@ -190,7 +199,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "宴"
   },
   {
    "id": "g3-kaki-03",
@@ -209,7 +219,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "喫"
   },
   {
    "id": "g3-kaki-04",
@@ -228,7 +239,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "脅"
   },
   {
    "id": "g3-kaki-05",
@@ -247,7 +259,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "緊"
   },
   {
    "id": "g3-kaki-06",
@@ -266,7 +279,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "賢"
   },
   {
    "id": "g3-kaki-07",
@@ -285,7 +299,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "顧"
   },
   {
    "id": "g3-kaki-08",
@@ -304,7 +319,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "魂"
   },
   {
    "id": "g3-okuri-01",
@@ -323,7 +339,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "掛"
   },
   {
    "id": "g3-okuri-02",
@@ -342,7 +359,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "緩"
   },
   {
    "id": "g3-okuri-03",
@@ -361,7 +379,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "脅"
   },
   {
    "id": "g3-doukun-01",
@@ -380,7 +399,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "勘"
   },
   {
    "id": "g3-doukun-02",
@@ -399,7 +419,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "貫"
   },
   {
    "id": "g3-doukun-03",
@@ -418,7 +439,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "怪"
   },
   {
    "id": "g3-doukun-04",
@@ -437,7 +459,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "悔"
   },
   {
    "id": "g3-jukugo-01",
@@ -457,7 +480,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "哀"
   },
   {
    "id": "g3-jukugo-02",
@@ -477,7 +501,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "換"
   },
   {
    "id": "g3-jukugo-03",
@@ -497,7 +522,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "緩"
   },
   {
    "id": "g3-jukugo-04",
@@ -517,7 +543,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "穏"
   },
   {
    "id": "g3-jukugo-05",
@@ -537,7 +564,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "契"
   },
   {
    "id": "g3-yoji-01",
@@ -556,7 +584,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "哀"
   },
   {
    "id": "g3-yoji-02",
@@ -575,7 +604,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "騎"
   },
   {
    "id": "g3-yoji-03",
@@ -594,7 +624,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "遇"
   },
   {
    "id": "g3-yoji-04",
@@ -613,7 +644,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "枯"
   },
   {
    "id": "g3-taigi-01",
@@ -632,7 +664,8 @@
    "wrong": null,
    "verified": false,
    "given": "概略",
-   "relation": "反対"
+   "relation": "反対",
+   "kanji": "概"
   },
   {
    "id": "g3-taigi-02",
@@ -651,7 +684,8 @@
    "wrong": null,
    "verified": false,
    "given": "虚構",
-   "relation": "同じ"
+   "relation": "同じ",
+   "kanji": "架"
   },
   {
    "id": "g3-taigi-03",
@@ -670,13 +704,14 @@
    "wrong": null,
    "verified": false,
    "given": "緩慢",
-   "relation": "反対"
+   "relation": "反対",
+   "kanji": "緩"
   },
   {
    "id": "g3-bushu-01",
    "grade": "3",
    "kind": "bushu",
-   "prompt": "[[岳]]　{父|ちち}は{洗濯物|せんたくもの}の{積|つ}み{重|かさ}なりを「{北|きた}アルプス」と{呼|よ}んでいる。",
+   "prompt": "{岳父|がくふ}は{結婚式|けっこんしき}のスピーチで、{自分|じぶん}の{盆栽|ぼんさい}の{話|はなし}を{四十分|よんじっぷん}した。",
    "answer": "山",
    "choices": [
     "山",
@@ -684,18 +719,19 @@
     "斤",
     "土"
    ],
-   "en": "Dad calls the mountain of laundry \"the Northern Alps.\"",
-   "note": "「岳」の部首は「山（やま）」。",
+   "en": "At the wedding, my father-in-law devoted forty minutes of his speech to his bonsai.",
+   "note": "「岳」の部首は「山（やま）」。岳父は妻の父のこと。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "岳"
   },
   {
    "id": "g3-bushu-02",
    "grade": "3",
    "kind": "bushu",
-   "prompt": "[[慰]]　なぐさめられると、{青|あお}オニのツノは{少|すこ}しだけ{丸|まる}くなる。",
+   "prompt": "{青|あお}オニは{会社|かいしゃ}の{慰安|いあん}{旅行|りょこう}で、{一人|ひとり}だけずっと{滝|たき}に{打|う}たれていた。",
    "answer": "心",
    "choices": [
     "心",
@@ -703,18 +739,19 @@
     "寸",
     "示"
    ],
-   "en": "When comforted, Ao-Oni's horns grow ever so slightly rounder.",
-   "note": "「慰」の部首は下の「心（こころ）」。",
+   "en": "On the company's relaxation trip, Ao-Oni alone spent the whole time standing under a waterfall.",
+   "note": "「慰」の部首は下の「心（こころ）」。慰安は、つかれをいやして楽しませること。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "慰"
   },
   {
    "id": "g3-bushu-03",
    "grade": "3",
    "kind": "bushu",
-   "prompt": "[[魂]]　{父|ちち}がカラオケで{三|みっ}つほど{口|くち}から{出|だ}すもの。",
+   "prompt": "その{駄菓子屋|だがしや}の{店主|てんしゅ}は{商魂|しょうこん}たくましく、{店先|みせさき}の{石|いし}にも{値札|ねふだ}をつけている。",
    "answer": "鬼",
    "choices": [
     "鬼",
@@ -722,12 +759,13 @@
     "田",
     "儿"
    ],
-   "en": "What Dad releases from his mouth, roughly three at a time, at karaoke.",
-   "note": "「魂」の部首は「鬼（おに）」。",
+   "en": "The candy shop owner is so relentlessly commercial that even the rock out front wears a price tag.",
+   "note": "「魂」の部首は右の「鬼（おに）」。商魂は、もうけようとする気がまえ。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "魂"
   },
   {
    "id": "g3-goji-01",
@@ -746,7 +784,8 @@
    "wrong": "喚",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "換"
   },
   {
    "id": "g3-goji-02",
@@ -765,7 +804,8 @@
    "wrong": "帳",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "緊"
   },
   {
    "id": "g3-goji-03",
@@ -784,7 +824,8 @@
    "wrong": "継",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "憩"
   },
   {
    "id": "g3-goji-04",
@@ -803,7 +844,8 @@
    "wrong": "雇",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "顧"
   },
   {
    "id": "p2-yomi-01",
@@ -822,7 +864,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "懐"
   },
   {
    "id": "p2-yomi-02",
@@ -841,7 +884,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "稼"
   },
   {
    "id": "p2-yomi-03",
@@ -860,7 +904,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "渦"
   },
   {
    "id": "p2-yomi-04",
@@ -879,7 +924,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "堪"
   },
   {
    "id": "p2-yomi-05",
@@ -898,7 +944,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "謙"
   },
   {
    "id": "p2-yomi-06",
@@ -917,7 +964,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "閑"
   },
   {
    "id": "p2-yomi-07",
@@ -936,7 +984,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "偽"
   },
   {
    "id": "p2-yomi-08",
@@ -955,7 +1004,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "襟"
   },
   {
    "id": "p2-kaki-01",
@@ -974,7 +1024,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "菌"
   },
   {
    "id": "p2-kaki-02",
@@ -993,7 +1044,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "購"
   },
   {
    "id": "p2-kaki-03",
@@ -1012,7 +1064,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "傑"
   },
   {
    "id": "p2-kaki-04",
@@ -1031,7 +1084,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "謹"
   },
   {
    "id": "p2-kaki-05",
@@ -1050,7 +1104,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "頑"
   },
   {
    "id": "p2-kaki-06",
@@ -1069,7 +1124,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "窮"
   },
   {
    "id": "p2-kaki-07",
@@ -1088,7 +1144,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "繭"
   },
   {
    "id": "p2-kaki-08",
@@ -1107,7 +1164,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "擬"
   },
   {
    "id": "p2-okuri-01",
@@ -1126,7 +1184,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "懐"
   },
   {
    "id": "p2-okuri-02",
@@ -1145,7 +1204,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "挟"
   },
   {
    "id": "p2-okuri-03",
@@ -1164,7 +1224,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "恭"
   },
   {
    "id": "p2-doukun-01",
@@ -1183,7 +1244,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "貢"
   },
   {
    "id": "p2-doukun-02",
@@ -1202,7 +1264,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "肯"
   },
   {
    "id": "p2-doukun-03",
@@ -1221,7 +1284,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "懸"
   },
   {
    "id": "p2-doukun-04",
@@ -1240,7 +1304,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "謙"
   },
   {
    "id": "p2-jukugo-01",
@@ -1260,7 +1325,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "禍"
   },
   {
    "id": "p2-jukugo-02",
@@ -1280,7 +1346,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "懐"
   },
   {
    "id": "p2-jukugo-03",
@@ -1300,7 +1367,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "窮"
   },
   {
    "id": "p2-jukugo-04",
@@ -1320,7 +1388,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "謙"
   },
   {
    "id": "p2-jukugo-05",
@@ -1340,7 +1409,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "蛍"
   },
   {
    "id": "p2-yoji-01",
@@ -1359,7 +1429,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "懇"
   },
   {
    "id": "p2-yoji-02",
@@ -1378,7 +1449,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "頑"
   },
   {
    "id": "p2-yoji-03",
@@ -1397,7 +1469,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "懲"
   },
   {
    "id": "p2-yoji-04",
@@ -1416,7 +1489,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "謹"
   },
   {
    "id": "p2-taigi-01",
@@ -1435,7 +1509,8 @@
    "wrong": null,
    "verified": false,
    "given": "寛容",
-   "relation": "反対"
+   "relation": "反対",
+   "kanji": "寛"
   },
   {
    "id": "p2-taigi-02",
@@ -1454,7 +1529,8 @@
    "wrong": null,
    "verified": false,
    "given": "傑出",
-   "relation": "同じ"
+   "relation": "同じ",
+   "kanji": "傑"
   },
   {
    "id": "p2-taigi-03",
@@ -1473,13 +1549,14 @@
    "wrong": null,
    "verified": false,
    "given": "謙虚",
-   "relation": "反対"
+   "relation": "反対",
+   "kanji": "謙"
   },
   {
    "id": "p2-bushu-01",
    "grade": "p2",
    "kind": "bushu",
-   "prompt": "[[繭]]　{祖母|そぼ}いわく「{高級|こうきゅう}な{枕|まくら}」。",
+   "prompt": "カイコの{繭|まゆ}を{見|み}た{祖母|そぼ}は、「{高級|こうきゅう}な{枕|まくら}ね」とつぶやいた。",
    "answer": "糸",
    "choices": [
     "糸",
@@ -1487,18 +1564,19 @@
     "虫",
     "冂"
    ],
-   "en": "According to Grandma, a luxury pillow.",
+   "en": "Looking at a silkworm cocoon, Grandma murmured, \"What a luxurious pillow.\"",
    "note": "「繭」の部首は「糸（いと）」。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "繭"
   },
   {
    "id": "p2-bushu-02",
    "grade": "p2",
    "kind": "bushu",
-   "prompt": "[[献]]　{兄|あに}は{毎朝|まいあさ}、{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}にささげている。",
+   "prompt": "{兄|あに}は{毎朝|まいあさ}、トーストの{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}に{献上|けんじょう}している。",
    "answer": "犬",
    "choices": [
     "犬",
@@ -1506,18 +1584,19 @@
     "大",
     "十"
    ],
-   "en": "Every morning, my brother offers his first bite to the goldfish.",
-   "note": "「献」の部首は「犬（いぬ）」。",
+   "en": "Every morning, my brother presents the first bite of his toast to the goldfish.",
+   "note": "「献」の部首は右の「犬（いぬ）」。献上は、目上の人にさしあげること。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "献"
   },
   {
    "id": "p2-bushu-03",
    "grade": "p2",
    "kind": "bushu",
-   "prompt": "[[嫌]]　{青|あお}オニがピーマンを{見|み}たときの{顔|かお}。",
+   "prompt": "{青|あお}オニはピーマンを{見|み}ると、{世界|せかい}で{一番|いちばん}{機嫌|きげん}の{悪|わる}い{顔|かお}をする。",
    "answer": "女",
    "choices": [
     "女",
@@ -1525,12 +1604,13 @@
     "八",
     "又"
    ],
-   "en": "The face Ao-Oni makes upon seeing a green pepper.",
-   "note": "「嫌」の部首は「女（おんなへん）」。",
+   "en": "Whenever Ao-Oni sees a green pepper, he makes the grumpiest face in the world.",
+   "note": "「嫌」の部首は左の「女（おんなへん）」。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "嫌"
   },
   {
    "id": "p2-goji-01",
@@ -1549,7 +1629,8 @@
    "wrong": "岩",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "頑"
   },
   {
    "id": "p2-goji-02",
@@ -1568,7 +1649,8 @@
    "wrong": "真",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "慎"
   },
   {
    "id": "p2-goji-03",
@@ -1587,7 +1669,8 @@
    "wrong": "講",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "購"
   },
   {
    "id": "p2-goji-04",
@@ -1606,7 +1689,8 @@
    "wrong": "究",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "窮"
   },
   {
    "id": "g2-yomi-01",
@@ -1625,7 +1709,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "嗅"
   },
   {
    "id": "g2-yomi-02",
@@ -1644,7 +1729,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "憧"
   },
   {
    "id": "g2-yomi-03",
@@ -1663,7 +1749,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "貪"
   },
   {
    "id": "g2-yomi-04",
@@ -1682,7 +1769,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "頓"
   },
   {
    "id": "g2-yomi-05",
@@ -1701,7 +1789,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "捗"
   },
   {
    "id": "g2-yomi-06",
@@ -1720,7 +1809,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "羨"
   },
   {
    "id": "g2-yomi-07",
@@ -1739,7 +1829,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "謎"
   },
   {
    "id": "g2-yomi-08",
@@ -1758,7 +1849,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "妖"
   },
   {
    "id": "g2-kaki-01",
@@ -1777,7 +1869,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "爪"
   },
   {
    "id": "g2-kaki-02",
@@ -1796,7 +1889,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "鍵"
   },
   {
    "id": "g2-kaki-03",
@@ -1815,7 +1909,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "枕"
   },
   {
    "id": "g2-kaki-04",
@@ -1834,7 +1929,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "嘲"
   },
   {
    "id": "g2-kaki-05",
@@ -1853,7 +1949,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "拳"
   },
   {
    "id": "g2-kaki-06",
@@ -1872,7 +1969,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "丼"
   },
   {
    "id": "g2-kaki-07",
@@ -1891,7 +1989,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "遡"
   },
   {
    "id": "g2-kaki-08",
@@ -1910,7 +2009,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "戴"
   },
   {
    "id": "g2-okuri-01",
@@ -1929,7 +2029,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "貼"
   },
   {
    "id": "g2-okuri-02",
@@ -1948,7 +2049,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "蹴"
   },
   {
    "id": "g2-okuri-03",
@@ -1967,7 +2069,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "羨"
   },
   {
    "id": "g2-doukun-01",
@@ -1986,7 +2089,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "張"
   },
   {
    "id": "g2-doukun-02",
@@ -2005,7 +2109,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "貼"
   },
   {
    "id": "g2-doukun-03",
@@ -2024,7 +2129,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "爽"
   },
   {
    "id": "g2-doukun-04",
@@ -2043,7 +2149,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "踪"
   },
   {
    "id": "g2-jukugo-01",
@@ -2063,7 +2170,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "嫉"
   },
   {
    "id": "g2-jukugo-02",
@@ -2083,7 +2191,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "臼"
   },
   {
    "id": "g2-jukugo-03",
@@ -2103,7 +2212,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "踪"
   },
   {
    "id": "g2-jukugo-04",
@@ -2123,7 +2233,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "遜"
   },
   {
    "id": "g2-yoji-01",
@@ -2142,7 +2253,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "眉"
   },
   {
    "id": "g2-yoji-02",
@@ -2161,7 +2273,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "傲"
   },
   {
    "id": "g2-yoji-03",
@@ -2180,7 +2293,8 @@
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "鶴"
   },
   {
    "id": "g2-taigi-01",
@@ -2199,7 +2313,8 @@
    "wrong": null,
    "verified": false,
    "given": "傲慢",
-   "relation": "反対"
+   "relation": "反対",
+   "kanji": "傲"
   },
   {
    "id": "g2-taigi-02",
@@ -2218,7 +2333,8 @@
    "wrong": null,
    "verified": false,
    "given": "破綻",
-   "relation": "同じ"
+   "relation": "同じ",
+   "kanji": "綻"
   },
   {
    "id": "g2-taigi-03",
@@ -2237,13 +2353,14 @@
    "wrong": null,
    "verified": false,
    "given": "脇役",
-   "relation": "反対"
+   "relation": "反対",
+   "kanji": "脇"
   },
   {
    "id": "g2-bushu-01",
    "grade": "2",
    "kind": "bushu",
-   "prompt": "[[亀]]　{散歩|さんぽ}に{行|い}く{犬|いぬ}を、いつもうらやましそうに{見|み}ている。",
+   "prompt": "{祖父|そふ}と{盆栽|ぼんさい}の{友情|ゆうじょう}に、{初|はじ}めて{亀裂|きれつ}が{入|はい}った。",
    "answer": "亀",
    "choices": [
     "亀",
@@ -2251,18 +2368,19 @@
     "乙",
     "口"
    ],
-   "en": "It always watches the dogs heading out for walks with quiet envy.",
-   "note": "「亀」はそれ自体が部首。",
+   "en": "For the first time, a crack has appeared in the friendship between Grandpa and his bonsai.",
+   "note": "「亀」はそれ自体が部首。亀裂は、ひびわれのこと。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "亀"
   },
   {
    "id": "g2-bushu-02",
    "grade": "2",
    "kind": "bushu",
-   "prompt": "[[韓]]　{青|あお}オニが{書|か}くのを{一番|いちばん}{面倒|めんどう}くさがる{字|じ}。",
+   "prompt": "{青|あお}オニは{韓国|かんこく}{語|ご}の{教室|きょうしつ}で、なぜか{毎回|まいかい}{太鼓|たいこ}の{係|かかり}をしている。",
    "answer": "韋",
    "choices": [
     "韋",
@@ -2270,18 +2388,19 @@
     "日",
     "卓"
    ],
-   "en": "The character Ao-Oni finds most tedious to write.",
-   "note": "「韓」の部首は「韋（なめしがわ）」。",
+   "en": "In his Korean class, Ao-Oni somehow always ends up in charge of the drum.",
+   "note": "「韓」の部首は右の「韋（なめしがわ）」。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "韓"
   },
   {
    "id": "g2-bushu-03",
    "grade": "2",
    "kind": "bushu",
-   "prompt": "[[蜜]]　ハチミツの「ミツ」。{青|あお}オニはいつもパンに{塗|ぬ}りすぎる。",
+   "prompt": "{青|あお}オニはパンに{蜂蜜|はちみつ}を{塗|ぬ}りすぎて、パンが{見|み}えなくなった。",
    "answer": "虫",
    "choices": [
     "虫",
@@ -2289,12 +2408,13 @@
     "必",
     "山"
    ],
-   "en": "The \"mitsu\" in honey. Ao-Oni always spreads far too much of it on his toast.",
+   "en": "Ao-Oni spread so much honey on his bread that the bread vanished from sight.",
    "note": "「蜜」の部首は下の「虫（むし）」。",
    "wrong": null,
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "蜜"
   },
   {
    "id": "g2-goji-01",
@@ -2313,7 +2433,8 @@
    "wrong": "載",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "戴"
   },
   {
    "id": "g2-goji-02",
@@ -2332,7 +2453,8 @@
    "wrong": "致",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "緻"
   },
   {
    "id": "g2-goji-03",
@@ -2351,7 +2473,8 @@
    "wrong": "景",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "憬"
   },
   {
    "id": "g2-goji-04",
@@ -2370,7 +2493,8 @@
    "wrong": "殺",
    "verified": false,
    "given": null,
-   "relation": null
+   "relation": null,
+   "kanji": "拶"
   }
  ]
 }
