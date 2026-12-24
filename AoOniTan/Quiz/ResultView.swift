@@ -9,11 +9,19 @@ struct ResultView: View {
 
     private var isDaily: Bool { session.config.mode == .daily }
 
+    /// 全問正解は炎を持って笑う、7割以上は驚く、それ以外はすまし顔
+    private var resultMood: AoOniFace.Mood {
+        let total = max(session.questions.count, 1)
+        if session.score == total { return .happy }
+        if Double(session.score) / Double(total) >= 0.7 { return .shocked }
+        return .smug
+    }
+
     var body: some View {
         ScrollView {
             VStack(spacing: 20) {
-                AoOniFace(mood: session.score == session.questions.count ? .shocked : .smug, size: 96)
-                    .padding(.top, 12)
+                AoOniFace(mood: resultMood, size: 180)
+                    .padding(.top, 4)
 
                 Text("\(session.score) / \(session.questions.count)")
                     .font(Ao.title(48))

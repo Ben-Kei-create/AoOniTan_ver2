@@ -68,6 +68,7 @@ struct HomeView: View {
                     Text("青オニ「\(record.oniLine)」")
                         .font(.system(size: 14, weight: .medium, design: .rounded))
                         .foregroundStyle(.white.opacity(0.9))
+                        .padding(.trailing, 76)
                     HStack(spacing: 10) {
                         ShareLink(item: ShareCard.text(record: record, streak: streak, nickname: store.nickname)) {
                             Label("シェア", systemImage: "square.and.arrow.up")
@@ -108,13 +109,23 @@ struct HomeView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
 
             if streak > 0 {
-                Label("\(streak)", systemImage: "flame.fill")
+                HStack(spacing: 3) {
+                    Image("LaunchFlame").resizable().frame(width: 22, height: 22)
+                    Text("\(streak)")
+                }
                     .font(.system(size: 15, weight: .heavy, design: .rounded))
-                    .foregroundStyle(Ao.sky)
+                    .foregroundStyle(.white)
                     .padding(.horizontal, 10).padding(.vertical, 6)
                     .background(Capsule().fill(.white.opacity(0.15)))
                     .padding(14)
                     .accessibilityLabel("\(streak)日連続")
+            }
+        }
+        .overlay(alignment: .bottomTrailing) {
+            if let record = store.todayRecord() {
+                AoOniFace(mood: record.score == record.marks.count ? .happy : .smug, size: 92)
+                    .offset(x: -6, y: 10)
+                    .transition(.scale(scale: 0.6).combined(with: .opacity))
             }
         }
         .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(Ao.hero))
