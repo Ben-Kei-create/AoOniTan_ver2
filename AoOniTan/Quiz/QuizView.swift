@@ -211,16 +211,7 @@ private struct QuestionScreen: View {
 
                 promptCard
 
-                if question.kind == .kaki && session.phase == .answering {
-                    answerModePicker
-                }
-
-                if usesHandwriting && session.phase == .answering {
-                    HandwritingPad(answer: question.answer) { correct in
-                        withAnimation(Motion.panel) { session.answerHandwritten(correct: correct) }
-                    }
-                    .transition(.opacity.combined(with: .offset(y: 12)))
-                } else if showChoices {
+                if showChoices {
                     choiceGrid
                         .transition(.opacity.combined(with: .offset(y: 12)))
                 }
@@ -228,43 +219,13 @@ private struct QuestionScreen: View {
             .padding(.horizontal, 20)
             .padding(.bottom, 24)
             .animation(Motion.panel, value: showChoices)
-            .animation(Motion.panel, value: usesHandwriting)
         }
-        .scrollDisabled(usesHandwriting && session.phase == .answering)
         .scrollIndicators(.hidden)
         .onChange(of: session.phase) { _, new in
             if case .feedback(false) = new {
                 withAnimation(.linear(duration: 0.4)) { shake += 1 }
             }
         }
-    }
-
-    /// 書き取りを手書きで答えるか
-    private var usesHandwriting: Bool {
-        question.kind == .kaki && store.handwriting
-    }
-
-    /// 手書き／選ぶ の切り替え
-    private var answerModePicker: some View {
-        HStack(spacing: 6) {
-            modeButton("手で書く", symbol: "pencil.tip", on: store.handwriting) { store.handwriting = true }
-            modeButton("えらぶ", symbol: "square.grid.2x2", on: !store.handwriting) { store.handwriting = false }
-        }
-        .padding(4)
-        .background(Capsule().fill(Ao.ice))
-    }
-
-    private func modeButton(_ title: String, symbol: String, on: Bool, action: @escaping () -> Void) -> some View {
-        Button {
-            withAnimation(Motion.press) { action() }
-        } label: {
-            Label(title, systemImage: symbol)
-                .font(.system(size: 13, weight: .bold, design: .rounded))
-                .padding(.horizontal, 12).padding(.vertical, 7)
-                .background(Capsule().fill(on ? Color.white : Color.clear))
-                .foregroundStyle(on ? Ao.deep : Ao.inkSoft)
-        }
-        .buttonStyle(.plain)
     }
 
     private var instruction: String {

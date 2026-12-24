@@ -60,10 +60,6 @@ final class ProgressStore {
     var reminderHour: Int {
         didSet { defaults.set(reminderHour, forKey: Keys.reminderHour) }
     }
-    /// 書き取りを手書きで答える
-    var handwriting: Bool {
-        didSet { defaults.set(handwriting, forKey: Keys.handwriting) }
-    }
 
     @ObservationIgnored private let defaults: UserDefaults
     @ObservationIgnored private let cloud = NSUbiquitousKeyValueStore.default
@@ -77,7 +73,6 @@ final class ProgressStore {
         static let english = "ao.showEnglish"
         static let reminder = "ao.reminderOn"
         static let reminderHour = "ao.reminderHour"
-        static let handwriting = "ao.handwriting"
     }
 
     /// 箱ごとの次の出題までの日数
@@ -91,7 +86,6 @@ final class ProgressStore {
         self.showEnglish = defaults.object(forKey: Keys.english) as? Bool ?? true
         self.reminderOn = defaults.object(forKey: Keys.reminder) as? Bool ?? false
         self.reminderHour = defaults.object(forKey: Keys.reminderHour) as? Int ?? 20
-        self.handwriting = defaults.object(forKey: Keys.handwriting) as? Bool ?? true
 
         var local = ProgressSnapshot()
         if let data = defaults.data(forKey: Keys.snapshot),

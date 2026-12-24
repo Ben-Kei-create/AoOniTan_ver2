@@ -33,7 +33,7 @@ python3 Scripts/build_content.py --check
    - 結果：青いマスの並びと「結果をシェア」。ホームのカードも結果表示に変わる
    - 道場：9つの間（形ごと）に入れる
    - なかま：シェアした文字列を貼りつけると今日の順位に並ぶ
-   - 設定：学び方（フリガナ・英語・手書き）、通知、広告。名前・お守り・復元・記録の消去は「記録と問題について」の中
+   - 設定：学び方（フリガナ・英語）、通知、広告。名前・お守り・復元・記録の消去は「記録と問題について」の中
 3. エラーが出たら、エラー文をそのまま貼ってもらえれば直します。
 
 ## 4. 複数の端末で記録をそろえる（iCloud）
@@ -79,10 +79,6 @@ python3 Scripts/build_content.py --check
 - App Store Connect の「アプリ内課金」で、**非消耗型**の商品を作る。製品IDは `com.fumiakiMogi777.AoOniTan.removeads`（変えるときは `AoOniTan/Features/Purchases.swift` の `removeAdsID` も同じに）。値段と表示名は本人が決める。
 - シミュレーターで試すとき：File > New > File… > StoreKit Configuration File で同じ製品IDの非消耗型を足し、Product > Scheme > Edit Scheme > Run > Options の StoreKit Configuration にそのファイルを選ぶ。
 - 設定画面に「広告を消す（値段）」、「記録と問題について」の中に「購入を復元」が出る。買うと広告バーが消える。
-
-## 9. 書き取りの手書き
-
-追加の作業はなし。書き取りの問題で「手で書く」を選ぶと、指で書いた字をiPhoneが読み取って判定する。読み取れないときは答えと見くらべて自分で○×をつける。設定で「えらぶ」を標準にもできる。
 
 ## 10. 申請前に本人がすること
 - `PRODUCT_BUNDLE_IDENTIFIER` が仮（devplaceholder…）なので、正式なものに変える（例：`com.fumiakiMogi777.AoOniTan`）。

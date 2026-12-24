@@ -15,7 +15,6 @@ struct SettingsView: View {
             Section("学び方") {
                 Toggle("フリガナ", isOn: $store.showRuby)
                 Toggle("英語の例文", isOn: $store.showEnglish)
-                Toggle("書き取りは手で書く", isOn: $store.handwriting)
             }
 
             Section {
