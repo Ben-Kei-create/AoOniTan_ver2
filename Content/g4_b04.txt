@@ -1,0 +1,490 @@
+# 4級の問題（追加分 b04）
+# 書き方は Content/README.md を参照
+
+id: g4-b04-001
+kind: yomi
+kanji: 占
+q: カラスは{公園|こうえん}のベンチを[[独占]]して、{一羽|いちわ}で{将棋|しょうぎ}の{本|ほん}を{読|よ}んでいる。
+a: どくせん
+c: どくせん / どくてん / とくせん / どくぜん
+en: The crow has the park bench all to itself, reading a book on shogi, alone.
+note: 「独占」は、ひとりじめすること。「占」は「しめる・うらなう」とも読む（席を占める・星占い）。
+
+id: g4-b04-002
+kind: kaki
+kanji: 扇
+q: {夏|なつ}になると、{祖父|そふ}は[[センプウキ]]に{向|む}かって{一日|いちにち}{三回|さんかい}あいさつをする。
+a: 扇風機
+c: 扇風機 / 線風機 / 扇封機 / 旋風機
+en: Every summer, Grandpa greets the electric fan three times a day.
+note: 「扇風機」は、羽根を回して風を起こす機械。「扇」は「おうぎ」とも読む（扇子・扇形）。
+
+id: g4-b04-003
+kind: shikibetsu
+kanji: 鮮
+q: 新□・□明・□度
+a: 鮮
+c: 鮮 / 清 / 純 / 精 / 詳
+en: The fish was fresh, its colors vivid, and its freshness rated top grade, so the cat simply bowed to it.
+note: 新鮮（しんせん）・鮮明（せんめい）・鮮度（せんど）。「鮮」は、あざやか・新しい。
+
+id: g4-b04-004
+kind: yomi
+kanji: 訴
+q: {弟|おとうと}は{金魚|きんぎょ}に、{宿題|しゅくだい}がいかに{多|おお}いかを{涙|なみだ}ながらに[[訴えた]]。
+a: うったえた
+c: うったえた / うたえた / そえた / となえた
+en: With tears in his eyes, my little brother appealed to the goldfish about just how much homework he had.
+note: 「訴える」は、苦しみや考えを人に強く伝えること。音読みは「ソ」（告訴・直訴）。
+
+id: g4-b04-005
+kind: yomi
+kanji: 僧
+q: {山寺|やまでら}の[[小僧]]さんは、{毎朝|まいあさ}カラスと{並|なら}んで{庭|にわ}をほうきではいている。
+a: こぞう
+c: こぞう / しょうそう / こそう / しょうぞう
+en: Every morning, the young monk of the mountain temple sweeps the garden side by side with a crow.
+note: 「小僧」は、修行中の年の若いお坊さん。「僧」の音読みは「ソウ」（高僧・僧院）。
+
+id: g4-b04-006
+kind: kaki
+kanji: 燥
+q: {冬|ふゆ}の{部屋|へや}は[[カンソウ]]しているので、{母|はは}は{観葉植物|かんようしょくぶつ}にだけ{加湿器|かしつき}を{向|む}けている。
+a: 乾燥
+c: 乾燥 / 乾操 / 感燥 / 乾騒
+en: The room gets dry in winter, so Mom points the humidifier only at the houseplant.
+note: 「乾燥」は、かわいていること。「燥」は「火」へん。同じ音の「操（あやつる）」と区別する。
+
+id: g4-b04-007
+kind: bushu
+kanji: 騒
+q: {真夜中|まよなか}に{冷蔵庫|れいぞうこ}の{中|なか}が{騒|さわ}がしいので{開|あ}けてみたら、ゼリーたちが{合唱|がっしょう}の{練習|れんしゅう}をしていた。
+a: 馬
+c: 馬 / 虫 / 又 / 灬
+en: The fridge was noisy at midnight, so I opened it: the jellies were rehearsing for a choir.
+note: 「騒」の部首は左の「馬（うまへん）」。音読みは「ソウ」（騒音・物騒）、訓読みは「さわぐ」。
+
+id: g4-b04-008
+kind: yomi
+kanji: 贈
+q: {町内会|ちょうないかい}は、{百歳|ひゃくさい}になった{亀|かめ}に{感謝状|かんしゃじょう}を[[贈呈]]した。{亀|かめ}は{首|くび}を{引|ひ}っこめた。
+a: ぞうてい
+c: ぞうてい / そうてい / ぞうせい / ぞうけい
+en: The neighborhood association presented a certificate of gratitude to the tortoise on its hundredth birthday. The tortoise withdrew its head.
+note: 「贈呈」は、人に物をさしあげること。訓読みは「おくる」（花を贈る）。
+
+id: g4-b04-009
+kind: yoji
+kanji: 即
+q: {校長先生|こうちょうせんせい}は{給食|きゅうしょく}のおかわりだけは[[即断ソッケツ]]で、{誰|だれ}よりも{早|はや}く{手|て}を{挙|あ}げる。
+a: 即決
+c: 即決 / 即結 / 速決 / 足決
+en: When it comes to second helpings at lunch, the principal decides on the spot and raises a hand before anyone else.
+note: 「即断即決」は、その場ですぐに決めること。「即」は「すぐに」の意味（即席・即答）。
+
+id: g4-b04-010
+kind: yomi
+kanji: 俗
+q: [[俗]]に{言|い}う「{猫|ねこ}の{手|て}も{借|か}りたい」{日|ひ}に、うちの{猫|ねこ}は{一日中|いちにちじゅう}{寝|ね}ていた。
+a: ぞく
+c: ぞく / しょく / そく / よく
+en: On what people commonly call a day when you would borrow even a cat's paws, our cat slept all day long.
+note: 「俗に言う」は、世間でふつうに言われている、の意味。（風俗・民俗）
+
+id: g4-b04-011
+kind: jukugo
+kanji: 耐
+q: {父|ちち}は[[耐火]]{金庫|きんこ}を{買|か}ったが、{中|なか}に{入|い}れたのは{小学生|しょうがくせい}のころの{通知表|つうちひょう}だけだった。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Dad bought a fireproof safe; the only thing he put inside was his report card from elementary school.
+note: 「火に耐える」で、下の字が上の字の目的語になっている熟語。「耐」は「たえる」と読む。
+
+id: g4-b04-012
+kind: yomi
+kanji: 替
+q: {青|あお}オニは{銀行|ぎんこう}で{千円札|せんえんさつ}を{一円玉|いちえんだま}に[[両替]]し、{一枚|いちまい}ずつ{数|かぞ}えて{満足|まんぞく}した。
+a: りょうがえ
+c: りょうがえ / りょうたい / りょうかえ / りょうがい
+en: At the bank, Ao-Oni changed a thousand-yen bill into one-yen coins, counted them one by one, and was content.
+note: 「両替」は、お金をほかの種類のお金にとりかえること。「替」は「かえる・かわる」（着替え）、音読みは「タイ」（交替）。
+
+id: g4-b04-013
+kind: yomi
+kanji: 沢
+q: {青|あお}オニは{毎朝|まいあさ}{自分|じぶん}の{角|つの}をみがき、その[[光沢]]を{鏡|かがみ}で{十分|じゅっぷん}ながめる。
+a: こうたく
+c: こうたく / こうざわ / こうさわ / こうだく
+en: Every morning, Ao-Oni polishes Ao-Oni's horn and admires its luster in the mirror for ten minutes.
+note: 「光沢」は、表面のつや。「沢」は「さわ」とも読む（沢登り）。
+
+id: g4-b04-014
+kind: kaki
+kanji: 拓
+q: {祖父|そふ}は{定年後|ていねんご}、{庭|にわ}のすみを[[カイタク]]して、{三年|さんねん}かけてネギを{一本|いっぽん}{育|そだ}てた。
+a: 開拓
+c: 開拓 / 開択 / 開沢 / 解拓
+en: After retiring, Grandpa cleared a corner of the garden and spent three years growing a single green onion.
+note: 「開拓」は、あれ地を切りひらいて田畑などにすること。「拓」は「ひらく」意味（干拓・拓本）。
+
+id: g4-b04-015
+kind: jukugo
+kanji: 濁
+q: {祖父|そふ}は「[[清濁]]あわせのむのが{大人|おとな}だ」と{言|い}って、{苦手|にがて}なピーマンを{飲|の}みこんだ。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: "A grown-up takes in both the clear and the murky," said Grandpa, and swallowed the green pepper he dislikes.
+note: 「清（すんでいる）」と「濁（にごっている）」で、反対の意味の字を重ねた熟語。「清濁あわせのむ」は、よいものも悪いものも広い心で受け入れること。
+
+id: g4-b04-016
+kind: jukugo
+kanji: 脱
+q: {庭|にわ}のヘビが[[脱皮]]したので、{弟|おとうと}はぬけがらに{名前|なまえ}をつけて{飾|かざ}った。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: The snake in the garden shed its skin, so my little brother gave the cast-off a name and put it on display.
+note: 「皮を脱ぐ」で、下の字が上の字の目的語になっている熟語。「脱」は「ぬぐ・ぬげる」とも読む。
+
+id: g4-b04-017
+kind: yomi
+kanji: 丹
+q: {父|ちち}は{毎晩|まいばん}、{一粒|ひとつぶ}の{米|こめ}に[[丹念]]に{顔|かお}を{描|か}いている。
+a: たんねん
+c: たんねん / にねん / たんえん / だんねん
+en: Every night, Dad painstakingly draws a face on a single grain of rice.
+note: 「丹念」は、細かいところまで心をこめてていねいにすること。（丹精）
+
+id: g4-b04-018
+kind: taigi
+kanji: 淡
+given: 親切
+relation: 反対
+q: {駅前|えきまえ}のハトは、{親切|しんせつ}にパンをくれる{人|ひと}にも、なぜか[[冷□]]な{態度|たいど}をとる。
+a: 淡
+c: 淡 / 単 / 端 / 担
+en: The pigeons by the station behave coolly, for some reason, even toward people who kindly give them bread.
+note: 「親切」の反対は「冷淡（思いやりがなく、そっけない）」。「淡」は「あわい」とも読む。
+
+id: g4-b04-019
+kind: kaki
+kanji: 嘆
+q: {弟|おとうと}が{初|はじ}めて{逆立|さかだ}ちに{成功|せいこう}すると、{庭|にわ}のカエルたちが[[カンタン]]の{声|こえ}をあげた。
+a: 感嘆
+c: 感嘆 / 感端 / 観嘆 / 歓嘆
+en: When my little brother managed his first handstand, the frogs in the garden let out cries of admiration.
+note: 「感嘆」は、すばらしさに深く感心すること。「嘆」は「なげく」とも読む。同じ読みの「簡単」と区別する。
+
+id: g4-b04-020
+kind: shikibetsu
+kanji: 端
+q: 先□・□正・極□
+a: 端
+c: 端 / 頭 / 方 / 致 / 短
+en: Standing at the very tip of the pier, the heron kept a perfectly neat posture, which the fish found a bit extreme.
+note: 先端（せんたん）・端正（たんせい）・極端（きょくたん）。「端」は、はし・きちんとしている。
+
+id: g4-b04-021
+kind: shikibetsu
+kanji: 弾
+q: □力・□性・連□
+a: 弾
+c: 弾 / 風 / 打 / 引 / 圧
+en: The trampoline had remarkable bounce and elasticity, so the frogs played a piano duet while bouncing on it.
+note: 弾力（だんりょく）・弾性（だんせい）・連弾（れんだん）。「弾」は、はずむ・ひく（ピアノを弾く）。
+
+id: g4-b04-022
+kind: okuri
+kanji: 恥
+q: {寝|ね}ぐせで{角|つの}が{曲|ま}がったまま{登校|とうこう}した{青|あお}オニは、{一日中|いちにちじゅう}{帽子|ぼうし}を{深|ふか}くかぶり、「とても[[ハズカシイ]]」とつぶやいていた。
+a: 恥ずかしい
+c: 恥ずかしい / 恥かしい / 恥しい / 恥ずしい
+en: Having come to school with a horn bent from bedhead, Ao-Oni kept a hat pulled low all day, murmuring, "This is so embarrassing."
+note: 「恥ずかしい」は、送りがなを「ずかしい」とする。「恥」は「はじる・はじ・はじらう」とも読み、音読みは「チ」（無恥）。
+
+id: g4-b04-023
+kind: bushu
+kanji: 致
+q: {家族|かぞく}{会議|かいぎ}で{全員|ぜんいん}の{意見|いけん}が{一致|いっち}したのは、「{金魚|きんぎょ}を{議長|ぎちょう}にする」という{案|あん}だけだった。
+a: 至
+c: 至 / 攵 / 土 / 夂
+en: The only proposal the whole family agreed on at the family meeting was to make the goldfish chairperson.
+note: 「致」の部首は左の「至（いたる）」。右の「攵」ではない。音読みは「チ」（一致・合致）、訓読みは「いたす」。
+
+id: g4-b04-024
+kind: kaki
+kanji: 遅
+q: {弟|おとうと}は{一度|いちど}も[[チコク]]したことがない。{毎朝|まいあさ}、{家|いえ}のニワトリを{起|お}こしてあげているからだ。
+a: 遅刻
+c: 遅刻 / 遅告 / 致刻 / 遅克
+en: My little brother has never once been late. Every morning, he is the one who wakes up our chicken.
+note: 「遅刻」は、決まった時刻におくれること。「遅」は「おくれる・おそい」とも読む。
+
+id: g4-b04-025
+kind: okuri
+kanji: 蓄
+q: リスの{兄弟|きょうだい}は{冬|ふゆ}にそなえて、どんぐりではなく{消|け}しゴムを[[タクワエル]]ことにした。
+a: 蓄える
+c: 蓄える / 蓄わえる / 蓄くわえる / 蓄る
+en: To prepare for winter, the squirrel brothers decided to store up erasers instead of acorns.
+note: 「蓄える」は、あとのためにためておくこと。送りがなは「える」。音読みは「チク」（貯蓄・蓄積）。
+
+id: g4-b04-026
+kind: okuri
+kanji: 跳
+q: {雨上|あめあ}がりの{庭|にわ}では、カエルが{一匹|いっぴき}だけ、なぜかスキップで[[ハネル]]{練習|れんしゅう}をしていた。
+a: 跳ねる
+c: 跳ねる / 跳る / 跳はねる / 跳っねる
+en: In the garden after the rain, one lone frog was, for whatever reason, practicing its hops by skipping.
+note: 「跳ねる」は、地面をけってとびあがること。訓読みは「はねる・とぶ」、音読みは「チョウ」（跳躍）。
+
+id: g4-b04-027
+kind: goji
+kanji: 徴
+q: {祖父|そふ}は{毎年|まいとし}、{春|はる}の{象微|しょうちょう}である{庭|にわ}のタンポポに{深|ふか}く{一礼|いちれい}する。
+wrong: 微
+a: 徴
+c: 徴 / 長 / 調 / 頂
+en: Every year, Grandpa bows deeply to the dandelion in the garden, the very symbol of spring.
+note: 「象徴」は、目に見えないものを形で表したもの。形の似た「微（かすか）」に注意。「徴」は「特徴・徴収」の「チョウ」。
+
+id: g4-b04-028
+kind: doukun
+kanji: 澄
+q: {雨|あめ}の{翌朝|よくあさ}、{空|そら}が[[ス]]みわたっていたので、{青|あお}オニは{空|そら}に{向|む}かって{自己紹介|じこしょうかい}をした。
+a: 澄
+c: 澄 / 住 / 済 / 巣 / 素
+en: The morning after the rain, the sky was perfectly clear, so Ao-Oni gave the sky a self-introduction.
+note: 「澄みわたる」は、すみずみまで晴れて、すきとおること。「澄」は「すむ・すます」、音読みは「チョウ」（清澄）。「住む」「済む」とは意味で書き分ける。
+
+id: g4-b04-029
+kind: taigi
+kanji: 沈
+given: 浮上
+relation: 反対
+q: {祖父|そふ}は、{庭石|にわいし}が{雨|あめ}の{日|ひ}に{少|すこ}し{浮上|ふじょう}して、{晴|は}れの{日|ひ}に[[□下]]するのだと{言|い}いはっている。
+a: 沈
+c: 沈 / 珍 / 賃 / 陳
+en: Grandpa insists that the stone in his garden rises slightly on rainy days and sinks on sunny ones.
+note: 「浮上（うかびあがる）」の反対は「沈下（しずみさがる）」。「沈」は「しずむ・しずめる」とも読む。
+
+id: g4-b04-030
+kind: doukun
+kanji: 珍
+q: {祖母|そぼ}が{旅行|りょこう}のおみやげに{買|か}ってきた[[チン]]{味|み}は、{見|み}た{目|め}が{父|ちち}の{靴下|くつした}にそっくりだった。
+a: 珍
+c: 珍 / 沈 / 賃 / 陳 / 鎮
+en: The rare delicacy Grandma brought back from her trip looked exactly like Dad's socks.
+note: 「珍味」は、めったに味わえないめずらしい食べ物。「珍」は「めずらしい」とも読む（珍品・珍客）。
+
+id: g4-b04-031
+kind: jukugo
+kanji: 抵
+q: {弟|おとうと}は{歯医者|はいしゃ}の{椅子|いす}の{上|うえ}で、{一時間|いちじかん}も{静|しず}かに[[抵抗]]を{続|つづ}けた。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: In the dentist's chair, my little brother kept up a silent resistance for a full hour.
+note: 「抵」も「抗」も、さからう・はりあうという意味で、似た意味の字を重ねた熟語。
+
+id: g4-b04-032
+kind: goji
+kanji: 堤
+q: カエルたちは{毎晩|まいばん}、{川|かわ}の{提防|ていぼう}に{一列|いちれつ}に{並|なら}んで{月|つき}を{見上|みあ}げている。
+wrong: 提
+a: 堤
+c: 堤 / 低 / 底 / 貞
+en: Every night, the frogs line up in a row on the river levee and gaze up at the moon.
+note: 川の水があふれないように築いた土手は「堤防」。土でできているので「土」へんの「堤」。「提（さげる）」は「提出」などに使う。
+
+id: g4-b04-033
+kind: goji
+kanji: 摘
+q: {弟|おとうと}に{字|じ}のまちがいを{指適|してき}された{校長先生|こうちょうせんせい}は、{素直|すなお}に{三回|さんかい}お{礼|れい}を{言|い}った。
+wrong: 適
+a: 摘
+c: 摘 / 的 / 敵 / 滴
+en: When my little brother pointed out a mistake in the principal's writing, the principal humbly said thank you three times.
+note: まちがいなどを取り上げて示すのは「指摘」。「摘」は「つむ」とも読む（茶摘み）。「適（てきする）」と区別する。
+
+id: g4-b04-034
+kind: kaki
+kanji: 滴
+q: {窓|まど}の[[スイテキ]]を{一粒|ひとつぶ}ずつ{数|かぞ}えるのが、{雨|あめ}の{日|ひ}の{祖父|そふ}の{仕事|しごと}だ。
+a: 水滴
+c: 水滴 / 水敵 / 水摘 / 水適
+en: On rainy days, Grandpa's job is to count the water droplets on the window, one by one.
+note: 「水滴」は、水のしずく。「滴」は「しずく・したたる」とも読む。
+
+id: g4-b04-035
+kind: yomi
+kanji: 添
+q: {母|はは}は{誕生日|たんじょうび}のケーキに、{手紙|てがみ}ではなくちくわを{一本|いっぽん}[[添えた]]。
+a: そえた
+c: そえた / ぬえた / たえた / こえた
+en: Rather than a letter, Mom accompanied the birthday cake with a single chikuwa.
+note: 「添える」は、主なものにそばからつけ加えること。音読みは「テン」（添付・添加）。
+
+id: g4-b04-036
+kind: bushu
+kanji: 殿
+q: {青|あお}オニの{家|いえ}の{金魚|きんぎょ}は、{水槽|すいそう}の{中|なか}の{小|ちい}さな{宮殿|きゅうでん}から{一歩|いっぽ}も{出|で}ようとしない。
+a: 殳
+c: 殳 / 尸 / 八 / 几
+en: The goldfish at Ao-Oni's house refuses to take a single step out of the tiny palace in its tank.
+note: 「殿」の部首は右の「殳（るまた・ほこづくり）」。音読みは「デン・テン」（宮殿・御殿）、訓読みは「との・どの」。
+
+id: g4-b04-037
+kind: yomi
+kanji: 吐
+q: {雪|ゆき}の{日|ひ}、{青|あお}オニは[[吐息]]でくもらせた{窓|まど}に、{自分|じぶん}の{似顔絵|にがおえ}を{描|か}いた。
+a: といき
+c: といき / はきいき / とそく / はいき
+en: On a snowy day, Ao-Oni fogged the window with a sigh and drew a self-portrait on it.
+note: 「吐息」は、口からはく息。ためいき。「吐」は「はく」とも読む（息を吐く）。
+
+id: g4-b04-038
+kind: taigi
+kanji: 途
+given: 帰路
+relation: 同じ
+q: {帰路|きろ}の{電車|でんしゃ}で{寝|ね}すごした{父|ちち}は、{終点|しゅうてん}で{目|め}を{覚|さ}まし、もう{一度|いちど}[[帰□]]についた。
+a: 途
+c: 途 / 徒 / 渡 / 登
+en: Having dozed past his stop on the way home, Dad woke at the last station and set off homeward once again.
+note: 「帰路」も「帰途」も、帰り道。「途」は「みち」の意味（途中・前途）。
+
+id: g4-b04-039
+kind: kaki
+kanji: 渡
+q: {秋|あき}になると、{近所|きんじょ}の[[ワタリドリ]]たちは{出発|しゅっぱつ}の{前|まえ}に、{必|かなら}ず{祖父|そふ}の{家|いえ}の{屋根|やね}で{点呼|てんこ}をとる。
+a: 渡り鳥
+c: 渡り鳥 / 度り鳥 / 波り鳥 / 綿り鳥
+en: Every autumn, before setting off, the local migratory birds always take roll call on Grandpa's roof.
+note: 「渡り鳥」は、季節によってすむ場所を変える鳥。「渡」は「わたる・わたす」、音読みは「ト」（渡来）。
+
+id: g4-b04-040
+kind: yomi
+kanji: 奴
+q: {弟|おとうと}は、{毎朝|まいあさ}{自分|じぶん}を{起|お}こしに{来|く}るカラスのことを「{大|たい}した[[奴]]だ」とほめている。
+a: やつ
+c: やつ / ぬ / こ / やから
+en: My little brother speaks highly of the crow that comes to wake him every morning: "Quite the fellow."
+note: 「奴」は「やつ」と読み、人や物をくだけて言うことば。音読みは「ド」。
+
+id: g4-b04-041
+kind: yomi
+kanji: 怒
+q: {校長先生|こうちょうせんせい}は{一度|いちど}も[[怒鳴った]]ことがない。{叱|しか}るときは、いつも{小声|こごえ}で{俳句|はいく}をよむ。
+a: どなった
+c: どなった / おこなった / どめいた / いかった
+en: The principal has never once shouted at anyone. When scolding, the principal always recites a haiku in a small voice.
+note: 「怒鳴る」は、大声でしかりつけること。「怒」は「いかる・おこる」とも読み、音読みは「ド」（激怒・怒号）。
+
+id: g4-b04-042
+kind: taigi
+kanji: 到
+given: 出発
+relation: 反対
+q: {祖母|そぼ}のカメは、{朝|あさ}{玄関|げんかん}を{出発|しゅっぱつ}して、{夕方|ゆうがた}に{庭|にわ}の{池|いけ}に[[□着]]した。{三|さん}メートルの{旅|たび}だった。
+a: 到
+c: 到 / 倒 / 塔 / 逃
+en: Grandma's tortoise departed from the front door in the morning and arrived at the garden pond by evening. A journey of three meters.
+note: 「出発」の反対は「到着（目的地に着くこと）」。「到」は「いたる」意味（到来・殺到）。
+
+id: g4-b04-043
+kind: doukun
+kanji: 逃
+q: {夜中|よなか}に{冷蔵庫|れいぞうこ}から[[トウ]]{走|そう}をはかったプリンは、{台所|だいどころ}の{床|ゆか}で{父|ちち}に{確保|かくほ}された。
+a: 逃
+c: 逃 / 到 / 倒 / 討 / 闘
+en: The pudding that attempted to escape from the fridge in the night was apprehended by Dad on the kitchen floor.
+note: 「逃走」は、にげ去ること。「逃」は「にげる・のがす・のがれる」とも読む。「闘争（たたかい）」とは意味がちがう。
+
+id: g4-b04-044
+kind: yoji
+kanji: 倒
+q: {兄|あに}は{読書感想文|どくしょかんそうぶん}の{表紙|ひょうし}に{三日|みっか}かけ、{本文|ほんぶん}は{五分|ごふん}で{書|か}いた。まさに[[本末テントウ]]である。
+a: 転倒
+c: 転倒 / 転到 / 点倒 / 転投
+en: My brother spent three days on the cover of his book report and five minutes on the report itself. Priorities, truly upside down.
+note: 「本末転倒」は、大事なこととそうでないことを取りちがえること。「倒」は「たおれる・たおす」とも読む。
+
+id: g4-b04-045
+kind: bushu
+kanji: 唐
+q: {祖母|そぼ}の{作|つく}る{唐揚|からあ}げは、なぜか{毎回|まいかい}{日本列島|にほんれっとう}の{形|かたち}をしている。
+a: 口
+c: 口 / 广 / 尸 / 丿
+en: Grandma's fried chicken, for some reason, always comes out in the shape of the Japanese archipelago.
+note: 「唐」の部首は下の「口（くち）」。「まだれ（广）」ではない。音読みは「トウ」（唐突）、訓読みは「から」。
+
+id: g4-b04-046
+kind: kaki
+kanji: 桃
+q: {川|かわ}を{流|なが}れてきた[[モモ]]を{拾|ひろ}った{祖母|そぼ}は、{中身|なかみ}を{確|たし}かめずに{交番|こうばん}へ{届|とど}けた。
+a: 桃
+c: 桃 / 挑 / 眺 / 兆
+en: Having picked up a peach floating down the river, Grandma took it straight to the police box without checking what was inside.
+note: 「桃」は「もも」、音読みは「トウ」（白桃）。形の似た「挑（いどむ）」「眺（ながめる）」と区別する。
+
+id: g4-b04-047
+kind: kaki
+kanji: 透
+q: {弟|おとうと}は[[トウメイ]]なコップの{中|なか}に、{金魚|きんぎょ}の{別荘|べっそう}を{作|つく}ってあげた。
+a: 透明
+c: 透明 / 頭明 / 透名 / 討明
+en: My little brother built a summer villa for the goldfish inside a clear glass.
+note: 「透明」は、すきとおっていること。「透」は「すく・すかす・すける」とも読む。
+
+id: g4-b04-048
+kind: shikibetsu
+kanji: 盗
+q: 強□・□難・□用
+a: 盗
+c: 盗 / 困 / 苦 / 通 / 避
+en: Wary of robbers, theft, and unauthorized use, the scarecrow locks up its own hat every night.
+note: 強盗（ごうとう）・盗難（とうなん）・盗用（とうよう）。「盗」は、ぬすむ。
+
+id: g4-b04-049
+kind: kaki
+kanji: 塔
+q: {町|まち}の[[テットウ]]のてっぺんでは、{毎朝|まいあさ}カラスが{集|あつ}まって{朝礼|ちょうれい}を{開|ひら}いている。
+a: 鉄塔
+c: 鉄塔 / 鉄搭 / 鉄答 / 鉄島
+en: Every morning, the crows gather at the top of the town's steel tower to hold their morning assembly.
+note: 「鉄塔」は、鉄でできた高い塔。「塔」は「土」へん。形の似た「搭（搭乗）」と区別する。
+
+id: g4-b04-050
+kind: yomi
+kanji: 稲
+q: {秋|あき}の[[稲刈り]]の{日|ひ}、{田|た}んぼのかかしは{一日中|いちにちじゅう}{拍手|はくしゅ}しているように{見|み}えた。
+a: いねかり
+c: いねかり / いぬかり / とうかり / こめかり
+en: On the day of the autumn rice harvest, the scarecrow in the paddy seemed to be applauding all day long.
+note: 「稲刈り」は、実った稲をかりとること。「稲」は「いね・いな」（稲作）、音読みは「トウ」（水稲）。
+
+id: g4-b04-051
+kind: kaki
+kanji: 踏
+q: {都会|とかい}の[[ザットウ]]の{中|なか}でも、{祖父|そふ}は{立|た}ち{止|ど}まって、{道|みち}ばたのアリに{道|みち}をゆずる。
+a: 雑踏
+c: 雑踏 / 雑答 / 雑倒 / 雑等
+en: Even amid the city crowds, Grandpa stops to give way to an ant by the roadside.
+note: 「雑踏」は、人が多くてこみあっていること。「踏」は「ふむ・ふまえる」とも読む（足踏み）。
+
+id: g4-b04-052
+kind: yoji
+kanji: 闘
+q: {父|ちち}は{日曜|にちよう}の{朝|あさ}、{固|かた}いジャムのふたと{一時間|いちじかん}も[[悪戦クトウ]]した。
+a: 苦闘
+c: 苦闘 / 苦討 / 苦答 / 句闘
+en: On Sunday morning, Dad waged a desperate hour-long struggle against a stubborn jam lid.
+note: 「悪戦苦闘」は、苦しみながら必死にがんばること。「闘」は「たたかう」とも読む（闘志・戦闘）。
+
+id: g4-b04-053
+kind: kaki
+kanji: 胴
+q: {運動会|うんどうかい}で{優勝|ゆうしょう}したのは{弟|おとうと}のクラスなのに、なぜか[[ドウ]]{上|あ}げされたのは{校長先生|こうちょうせんせい}だった。
+a: 胴
+c: 胴 / 銅 / 動 / 洞
+en: My little brother's class won sports day, yet for some reason it was the principal who got tossed into the air.
+note: 「胴上げ」は、大勢で人の体を何度も投げ上げること。「胴」は体の真ん中の部分（胴体）。「月（にくづき）」がつくので体に関係がある。

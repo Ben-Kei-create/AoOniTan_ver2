@@ -47,7 +47,13 @@ enum Reminder {
 
     private static func lines(for grade: Grade) -> [String] {
         switch grade {
-        case .g3: return [
+        case .g10, .g9, .g8: return [
+            "きょうの青オニ戦、まだだよ。いっしょにやろう",
+            "10もんだけ、オレとあそぼう",
+            "おもしろいもんだい、よういしてまってるよ",
+            "まいにちつづけてるの、すごいね。きょうも1回！",
+        ]
+        case .g7, .g6, .g5, .g4, .g3: return [
             "今日の青オニ戦、まだだぞ。1分で終わるって",
             "おーい、10問だけ付き合ってくれ。オレ、ひまなんだ",
             "今日の問題、けっこうおもしろいの用意したんだけどな",

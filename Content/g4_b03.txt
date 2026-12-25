@@ -1,0 +1,487 @@
+# 4級の問題（追加分 b03）
+# 書き方は Content/README.md を参照
+
+id: g4-b03-001
+kind: okuri
+kanji: 咲
+q: {校長先生|こうちょうせんせい}の{植|う}えたサボテンに{花|はな}が[[サイテ]]、{全校集会|ぜんこうしゅうかい}が{開|ひら}かれた。
+a: 咲いて
+c: 咲いて / 咲て / 咲さいて / 咲いいて
+en: When the cactus the principal planted burst into bloom, a full school assembly was convened.
+note: 「咲く」の送りがなは「く」。「咲いて」「咲き」と活用する。
+
+id: g4-b03-002
+kind: kaki
+kanji: 惨
+q: {弟|おとうと}の{作|つく}った{雪|ゆき}だるまは、{朝|あさ}には[[ヒサン]]な{姿|すがた}になっていたが、{本人|ほんにん}は「{味|あじ}がある」と{満足|まんぞく}げだ。
+a: 悲惨
+c: 悲惨 / 悲散 / 非惨 / 悲参
+en: By morning, my little brother's snowman was in a pitiful state, yet he declared it "full of character" and looked quite satisfied.
+note: 「悲惨」は、見ていられないほどかわいそうなこと。「惨」は「みじめ」とも読む（惨め）。
+
+id: g4-b03-003
+kind: shikibetsu
+kanji: 旨
+q: 趣□・要□・論□
+a: 旨
+c: 旨 / 点 / 意 / 素 / 約
+en: The crow conveyed the purport of the meeting, its gist, and the thrust of its argument, all in a single caw.
+note: 趣旨（しゅし）・要旨（ようし）・論旨（ろんし）。「旨」は、述べようとする中身。訓読みは「むね」。
+
+id: g4-b03-004
+kind: okuri
+kanji: 伺
+q: {青|あお}オニは{金魚|きんぎょ}の{家|いえ}へ{年始|ねんし}の{挨拶|あいさつ}に[[ウカガッタ]]が、{水槽|すいそう}の{外|そと}から{頭|あたま}を{下|さ}げるしかなかった。
+a: 伺った
+c: 伺った / 伺がった / 伺かがった / 伺うった
+en: Ao-Oni called on the goldfish to offer New Year's greetings, but could only bow from outside the tank.
+note: 「伺う」は「訪ねる・聞く」のへりくだった言い方。送りがなは「う」で、「伺った」「伺います」と活用する。
+
+id: g4-b03-005
+kind: kaki
+kanji: 刺
+q: カラスが{電線|でんせん}の{上|うえ}で、となりのカラスと[[メイシ]]を{交換|こうかん}している。
+a: 名刺
+c: 名刺 / 名詞 / 名指 / 名師
+en: On the power line, a crow is exchanging business cards with the crow next to it.
+note: 「名刺」は名前や連絡先を書いた小さなカード。「名詞」は物の名前を表す言葉。「刺」は「さす」とも読む。
+
+id: g4-b03-006
+kind: yomi
+kanji: 脂
+q: {父|ちち}は{健康診断|けんこうしんだん}の{前日|ぜんじつ}だけ、[[脂肪]]に{向|む}かって「{今|いま}までありがとう」と{語|かた}りかける。
+a: しぼう
+c: しぼう / しほう / じぼう / しんぼう
+en: Only on the eve of his health checkup does Dad address his body fat: "Thank you for everything until now."
+note: 「脂肪」は、体や食べ物にふくまれるあぶら。「脂」は「あぶら」とも読む（脂身）。
+
+id: g4-b03-007
+kind: kaki
+kanji: 紫
+q: {青|あお}オニは[[シガイセン]]を{気|き}にして、{日傘|ひがさ}をさしたまま{豆|まめ}まきから{逃|に}げ{回|まわ}る。
+a: 紫外線
+c: 紫外線 / 指外線 / 紫害線 / 志外線
+en: Wary of ultraviolet rays, Ao-Oni flees the bean-throwing ceremony with a parasol still held aloft.
+note: 「紫外線」は、日光にふくまれる目に見えない光。「紫」は「むらさき」とも読む。
+
+id: g4-b03-008
+kind: yomi
+kanji: 雌
+q: {二羽|にわ}のカラスは、どちらが{先|さき}にパンくずを{拾|ひろ}うかで、ついに[[雌雄]]を{決|けっ}することになった。
+a: しゆう
+c: しゆう / しよう / めおす / じゆう
+en: The two crows were at last to settle, once and for all, which of them would pick up the breadcrumb first.
+note: 「雌雄を決する」は、戦って勝ち負けをはっきりさせること。「雌」はめす、「雄」はおす。
+
+id: g4-b03-009
+kind: jukugo
+kanji: 執
+q: {祖父|そふ}は{自伝|じでん}を[[執筆]]{中|ちゅう}だが、{三年|さんねん}たってもまだ{生|う}まれていない。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Grandpa is writing an autobiography, but three years in, its hero still hasn't been born.
+note: 「筆を執る」で、下の字が上の字の目的語になっている。「執」は「とる」とも読む。
+
+id: g4-b03-010
+kind: yomi
+kanji: 芝
+q: {校長先生|こうちょうせんせい}は[[芝生]]の{手入|てい}れに{熱心|ねっしん}で、{一本|いっぽん}ずつ{名前|なまえ}をつけている。
+a: しばふ
+c: しばふ / しばう / しせい / しばお
+en: The principal tends the lawn with great devotion and has given every blade a name.
+note: 「芝生」は特別な読み方をする言葉。「芝」は「しば」と読む。
+
+id: g4-b03-011
+kind: shikibetsu
+kanji: 斜
+q: 傾□・□面・□線
+a: 斜
+c: 斜 / 直 / 曲 / 平 / 前
+en: On a gentle incline, the frog drew a diagonal line across the slope and called it art.
+note: 傾斜（けいしゃ）・斜面（しゃめん）・斜線（しゃせん）。「斜」は「ななめ」とも読む。
+
+id: g4-b03-012
+kind: yomi
+kanji: 煮
+q: {祖母|そぼ}はふきんを[[煮沸]]するたびに、なぜか{一句|いっく}{詠|よ}む。
+a: しゃふつ
+c: しゃふつ / にふつ / しょふつ / じゃふつ
+en: Every time Grandma sterilizes the dish towels in boiling water, she composes a haiku, for reasons unknown.
+note: 「煮沸」は、にたたせて消毒などをすること。「煮」は「にる」とも読む（煮物）。
+
+id: g4-b03-013
+kind: goji
+kanji: 釈
+q: {先生|せんせい}の「{静|しず}かに」を、{弟|おとうと}は「{小声|こごえ}で{歌|うた}え」と{解借|かいしゃく}したらしい。
+wrong: 借
+a: 釈
+c: 釈 / 尺 / 酌 / 石
+en: My little brother apparently interpreted the teacher's "Quiet, please" as "Sing, but softly."
+note: 言葉や物事の意味を考えて理解するのは「解釈」。「借」は「かりる」（借用）。
+
+id: g4-b03-014
+kind: yomi
+kanji: 寂
+q: {図書館|としょかん}の[[静寂]]を{破|やぶ}ったのは、{館長|かんちょう}のおなかの{音|おと}だった。
+a: せいじゃく
+c: せいじゃく / せいせき / せいしゅく / じょうじゃく
+en: What broke the silence of the library was the head librarian's rumbling stomach.
+note: 「静寂」は、しんとして静かなこと。「寂」は「さびしい」「さび」とも読む。
+
+id: g4-b03-015
+kind: shikibetsu
+kanji: 朱
+q: □色・□肉・□印
+a: 朱
+c: 朱 / 紅 / 茶 / 牛 / 調
+en: The goldfish pressed its seal into the vermilion ink pad and stamped the form in a most becoming vermilion.
+note: 朱色（しゅいろ）・朱肉（しゅにく）・朱印（しゅいん）。「朱」は、黄色みをおびた赤。
+
+id: g4-b03-016
+kind: kaki
+kanji: 狩
+q: カエルの{一家|いっか}は[[モミジガリ]]に{出|で}かけ、{落|お}ち{葉|ば}の{下|した}で{昼寝|ひるね}をして{帰|かえ}ってきた。
+a: 紅葉狩り
+c: 紅葉狩り / 紅葉刈り / 紅葉借り / 紅葉駆り
+en: The frog family went out to admire the autumn leaves, napped beneath the fallen ones, and came home.
+note: 「紅葉狩り」は、山などへ紅葉を見に行くこと。「狩」は「かり」、音読みは「シュ」（狩猟）。「刈る」は草などを切ること。
+
+id: g4-b03-017
+kind: bushu
+kanji: 趣
+q: {青|あお}オニの{趣味|しゅみ}は、{雲|くも}の{形|かたち}を{見|み}て{明日|あした}の{夕飯|ゆうはん}を{当|あ}てることだ。
+a: 走
+c: 走 / 取 / 土 / 耳
+en: Ao-Oni's hobby is guessing tomorrow's dinner from the shapes of the clouds.
+note: 「趣」の部首は「走（そうにょう）」。趣味は、楽しみとしてすること。
+
+id: g4-b03-018
+kind: taigi
+kanji: 需
+given: 需要
+relation: 反対
+q: {町|まち}に{雪|ゆき}だるまの{需要|じゅよう}はまったくないのに、{弟|おとうと}は{毎朝|まいあさ}せっせと[[□給]]を{続|つづ}けている。
+a: 供
+c: 供 / 共 / 協 / 公
+en: Though the town has no demand whatsoever for snowmen, my little brother diligently keeps up the supply every morning.
+note: 「需要（もとめること）」の反対は「供給（あたえること）」。
+
+id: g4-b03-019
+kind: yomi
+kanji: 舟
+q: カエルは{笹|ささ}の{葉|は}の[[小舟]]で、{水|みず}たまりの{向|む}こう{岸|ぎし}まで{三日|みっか}かけて{渡|わた}った。
+a: こぶね
+c: こぶね / こふね / しょうしゅう / おぶね
+en: Aboard a small boat made from a bamboo leaf, the frog spent three days crossing to the far side of the puddle.
+note: 「小舟」は小さなふね。「舟」の音読みは「シュウ」。
+
+id: g4-b03-020
+kind: kaki
+kanji: 秀
+q: うちの{金魚|きんぎょ}は[[ユウシュウ]]で、エサの{時間|じかん}になると{自分|じぶん}で{水槽|すいそう}のふたをたたく。
+a: 優秀
+c: 優秀 / 優終 / 優周 / 有秀
+en: Our goldfish is remarkably gifted: at feeding time, it taps on the lid of its tank by itself.
+note: 「優秀」は、ほかよりすぐれていること。「秀」は「ひいでる」とも読む。
+
+id: g4-b03-021
+kind: kaki
+kanji: 襲
+q: {夕方|ゆうがた}になると、{蚊|か}の{大群|たいぐん}が{青|あお}オニの{金棒|かなぼう}だけを[[シュウゲキ]]する。
+a: 襲撃
+c: 襲撃 / 衆撃 / 習撃 / 襲激
+en: Every evening, a great swarm of mosquitoes launches an attack on Ao-Oni's iron club, and on the club alone.
+note: 「襲撃」は、不意におそいかかること。「襲」は「おそう」とも読む。
+
+id: g4-b03-022
+kind: yoji
+kanji: 柔
+q: {兄|あに}は[[ユウジュウ不断]]で、{自動販売機|じどうはんばいき}の{前|まえ}に{立|た}つと{日|ひ}が{暮|く}れる。
+a: 優柔
+c: 優柔 / 優従 / 有柔 / 遊柔
+en: My brother is so indecisive that, once he stands before a vending machine, the sun sets.
+note: 「優柔不断」は、ぐずぐずしてなかなか決められないこと。「柔」は「やわらかい」とも読む。
+
+id: g4-b03-023
+kind: kaki
+kanji: 獣
+q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{好|す}きな[[カイジュウ]]の{鳴|な}き{声|ごえ}を{三種類|さんしゅるい}{披露|ひろう}した。
+a: 怪獣
+c: 怪獣 / 快獣 / 怪銃 / 会獣
+en: At the morning assembly, the principal performed the cries of three favorite monsters.
+note: 「怪獣」は、ふしぎな力をもつ大きなけもの。「獣」は「けもの」とも読む。
+
+id: g4-b03-024
+kind: kaki
+kanji: 瞬
+q: {青|あお}オニは{写真|しゃしん}を{撮|と}る[[イッシュン]]だけ、{必|かなら}ず{目|め}を{閉|と}じる。
+a: 一瞬
+c: 一瞬 / 一春 / 一純 / 一順
+en: Ao-Oni always closes both eyes for the one instant the photo is taken.
+note: 「一瞬」は、ほんのわずかな時間。「瞬」は「またたく」とも読む。
+
+id: g4-b03-025
+kind: yomi
+kanji: 旬
+q: {毎年|まいとし}{三月|さんがつ}[[上旬]]になると、{祖父|そふ}は{庭|にわ}のカエルに{春|はる}の{予定表|よていひょう}を{配|くば}る。
+a: じょうじゅん
+c: じょうじゅん / じょうしゅん / うえじゅん / じょうしん
+en: Every year in early March, Grandpa hands out spring schedules to the frogs in the garden.
+note: 「上旬」は、月の初めの十日間。「旬」は「シュン」とも読む（旬の野菜）。
+
+id: g4-b03-026
+kind: jukugo
+kanji: 巡
+q: {夜|よる}になると、{金魚|きんぎょ}は{水槽|すいそう}の{中|なか}をていねいに[[巡回]]してから{眠|ねむ}る。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Each night, the goldfish makes a careful patrol of its tank before going to sleep.
+note: 「巡（めぐる）」と「回（まわる）」で、似た意味の字を重ねた熟語。
+
+id: g4-b03-027
+kind: yomi
+kanji: 盾
+q: 「{静|しず}かにしなさい！」と{叫|さけ}ぶ{校長先生|こうちょうせんせい}の[[矛盾]]に、{全校生徒|ぜんこうせいと}が{気|き}づいていた。
+a: むじゅん
+c: むじゅん / ほこたて / むたて / ぼうじゅん
+en: Every student in the school noticed the contradiction in the principal's shout of "Be quiet!"
+note: 「矛盾」は、つじつまが合わないこと。「盾」は「たて」とも読む。
+
+id: g4-b03-028
+kind: yomi
+kanji: 召
+q: {青|あお}オニは{金魚|きんぎょ}に「どうぞ[[召し上がって]]ください」と{言|い}って、{水|みず}を{一杯|いっぱい}{差|さ}し{出|だ}した。
+a: めしあがって
+c: めしあがって / しょうしあがって / よびあがって / めされあがって
+en: "Please, do help yourself," said Ao-Oni, offering the goldfish a glass of water.
+note: 「召し上がる」は「食べる・飲む」の尊敬語。「召」の音読みは「ショウ」。
+
+id: g4-b03-029
+kind: kaki
+kanji: 床
+q: {祖父|そふ}の[[キショウ]]{時間|じかん}は{午前三時|ごぜんさんじ}で、{庭|にわ}のニワトリより{早|はや}い。
+a: 起床
+c: 起床 / 起症 / 記床 / 起障
+en: Grandpa rises at three in the morning, earlier than the chickens in the yard.
+note: 「起床」は、ねどこから起き出すこと。「床」は「とこ」「ゆか」とも読む。
+
+id: g4-b03-030
+kind: yomi
+kanji: 沼
+q: カエルたちは[[沼地]]で{会議|かいぎ}を{開|ひら}き、{三時間|さんじかん}{鳴|な}いただけで{解散|かいさん}した。
+a: ぬまち
+c: ぬまち / ぬまじ / しょうち / ぬまぢ
+en: The frogs convened a meeting in the marsh, croaked for three hours, and adjourned.
+note: 「沼地」は、どろが深く水のたまった土地。「沼」の音読みは「ショウ」（湖沼）。
+
+id: g4-b03-031
+kind: doukun
+kanji: 称
+q: カラスは{町内会|ちょうないかい}から「{日本一|にほんいち}の{早起|はやお}き」という[[ショウ]]{号|ごう}をもらい、{翌朝|よくあさ}{寝坊|ねぼう}した。
+a: 称
+c: 称 / 紹 / 詳 / 招 / 昭
+en: The crow received the title "Earliest Riser in Japan" from the neighborhood association, and overslept the very next morning.
+note: 「称号」は、身分や資格をあらわす呼び名。「称」は、となえる・ほめる（名称・称賛）。
+
+id: g4-b03-032
+kind: kaki
+kanji: 紹
+q: {青|あお}オニは{自己|じこ}[[ショウカイ]]で、{好|す}きな{豆|まめ}の{種類|しゅるい}を{二十分|にじっぷん}{語|かた}った。
+a: 紹介
+c: 紹介 / 招介 / 照介 / 紹会
+en: During the self-introduction, Ao-Oni spent twenty minutes discussing beloved varieties of beans.
+note: 「紹介」は、知らない人どうしを引き合わせたり、物事を知らせたりすること。
+
+id: g4-b03-033
+kind: goji
+kanji: 詳
+q: {弟|おとうと}は{遠足|えんそく}の{感想文|かんそうぶん}に、おやつの{祥細|しょうさい}だけを{五枚|ごまい}{書|か}いた。
+wrong: 祥
+a: 詳
+c: 詳 / 照 / 称 / 晶
+en: In his essay on the school trip, my little brother wrote five pages detailing nothing but the snacks.
+note: くわしいことがらは「詳細」。「詳」は「くわしい」とも読む。「祥」はめでたいしるし（発祥）。
+
+id: g4-b03-034
+kind: yomi
+kanji: 丈
+q: {毎年|まいとし}{柱|はしら}に{印|しるし}をつけて[[背丈]]を{測|はか}っているが、なぜか{柱|はしら}のほうが{伸|の}びている。
+a: せたけ
+c: せたけ / せじょう / はいじょう / はいたけ
+en: Every year we mark our height on the pillar, yet somehow it is the pillar that keeps growing.
+note: 「背丈」は身長のこと。「丈」は「たけ」、音読みは「ジョウ」（丈夫）。
+
+id: g4-b03-035
+kind: kaki
+kanji: 畳
+q: {祖父|そふ}は{新|あたら}しい[[タタミ]]のにおいをかぐと、{必|かなら}ず{正座|せいざ}して{三回|さんかい}お{辞儀|じぎ}をする。
+a: 畳
+c: 畳 / 量 / 置 / 層
+en: Whenever Grandpa smells new tatami, Grandpa kneels formally and bows three times.
+note: 「畳」はたたみ。音読みは「ジョウ」（六畳）。「量」「置」と形が似ているので注意。
+
+id: g4-b03-036
+kind: shikibetsu
+kanji: 殖
+q: 繁□・増□・養□
+a: 殖
+c: 殖 / 植 / 加 / 茂 / 員
+en: The goldfish farm bred, multiplied, and cultivated so many goldfish that they elected a mayor.
+note: 繁殖（はんしょく）・増殖（ぞうしょく）・養殖（ようしょく）。「殖」は、ふえる・ふやす。
+
+id: g4-b03-037
+kind: kaki
+kanji: 飾
+q: {校長室|こうちょうしつ}のドアには{豪華|ごうか}な[[ソウショク]]がほどこされているが、{中|なか}にはパイプいすが{一脚|いっきゃく}あるだけだ。
+a: 装飾
+c: 装飾 / 装食 / 相飾 / 装織
+en: The door to the principal's office is lavishly ornamented, yet inside there is only a single folding chair.
+note: 「装飾」は、美しくかざること。「飾」は「かざる」とも読む。
+
+id: g4-b03-038
+kind: yomi
+kanji: 触
+q: {青|あお}オニは{新|あたら}しいタオルの[[感触]]が{気|き}に{入|い}って、{一日中|いちにちじゅう}{頭|あたま}にのせている。
+a: かんしょく
+c: かんしょく / かんそく / かんちょく / かんしゅう
+en: Ao-Oni is so fond of the feel of the new towel that it stays perched on Ao-Oni's head all day.
+note: 「感触」は、手や肌でふれたときの感じ。「触」は「ふれる」「さわる」とも読む。
+
+id: g4-b03-039
+kind: kaki
+kanji: 侵
+q: カラスは「{電線|でんせん}の{上|うえ}はわたしの{縄張|なわば}り」と{主張|しゅちょう}し、スズメによる[[シンガイ]]を{訴|うった}えた。
+a: 侵害
+c: 侵害 / 浸害 / 深害 / 侵外
+en: Claiming the power line as its territory, the crow lodged a complaint of infringement against the sparrows.
+note: 「侵害」は、他人の権利などをおかして損なうこと。「侵」は「おかす」とも読む。
+
+id: g4-b03-040
+kind: yomi
+kanji: 振
+q: {食欲|しょくよく}[[不振]]の{金魚|きんぎょ}のために、{家族|かぞく}{全員|ぜんいん}で{応援歌|おうえんか}を{作|つく}った。
+a: ふしん
+c: ふしん / ふじん / ふふり / ふしゅん
+en: For the goldfish with a poor appetite, the whole family composed a cheering song.
+note: 「不振」は、勢いや成績などがふるわないこと。「振」は「ふる」とも読む。
+
+id: g4-b03-041
+kind: okuri
+kanji: 浸
+q: {祖母|そぼ}は{疲|つか}れた{足|あし}をお{湯|ゆ}に[[ヒタシテ]]、{金魚|きんぎょ}と{同|おな}じ{顔|かお}で{目|め}を{細|ほそ}めた。
+a: 浸して
+c: 浸して / 浸たして / 浸ひたして / 浸しして
+en: Grandma soaked her tired feet in hot water and narrowed her eyes with precisely the face of the goldfish.
+note: 「浸す」の送りがなは「す」。「浸して」「浸る（ひたる）」と使う。
+
+id: g4-b03-042
+kind: jukugo
+kanji: 寝
+q: {父|ちち}は[[寝室]]に{入|はい}ると、まず{枕|まくら}に{一日|いちにち}の{報告|ほうこく}をする。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: The moment Dad steps into the bedroom, he first delivers a report on the day to his pillow.
+note: 「寝る（ための）室」で、上の字が下の字を説明している。
+
+id: g4-b03-043
+kind: taigi
+kanji: 慎
+given: 慎重
+relation: 反対
+q: {慎重|しんちょう}な{兄|あに}は{石橋|いしばし}をたたいても{渡|わた}らないが、[[軽□]]な{弟|おとうと}は{石橋|いしばし}をたたかずに{転|ころ}ぶ。
+a: 率
+c: 率 / 律 / 立 / 列
+en: My cautious older brother taps the stone bridge and still won't cross; my rash younger brother skips the tapping and trips.
+note: 「慎重（注意深い）」の反対は「軽率（よく考えずに行う）」。
+
+id: g4-b03-044
+kind: doukun
+kanji: 震
+q: {父|ちち}はくしゃみをするたびに、{自分|じぶん}で[[シン]]{度|ど}を{発表|はっぴょう}する。
+a: 震
+c: 震 / 振 / 慎 / 浸 / 寝
+en: Every time Dad sneezes, he announces its seismic intensity himself.
+note: 「震度」は地震のゆれの強さ。「震」は「ふるえる」とも読む。「振」は、ふる（振動）。
+
+id: g4-b03-045
+kind: yomi
+kanji: 薪
+q: {祖母|そぼ}は{山|やま}で{集|あつ}めた[[薪]]を、{背|せ}の{順|じゅん}に{並|なら}べて{点呼|てんこ}をとる。
+a: たきぎ
+c: たきぎ / たきび / しんぎ / やまぎ
+en: Grandma lines up the firewood she gathered in the mountains by height and takes roll call.
+note: 「薪」は燃やすための木。音読みは「シン」（薪炭）。
+
+id: g4-b03-046
+kind: yoji
+kanji: 尽
+q: {掃除機|そうじき}を{持|も}った{祖母|そぼ}は、{家|いえ}の{中|なか}を[[縦横ムジン]]に{駆|か}けめぐる。
+a: 無尽
+c: 無尽 / 無陣 / 無人 / 夢尽
+en: Vacuum cleaner in hand, Grandma charges through the house in every direction, utterly unstoppable.
+note: 「縦横無尽」は、思う存分に自由自在にふるまうこと。「尽」は「つくす」とも読む。
+
+id: g4-b03-047
+kind: doukun
+kanji: 陣
+q: {雪合戦|ゆきがっせん}の[[ジン]]{地|ち}に、{弟|おとうと}は{雪|ゆき}だるまの{見張|みは}り{番|ばん}を{立|た}てた。
+a: 陣
+c: 陣 / 尽 / 尋 / 神 / 人
+en: At his snowball-fight encampment, my little brother posted a snowman as lookout.
+note: 「陣地」は、戦いのために構えている場所。「陣」は、軍の構え（陣営・円陣）。
+
+id: g4-b03-048
+kind: yomi
+kanji: 尋
+q: {校長先生|こうちょうせんせい}の{朝礼|ちょうれい}の{話|はなし}は[[尋常]]ではない{長|なが}さで、{途中|とちゅう}で{季節|きせつ}が{変|か}わった。
+a: じんじょう
+c: じんじょう / じんつね / たずじょう / しんじょう
+en: The principal's morning-assembly speech was of extraordinary length; the season changed partway through.
+note: 「尋常」は、ふつうであること。「尋常ではない」で、ふつうでない。「尋」は「たずねる」とも読む。
+
+id: g4-b03-049
+kind: yomi
+kanji: 吹
+q: カエルの[[吹奏]]{楽団|がくだん}は、{全員|ぜんいん}が「ケロ」しか{演奏|えんそう}できない。
+a: すいそう
+c: すいそう / ふきそう / すいしょう / ついそう
+en: Every member of the frogs' wind ensemble can play only one note: "ribbit."
+note: 「吹奏」は、笛やラッパなどをふきならすこと。「吹」は「ふく」とも読む。
+
+id: g4-b03-050
+kind: taigi
+kanji: 是
+given: 是認
+relation: 反対
+q: {母|はは}はおやつの{追加|ついか}を{是認|ぜにん}したが、{父|ちち}は{首|くび}を{横|よこ}にふって[[□認]]した。
+a: 否
+c: 否 / 非 / 不 / 未
+en: Mom approved a second round of snacks; Dad shook his head and refused to recognize it.
+note: 「是認（よいとみとめる）」の反対は「否認（みとめない）」。
+
+id: g4-b03-051
+kind: bushu
+kanji: 姓
+q: {同姓同名|どうせいどうめい}のカエルが{三匹|さんびき}いて、{池|いけ}の{出席|しゅっせき}{確認|かくにん}はいつも{大混乱|だいこんらん}だ。
+a: 女
+c: 女 / 生 / 一 / 土
+en: With three frogs sharing exactly the same name, roll call at the pond is always utter chaos.
+note: 「姓」の部首は「女（おんなへん）」。姓は、名字のこと。
+
+id: g4-b03-052
+kind: bushu
+kanji: 征
+q: {弟|おとうと}の{野球|やきゅう}チームの{遠征|えんせい}{先|さき}は、となりの{家|いえ}の{庭|にわ}だった。
+a: 彳
+c: 彳 / 正 / 止 / 一
+en: My little brother's baseball team traveled for an away game, to the neighbors' backyard.
+note: 「征」の部首は「彳（ぎょうにんべん）」。遠征は、遠くへ試合や戦いに出かけること。
+
+id: g4-b03-053
+kind: doukun
+kanji: 跡
+q: {公園|こうえん}の{砂場|すなば}から{発見|はっけん}された{遺|い}[[セキ]]は、{去年|きょねん}{弟|おとうと}が{作|つく}った{城|しろ}だった。
+a: 跡
+c: 跡 / 積 / 績 / 籍 / 席
+en: The ruins unearthed from the park sandbox turned out to be a castle my little brother built last year.
+note: 「遺跡」は、昔の建物などがあったあと。「跡」は「あと」とも読む（足跡）。

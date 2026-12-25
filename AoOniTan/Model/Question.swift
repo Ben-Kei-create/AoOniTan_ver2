@@ -39,7 +39,11 @@ struct Question: Codable, Identifiable, Hashable {
 
     /// 選択肢の表示文字
     func label(for choice: String) -> String {
-        kind == .jukugo ? JukugoType.label(for: choice) : choice
+        switch kind {
+        case .jukugo: return JukugoType.label(for: choice)
+        case .onkuntype: return OnkunType.label(for: choice)
+        default: return choice
+        }
     }
 }
 

@@ -1,0 +1,431 @@
+# 5級の問題（追加分 b04）
+# 書き方は Content/README.md を参照
+
+id: g5-b04-001
+kind: okuri
+kanji: 認
+q: {校長先生|こうちょうせんせい}は、カエルが{朝礼|ちょうれい}で{歌|うた}うことを、しぶしぶ[[ミトメル]]ことにした。
+a: 認める
+c: 認める / 認とめる / 認る / 認みとめる
+en: The principal reluctantly agreed to allow the frog to sing at the morning assembly.
+note: 「認める」は、よいとして受け入れること。送りがなは「める」。音読みは「ニン」（確認・承認）。
+
+id: g5-b04-002
+kind: yomi
+kanji: 納
+q: {弟|おとうと}は、ダンゴムシに{丸|まる}くなる{理由|りゆう}を{説明|せつめい}されて、ふかく[[納得]]した。
+a: なっとく
+c: なっとく / のうとく / なつとく / のうどく
+en: After a pill bug explained why it curls up, my little brother was thoroughly convinced.
+note: 「納得」は、なるほどと思って受け入れること。「納」は「ノウ」（納品）とも読み、訓読みは「おさめる」。
+
+id: g5-b04-003
+kind: bushu
+kanji: 脳
+q: {金魚|きんぎょ}の{頭脳|ずのう}をきたえるため、{兄|あに}は{水槽|すいそう}の{前|まえ}でクイズを{出|だ}しつづけている。
+a: 月
+c: 月 / 凵 / 田 / 心
+en: To sharpen the goldfish's brain, my brother keeps quizzing it in front of the tank.
+note: 「脳」の部首は「月（にくづき）」。体に関係する字につく（肺・腹・胸）。
+
+id: g5-b04-004
+kind: yomi
+kanji: 派
+q: カラスは{結婚式|けっこんしき}でもないのに、[[派手]]なリボンを{首|くび}に{巻|ま}いている。
+a: はで
+c: はで / はて / はしゅ / ばで
+en: Though there is no wedding to attend, the crow wears a flashy ribbon around its neck.
+note: 「派手」は、色や形がはなやかで目立つようす。「派」は「ハ」（派生・特派員）。
+
+id: g5-b04-005
+kind: kaki
+kanji: 拝
+q: {校長先生|こうちょうせんせい}は、{一年生|いちねんせい}のどろだんごを「{作品|さくひん}を[[ハイケン]]します」と{両手|りょうて}で{受|う}け{取|と}った。
+a: 拝見
+c: 拝見 / 背見 / 配見 / 俳見
+en: "Allow me to view your work," said the principal, receiving a first grader's mud ball with both hands.
+note: 「拝見」は「見る」のへりくだった言い方。「拝」は「おがむ」とも読む。
+
+id: g5-b04-006
+kind: onkuntype
+kanji: 背
+q: {祖父|そふ}の[[背中]]には、{夏|なつ}になるとなぜかセミが{三匹|さんびき}とまる。
+a: ウ
+c: ア / イ / ウ / エ
+en: Every summer, for reasons unknown, three cicadas perch on Grandpa's back.
+note: 「背中（せなか）」は「せ」も「なか」も訓読みで、訓と訓（ウ）。「背」の音読みは「ハイ」（背景）。
+
+id: g5-b04-007
+kind: bushumei
+kanji: 肺
+q: {青|あお}オニは{肺活量|はいかつりょう}を{自慢|じまん}するためだけに、{風船|ふうせん}を{百個|ひゃっこ}ふくらませた。
+a: にくづき
+c: にくづき / つきへん / おおがい / こざとへん
+en: Ao-Oni inflated a hundred balloons purely to brag about lung capacity.
+note: 「肺」の部首は「月（にくづき）」。体に関係する字につく（脳・腹・胸）。
+
+id: g5-b04-008
+kind: yomi
+kanji: 俳
+q: カエルは{池|いけ}のほとりで、{雨|あめ}の{日|ひ}にだけ[[俳句]]をよむ。
+a: はいく
+c: はいく / はいぐ / ひく / はいこう
+en: The frog composes haiku by the pond, but only on rainy days.
+note: 「俳句」は五・七・五の十七音でつくる短い詩。「俳」は「ハイ」（俳優）。
+
+id: g5-b04-009
+kind: onkuntype
+kanji: 班
+q: {金魚|きんぎょ}の{世話|せわ}をする{係|かかり}で、{弟|おとうと}は[[班長]]なのに{一度|いちど}もえさをあげたことがない。
+a: ア
+c: ア / イ / ウ / エ
+en: My little brother heads the goldfish-care group, yet has never once fed the fish.
+note: 「班長（はんちょう）」は「ハン」も「チョウ」も音読みで、音と音（ア）。
+
+id: g5-b04-010
+kind: onkuntype
+kanji: 晩
+q: {青|あお}オニの[[晩飯]]は、{毎日|まいにち}かならず{冷|つめ}たいそうめん{三束|さんたば}だ。
+a: イ
+c: ア / イ / ウ / エ
+en: Ao-Oni's supper is, without fail, three bundles of chilled somen noodles every single day.
+note: 「晩飯（ばんめし）」は「バン」が音読み、「めし」が訓読みで、音と訓（イ）。
+
+id: g5-b04-011
+kind: jukugo
+kanji: 否
+q: {給食|きゅうしょく}にカエルの{形|かたち}のパンを{出|だ}すかどうか、{学校|がっこう}で[[賛否]]が{分|わ}かれた。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: Opinion at school was divided over whether to serve frog-shaped bread at lunch.
+note: 「賛（さんせいする）」と「否（そうではないとする）」で、反対の意味の字を組み合わせた熟語。
+
+id: g5-b04-012
+kind: doukun
+kanji: 批
+q: {金魚|きんぎょ}は{水槽|すいそう}の{中|なか}から、{兄|あに}の{絵|え}を{無言|むごん}で[[ヒ]]{判|はん}しているように{見|み}える。
+a: 批
+c: 批 / 比 / 非 / 皮
+en: From inside its tank, the goldfish appears to be silently critiquing my brother's painting.
+note: 「批判」は、よくないところを取り上げて意見を言うこと。「批」は「ヒ」（批評）。
+
+id: g5-b04-013
+kind: kaki
+kanji: 秘
+q: {青|あお}オニは、{冷|ひ}えたおでんの{大根|だいこん}に{宇宙|うちゅう}の[[シンピ]]を{感|かん}じている。
+a: 神秘
+c: 神秘 / 神比 / 神否 / 神皮
+en: Ao-Oni senses the mysteries of the universe in a chilled oden radish.
+note: 「神秘」は、人の知恵でははかり知れない不思議なこと。「秘」は「ひめる」とも読む（秘密）。
+
+id: g5-b04-014
+kind: yomi
+kanji: 俵
+q: {祖父|そふ}は{庭|にわ}に{小|ちい}さな[[土俵]]をつくり、{毎朝|まいあさ}カラスとにらみ{合|あ}っている。
+a: どひょう
+c: どひょう / どたわら / つちひょう / どびょう
+en: Grandpa built a small sumo ring in the garden and holds a staring contest with a crow there every morning.
+note: 「土俵」は、すもうをとる場所。「俵」は「たわら」とも読む（米俵）。
+
+id: g5-b04-015
+kind: doukun
+kanji: 腹
+q: {祖父|そふ}は{笑|わら}いすぎて[[フク]]{痛|つう}をおこし、{笑|わら}いながら{横|よこ}になっていた。
+a: 腹
+c: 腹 / 服 / 復 / 福
+en: Grandpa laughed so hard he got a stomachache, and lay down, still laughing.
+note: 「腹痛」は、おなかがいたむこと。「腹」は「はら」とも読む（腹八分目）。
+
+id: g5-b04-016
+kind: yomi
+kanji: 奮
+q: {金魚|きんぎょ}は{新|あたら}しい{水草|みずくさ}を{見|み}て、{一晩中|ひとばんじゅう}[[興奮]]していた。
+a: こうふん
+c: こうふん / きょうふん / こうぶん / きょうぶん
+en: At the sight of the new waterweed, the goldfish stayed excited all night long.
+note: 「興奮」は、気持ちがたかぶること。「奮」は「ふるう」とも読む（奮い立つ）。
+
+id: g5-b04-017
+kind: okuri
+kanji: 並
+q: {弟|おとうと}は{夜|よ}な{夜|よ}な、{家|いえ}じゅうのスリッパを{一列|いちれつ}に[[ナラベル]]。
+a: 並べる
+c: 並べる / 並らべる / 並る / 並ならべる
+en: Night after night, my little brother lines up every slipper in the house in a single row.
+note: 「並べる」の送りがなは「べる」。「並ぶ」も同じ字（並木）。音読みは「ヘイ」（並行）。
+
+id: g5-b04-018
+kind: bushumei
+kanji: 陛
+q: カエルの{王国|おうこく}では、いちばん{声|こえ}の{大|おお}きいカエルが「{陛下|へいか}」とよばれる。
+a: こざとへん
+c: こざとへん / おおざと / ぎょうにんべん / しんにょう
+en: In the frog kingdom, the loudest frog is addressed as "Your Majesty."
+note: 「陛」の部首は左の「阝（こざとへん）」。右につく「阝」は「おおざと」（都・部）。
+
+id: g5-b04-019
+kind: taigi
+kanji: 閉
+given: 開会
+relation: 反対
+q: {町内会|ちょうないかい}の{会議|かいぎ}は、{開会|かいかい}から{一分|いっぷん}で[[□会]]した。{議題|ぎだい}は「おやつ」だけだった。
+a: 閉
+c: 閉 / 平 / 兵 / 陛
+en: The neighborhood meeting adjourned one minute after it opened. The sole item on the agenda was "snacks."
+note: 「開会」の反対は「閉会」。「閉」は「とじる」「しめる」とも読む。
+
+id: g5-b04-020
+kind: yomi
+kanji: 片
+q: {青|あお}オニは{遠足|えんそく}の[[片道]]だけで、おやつを{全部|ぜんぶ}{食|た}べてしまった。
+a: かたみち
+c: かたみち / へんどう / かたどう / へんみち
+en: Ao-Oni polished off every last snack on the outbound leg of the field trip alone.
+note: 「片道」は、行きか帰りのどちらか一方。「片」の音読みは「ヘン」（破片）。
+
+id: g5-b04-021
+kind: kaki
+kanji: 補
+q: {金魚|きんぎょ}の{運動会|うんどうかい}で、{弟|おとうと}はなぜか[[ホケツ]]の{選手|せんしゅ}に{選|えら}ばれた。
+a: 補欠
+c: 補欠 / 保欠 / 捕欠 / 歩欠
+en: At the goldfish sports day, my little brother was somehow named a substitute player.
+note: 「補欠」は、欠けた人のかわりに入るための人。「補」は「おぎなう」とも読む。
+
+id: g5-b04-022
+kind: yomi
+kanji: 暮
+q: {祖母|そぼ}は、となりの{家|いえ}のネコにまでお[[歳暮]]を{贈|おく}った。
+a: せいぼ
+c: せいぼ / さいぼ / せいまく / さいまく
+en: Grandma sent a year-end gift even to the neighbor's cat.
+note: 「歳暮」は年の暮れ、またはそのころに贈る品物。「暮」は「くれる」「くらす」とも読む。
+
+id: g5-b04-023
+kind: kaki
+kanji: 宝
+q: カラスは{集|あつ}めたビー{玉|だま}を、{本物|ほんもの}の[[ホウセキ]]だと{信|しん}じている。
+a: 宝石
+c: 宝石 / 方石 / 宝席 / 報石
+en: The crow is convinced that the marbles it has collected are genuine gemstones.
+note: 「宝石」は、美しく、ねうちのある石。「宝」は「たから」とも読む（宝物）。
+
+id: g5-b04-024
+kind: jukugo
+kanji: 訪
+q: {青|あお}オニは{毎週|まいしゅう}、{近所|きんじょ}のかかしを[[訪問]]して、{天気|てんき}の{話|はなし}だけして{帰|かえ}る。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Every week, Ao-Oni calls on the neighborhood scarecrow, discusses only the weather, and goes home.
+note: 「訪（たずねる）」と「問（とう・たずねる）」で、にた意味の字を重ねた熟語。
+
+id: g5-b04-025
+kind: yomi
+kanji: 亡
+q: {地獄|じごく}の{青|あお}オニは、[[亡者]]たちの{行列|ぎょうれつ}を{整理|せいり}しながら、{小声|こごえ}で{人数|にんずう}を{数|かぞ}えている。
+a: もうじゃ
+c: もうじゃ / ぼうじゃ / なきもの / もうしゃ
+en: Down in the underworld, Ao-Oni keeps the line of departed souls orderly while quietly counting heads.
+note: 「亡者」は、死んであの世にいる人のこと（昔話によく出てくる）。「亡」は「ボウ」とも読み、訓読みは「ない」（亡き）。
+
+id: g5-b04-026
+kind: kaki
+kanji: 忘
+q: {校長先生|こうちょうせんせい}の[[ワスレモノ]]は、{毎回|まいかい}なぜか{大|おお}きなかぶだ。
+a: 忘れ物
+c: 忘れ物 / 忙れ物 / 亡れ物 / 志れ物
+en: Whatever the principal leaves behind, it is somehow always a giant turnip.
+note: 「忘れ物」は、置きわすれた物。「忘」は「ボウ」とも読む（忘年会）。
+
+id: g5-b04-027
+kind: kaki
+kanji: 棒
+q: {祖父|そふ}は[[テツボウ]]にぶら{下|さ}がったまま、{新聞|しんぶん}を{読|よ}み{終|お}えた。
+a: 鉄棒
+c: 鉄棒 / 鉄捧 / 鉄奉 / 鉄防
+en: Grandpa finished reading the newspaper while dangling from the horizontal bar.
+note: 「鉄棒」は、鉄でできた棒、またその棒を使う運動。「棒」は「ボウ」（相棒）。
+
+id: g5-b04-028
+kind: kaki
+kanji: 枚
+q: {祖母|そぼ}はせんべいの[[マイスウ]]を{数|かぞ}えるたびにひとつ{食|た}べるので、いつまでも{数|かず}が{合|あ}わない。
+a: 枚数
+c: 枚数 / 毎数 / 枝数 / 牧数
+en: Each time Grandma counts the rice crackers, she eats one, so the total never adds up.
+note: 「枚数」は、紙や板など平たい物の数。「枚」は「マイ」（一枚・二枚）。
+
+id: g5-b04-029
+kind: jukugo
+kanji: 幕
+q: {校長先生|こうちょうせんせい}のくしゃみを{合図|あいず}に、{金魚|きんぎょ}すくい{大会|たいかい}が[[開幕]]した。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: The goldfish-scooping tournament got underway, signaled by the principal's sneeze.
+note: 「開幕」は「幕を開ける」で、下の字が上の字の目的語になっている。
+
+id: g5-b04-030
+kind: yomi
+kanji: 密
+q: {弟|おとうと}は{段|だん}ボールで[[密林]]をつくり、その{中|なか}でずっと{昼寝|ひるね}している。
+a: みつりん
+c: みつりん / みつばやし / びつりん / ひつりん
+en: My little brother built a jungle out of cardboard and has been napping inside it ever since.
+note: 「密林」は、木がすきまなくしげった林。「密」は「ミツ」（秘密・密度）。
+
+id: g5-b04-031
+kind: kaki
+kanji: 盟
+q: {庭|にわ}のカエルとカタツムリが、{雨|あめ}ごいのための[[ドウメイ]]を{結|むす}んだらしい。
+a: 同盟
+c: 同盟 / 同名 / 同明 / 同命
+en: Word has it that the frogs and snails in the garden have formed an alliance to pray for rain.
+note: 「同盟」は、同じ目的のために約束して手を結ぶこと。「盟」は「メイ」（加盟・連盟）。
+
+id: g5-b04-032
+kind: yomi
+kanji: 模
+q: {校長先生|こうちょうせんせい}は、{校舎|こうしゃ}の[[模型]]に{毎朝|まいあさ}「おはよう」とあいさつする。
+a: もけい
+c: もけい / ぼけい / もかた / ばけい
+en: Every morning, the principal greets the model of the school building with a "good morning."
+note: 「模型」は、実物の形をまねて小さくつくったもの。「模」は「ボ」とも読む（規模）。
+
+id: g5-b04-033
+kind: kaki
+kanji: 訳
+q: {父|ちち}はハトの{言葉|ことば}が{分|わ}かると{言|い}いはり、{公園|こうえん}で[[ツウヤク]]を{始|はじ}めた。
+a: 通訳
+c: 通訳 / 通約 / 通役 / 通薬
+en: Insisting he understands pigeon, Dad has started working as an interpreter in the park.
+note: 「通訳」は、ちがう言葉を話す人の間で、言葉をうつしかえて伝えること。「訳」は「わけ」とも読む（言い訳）。
+
+id: g5-b04-034
+kind: kaki
+kanji: 郵
+q: {青|あお}オニは{一日|いちにち}に{四十回|よんじっかい}も、[[ユウビン]]{受|う}けをのぞきに{行|い}く。
+a: 郵便
+c: 郵便 / 由便 / 有便 / 遊便
+en: Ao-Oni goes to peek into the mailbox forty times a day.
+note: 「郵便」は、手紙や荷物を届けるしくみ。「郵」は「ユウ」（郵送）。
+
+id: g5-b04-035
+kind: taigi
+kanji: 優
+given: 劣勢
+relation: 反対
+q: {綱引|つなひ}きで{劣勢|れっせい}だった{青組|あおぐみ}は、{青|あお}オニが{加|くわ}わったとたん[[□勢]]になった。
+a: 優
+c: 優 / 有 / 遊 / 郵
+en: The blue team, losing at tug-of-war, gained the upper hand the instant Ao-Oni joined in.
+note: 「劣勢（おとっていること）」の反対は「優勢（まさっていること）」。「優」は「やさしい」「すぐれる」とも読む。
+
+id: g5-b04-036
+kind: okuri
+kanji: 預
+q: {父|ちち}は{旅行|りょこう}のあいだ、{観葉植物|かんようしょくぶつ}をとなりのカエルに[[アズケル]]ことにした。
+a: 預ける
+c: 預ける / 預ずける / 預づける / 預る
+en: While traveling, Dad decided to entrust his houseplant to the frog next door.
+note: 「預ける」の送りがなは「ける」。「預かる」も同じ字。音読みは「ヨ」（預金）。
+
+id: g5-b04-037
+kind: taigi
+kanji: 幼
+given: 成虫
+relation: 反対
+q: {兄|あに}は{成虫|せいちゅう}よりも[[□虫]]のほうがかっこいいと{言|い}って、カブトムシの{写真|しゃしん}をとりつづけている。
+a: 幼
+c: 幼 / 用 / 要 / 羊
+en: Insisting that larvae are cooler than adults, my brother keeps photographing beetle grubs.
+note: 「成虫」の反対は「幼虫」。「幼」は「おさない」とも読む。
+
+id: g5-b04-038
+kind: yoji
+kanji: 欲
+q: カラスは[[私利私□]]のために、{公園|こうえん}のすべり{台|だい}を{一日中|いちにちじゅう}ひとりじめした。
+a: 欲
+c: 欲 / 浴 / 翌 / 翼
+en: Driven purely by self-interest, the crow hogged the park slide all day long.
+note: 「私利私欲」は、自分だけの得と、自分だけのよくばりな気持ち。
+
+id: g5-b04-039
+kind: yomi
+kanji: 翌
+q: {兄|あに}は{雪|ゆき}だるまに{名前|なまえ}をつけたが、[[翌日]]にはとけて{水|みず}たまりになっていた。
+a: よくじつ
+c: よくじつ / よくにち / ようじつ / よくび
+en: My brother gave the snowman a name, but by the next day it had melted into a puddle.
+note: 「翌日」は、次の日。「翌」は「ヨク」（翌朝・翌年）。
+
+id: g5-b04-040
+kind: yoji
+kanji: 乱
+q: {弟|おとうと}は[[一心不□]]に、ダンゴムシの{行列|ぎょうれつ}を{三時間|さんじかん}{見守|みまも}った。
+a: 乱
+c: 乱 / 覧 / 卵 / 欄
+en: With single-minded devotion, my little brother watched over a procession of pill bugs for three hours.
+note: 「一心不乱」は、ひとつのことに心を集中して、ほかのことに気をとられないこと。
+
+id: g5-b04-041
+kind: bushu
+kanji: 卵
+q: {母|はは}は{生卵|なまたまご}の{黄身|きみ}が{真|ま}ん{中|なか}にあるかどうか、{毎朝|まいあさ}{定規|じょうぎ}で{測|はか}っている。
+a: 卩
+c: 卩 / 丶 / 丿 / 厶
+en: Every morning, Mom uses a ruler to check whether the yolk of a raw egg sits dead center.
+note: 「卵」の部首は「卩（ふしづくり）」。音読みは「ラン」（産卵）。
+
+id: g5-b04-042
+kind: bushu
+kanji: 覧
+q: {兄|あに}は{近所|きんじょ}のネコの{名前|なまえ}を{全部|ぜんぶ}{調|しら}べて、{一覧|いちらん}{表|ひょう}にまとめた。
+a: 見
+c: 見 / 臣 / 目 / 人
+en: My brother looked up the names of every cat in the neighborhood and compiled them into a list.
+note: 「覧」の部首は「見（みる）」。「一覧」は、ひと目で分かるようにまとめたもの（展覧会・回覧）。
+
+id: g5-b04-043
+kind: onkuntype
+kanji: 裏
+q: {校長先生|こうちょうせんせい}は{毎朝|まいあさ}[[裏門]]からこっそり{入|はい}ってきて、{正門|せいもん}で{生徒|せいと}を{待|ま}ちかまえる。
+a: エ
+c: ア / イ / ウ / エ
+en: Every morning the principal slips in through the back gate, then lies in wait for the students at the front gate.
+note: 「裏門（うらもん）」は「うら」が訓読み、「モン」が音読みで、訓と音（エ）。「裏」の音読みは「リ」（表裏）。
+
+id: g5-b04-044
+kind: bushumei
+kanji: 律
+q: {祖父|そふ}の{家|いえ}のニワトリは{規律|きりつ}{正|ただ}しく、{毎朝|まいあさ}{六時|ろくじ}ちょうどに{整列|せいれつ}する。
+a: ぎょうにんべん
+c: ぎょうにんべん / にんべん / さんずい / ごんべん
+en: The chickens at Grandpa's house are models of discipline, lining up at exactly six every morning.
+note: 「律」の部首は「彳（ぎょうにんべん）」。「規律」は、行いのもとになるきまり（法律・調律）。
+
+id: g5-b04-045
+kind: yoji
+kanji: 臨
+q: {校長先生|こうちょうせんせい}は、{運動会|うんどうかい}が{雨|あめ}になると[[□機応変]]に{体育館|たいいくかん}でかくれんぼを{始|はじ}める。
+a: 臨
+c: 臨 / 林 / 輪 / 隣
+en: When rain strikes on sports day, the principal adapts on the spot and starts a game of hide-and-seek in the gym.
+note: 「臨機応変」は、その場の変化に合わせて、うまくやり方を変えること。
+
+id: g5-b04-046
+kind: yomi
+kanji: 朗
+q: {祖父|そふ}は{毎晩|まいばん}、{冷蔵庫|れいぞうこ}に{向|む}かって{時刻表|じこくひょう}を[[朗読]]している。
+a: ろうどく
+c: ろうどく / りょうどく / ろうとく / ほうどく
+en: Every night, Grandpa reads a train timetable aloud to the refrigerator.
+note: 「朗読」は、声に出して読み上げること。「朗」は「ほがらか」とも読む（朗らか）。
+
+id: g5-b04-047
+kind: kaki
+kanji: 論
+q: {兄|あに}と{弟|おとうと}は、プリンの{上|うえ}と{下|した}のどちらが{顔|かお}かで{三時間|さんじかん}[[ギロン]]した。
+a: 議論
+c: 議論 / 議輪 / 義論 / 議倫
+en: My two brothers debated for three hours over which end of a pudding is its face.
+note: 「議論」は、たがいに意見を出し合って話し合うこと。「論」は「ロン」（結論・討論）。

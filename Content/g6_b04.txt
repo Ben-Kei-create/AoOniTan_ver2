@@ -1,0 +1,424 @@
+# 6級の問題（追加分 b04）
+# 書き方は Content/README.md を参照
+
+id: g6-b04-001
+kind: bushu
+kanji: 罪
+q: カラスは、{手袋|てぶくろ}を{片方|かたほう}だけ{持|も}ち{去|さ}った{罪|つみ}を、{少|すこ}しも{反省|はんせい}していない。
+a: 罒
+c: 罒 / 非 / 目 / 冂
+en: The crow that made off with a single glove feels not the slightest remorse for its crime.
+note: 「罪」の部首は「罒（あみがしら・よこめ）」。訓読みは「つみ」、音読みは「ザイ」（犯罪・無罪）。
+
+id: g6-b04-002
+kind: yomi
+kanji: 勢
+q: {青|あお}オニがくしゃみをしたら、その[[勢い]]で{校長先生|こうちょうせんせい}の{帽子|ぼうし}が{三回転|さんかいてん}した。
+a: いきおい
+c: いきおい / いさおい / いきよい / いきあい
+en: When Ao-Oni sneezed, the sheer force of it sent the principal's hat into three full spins.
+note: 「勢い」は、物事が進むときの強い力。音読みは「セイ」（姿勢・勢力）。
+
+id: g6-b04-003
+kind: kaki
+kanji: 資
+q: {祖父|そふ}は{庭|にわ}の{落|お}ち{葉|ば}を「{大切|たいせつ}な[[シゲン]]だ」と{言|い}って、{一枚|いちまい}ずつ{名前|なまえ}をつけている。
+a: 資源
+c: 資源 / 試源 / 資原 / 私源
+en: Grandpa calls the fallen leaves in the garden "a precious resource" and is naming them one by one.
+note: 「資源」は、物を作るもとになる大切なもの。「資」は「もとで」の意味（資料・資金）。
+
+id: g6-b04-004
+kind: taigi
+kanji: 損
+given: 利益
+relation: 反対
+q: カエルの{商売|しょうばい}は、{利益|りえき}より[[□失]]のほうが{大|おお}きいのに、{毎日|まいにち}{楽|たの}しそうだ。
+a: 損
+c: 損 / 尊 / 存 / 孫
+en: The frog's little business loses more than it earns, yet the frog seems delighted every single day.
+note: 「利益（もうけ）」の反対は「損失（うしなうこと）」。
+
+id: g6-b04-005
+kind: onkuntype
+kanji: 鉱
+q: {祖母|そぼ}は{古|ふる}い[[鉱山]]の{見学|けんがく}で、ヘルメットがいちばん{似合|にあ}う{人|ひと}に{選|えら}ばれた。
+a: ア
+c: ア / イ / ウ / エ
+en: On a tour of an old mine, Grandma was voted the person who looked best in a hard hat.
+note: 「鉱山」は「コウ（音）＋ザン（音）」で、音と音。鉱石などをほり出す山。
+
+id: g6-b04-006
+kind: yomi
+kanji: 義
+q: {金魚|きんぎょ}は{毎朝|まいあさ}、{水草|みずくさ}に「おはよう」と{言|い}うことを{自分|じぶん}の[[義務]]だと{思|おも}っている。
+a: ぎむ
+c: ぎむ / ぎぶ / きむ / ぎも
+en: The goldfish considers it a solemn duty to wish the waterweed good morning every morning.
+note: 「義務」は、しなければならないこと。「義」はほかに「正義」「意義」。
+
+id: g6-b04-007
+kind: yomi
+kanji: 演
+q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、たった{一|ひと}つのドングリについて{三十分|さんじっぷん}の[[演説]]をした。
+a: えんぜつ
+c: えんぜつ / えんせつ / えんぜい / いんぜつ
+en: At the morning assembly, the principal delivered a thirty-minute speech about a single acorn.
+note: 「演説」は、大勢の前で自分の考えを話すこと。（演奏・出演）
+
+id: g6-b04-008
+kind: okuri
+kanji: 構
+q: {弟|おとうと}はカメラを[[カマエル]]たびに、{金魚|きんぎょ}にポーズの{注文|ちゅうもん}をつける。
+a: 構える
+c: 構える / 構まえる / 構る / 構かまえる
+en: Every time my little brother raises the camera, he gives the goldfish detailed posing instructions.
+note: 「構える」は、すぐ動けるように姿勢をととのえること。送りがなは「える」。音読みは「コウ」（構成・結構）。
+
+id: g6-b04-009
+kind: yomi
+kanji: 酸
+q: {金魚|きんぎょ}は{水槽|すいそう}の[[酸素]]が{足|た}りているか、{一時間|いちじかん}ごとに{青|あお}オニに{確認|かくにん}させる。
+a: さんそ
+c: さんそ / さんしょ / ざんそ / さんぞ
+en: Every hour, the goldfish has Ao-Oni confirm that the tank holds enough oxygen.
+note: 「酸素」は、生き物が息をするのに必要な気体。「酸」には「すっぱい」の意味もある（酸味）。
+
+id: g6-b04-010
+kind: kaki
+kanji: 精
+q: {祖父|そふ}は「{朝|あさ}の[[セイシン]]{統一|とういつ}だ」と{言|い}って、{毎朝|まいあさ}ゆで{卵|たまご}と{見|み}つめ{合|あ}う。
+a: 精神
+c: 精神 / 清神 / 静神 / 成神
+en: Calling it "morning mental focus," Grandpa holds a staring contest with a boiled egg every morning.
+note: 「精神」は心やたましいのこと。「精」はほかに「精一杯」「精米」。
+
+id: g6-b04-011
+kind: kaki
+kanji: 像
+q: {青|あお}オニは、{自分|じぶん}がイチゴのショートケーキになったところを[[ソウゾウ]]して、{少|すこ}しだけ{照|て}れた。
+a: 想像
+c: 想像 / 想象 / 相像 / 送像
+en: Ao-Oni imagined being a strawberry shortcake and blushed, just a little.
+note: 「想像」は、頭の中で思いうかべること。「像」はほかに「銅像」「画像」。
+
+id: g6-b04-012
+kind: onkuntype
+kanji: 製
+q: {祖母|そぼ}は[[手製]]のマフラーを、{庭|にわ}の{雪|ゆき}だるま{全員|ぜんいん}に{巻|ま}いてあげた。
+a: エ
+c: ア / イ / ウ / エ
+en: Grandma wrapped a handmade scarf around every single snowman in the garden.
+note: 「手製」は「て（訓）＋セイ（音）」で、訓と音。自分の手で作ること。
+
+id: g6-b04-013
+kind: taigi
+kanji: 複
+given: 単純
+relation: 反対
+q: {兄|あに}の{考|かんが}えた{鬼|おに}ごっこのルールは、{単純|たんじゅん}どころか[[□雑]]すぎて、{青|あお}オニしか{覚|おぼ}えられなかった。
+a: 複
+c: 複 / 福 / 腹 / 副
+en: Far from simple, my older brother's rules for tag were so complicated that only Ao-Oni could remember them.
+note: 「単純」の反対は「複雑（こみいっていること）」。
+
+id: g6-b04-014
+kind: doukun
+kanji: 際
+q: {校長先生|こうちょうせんせい}は、{池|いけ}のカエルとのおしゃべりを「{国|こく}[[サイ]]{交流|こうりゅう}」とよんでいる。
+a: 際
+c: 際 / 再 / 祭 / 災
+en: The principal refers to chats with the frogs in the pond as "international exchange."
+note: 「国際」は、国と国とのあいだのこと。「際」は「きわ」とも読む（窓際）。
+
+id: g6-b04-015
+kind: bushu
+kanji: 雑
+q: {青|あお}オニは{雑巾|ぞうきん}をしぼるたびに、{小|ちい}さな{声|こえ}で「ごめんね」と{言|い}う。
+a: 隹
+c: 隹 / 木 / 九 / 亠
+en: Every time Ao-Oni wrings out a cleaning rag, Ao-Oni whispers, "Sorry."
+note: 「雑」の部首は「隹（ふるとり）」。（雑草・複雑）
+
+id: g6-b04-016
+kind: bushu
+kanji: 歴
+q: カラスは{自分|じぶん}の{歴史|れきし}を{語|かた}りだすと、{夕方|ゆうがた}まで{電線|でんせん}からおりてこない。
+a: 止
+c: 止 / 厂 / 木 / 日
+en: Once the crow starts recounting its personal history, it stays on the power line until evening.
+note: 「歴」の部首は「止（とめる）」。（歴史・学歴）
+
+id: g6-b04-017
+kind: yomi
+kanji: 態
+q: {金魚|きんぎょ}は{新|あたら}しいエサを{前|まえ}にすると、{急|きゅう}に[[態度]]が{大|おお}きくなる。
+a: たいど
+c: たいど / たいと / のうど / たいどう
+en: Presented with new fish food, the goldfish suddenly starts putting on airs.
+note: 「態度」は、気持ちが表れた様子やふるまい。（状態）
+
+id: g6-b04-018
+kind: kaki
+kanji: 適
+q: {父|ちち}は{段|だん}ボール{箱|ばこ}の{中|なか}を「{世界一|せかいいち}[[カイテキ]]だ」と{言|い}って、{日曜|にちよう}の{午後|ごご}をそこで{過|す}ごす。
+a: 快適
+c: 快適 / 快敵 / 快滴 / 快的
+en: Declaring the inside of a cardboard box "the most comfortable place on earth," Dad spends his Sunday afternoons in it.
+note: 「快適」は、気持ちよく過ごせること。「適」は「ちょうどよく合う」の意味（適当・適度）。
+
+id: g6-b04-019
+kind: onkuntype
+kanji: 境
+q: カエルは{池|いけ}と{田|た}んぼの[[境目]]に{座|すわ}って、どちらの{味方|みかた}もしない。
+a: ウ
+c: ア / イ / ウ / エ
+en: The frog sits on the boundary between the pond and the rice paddy, siding with neither.
+note: 「境目」は「さかい（訓）＋め（訓）」で、訓と訓。音読みは「キョウ」（国境・環境）。
+
+id: g6-b04-020
+kind: jukugo
+kanji: 銅
+q: {公園|こうえん}の[[銅像]]の{頭|あたま}は、カラスたちの{待|ま}ち{合|あ}わせ{場所|ばしょ}になっている。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: The head of the bronze statue in the park serves as the crows' favorite meeting spot.
+note: 「銅（でできた）像」で、上の字が下の字を修飾している。
+
+id: g6-b04-021
+kind: yomi
+kanji: 領
+q: カエルは{池|いけ}の[[大統領]]を{名乗|なの}っているが、{選挙|せんきょ}をした{者|もの}はいない。
+a: だいとうりょう
+c: だいとうりょう / だいとうれい / たいとうりょう / だいとうりょ
+en: The frog calls itself president of the pond, though no election has ever been held.
+note: 「大統領」は、国を代表する人。「領」はほかに「領土」「要領」。
+
+id: g6-b04-022
+kind: jukugo
+kanji: 増
+q: {祖母|そぼ}は、{庭|にわ}に{来|く}るスズメの{数|かず}の[[増減]]を、{毎朝|まいあさ}ノートに{記録|きろく}している。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: Every morning, Grandma logs the rise and fall in the number of sparrows visiting the garden.
+note: 「増（ふえる）」と「減（へる）」で、反対の意味の字を重ねた熟語。
+
+id: g6-b04-023
+kind: kaki
+kanji: 総
+q: {兄|あに}の{夏休|なつやす}みの{自由研究|じゆうけんきゅう}は、{家|いえ}じゅうのくつ{下|した}の[[ソウスウ]]を{数|かぞ}えることだった。
+a: 総数
+c: 総数 / 送数 / 草数 / 窓数
+en: My older brother's summer research project was counting the total number of socks in the house.
+note: 「総数」は、全部の数。「総」は「全部まとめる」の意味（総合・総理）。
+
+id: g6-b04-024
+kind: okuri
+kanji: 慣
+q: {青|あお}オニは{新|あたら}しいくつに[[ナレル]]まで、{家|いえ}の{中|なか}でもはいて{歩|ある}く。
+a: 慣れる
+c: 慣れる / 慣る / 慣なれる / 慣れれる
+en: Until the new shoes feel familiar, Ao-Oni wears them even around the house.
+note: 「慣れる」は、何度もして、ふつうに感じるようになること。送りがなは「れる」。音読みは「カン」（習慣）。
+
+id: g6-b04-025
+kind: yomi
+kanji: 綿
+q: {校長先生|こうちょうせんせい}はタンポポの[[綿毛]]を{一本|いっぽん}ずつ{数|かぞ}えてから、そっと{吹|ふ}く。
+a: わたげ
+c: わたげ / めんげ / わたけ / きぬげ
+en: The principal counts a dandelion's fluff one tuft at a time before gently blowing it away.
+note: 「綿毛」は、タンポポのたねなどについている、綿のような毛。音読みは「メン」（綿花）。
+
+id: g6-b04-026
+kind: taigi
+kanji: 質
+given: 応答
+relation: 反対
+q: {金魚|きんぎょ}は{青|あお}オニに{何度|なんど}も[[□問]]するが、{応答|おうとう}を{待|ま}たずに{泳|およ}ぎ{去|さ}る。
+a: 質
+c: 質 / 失 / 室 / 実
+en: The goldfish asks Ao-Oni question after question, then swims off without waiting for a single reply.
+note: 「応答（こたえること）」の反対は「質問（たずねること）」。
+
+id: g6-b04-027
+kind: kaki
+kanji: 賞
+q: {町内|ちょうない}のくじ{引|び}きで、{祖父|そふ}は[[ショウヒン]]の{大根|だいこん}を{肩|かた}にかついで{帰|かえ}ってきた。
+a: 賞品
+c: 賞品 / 章品 / 唱品 / 証品
+en: At the neighborhood lottery, Grandpa came home shouldering his prize: a daikon radish.
+note: 「賞品」は、ほうびとしてもらう品物。店で売る「商品」とまちがえないように。
+
+id: g6-b04-028
+kind: taigi
+kanji: 賛
+given: 反対
+relation: 反対
+q: {校長先生|こうちょうせんせい}の「{朝礼|ちょうれい}を{池|いけ}でする」{案|あん}に、カエルだけが[[□成]]し、{残|のこ}りの{全員|ぜんいん}が{反対|はんたい}した。
+a: 賛
+c: 賛 / 参 / 産 / 散
+en: The principal's proposal to hold morning assembly in the pond was approved by the frog alone; everyone else was opposed.
+note: 「反対」の反対は「賛成（よいと認めること）」。
+
+id: g6-b04-029
+kind: okuri
+kanji: 確
+q: {兄|あに}は{冷蔵庫|れいぞうこ}のプリンがまだあるか、{十分|じっぷん}ごとに[[タシカメル]]。
+a: 確かめる
+c: 確かめる / 確める / 確しかめる / 確かる
+en: My older brother checks every ten minutes that the pudding is still in the fridge.
+note: 「確かめる」は、本当かどうか調べること。送りがなは「かめる」（確か）。音読みは「カク」（正確）。
+
+id: g6-b04-030
+kind: kaki
+kanji: 編
+q: {弟|おとうと}は{金魚|きんぎょ}の{一日|いちにち}を{撮影|さつえい}して、{三時間|さんじかん}の{映画|えいが}に[[ヘンシュウ]]した。
+a: 編集
+c: 編集 / 偏集 / 返集 / 変集
+en: My little brother filmed a day in the life of the goldfish and edited it into a three-hour movie.
+note: 「編集」は、集めた材料をまとめて本や映像にすること。「編」は「あむ」とも読む（編み物）。
+
+id: g6-b04-031
+kind: okuri
+kanji: 導
+q: {校長先生|こうちょうせんせい}の{夢|ゆめ}は、{迷子|まいご}のアリたちを{巣|す}まで[[ミチビク]]ことだ。
+a: 導く
+c: 導く / 導びく / 導ちびく / 導みちびく
+en: The principal dreams of guiding lost ants all the way back to their nest.
+note: 「導く」は、案内して連れていくこと。送りがなは「く」。音読みは「ドウ」（指導）。
+
+id: g6-b04-032
+kind: yomi
+kanji: 暴
+q: [[暴風]]の{日|ひ}でも、カラスは{電線|でんせん}にしがみついて{何事|なにごと}もない{顔|かお}をしている。
+a: ぼうふう
+c: ぼうふう / ぼうぶう / ほうふう / あばふう
+en: Even on a day of violent winds, the crow clings to the power line looking as if nothing whatsoever is happening.
+note: 「暴風」は、はげしくふきあれる風。「暴」は「あばれる」とも読む（乱暴）。
+
+id: g6-b04-033
+kind: jukugo
+kanji: 潔
+q: {青|あお}オニは「ツノをみがかないのは[[不潔]]だ」と{言|い}って、{一日|いちにち}に{五回|ごかい}みがく。
+a: オ
+c: ア / イ / ウ / エ / オ
+en: Declaring unpolished horns unhygienic, Ao-Oni polishes them five times a day.
+note: 「不」が「潔（きよい）」を打ち消している。反対の言葉は「清潔」。
+
+id: g6-b04-034
+kind: jukugo
+kanji: 衛
+q: {金魚|きんぎょ}が{引|ひ}っこすとき、カエルが{三匹|さんびき}で[[護衛]]についた。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: When the goldfish moved house, three frogs served as its escort.
+note: 「護（まもる）」も「衛（まもる）」も似た意味の字。
+
+id: g6-b04-035
+kind: kaki
+kanji: 輸
+q: {父|ちち}は{外国|がいこく}から[[ユニュウ]]した{電球|でんきゅう}に、{自分|じぶん}の{名字|みょうじ}をつけてよんでいる。
+a: 輸入
+c: 輸入 / 諭入 / 愉入 / 油入
+en: Dad has given the light bulb he imported from abroad his own family name.
+note: 「輸入」は、外国から品物を買い入れること。反対は「輸出」。
+
+id: g6-b04-036
+kind: jukugo
+kanji: 築
+q: {弟|おとうと}は{砂場|すなば}での[[築城]]に{夢中|むちゅう}で、{夕日|ゆうひ}がしずんだことに{気|き}づかなかった。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Absorbed in building a castle in the sandbox, my little brother never noticed the sun had set.
+note: 「城を築く」と読めるので、下の字が上の字の目的語。
+
+id: g6-b04-037
+kind: yomi
+kanji: 燃
+q: {青|あお}オニにとっていちばんの[[燃料]]は、{金魚|きんぎょ}からの「がんばれ」の{一言|ひとこと}だ。
+a: ねんりょう
+c: ねんりょう / ぜんりょう / もえりょう / ねんりょ
+en: For Ao-Oni, the finest fuel of all is a single "You can do it" from the goldfish.
+note: 「燃料」は、もやして熱や力を出すもの。「燃」は「もえる・もやす」とも読む。
+
+id: g6-b04-038
+kind: bushu
+kanji: 興
+q: カラスは{夕焼|ゆうや}けの{話|はなし}になると{興奮|こうふん}して、{同|おな}じところを{三周|さんしゅう}{歩|ある}き{回|まわ}る。
+a: 臼
+c: 臼 / 八 / 口 / 一
+en: Whenever the topic turns to sunsets, the crow gets so excited it paces the same circle three times.
+note: 「興」の部首は「臼（うす）」。（興味・復興）
+
+id: g6-b04-039
+kind: doukun
+kanji: 績
+q: {兄|あに}は、{金魚|きんぎょ}のエサやりの{成|せい}[[セキ]]だけは{学年|がくねん}で{一番|いちばん}だと{言|い}いはる。
+a: 績
+c: 績 / 積 / 責 / 席
+en: My older brother insists that, in goldfish feeding at least, his record is the best in the whole grade.
+note: 「成績」は、勉強や仕事のできばえ。「積（つむ）」とまちがえやすい。
+
+id: g6-b04-040
+kind: yomi
+kanji: 謝
+q: {父|ちち}は{電柱|でんちゅう}にぶつかると、いつも{電柱|でんちゅう}のほうに[[謝る]]。
+a: あやまる
+c: あやまる / あやまつ / ことわる / たずねる
+en: Whenever Dad bumps into a utility pole, he apologizes to the pole.
+note: 「謝る」は、悪かったとわびること。音読みは「シャ」（感謝）。
+
+id: g6-b04-041
+kind: doukun
+kanji: 講
+q: {校長先生|こうちょうせんせい}は{毎朝|まいあさ}、{自分|じぶん}の{影|かげ}だけを{相手|あいて}に[[コウ]]{義|ぎ}の{練習|れんしゅう}をしている。
+a: 講
+c: 講 / 構 / 航 / 港
+en: Every morning, the principal rehearses a lecture with only a shadow for an audience.
+note: 「講義」は、学問などの内容を説明して教えること。（講堂・講習）
+
+id: g6-b04-042
+kind: onkuntype
+kanji: 額
+q: {祖母|そぼ}は{金魚|きんぎょ}の{写真|しゃしん}を、{家|いえ}でいちばん{立派|りっぱ}な[[額縁]]に{入|い}れてかざった。
+a: イ
+c: ア / イ / ウ / エ
+en: Grandma put a photo of the goldfish in the most splendid picture frame in the house.
+note: 「額縁」は「ガク（音）＋ぶち（訓）」で、音と訓。「額」は「ひたい」とも読む。
+
+id: g6-b04-043
+kind: kaki
+kanji: 職
+q: カエルの{名刺|めいし}には「[[ショクギョウ]]　{雨|あめ}ごい」と{書|か}いてある。
+a: 職業
+c: 職業 / 織業 / 識業 / 植業
+en: The frog's business card reads: "Occupation: rain summoning."
+note: 「職業」は、くらしのためにする仕事。「職」はほかに「職員」「職場」。
+
+id: g6-b04-044
+kind: yomi
+kanji: 織
+q: {青|あお}オニは{祖母|そぼ}に{習|なら}って、カラスの{羽|はね}とそっくりな{色|いろ}の[[織物]]を{作|つく}った。
+a: おりもの
+c: おりもの / おりぶつ / ぬいもの / あみもの
+en: Under Grandma's tutelage, Ao-Oni wove a fabric exactly the color of a crow's feathers.
+note: 「織物」は、糸を組み合わせて作った布。音読みは「ショク・シキ」（組織）。
+
+id: g6-b04-045
+kind: doukun
+kanji: 識
+q: カラスは{物知|ものし}りで、{特|とく}にゴミの{出|だ}し{方|かた}についての{知|ち}[[シキ]]はだれにも{負|ま}けない。
+a: 識
+c: 識 / 式 / 織 / 色
+en: The crow is remarkably well-informed; its knowledge of garbage-day rules is second to none.
+note: 「知識」は、知っている事がら。「織（おる）」と形がにているので注意。
+
+id: g6-b04-046
+kind: kaki
+kanji: 護
+q: {祖父|そふ}は{道|みち}でカタツムリを[[ホゴ]]するたびに、{住所|じゅうしょ}を{聞|き}こうとする。
+a: 保護
+c: 保護 / 保誤 / 補護 / 保語
+en: Each time Grandpa rescues a snail from the road, he tries to ask for its address.
+note: 「保護」は、弱いものを守ること。「護」は「まもる」の意味（看護・護衛）。

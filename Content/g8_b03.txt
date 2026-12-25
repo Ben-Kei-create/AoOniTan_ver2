@@ -1,0 +1,460 @@
+# 8級の問題（追加分 b03）
+# 書き方は Content/README.md を参照
+
+id: g8-b03-001
+kind: yomi
+kanji: 真
+q: {青|あお}オニは[[真夜中]]になると、{冷蔵庫|れいぞうこ}のプリンにそっと「おやすみ」と{言|い}いに{行|い}く。
+a: まよなか
+c: まよなか / しんよなか / まやちゅう / しんやなか
+en: In the dead of night, Ao-Oni tiptoes to the fridge to wish the pudding good night.
+note: 「真夜中」は夜のいちばんおそい時間。「真」は「シン」とも読む（真実・写真）。
+
+id: g8-b03-002
+kind: okuri
+kanji: 深
+q: {池|いけ}の[[フカイ]]ところで、{金魚|きんぎょ}たちが{毎晩|まいばん}{会議|かいぎ}を{開|ひら}いているらしい。
+a: 深い
+c: 深い / 深かい / 深ふかい / 深くい
+en: Rumor has it the goldfish hold a meeting every night in the deep part of the pond.
+note: 「深い」の送りがなは「い」だけ。音読みは「シン」（深海・深夜）。
+
+id: g8-b03-003
+kind: kaki
+kanji: 進
+q: カエルの{行列|ぎょうれつ}は、{一時間|いちじかん}かけて{三歩|さんぽ}だけ[[ゼンシン]]した。
+a: 前進
+c: 前進 / 全進 / 前新 / 前申
+en: In one hour, the procession of frogs advanced precisely three steps.
+note: 「前進」は前へ進むこと。「進」は「すすむ」とも読む（進む・進行）。
+
+id: g8-b03-004
+kind: yomi
+kanji: 世
+q: {兄|あに}は{夏休|なつやす}みのあいだ、{庭|にわ}の{石|いし}の[[世話]]を{毎日|まいにち}まじめにしていた。
+a: せわ
+c: せわ / よわ / せいわ / よばなし
+en: All summer vacation, my brother dutifully looked after a stone in the garden every day.
+note: 「世話」は、めんどうをみること。「世」は「よ」とも読む（世の中）。
+
+id: g8-b03-005
+kind: okuri
+kanji: 整
+q: {祖母|そぼ}は{出|で}かける{前|まえ}に、ネコのひげまで{一本|いっぽん}ずつ[[トトノエル]]。
+a: 整える
+c: 整える / 整のえる / 整とのえる / 整る
+en: Before going out, Grandma tidies even the cat's whiskers, one at a time.
+note: 「整える」は、きちんとそろえること。送りがなは「える」。音読みは「セイ」（整理・整列）。
+
+id: g8-b03-006
+kind: yomi
+kanji: 昔
+q: {祖父|そふ}の[[昔話]]には、なぜか{毎回|まいかい}{同|おな}じタヌキが{出|で}てくる。
+a: むかしばなし
+c: むかしばなし / せきわ / むかしわ / しゃくばなし
+en: For reasons unknown, the same raccoon dog appears in every one of Grandpa's old tales.
+note: 「昔話」は、むかしから伝わるお話。「昔」の音読みは「セキ・シャク」。
+
+id: g8-b03-007
+kind: taigi
+kanji: 全
+given: 部分
+relation: 反対
+q: {校長先生|こうちょうせんせい}は{絵|え}の{部分|ぶぶん}をほめるのが{苦手|にがて}で、いつも[[□体]]をながめて「{丸|まる}い」とだけ{言|い}う。
+a: 全
+c: 全 / 前 / 善 / 然
+en: The principal is hopeless at praising the details of a painting, and merely surveys the whole and says, "Round."
+note: 「部分」の反対は「全体」。「全」は「まったく」とも読む（全く）。
+
+id: g8-b03-008
+kind: yomi
+kanji: 相
+q: {青|あお}オニのにらめっこの[[相手]]は、いつも{笑|わら}わないカボチャだ。
+a: あいて
+c: あいて / そうて / そうしゅ / あいしゅ
+en: Ao-Oni's opponent in staring contests is always a pumpkin that never laughs.
+note: 「相手」は、いっしょに何かをする人やもの。音読みは「ソウ」（相談）。
+
+id: g8-b03-009
+kind: kaki
+kanji: 送
+q: {学校|がっこう}の{昼|ひる}の[[ホウソウ]]で、{校長先生|こうちょうせんせい}が{十分間|じっぷんかん}カエルの{鳴|な}きまねをした。
+a: 放送
+c: 放送 / 方送 / 放争 / 包送
+en: During the school's lunchtime broadcast, the principal imitated a croaking frog for ten minutes.
+note: 「放送」は、テレビやラジオ、校内のスピーカーなどで流すこと。「送」は「おくる」とも読む。
+
+id: g8-b03-010
+kind: bushu
+kanji: 想
+q: {弟|おとうと}は、{空|そら}を{飛|と}ぶ{大根|だいこん}を{想像|そうぞう}して、{一人|ひとり}でうなずいている。
+a: 心
+c: 心 / 木 / 目 / 十
+en: My little brother is picturing a flying daikon radish and nodding to himself.
+note: 「想」の部首は下の「心（こころ）」。上の「相」の部分ではない。
+
+id: g8-b03-011
+kind: yomi
+kanji: 息
+q: {父|ちち}は{休日|きゅうじつ}の[[休息]]として、{一日中|いちにちじゅう}{金魚|きんぎょ}と{見|み}つめ{合|あ}っていた。
+a: きゅうそく
+c: きゅうそく / きゅうしょく / きゅういき / やすみいき
+en: By way of rest on his day off, Dad spent the entire day gazing into the goldfish's eyes.
+note: 「休息」は、仕事などをやめて休むこと。「息」は「いき」とも読む（息をする）。
+
+id: g8-b03-012
+kind: okuri
+kanji: 速
+q: {近所|きんじょ}のカメは、{雨|あめ}の{日|ひ}だけ{少|すこ}し{足|あし}が[[ハヤイ]]。
+a: 速い
+c: 速い / 速やい / 速はやい / 速かい
+en: The neighborhood turtle is a touch quicker on its feet, but only on rainy days.
+note: 「速い」はスピードがあること。時間が早い「早い」と使い分ける。送りがなは「い」。
+
+id: g8-b03-013
+kind: kaki
+kanji: 族
+q: {日曜日|にちようび}は[[カゾク]]{全員|ぜんいん}で、{庭|にわ}のアリの{行列|ぎょうれつ}を{見守|みまも}る。
+a: 家族
+c: 家族 / 家旅 / 家続 / 家俗
+en: On Sundays, the entire family keeps a solemn watch over the ants marching across the garden.
+note: 「家族」は、いっしょにくらす親子・兄弟など。「族」は同じなかまの集まり（民族）。
+
+id: g8-b03-014
+kind: yomi
+kanji: 他
+q: {青|あお}オニは[[他人]]のふりをして、{自分|じぶん}の{家|いえ}のチャイムを{鳴|な}らした。
+a: たにん
+c: たにん / たじん / ほかにん / たひと
+en: Posing as a stranger, Ao-Oni rang the doorbell of Ao-Oni's own home.
+note: 「他人」は、自分ではない人。「他」は「ほか」とも読む。
+
+id: g8-b03-015
+kind: bushu
+kanji: 打
+q: {兄|あに}はバッターボックスで{打|う}つふりだけして、{毎回|まいかい}{深々|ふかぶか}とおじぎをする。
+a: 扌
+c: 扌 / 亅 / 一 / 木
+en: At the plate, my brother merely pretends to swing, then bows deeply every single time.
+note: 「打」の部首は「扌（てへん）」。手の動きに関係する字につく（投・指）。
+
+id: g8-b03-016
+kind: taigi
+kanji: 対
+given: 賛成
+relation: 反対
+q: {学級会|がっきゅうかい}で「{給食|きゅうしょく}をぜんぶプリンにする」{案|あん}に{賛成|さんせい}したのは{一人|ひとり}、[[反□]]したのはカエル{一匹|いっぴき}だった。
+a: 対
+c: 対 / 体 / 待 / 代
+en: At the class meeting, one person supported the plan to make every school lunch pudding; the sole opponent was a frog.
+note: 「賛成」の反対は「反対」。「対」は向かい合うこと（対話・一対一）。
+
+id: g8-b03-017
+kind: doukun
+kanji: 待
+q: {青|あお}オニはサンタに{期|き}[[タイ]]して、{毎年|まいとし}{長|なが}ぐつを{三十足|さんじゅっそく}{並|なら}べる。
+a: 待
+c: 待 / 対 / 代 / 台
+en: Placing high hopes in Santa, Ao-Oni lines up thirty pairs of boots every year.
+note: 「期待」は、そうなるといいと楽しみに待つこと。「待」は「まつ」とも読む。
+
+id: g8-b03-018
+kind: yomi
+kanji: 代
+q: {金魚|きんぎょ}たちは{一分|いっぷん}ごとに[[交代]]で、{水槽|すいそう}の{見張|みは}りをしている。
+a: こうたい
+c: こうたい / こうだい / こうがい / ごうたい
+en: The goldfish stand guard over the tank in shifts, changing places every minute.
+note: 「交代」は、かわりあうこと。「代」は「かわる」とも読む（代わる）。
+
+id: g8-b03-019
+kind: kaki
+kanji: 第
+q: {父|ちち}の{人生|じんせい}の[[ダイイチ]]の{目標|もくひょう}は、{金魚|きんぎょ}に{名前|なまえ}を{呼|よ}んでもらうことだ。
+a: 第一
+c: 第一 / 題一 / 代一 / 台一
+en: Dad's foremost goal in life is to have the goldfish call him by name.
+note: 「第一」は、いちばんはじめ・いちばん大切なこと。「第」は順番をあらわす（第二・次第）。
+
+id: g8-b03-020
+kind: doukun
+kanji: 題
+q: {学校|がっこう}では、{校長先生|こうちょうせんせい}のくつ{下|した}の{色|いろ}が{毎朝|まいあさ}{話|わ}[[ダイ]]になる。
+a: 題
+c: 題 / 第 / 代 / 台
+en: At school, the color of the principal's socks becomes the topic of conversation every morning.
+note: 「話題」は、話のたねになることがら。「宿題・題名」の「ダイ」も同じ字。
+
+id: g8-b03-021
+kind: bushu
+kanji: 炭
+q: {祖父|そふ}は{木炭|もくたん}で{絵|え}をかくのが{得意|とくい}だが、なぜかいつも{自分|じぶん}の{耳|みみ}しかかかない。
+a: 火
+c: 火 / 山 / 厂 / 石
+en: Grandpa excels at charcoal drawing, yet for some reason he only ever draws his own ears.
+note: 「炭」の部首は下の「火（ひ）」。「すみ」とも読む（炭火）。
+
+id: g8-b03-022
+kind: taigi
+kanji: 短
+given: 長所
+relation: 反対
+q: {青|あお}オニの{長所|ちょうしょ}は{声|こえ}が{大|おお}きいこと、[[□所]]はひそひそ{話|ばなし}ができないことだ。
+a: 短
+c: 短 / 単 / 炭 / 担
+en: Ao-Oni's strength is a booming voice; the weakness is a complete inability to whisper.
+note: 「長所」の反対は「短所」（よくないところ）。「短」は「みじかい」とも読む。
+
+id: g8-b03-023
+kind: kaki
+kanji: 談
+q: {弟|おとうと}は{将来|しょうらい}の{夢|ゆめ}のことを、{毎晩|まいばん}{庭|にわ}のカエルに[[ソウダン]]している。
+a: 相談
+c: 相談 / 相段 / 相断 / 相弾
+en: Every night, my little brother consults the frog in the garden about his dreams for the future.
+note: 「相談」は、どうしたらよいか話し合うこと。「談」は話すこと（談話）。
+
+id: g8-b03-024
+kind: yomi
+kanji: 着
+q: {祖父|そふ}は{真冬|まふゆ}でも[[水着]]の{上|うえ}にコートをはおって、{散歩|さんぽ}に{出|で}かける。
+a: みずぎ
+c: みずぎ / みずき / すいちゃく / みずちゃく
+en: Even in the depths of winter, Grandpa throws a coat over his swimsuit and sets off for a stroll.
+note: 「水着」は泳ぐときに着る服。「着」は「チャク」とも読む（着地・到着）。
+
+id: g8-b03-025
+kind: doukun
+kanji: 注
+q: {図書館|としょかん}のカラスは、{大声|おおごえ}の{人|ひと}を「カー」と{一声|ひとこえ}で[[チュウ]]{意|い}する。
+a: 注
+c: 注 / 柱 / 中 / 虫
+en: The library crow cautions noisy visitors with a single "Caw."
+note: 「注意」は、気をつけるように言うこと。「注」は「そそぐ」とも読む。
+
+id: g8-b03-026
+kind: kaki
+kanji: 柱
+q: {町|まち}の[[デンチュウ]]には、{毎朝|まいあさ}{同|おな}じハトが{来|き}て{朝礼|ちょうれい}をしている。
+a: 電柱
+c: 電柱 / 電注 / 電住 / 電駐
+en: Every morning, the same pigeon comes to the utility pole in town to hold a morning assembly.
+note: 「電柱」は電線をささえる柱。「柱」は「はしら」とも読む。
+
+id: g8-b03-027
+kind: yomi
+kanji: 丁
+q: {青|あお}オニは{三|さん}[[丁目]]の{角|かど}で、{毎朝|まいあさ}ポストにあいさつをしている。
+a: ちょうめ
+c: ちょうめ / ていめ / ちょうもく / ていもく
+en: Every morning, on the corner of the third block, Ao-Oni greets the mailbox.
+note: 「丁目」は町を分けた区切り。「丁」は「テイ」とも読む（丁寧）。
+
+id: g8-b03-028
+kind: kaki
+kanji: 帳
+q: {母|はは}の[[テチョウ]]には、{来年|らいねん}までの{予定|よてい}がすべて「ひるね」と{書|か}いてある。
+a: 手帳
+c: 手帳 / 手張 / 手長 / 手調
+en: Every entry in Mom's planner, all the way through next year, simply reads "nap."
+note: 「手帳」は予定などを書きこむ小さなノート。「帳」はノートのこと（通帳・帳面）。
+
+id: g8-b03-029
+kind: okuri
+kanji: 調
+q: {兄|あに}は{夏休|なつやす}みの{自由研究|じゆうけんきゅう}で、{冷|つめ}たいみそしるの{気持|きも}ちを[[シラベル]]そうだ。
+a: 調べる
+c: 調べる / 調る / 調らべる / 調しらべる
+en: For his summer research project, my brother apparently intends to investigate the feelings of cold miso soup.
+note: 「調べる」の送りがなは「べる」。音読みは「チョウ」（調子・調査）。
+
+id: g8-b03-030
+kind: yomi
+kanji: 追
+q: [[追い風]]を{受|う}けて、{池|いけ}のアヒルが{少|すこ}しだけ{得意|とくい}そうに{泳|およ}いでいる。
+a: おいかぜ
+c: おいかぜ / ついふう / おいふう / ついかぜ
+en: Catching a tailwind, the duck on the pond swims along looking faintly pleased with itself.
+note: 「追い風」は、後ろからふいてくる風。音読みは「ツイ」（追加）。
+
+id: g8-b03-031
+kind: doukun
+kanji: 定
+q: {日曜日|にちようび}の{予|よ}[[テイ]]をたずねると、{祖母|そぼ}は「{雲|くも}を{数|かぞ}える」と{答|こた}えた。
+a: 定
+c: 定 / 丁 / 庭 / 低
+en: Asked about her plans for Sunday, Grandma replied, "Counting clouds."
+note: 「予定」は、前もって決めておくこと。「定」は「決定・定食」の「テイ」。
+
+id: g8-b03-032
+kind: bushu
+kanji: 庭
+q: {校庭|こうてい}のまん{中|なか}で、{校長先生|こうちょうせんせい}が{一人|ひとり}でなわとびの{練習|れんしゅう}をしている。
+a: 广
+c: 广 / 廴 / 厂 / 疒
+en: In the middle of the schoolyard, the principal is practicing jump rope alone.
+note: 「庭」の部首は「广（まだれ）」。家や建物に関係する字につく（店・広）。
+
+id: g8-b03-033
+kind: kaki
+kanji: 笛
+q: {弟|おとうと}が[[クチブエ]]をふくと、なぜか{近所|きんじょ}のニワトリだけが{集|あつ}まってくる。
+a: 口笛
+c: 口笛 / 口苗 / 口筆 / 口由
+en: Whenever my little brother whistles, for some reason only the neighborhood chickens come running.
+note: 「口笛」は、口をすぼめて音を出すこと。「笛」は「テキ」とも読む（汽笛）。
+
+id: g8-b03-034
+kind: yomi
+kanji: 鉄
+q: {青|あお}オニは{逆上|さかあ}がりをする{前|まえ}に、[[鉄棒]]へていねいにおじぎをする。
+a: てつぼう
+c: てつぼう / てっぽう / てつほう / かねぼう
+en: Before attempting a pullover, Ao-Oni bows courteously to the horizontal bar.
+note: 「鉄棒」は、体操に使う鉄の棒。「鉄」の音読みは「テツ」（鉄道・地下鉄）。
+
+id: g8-b03-035
+kind: okuri
+kanji: 転
+q: {雪|ゆき}の{日|ひ}、{兄|あに}は[[コロブ]]たびに「{今|いま}のは{練習|れんしゅう}」と{言|い}った。
+a: 転ぶ
+c: 転ぶ / 転ろぶ / 転がぶ / 転ころぶ
+en: On the snowy day, each time my brother fell over, he announced, "That one was practice."
+note: 「転ぶ」の送りがなは「ぶ」。音読みは「テン」（回転・自転車）。
+
+id: g8-b03-036
+kind: yomi
+kanji: 都
+q: {金魚|きんぎょ}にも[[都合]]があるらしく、{今日|きょう}は{一度|いちど}もこちらを{見|み}てくれない。
+a: つごう
+c: つごう / とごう / とあい / つあい
+en: The goldfish evidently has its own engagements; it has not glanced my way once today.
+note: 「都合」は、ほかのこととの関係で決まる、よい・わるいのぐあい。「都」は「ト・みやこ」とも読む。
+
+id: g8-b03-037
+kind: kaki
+kanji: 度
+q: {祖父|そふ}は{毎朝|まいあさ}、おふろの[[オンド]]をカエルに{相談|そうだん}してから{決|き}める。
+a: 温度
+c: 温度 / 温土 / 温努 / 温途
+en: Every morning, Grandpa consults the frog before settling on the bath temperature.
+note: 「温度」は、あたたかさ・つめたさの度合い。「度」は回数もあらわす（今度・何度）。
+
+id: g8-b03-038
+kind: okuri
+kanji: 投
+q: {父|ちち}はボールを[[ナゲル]]{前|まえ}に、{必|かなら}ず{空|そら}に{向|む}かって「よろしく」と{言|い}う。
+a: 投げる
+c: 投げる / 投る / 投ける / 投なげる
+en: Before throwing a ball, Dad always turns to the sky and says, "I'm counting on you."
+note: 「投げる」の送りがなは「げる」。音読みは「トウ」（投手・投球）。
+
+id: g8-b03-039
+kind: yomi
+kanji: 豆
+q: {祖母|そぼ}は[[大豆]]の{一粒|ひとつぶ}ずつに{名前|なまえ}をつけて、{出席|しゅっせき}をとっている。
+a: だいず
+c: だいず / だいとう / おおまめ / たいず
+en: Grandma has given every single soybean a name, and takes attendance.
+note: 「大豆」は、とうふやみその原料になる豆。「豆」は「まめ・トウ」とも読む。
+
+id: g8-b03-040
+kind: kaki
+kanji: 島
+q: {日本|にほん}は[[シマグニ]]だと{習|なら}った{弟|おとうと}は、その{日|ひ}から{浮|う}き{輪|わ}を{手|て}ばなさない。
+a: 島国
+c: 島国 / 鳥国 / 局国 / 鳴国
+en: Ever since learning that Japan is an island nation, my little brother has refused to part with his swim ring.
+note: 「島国」は、まわりを海にかこまれた国。「島」の音読みは「トウ」（半島・列島）。
+
+id: g8-b03-041
+kind: yomi
+kanji: 湯
+q: {青|あお}オニはおでんの[[湯気]]でめがねがくもると、なぜか{少|すこ}しうれしそうだ。
+a: ゆげ
+c: ゆげ / ゆけ / とうき / ゆき
+en: Whenever the steam from the oden fogs up Ao-Oni's glasses, Ao-Oni looks oddly content.
+note: 「湯気」は、お湯などから立ちのぼる白いけむりのようなもの。「湯」の音読みは「トウ」（熱湯）。
+
+id: g8-b03-042
+kind: okuri
+kanji: 登
+q: カタツムリは{三日|みっか}かけて、ようやく{玄関|げんかん}の{段|だん}を{一|ひと}つ[[ノボル]]。
+a: 登る
+c: 登る / 登ぼる / 登のぼる / 登るる
+en: After three full days, the snail at last climbs a single step at the front door.
+note: 「登る」の送りがなは「る」だけ。音読みは「トウ・ト」（登校・登山）。
+
+id: g8-b03-043
+kind: yomi
+kanji: 等
+q: {兄|あに}はおやつを[[平等]]に{分|わ}けるため、ものさしと{虫|むし}めがねを{持|も}ち{出|だ}した。
+a: びょうどう
+c: びょうどう / へいとう / ひょうどう / へいどう
+en: To divide the snacks equally, my brother produced a ruler and a magnifying glass.
+note: 「平等」は、みんな同じで、あつかいに差がないこと。「等」は「ひとしい」とも読む。
+
+id: g8-b03-044
+kind: taigi
+kanji: 動
+given: 植物
+relation: 反対
+q: {理科|りか}の{時間|じかん}、{弟|おとうと}は{植物|しょくぶつ}と[[□物]]の{両方|りょうほう}に、ていねいに{自己紹介|じこしょうかい}をした。
+a: 動
+c: 動 / 働 / 同 / 童
+en: In science class, my little brother courteously introduced himself to both the plants and the animals.
+note: 「植物」の反対は「動物」。「動」は「うごく」とも読む。
+
+id: g8-b03-045
+kind: yomi
+kanji: 童
+q: {祖父|そふ}が{書|か}いた[[童話]]では、{主人公|しゅじんこう}のゴボウが{最後|さいご}に{宇宙|うちゅう}へ{帰|かえ}っていく。
+a: どうわ
+c: どうわ / どうば / わらべわ / どうはなし
+en: In the children's story Grandpa wrote, the hero, a burdock root, returns to outer space at the end.
+note: 「童話」は、子どものためのお話。「童」は「わらべ」とも読む。
+
+id: g8-b03-046
+kind: kaki
+kanji: 農
+q: となりの[[ノウカ]]のおじさんは、{畑|はたけ}のかかしに{毎朝|まいあさ}{天気|てんき}を{教|おし}えている。
+a: 農家
+c: 農家 / 脳家 / 濃家 / 能家
+en: Every morning, the farmer next door informs the scarecrow in the field of the day's weather.
+note: 「農家」は、田畑で作物を育てる仕事の家。「農」は「農業・農作物」の「ノウ」。
+
+id: g8-b03-047
+kind: bushu
+kanji: 波
+q: {海|うみ}に{行|い}った{父|ちち}は、{大|おお}きな{波|なみ}が{来|く}るたびに{名刺|めいし}を{差|さ}し{出|だ}していた。
+a: 氵
+c: 氵 / 皮 / 又 / 冫
+en: At the beach, Dad presented his business card each time a large wave rolled in.
+note: 「波」の部首は「氵（さんずい）」。水に関係する字につく（海・泳）。
+
+id: g8-b03-048
+kind: kaki
+kanji: 配
+q: {郵便|ゆうびん}の[[ハイタツ]]に{来|き}たのは、なぜか{首|くび}にかばんをかけたヤギだった。
+a: 配達
+c: 配達 / 背達 / 配建 / 杯達
+en: For some reason, the one who came to deliver the mail was a goat with a bag slung around its neck.
+note: 「配達」は、品物や手紙を届けること。「配」は「くばる」とも読む。
+
+id: g8-b03-049
+kind: doukun
+kanji: 倍
+q: {青|あお}オニがほめると、{庭|にわ}のトマトはいつもの{二|に}[[バイ]]の{速|はや}さで{赤|あか}くなる。
+a: 倍
+c: 倍 / 売 / 買 / 梅
+en: Whenever Ao-Oni praises them, the tomatoes in the garden ripen twice as fast as usual.
+note: 「倍」は、同じ数をくり返し足すこと。「二倍」は二つ分。
+
+id: g8-b03-050
+kind: bushu
+kanji: 箱
+q: {弟|おとうと}は{空|あ}き{箱|ばこ}で{作|つく}ったロボットに、{毎晩|まいばん}{絵本|えほん}を{読|よ}んであげている。
+a: 竹
+c: 竹 / 木 / 目 / 艹
+en: Every night, my little brother reads picture books to the robot he built from an empty box.
+note: 「箱」の部首は「⺮（たけかんむり）」。竹に関係する字につく（笛・筆）。

@@ -1,0 +1,438 @@
+# 5級の問題（追加分 b03）
+# 書き方は Content/README.md を参照
+
+id: g5-b03-001
+kind: yomi
+kanji: 推
+q: {名探偵|めいたんてい}のカエルは、{消|き}えたおにぎりの{行方|ゆくえ}を{三日間|みっかかん}[[推理]]して、{自分|じぶん}のおなかの{中|なか}だと{気|き}づいた。
+a: すいり
+c: すいり / ついり / すいじ / しゅり
+en: The frog detective spent three days deducing the whereabouts of the missing rice ball, and concluded it was inside the frog's own stomach.
+note: 「推理」は、わかっていることをもとに、まだわからないことを考えること。（推測・推進）
+
+id: g5-b03-002
+kind: kaki
+kanji: 寸
+q: {弟|おとうと}は{宿題|しゅくだい}を{夏休|なつやす}みが{終|お}わる[[スンゼン]]に{思|おも}い{出|だ}し、なぜか{絵日記|えにっき}を{金魚|きんぎょ}に{書|か}かせようとした。
+a: 寸前
+c: 寸前 / 村前 / 寸善 / 存前
+en: Just before summer vacation ended, my little brother remembered his homework and, for some reason, tried to get the goldfish to write his picture diary.
+note: 「寸前」は、そのことが起こるすぐ前。「寸」はわずかな長さのこと（寸法）。
+
+id: g5-b03-003
+kind: okuri
+kanji: 盛
+q: {祖父|そふ}の{町内会|ちょうないかい}では、{近|ちか}ごろ「だまって{雲|くも}を{見|み}る{会|かい}」が[[サカン]]だ。
+a: 盛ん
+c: 盛ん / 盛かん / 盛さかん / 盛んん
+en: In Grandpa's neighborhood association, the "Silent Cloud-Watching Club" has lately been all the rage.
+note: 「盛ん」は、いきおいがあってさかえているようす。送りがなは「ん」。「盛る（もる）」とも使う。
+
+id: g5-b03-004
+kind: bushu
+kanji: 聖
+q: {校長先生|こうちょうせんせい}は{朝礼台|ちょうれいだい}を「わが{校|こう}の{神聖|しんせい}な{場所|ばしょ}」とよび、{毎朝|まいあさ}ぞうきんで{三回|さんかい}ふく。
+a: 耳
+c: 耳 / 口 / 王 / 土
+en: The principal calls the assembly podium "our school's sacred ground" and wipes it down with a rag three times every morning.
+note: 「聖」の部首は「耳（みみ）」。（神聖・聖火）
+
+id: g5-b03-005
+kind: yomi
+kanji: 誠
+q: となりのカエルは[[誠実]]なので、{十年前|じゅうねんまえ}に{借|か}りた{消|け}しゴムを、お{礼|れい}の{手紙|てがみ}をそえて{返|かえ}しに{来|き}た。
+a: せいじつ
+c: せいじつ / せいしつ / せいにち / しんじつ
+en: Being a sincere sort, the frog next door came to return the eraser borrowed ten years ago, along with a thank-you letter.
+note: 「誠実」は、まじめでうそがないこと。「誠」は「まこと」とも読む。
+
+id: g5-b03-006
+kind: yomi
+kanji: 舌
+q: {青|あお}オニは[[猫舌]]なので、かき{氷|ごおり}も{三十分|さんじゅっぷん}ほど{冷|さ}ましてから{食|た}べる。
+a: ねこじた
+c: ねこじた / ねこした / びょうぜつ / ねこぜつ
+en: Ao-Oni cannot handle hot food, so even shaved ice is given thirty minutes to cool before being eaten.
+note: 「猫舌」は、熱いものを食べたり飲んだりするのが苦手なこと。「舌」の音読みは「ゼツ」。
+
+id: g5-b03-007
+kind: yomi
+kanji: 宣
+q: {弟|おとうと}は{庭|にわ}のまん{中|なか}で、「きょうからぼくはダンゴムシの{王|おう}だ」と[[宣言]]した。
+a: せんげん
+c: せんげん / せんごん / ぜんげん / しんげん
+en: Standing in the middle of the yard, my little brother declared, "From this day forth, I am king of the pill bugs."
+note: 「宣言」は、考えや方針を広く人に言いあらわすこと。（宣伝）
+
+id: g5-b03-008
+kind: kaki
+kanji: 専
+q: {祖母|そぼ}は、{近所|きんじょ}でただひとりの、ねこのあくびの[[センモン]]{家|か}だ。
+a: 専門
+c: 専門 / 専問 / 先門 / 線門
+en: Grandma is the neighborhood's one and only expert on the yawns of cats.
+note: 「専門」は、ひとつのことだけを深く研究したり仕事にしたりすること。「問」ではなく「門」。
+
+id: g5-b03-009
+kind: yomi
+kanji: 泉
+q: {森|もり}の[[泉]]に{長|なが}ぐつを{落|お}としたら、カエルが{中|なか}に{住|す}みついて{返|かえ}してくれない。
+a: いずみ
+c: いずみ / みずうみ / いけ / ぬま
+en: I dropped a rain boot into the forest spring, and a frog moved into it and refuses to give it back.
+note: 「泉」は、地中から水がわき出ているところ。音読みは「セン」（温泉）。
+
+id: g5-b03-010
+kind: jukugo
+kanji: 洗
+q: {青|あお}オニの[[洗顔]]は、ツノの{先|さき}までみがくので{毎朝|まいあさ}{一時間|いちじかん}かかる。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Ao-Oni's morning face wash takes a full hour, as it includes polishing to the very tips of the horns.
+note: 「洗顔」は「顔を洗う」。下の字が上の字の目的語になる組み立て（エ）。
+
+id: g5-b03-011
+kind: okuri
+kanji: 染
+q: {祖父|そふ}はひげを{虹色|にじいろ}に[[ソメル]]のが{趣味|しゅみ}で、{七日|なのか}ごとに{一色|いっしょく}ずつ{変|か}えている。
+a: 染める
+c: 染める / 染る / 染そめる / 染めるる
+en: Grandpa's hobby is dyeing his beard the colors of the rainbow, moving on to the next color every seven days.
+note: 「染める」の送りがなは「める」。「染まる」とも使う。
+
+id: g5-b03-012
+kind: onkuntype
+kanji: 銭
+q: {毎週|まいしゅう}{土曜日|どようび}、{近所|きんじょ}の[[銭湯]]には{金魚|きんぎょ}を{連|つ}れた{紳士|しんし}がやって{来|く}る。
+a: ア
+c: ア / イ / ウ / エ
+en: Every Saturday, a gentleman with a goldfish in tow arrives at the neighborhood bathhouse.
+note: 「銭湯」は「セン（音）」＋「トウ（音）」で、音と音（ア）。「銭」の訓読みは「ぜに」。
+
+id: g5-b03-013
+kind: taigi
+kanji: 善
+given: 悪意
+relation: 反対
+q: カラスは{洗濯物|せんたくもの}のボタンを、{悪意|あくい}ではなく[[□意]]で{集|あつ}めて、{持|も}ち{主|ぬし}の{家|いえ}の{前|まえ}に{並|なら}べていく。
+a: 善
+c: 善 / 前 / 全 / 然
+en: The crow collects buttons from the laundry out of goodwill rather than malice, and lines them up in front of each owner's house.
+note: 「悪意」の反対は「善意」。「善」は「よい」という意味（善悪・親善）。
+
+id: g5-b03-014
+kind: yomi
+kanji: 奏
+q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}でたて{笛|ぶえ}を[[演奏]]したが、{校歌|こうか}の{三番|さんばん}だけ、なぜか{子守歌|こもりうた}になった。
+a: えんそう
+c: えんそう / えんしょう / いんそう / えんぞう
+en: The principal performed on the recorder at morning assembly, but for some reason the third verse of the school song turned into a lullaby.
+note: 「演奏」は、楽器で音楽をかなでること。（合奏・独奏）
+
+id: g5-b03-015
+kind: onkuntype
+kanji: 窓
+q: {郵便局|ゆうびんきょく}の[[窓口]]に、カタツムリが{自分|じぶん}あての{手紙|てがみ}を{受|う}け{取|と}りに{来|き}た。
+a: ウ
+c: ア / イ / ウ / エ
+en: A snail came to the post office counter to collect a letter addressed to itself.
+note: 「窓口」は「まど（訓）」＋「くち→ぐち（訓）」で、訓と訓（ウ）。「窓」の音読みは「ソウ」（車窓）。
+
+id: g5-b03-016
+kind: yoji
+kanji: 創
+q: {弟|おとうと}は[[□意工夫]]をこらして、{段|だん}ボールで{金魚|きんぎょ}{専用|せんよう}のすべり{台|だい}を{作|つく}った。
+a: 創
+c: 創 / 想 / 早 / 送
+en: With great ingenuity, my little brother built a slide out of cardboard exclusively for goldfish.
+note: 「創意工夫」は、新しい考えを出して、いろいろとくふうすること。「創」は「はじめてつくる」の意味（創作・独創）。
+
+id: g5-b03-017
+kind: yomi
+kanji: 装
+q: {学芸会|がくげいかい}で「{石|いし}」の{役|やく}になった{兄|あに}は、[[衣装]]づくりに{三|さん}か{月|げつ}かけた。
+a: いしょう
+c: いしょう / いそう / えしょう / いじょう
+en: Cast as "a rock" in the school play, my older brother spent three months making the costume.
+note: 「衣装」は、劇などで着る服。「装」には「ショウ」と「ソウ」の読みがある（服装）。
+
+id: g5-b03-018
+kind: doukun
+kanji: 層
+q: {化石|かせき}を{探|さが}していた{祖父|そふ}は、{地|ち}[[ソウ]]の{間|あいだ}から{古|ふる}いビー{玉|だま}を{見|み}つけて{大喜|おおよろこ}びした。
+a: 層
+c: 層 / 想 / 送 / 走
+en: While hunting for fossils, Grandpa found an old marble between the layers of rock and was overjoyed.
+note: 「地層」は、土や砂などが積み重なってできた層。「層」は重なりのこと（高層）。
+
+id: g5-b03-019
+kind: yomi
+kanji: 操
+q: {毎朝|まいあさ}、{公園|こうえん}ではハトたちが{祖母|そぼ}のまねをして[[体操]]をしている。
+a: たいそう
+c: たいそう / たいしょう / ていそう / たいぞう
+en: Every morning in the park, the pigeons copy Grandma and do their calisthenics.
+note: 「体操」は、体をきたえるための運動。（操作・操縦）
+
+id: g5-b03-020
+kind: yomi
+kanji: 蔵
+q: {父|ちち}は{夏|なつ}になると、{本|ほん}を[[冷蔵庫]]で{冷|ひ}やしてから{読|よ}む。
+a: れいぞうこ
+c: れいぞうこ / れいそうこ / れいぞうご / りょうぞうこ
+en: In summer, Father chills his books in the refrigerator before reading them.
+note: 「冷蔵庫」は、食べ物などを冷やしてしまっておく箱。「蔵」は「くら」とも読む。
+
+id: g5-b03-021
+kind: kaki
+kanji: 臓
+q: {青|あお}オニは{健康|けんこう}{診断|しんだん}で、「[[シンゾウ]]の{音|おと}が{少|すこ}しだけ{演歌|えんか}っぽい」と{言|い}われた。
+a: 心臓
+c: 心臓 / 心蔵 / 心像 / 新臓
+en: At a health checkup, Ao-Oni was told, "Your heartbeat sounds slightly like an old ballad."
+note: 「心臓」は、血液を体中に送り出す器官。「臓」は体の中の器官（内臓）。「蔵」とまちがえない。
+
+id: g5-b03-022
+kind: jukugo
+kanji: 存
+q: {校長先生|こうちょうせんせい}は、{学校|がっこう}の{池|いけ}に{住|す}むカッパの[[存在]]を、{今|いま}でも{信|しん}じている。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: The principal still believes in the existence of a kappa living in the school pond.
+note: 「存」も「在」も「ある・いる」という意味。似た意味の字を重ねた組み立て（ア）。
+
+id: g5-b03-023
+kind: yomi
+kanji: 尊
+q: {弟|おとうと}がいちばん[[尊敬]]しているのは、{冬|ふゆ}の{間|あいだ}ずっと{寝|ね}ていられるクマだ。
+a: そんけい
+c: そんけい / そんきょう / たんけい / そんげい
+en: The one my little brother respects most is the bear, which gets to sleep all winter long.
+note: 「尊敬」は、その人を立派だと思ってうやまうこと。（尊重）
+
+id: g5-b03-024
+kind: jukugo
+kanji: 退
+q: {迷路|めいろ}のまん{中|なか}で[[進退]]きわまった{青|あお}オニは、とりあえずお{茶|ちゃ}をいれた。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: Stuck in the middle of the maze with no way forward or back, Ao-Oni decided to make a pot of tea.
+note: 「進（すすむ）」と「退（しりぞく）」で、反対の意味の字を重ねた組み立て（イ）。「進退きわまる」は、どうにもならなくなること。
+
+id: g5-b03-025
+kind: kaki
+kanji: 宅
+q: {父|ちち}は[[キタク]]すると、まず{玄関|げんかん}の{植木|うえき}に「ただいま」と{頭|あたま}を{下|さ}げる。
+a: 帰宅
+c: 帰宅 / 帰宇 / 帰託 / 起宅
+en: When Father gets home, he first bows to the potted plant in the entryway and says, "I'm home."
+note: 「帰宅」は、自分の家に帰ること。「宅」は家のこと（自宅・住宅）。
+
+id: g5-b03-026
+kind: yomi
+kanji: 担
+q: {新|あたら}しい[[担任]]の{先生|せんせい}は、{出席|しゅっせき}をとるとき{教室|きょうしつ}の{金魚|きんぎょ}の{名前|なまえ}も{呼|よ}ぶ。
+a: たんにん
+c: たんにん / たんじん / だんにん / たんいん
+en: Our new homeroom teacher calls out the name of the classroom goldfish when taking attendance, too.
+note: 「担任」は、学級や教科などを受け持つこと、またその先生。（担当・分担）
+
+id: g5-b03-027
+kind: okuri
+kanji: 探
+q: カラスは{毎日|まいにち}、{自分|じぶん}でかくしたビー{玉|だま}を{一時間|いちじかん}かけて[[サガス]]。
+a: 探す
+c: 探す / 探がす / 探さがす / 探すす
+en: Every day, the crow spends an hour searching for the marbles it hid itself.
+note: 「探す」の送りがなは「す」。「探る（さぐる）」とも使う。音読みは「タン」（探検）。
+
+id: g5-b03-028
+kind: kaki
+kanji: 誕
+q: {祖母|そぼ}は、{庭|にわ}のサボテンの[[タンジョウ]]{日|び}に、{毎年|まいとし}ケーキを{焼|や}く。
+a: 誕生
+c: 誕生 / 担生 / 誕性 / 探生
+en: Every year, Grandma bakes a cake for the birthday of the cactus in the garden.
+note: 「誕生」は、生まれること。「誕」は「言（ごんべん）」の字。
+
+id: g5-b03-029
+kind: yomi
+kanji: 段
+q: {兄|あに}の{作文|さくぶん}は{一|ひと}つの[[段落]]が{十枚|じゅうまい}もあり、{先生|せんせい}が{途中|とちゅう}で{息|いき}つぎをした。
+a: だんらく
+c: だんらく / たんらく / だんかく / だんろう
+en: A single paragraph of my older brother's essay ran ten pages, and the teacher had to pause for breath partway through.
+note: 「段落」は、文章の中の、内容のまとまりごとの区切り。（階段・手段）
+
+id: g5-b03-030
+kind: taigi
+kanji: 暖
+given: 寒冷
+relation: 反対
+q: {北|きた}の{寒冷|かんれい}な{国|くに}から{来|き}たペンギンは、[[温□]]な{町|まち}になじめず、{冷凍庫|れいとうこ}の{前|まえ}から{動|うご}かない。
+a: 暖
+c: 暖 / 段 / 談 / 断
+en: The penguin from a frigid northern land cannot get used to the mild town and will not budge from in front of the freezer.
+note: 「寒冷」の反対は「温暖」（気候があたたかいこと）。「暖」は「あたたかい」とも読む。
+
+id: g5-b03-031
+kind: onkuntype
+kanji: 値
+q: {古道具屋|ふるどうぐや}の{祖父|そふ}は、{石|いし}ころに{立派|りっぱ}な[[値段]]をつけて{店先|みせさき}に{並|なら}べている。
+a: エ
+c: ア / イ / ウ / エ
+en: Grandpa, who runs a secondhand shop, puts impressive prices on pebbles and lines them up out front.
+note: 「値段」は「ね（訓）」＋「ダン（音）」で、訓と音（エ）。「値」の音読みは「チ」（数値）。
+
+id: g5-b03-032
+kind: kaki
+kanji: 宙
+q: {弟|おとうと}は[[ウチュウ]]{飛行士|ひこうし}になる{日|ひ}にそなえて、{金魚|きんぎょ}とだまって{見|み}つめ{合|あ}う{練習|れんしゅう}をしている。
+a: 宇宙
+c: 宇宙 / 宇由 / 宇中 / 字宙
+en: In preparation for the day he becomes an astronaut, my little brother practices silent staring contests with the goldfish.
+note: 「宇宙」は、地球をふくむすべての星がある広い空間。「宙」は空中のこと（宙返り）。
+
+id: g5-b03-033
+kind: yomi
+kanji: 忠
+q: {青|あお}オニは{料理|りょうり}の{本|ほん}に[[忠実]]なので、「{塩|しお}ひとつまみ」をピンセットで{量|はか}る。
+a: ちゅうじつ
+c: ちゅうじつ / ちゅじつ / ちゅうしつ / ちょうじつ
+en: Ao-Oni follows cookbooks faithfully, measuring out "a pinch of salt" with tweezers.
+note: 「忠実」は、言われたことや決まりを、そのとおりにきちんと守ること。（忠告）
+
+id: g5-b03-034
+kind: kaki
+kanji: 著
+q: {図書館|としょかん}で{見|み}つけたカエルの{図鑑|ずかん}は、[[チョシャ]]もカエルだった。
+a: 著者
+c: 著者 / 書者 / 著写 / 緒者
+en: The frog field guide I found at the library turned out to have been written by a frog as well.
+note: 「著者」は、その本を書いた人。「著」は書きあらわすこと（著作・名著）。
+
+id: g5-b03-035
+kind: bushumei
+kanji: 庁
+q: {県庁|けんちょう}の{屋上|おくじょう}では、カラスたちが{毎朝|まいあさ}{会議|かいぎ}を{開|ひら}いているらしい。
+a: まだれ
+c: まだれ / がんだれ / やまいだれ / しかばね
+en: Apparently, the crows hold a meeting every morning on the roof of the prefectural office.
+note: 「庁」の部首は「广（まだれ）」。（県庁・官庁）
+
+id: g5-b03-036
+kind: doukun
+kanji: 頂
+q: {山|さん}[[チョウ]]に{着|つ}いた{祖父|そふ}は、{景色|けしき}には{目|め}もくれず、{持|も}ってきたおでんの{大根|だいこん}をじっと{見|み}つめた。
+a: 頂
+c: 頂 / 長 / 帳 / 調
+en: On reaching the summit, Grandpa ignored the view entirely and stared intently at the daikon from the oden he had brought along.
+note: 「山頂」は、山のいちばん高いところ。（頂上）
+
+id: g5-b03-037
+kind: bushumei
+kanji: 腸
+q: {青|あお}オニは{毎朝|まいあさ}、ヨーグルトに「{今日|きょう}も{胃腸|いちょう}をよろしく」とあいさつしてから{食|た}べる。
+a: にくづき
+c: にくづき / てへん / ひへん / めへん
+en: Every morning, Ao-Oni greets the yogurt with "Please look after my stomach today" before eating it.
+note: 「腸」の部首は「月（にくづき）」。体に関係のある字につく（胃・肺）。
+
+id: g5-b03-038
+kind: yomi
+kanji: 潮
+q: {港町|みなとまち}のカモメは[[潮風]]にのって、{毎日|まいにち}{同|おな}じパン{屋|や}の{前|まえ}に{着地|ちゃくち}する。
+a: しおかぜ
+c: しおかぜ / ちょうふう / しおふう / うしおかぜ
+en: Riding the sea breeze, the gull of the harbor town lands in front of the same bakery every day.
+note: 「潮風」は、海からふいてくる、しおけをふくんだ風。音読みは「チョウ」（満潮）。
+
+id: g5-b03-039
+kind: kaki
+kanji: 賃
+q: {庭|にわ}の{鳥小屋|とりごや}に{住|す}みついたタヌキが、{毎月|まいつき}どんぐりで[[ヤチン]]をはらいに{来|く}る。
+a: 家賃
+c: 家賃 / 家貸 / 家質 / 屋賃
+en: The raccoon dog that moved into the chicken coop in the yard comes every month to pay its rent in acorns.
+note: 「家賃」は、家や部屋を借りるときにはらうお金。「賃」はお金のこと（運賃・賃金）。「貸」とまちがえない。
+
+id: g5-b03-040
+kind: bushumei
+kanji: 痛
+q: {父|ちち}は{頭痛|ずつう}がすると、なぜか{玄関|げんかん}のサボテンに{話|はな}しかける。
+a: やまいだれ
+c: やまいだれ / まだれ / がんだれ / しかばね
+en: Whenever Father has a headache, for some reason he talks to the cactus in the entryway.
+note: 「痛」の部首は「疒（やまいだれ）」。病気に関係のある字につく（病・痛）。
+
+id: g5-b03-041
+kind: doukun
+kanji: 敵
+q: カエルは、{天|てん}[[テキ]]のヘビからもらった{年賀状|ねんがじょう}を、{今|いま}でも{大切|たいせつ}にとってある。
+a: 敵
+c: 敵 / 適 / 的 / 笛
+en: The frog still treasures the New Year's card it once received from its natural enemy, the snake.
+note: 「天敵」は、ある生き物をえさとしておそう、決まった相手の生き物。（敵対・強敵）
+
+id: g5-b03-042
+kind: bushu
+kanji: 展
+q: {祖母|そぼ}の{描|か}いた「{冷|さ}めたみそ{汁|しる}」の{絵|え}が、{町|まち}の{展覧会|てんらんかい}で{金賞|きんしょう}をとった。
+a: 尸
+c: 尸 / 衣 / 一 / 广
+en: Grandma's painting "Cold Miso Soup" won the gold prize at the town art exhibition.
+note: 「展」の部首は「尸（しかばね・かばね）」。（発展・展開）
+
+id: g5-b03-043
+kind: kaki
+kanji: 討
+q: {青|あお}オニは{三年|さんねん}かけて[[ケントウ]]した{結果|けっか}、ツノに{小|ちい}さなリボンをつけることにした。
+a: 検討
+c: 検討 / 険討 / 検当 / 件討
+en: After three years of careful deliberation, Ao-Oni decided to tie a small ribbon on one horn.
+note: 「検討」は、よいかどうかをくわしく調べて考えること。「討」は「言（ごんべん）」の字。
+
+id: g5-b03-044
+kind: bushu
+kanji: 党
+q: {祖父|そふ}は{大|だい}の{甘党|あまとう}で、{梅干|うめぼ}しにもはちみつをかけて{食|た}べる。
+a: 儿
+c: 儿 / 口 / 冖 / 宀
+en: Grandpa has a serious sweet tooth and eats even his pickled plums drizzled with honey.
+note: 「党」の部首は「儿（ひとあし・にんにょう）」。（政党・甘党）
+
+id: g5-b03-045
+kind: kaki
+kanji: 糖
+q: {祖母|そぼ}のカレーには、なぜか{毎回|まいかい}[[サトウ]]がスプーン{十杯|じゅっぱい}{入|はい}っている。
+a: 砂糖
+c: 砂糖 / 砂唐 / 砂党 / 紗糖
+en: For some reason, Grandma's curry always contains ten spoonfuls of sugar.
+note: 「砂糖」は、あまみをつける調味料。「糖」は「米（こめへん）」の字（糖分）。
+
+id: g5-b03-046
+kind: okuri
+kanji: 届
+q: {弟|おとうと}は、{庭|にわ}で{拾|ひろ}ったセミのぬけがらを、{毎回|まいかい}きちんと{交番|こうばん}に[[トドケル]]。
+a: 届ける
+c: 届ける / 届る / 届とける / 届けるる
+en: My little brother dutifully turns in every cicada shell he finds in the yard to the police box.
+note: 「届ける」の送りがなは「ける」。「届く」とも使う。
+
+id: g5-b03-047
+kind: yoji
+kanji: 難
+q: {王様|おうさま}ガエルは{家来|けらい}に、「{池|いけ}の{水|みず}を{四角|しかく}くせよ」という[[無理□題]]を{出|だ}した。
+a: 難
+c: 難 / 何 / 南 / 談
+en: The Frog King issued an impossible demand to the royal retainers: "Make the pond water square."
+note: 「無理難題」は、とてもできそうにない、むちゃな注文。「難」は「むずかしい」とも読む（困難）。
+
+id: g5-b03-048
+kind: jukugo
+kanji: 乳
+q: {校長先生|こうちょうせんせい}は、{給食|きゅうしょく}の[[牛乳]]を{毎回|まいかい}{乾杯|かんぱい}してから{飲|の}む。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: The principal always proposes a toast before drinking the school-lunch milk.
+note: 「牛乳」は「牛の乳」。上の字が下の字を修飾する組み立て（ウ）。

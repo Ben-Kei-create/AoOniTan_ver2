@@ -244,7 +244,7 @@ private struct QuestionScreen: View {
         let units = RubyMarkup.units(question.prompt)
         return AoCard {
             VStack(alignment: .leading, spacing: 12) {
-                if question.kind == .bushu, let kanji = question.kanji {
+                if question.kind.showsKanjiTile, let kanji = question.kanji {
                     bushuTile(kanji)
                 }
                 if question.kind == .shikibetsu {
@@ -257,7 +257,7 @@ private struct QuestionScreen: View {
                     targetReading: (question.kind == .yomi && isFeedback) ? question.answer : nil,
                     targetReadings: (question.kind == .onkun && isFeedback) ? question.answer.components(separatedBy: "・") : nil,
                     blankFill: ((question.kind == .yoji || question.kind == .taigi) && isFeedback) ? question.answer : nil,
-                    highlight: question.kind == .bushu ? question.kanji : nil,
+                    highlight: question.kind.showsKanjiTile ? question.kanji : nil,
                     tappable: question.kind == .goji && session.phase == .answering,
                     selectedID: question.kind == .goji ? session.tappedUnitID : nil,
                     correctID: (question.kind == .goji && session.phase != .answering) ? session.wrongUnitID(in: units) : nil,
@@ -291,7 +291,7 @@ private struct QuestionScreen: View {
     }
 
     private var choiceGrid: some View {
-        let columns = (question.kind == .jukugo || question.kind == .onkun)
+        let columns = (question.kind == .jukugo || question.kind == .onkun || question.kind == .onkuntype)
             ? [GridItem(.flexible())]
             : [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
         return LazyVGrid(columns: columns, spacing: 12) {
@@ -308,9 +308,14 @@ private struct QuestionScreen: View {
         }
     }
 
+    /// ア〜オの説明つきで、1列に左寄せで並べる形
+    private var isListChoice: Bool {
+        question.kind == .jukugo || question.kind == .onkuntype
+    }
+
     /// 本番のマークシートと同じく、ア〜オの記号をつける形
     private var usesKanaMarks: Bool {
-        [.doukun, .bushu, .shikibetsu].contains(question.kind)
+        [.doukun, .bushu, .bushumei, .shikibetsu].contains(question.kind)
     }
 
     private func choiceLabel(_ choice: String, index: Int) -> some View {
@@ -325,7 +330,7 @@ private struct QuestionScreen: View {
                     .foregroundStyle(Ao.sky)
             }
             Text(question.label(for: choice))
-                .font(.system(size: question.kind == .jukugo ? 15 : (question.kind == .onkun || question.kind == .yojiimi ? 19 : 22),
+                .font(.system(size: (question.kind == .jukugo || question.kind == .onkuntype) ? 15 : (question.kind == .onkun || question.kind == .yojiimi ? 19 : 22),
                               weight: .bold, design: question.kind == .yomi ? .rounded : .default))
                 .multilineTextAlignment(.leading)
             if isAnswer {
@@ -335,8 +340,8 @@ private struct QuestionScreen: View {
             }
         }
         .foregroundStyle(isAnswer ? Ao.deep : (dimmed ? Ao.inkSoft.opacity(0.6) : Ao.ink))
-        .frame(maxWidth: .infinity, minHeight: question.kind == .jukugo ? 46 : 66,
-               alignment: question.kind == .jukugo ? .leading : .center)
+        .frame(maxWidth: .infinity, minHeight: isListChoice ? 46 : 66,
+               alignment: isListChoice ? .leading : .center)
         .padding(.horizontal, 14)
         .background(
             RoundedRectangle(cornerRadius: 18, style: .continuous)
@@ -417,8 +422,8 @@ private struct FeedbackPanel: View {
         switch question.kind {
         case .goji:
             return "\(question.wrong ?? "")→\(question.answer)"
-        case .jukugo:
-            return JukugoType.label(for: question.answer)
+        case .jukugo, .onkuntype:
+            return question.label(for: question.answer)
         default:
             return question.answer
         }

@@ -1,0 +1,488 @@
+# 9級の問題（追加分 b01）
+# 書き方は Content/README.md を参照
+
+id: g9-b01-001
+kind: yomi
+kanji: 刀
+q: {祖父|そふ}が{修学旅行|しゅうがくりょこう}で{買|か}った[[木刀]]は、いまでは{背中|せなか}をかく{道具|どうぐ}になっている。
+a: ぼくとう
+c: ぼくとう / もくとう / ぼくと / ほくとう
+en: The wooden sword Grandpa bought on a school trip now serves, with quiet dignity, as a back scratcher.
+note: 「木刀」は木でつくった刀。「刀」は「かたな」とも読む（竹刀・日本刀）。
+
+id: g9-b01-002
+kind: kaki
+kanji: 工
+q: {弟|おとうと}は{夏休|なつやす}みの[[コウサク]]で、カエル{専用|せんよう}の{小|ちい}さなベンチを{作|つく}った。
+a: 工作
+c: 工作 / 公作 / 工昨 / 校作
+en: For his summer craft project, my little brother built a tiny bench reserved exclusively for frogs.
+note: 「工作」は、紙や木などで物をつくること。「工」は「大工」「工場」にも使う。
+
+id: g9-b01-003
+kind: yomi
+kanji: 才
+q: {近所|きんじょ}のカラスは、{洗濯|せんたく}ばさみを{一列|いちれつ}にきれいに{並|なら}べる[[天才]]だ。
+a: てんさい
+c: てんさい / てんざい / でんさい / てんさ
+en: The neighborhood crow is a genius at lining up clothespins in one immaculate row.
+note: 「天才」は、生まれつきとてもすぐれた力をもつ人。「才」は「サイ」と読む（才能）。
+
+id: g9-b01-004
+kind: kaki
+kanji: 万
+q: {金魚|きんぎょ}の{名前|なまえ}は「[[ヒャクマン]]{円|えん}」だが、{本人|ほんにん}はあまり{気|き}にしていない。
+a: 百万
+c: 百万 / 白万 / 百力 / 日万
+en: The goldfish is named "One Million Yen," though the goldfish itself seems largely unbothered.
+note: 「百万」は一万の百倍。「万」は「マン・バン」と読む（万一・万国）。
+
+id: g9-b01-005
+kind: okuri
+kanji: 丸
+q: {校長先生|こうちょうせんせい}は、{朝礼|ちょうれい}の{話|はなし}が{長|なが}くなるほど、{背中|せなか}がだんだん[[マルク]]なっていく。
+a: 丸く
+c: 丸く / 丸るく / 丸まるく / 丸くく
+en: The longer the principal's morning speech runs, the rounder the principal's back gradually becomes.
+note: 「丸い」の送りがなは「い」。「丸く」「丸める」も同じように送る。
+
+id: g9-b01-006
+kind: yomi
+kanji: 弓
+q: {青|あお}オニは[[弓]]の{名人|めいじん}だが、{矢|や}が{的|まと}に{当|あ}たるとなぜか{的|まと}に{謝|あやま}る。
+a: ゆみ
+c: ゆみ / ゆび / ゆめ / いみ
+en: Ao-Oni is a master of the bow, yet for some reason apologizes to the target every time an arrow hits it.
+note: 「弓」は矢をとばす道具。「弓矢」「弓道」にも使う。
+
+id: g9-b01-007
+kind: okuri
+kanji: 少
+q: {今年|ことし}の{雪|ゆき}だるまは、{去年|きょねん}より{目|め}の{数|かず}が{一|ひと}つ[[スクナイ]]。
+a: 少ない
+c: 少ない / 少い / 少さない / 少なない
+en: This year's snowman has one fewer eye than last year's.
+note: 「少ない」は「ない」まで送る。「少し」は「し」だけを送る。
+
+id: g9-b01-008
+kind: okuri
+kanji: 太
+q: {校長先生|こうちょうせんせい}の{声|こえ}は、{朝|あさ}の{八時|はちじ}だけ{急|きゅう}に[[フトイ]]。
+a: 太い
+c: 太い / 太とい / 太るい / 太いい
+en: The principal's voice becomes abruptly deep, but only at eight in the morning.
+note: 「太い」の送りがなは「い」。音読みは「タイ・タ」（太陽・丸太）。
+
+id: g9-b01-009
+kind: kaki
+kanji: 切
+q: {弟|おとうと}は、{道|みち}で{拾|ひろ}った{石|いし}に{名前|なまえ}をつけて[[タイセツ]]に{育|そだ}てている。
+a: 大切
+c: 大切 / 太切 / 大刀 / 犬切
+en: My little brother has named a stone he picked up on the road and is raising it with great care.
+note: 「大切」は、とても大事にするようす。「切」は「きる」とも読む。
+
+id: g9-b01-010
+kind: yomi
+kanji: 牛
+q: {祖父|そふ}の{牧場|ぼくじょう}の[[子牛]]は、{祖父|そふ}より{先|さき}に{朝|あさ}のニュースを{見|み}ている。
+a: こうし
+c: こうし / こうじ / こぎゅう / しぎゅう
+en: The calf on Grandpa's farm watches the morning news before Grandpa does.
+note: 「子牛」は牛の子ども。「牛」は「うし・ギュウ」と読む（牛乳）。
+
+id: g9-b01-011
+kind: doukun
+kanji: 心
+q: {校長先生|こうちょうせんせい}は、{運動場|うんどうじょう}の{中|ちゅう}[[シン]]で{一人|ひとり}だけ{盆踊|ぼんおど}りを{練習|れんしゅう}していた。
+a: 心
+c: 心 / 新 / 親 / 森
+en: The principal was practicing the Bon dance alone, in the very center of the schoolyard.
+note: 「中心」は、まんなか。「新」は「新しい」、「親」は「親子」、「森」は「森林」に使う。
+
+id: g9-b01-012
+kind: yomi
+kanji: 今
+q: [[今朝]]、{庭|にわ}のカエルが{玄関|げんかん}の{前|まえ}で{新聞|しんぶん}を{待|ま}っていた。
+a: けさ
+c: けさ / いまあさ / こんあさ / けいさ
+en: This morning, the frog from the garden was waiting by the front door for the newspaper.
+note: 「今朝」は、きょうの朝。2字まとめて「けさ」と読むとくべつな読み方。
+
+id: g9-b01-013
+kind: okuri
+kanji: 止
+q: {祖父|そふ}の{柱時計|はしらどけい}は、{祖父|そふ}がくしゃみをすると{必|かなら}ず[[トマル]]。
+a: 止まる
+c: 止まる / 止とまる / 止まるる / 止ま
+en: Grandpa's wall clock stops without fail whenever Grandpa sneezes.
+note: 「止まる」は「まる」まで送る。「止める」「止む」も同じ字。
+
+id: g9-b01-014
+kind: yomi
+kanji: 元
+q: {弟|おとうと}が{育|そだ}てているサボテンは、{話|はな}しかけると{少|すこ}しだけ[[元気]]になる{気|き}がする。
+a: げんき
+c: げんき / がんき / もとき / けんき
+en: The cactus my little brother is raising seems to perk up slightly whenever it is spoken to.
+note: 「元気」は、体や心が生き生きしているようす。「元」は「もと・ガン」とも読む（元日）。
+
+id: g9-b01-015
+kind: yomi
+kanji: 戸
+q: {台風|たいふう}の{夜|よる}、{祖母|そぼ}は[[雨戸]]を{閉|し}めながら{演歌|えんか}を{熱唱|ねっしょう}していた。
+a: あまど
+c: あまど / あめど / うこ / あまと
+en: On the night of the typhoon, Grandma belted out ballads while closing the storm shutters.
+note: 「雨戸」は、雨や風をふせぐために窓の外にたてる戸。「戸」は「と・コ」と読む（戸外）。
+
+id: g9-b01-016
+kind: doukun
+kanji: 公
+q: {日曜日|にちようび}の[[コウ]]{園|えん}で、カラスたちが{輪|わ}になって{会議|かいぎ}をしていた。
+a: 公
+c: 公 / 工 / 広 / 光
+en: In the park on Sunday, the crows were holding a meeting in a circle.
+note: 「公園」は、みんなが遊んだり休んだりできる場所。「工」は「工作」、「広」は「広場」、「光」は「日光」に使う。
+
+id: g9-b01-017
+kind: okuri
+kanji: 引
+q: {弟|おとうと}は{定規|じょうぎ}で{線|せん}を[[ヒイテ]]、ノート{一冊|いっさつ}をまっすぐな{線|せん}だけでうめた。
+a: 引いて
+c: 引いて / 引て / 引ひいて / 引いいて
+en: With a ruler, my little brother drew lines until he had filled an entire notebook with nothing but straight ones.
+note: 「引く」は「く」を送る。「引いて」「引かない」と形がかわっても「引」のあとから送る。
+
+id: g9-b01-018
+kind: okuri
+kanji: 分
+q: {兄|あに}は、{一|ひと}つのドーナツを{家族|かぞく}{六人|ろくにん}とカエルで[[ワケル]]{方法|ほうほう}を{考|かんが}えている。
+a: 分ける
+c: 分ける / 分る / 分かける / 分けるる
+en: My older brother is devising a way to divide a single doughnut among six family members and a frog.
+note: 「分ける」は「ける」まで送る。音読みは「ブン・フン・ブ」（半分・十分）。
+
+id: g9-b01-019
+kind: kaki
+kanji: 父
+q: {金魚|きんぎょ}の[[チチオヤ]]がどれなのか、{水槽|すいそう}の{中|なか}のだれも{知|し}らない。
+a: 父親
+c: 父親 / 交親 / 父新 / 文親
+en: No one in the tank knows which goldfish is the father.
+note: 「父親」は、父のこと。「父」は「フ」とも読む（父母）。
+
+id: g9-b01-020
+kind: doukun
+kanji: 午
+q: {正|しょう}[[ゴ]]になると、{祖父|そふ}の{家|いえ}のニワトリが{一回|いっかい}だけ{鳴|な}く。
+a: 午
+c: 午 / 後 / 五 / 語
+en: At precisely noon, the chicken at Grandpa's house crows exactly once.
+note: 「正午」は、昼の十二時。「午前」「午後」の「午」も同じ字。
+
+id: g9-b01-021
+kind: yomi
+kanji: 方
+q: [[夕方]]になると、{青|あお}オニは{電柱|でんちゅう}に{向|む}かって「おつかれさま」と{言|い}う。
+a: ゆうがた
+c: ゆうがた / ゆうほう / ゆうかた / ゆがた
+en: Each evening, Ao-Oni turns to the utility pole and says, "Thank you for your hard work today."
+note: 「夕方」は、日がしずむころ。「方」は「ホウ・かた」と読む（方角・読み方）。
+
+id: g9-b01-022
+kind: kaki
+kanji: 内
+q: {校長先生|こうちょうせんせい}は、[[コウナイ]]の{池|いけ}にいるカエル{全員|ぜんいん}の{名前|なまえ}を{覚|おぼ}えている。
+a: 校内
+c: 校内 / 校肉 / 交内 / 公内
+en: The principal knows the name of every single frog in the pond on school grounds.
+note: 「校内」は学校の中。「内」は「うち・ナイ」と読む（内側・家内）。
+
+id: g9-b01-023
+kind: yomi
+kanji: 毛
+q: {祖母|そぼ}は、{金魚|きんぎょ}のために[[毛糸]]で{小|ちい}さなマフラーを{編|あ}んでいる。
+a: けいと
+c: けいと / もうし / けいし / けいど
+en: Grandma is knitting a tiny scarf out of yarn for the goldfish.
+note: 「毛糸」は、羊などの毛をよった糸。「毛」は「モウ」とも読む（羊毛）。
+
+id: g9-b01-024
+kind: kaki
+kanji: 友
+q: {青|あお}オニのいちばんの[[ユウジン]]は、{駅前|えきまえ}の{信号機|しんごうき}だ。
+a: 友人
+c: 友人 / 反人 / 友入 / 支人
+en: Ao-Oni's closest friend is the traffic light in front of the station.
+note: 「友人」は友だちのこと。「友」は「とも」とも読む（友好）。
+
+id: g9-b01-025
+kind: yomi
+kanji: 北
+q: [[北風]]がふく{日|ひ}は、{校長先生|こうちょうせんせい}の{話|はなし}が{少|すこ}しだけ{短|みじか}くなる。
+a: きたかぜ
+c: きたかぜ / きたかせ / ほっかぜ / きたふう
+en: On days when the north wind blows, the principal's speech becomes slightly shorter.
+note: 「北風」は北からふく冷たい風。「北」は「ホク」とも読む（南北）。
+
+id: g9-b01-026
+kind: doukun
+kanji: 市
+q: {金魚|きんぎょ}すくいの{屋台|やたい}には、なぜか[[シ]]{長|ちょう}さんが{毎年|まいとし}いちばんに{並|なら}ぶ。
+a: 市
+c: 市 / 糸 / 紙 / 思
+en: For some reason, the mayor is first in line at the goldfish-scooping stall every year.
+note: 「市長」は市のいちばん上の役の人。「糸」は「毛糸」、「紙」は「手紙」、「思」は「思う」に使う。
+
+id: g9-b01-027
+kind: okuri
+kanji: 広
+q: {祖父|そふ}の{家|いえ}の{庭|にわ}は、カエルが{運動会|うんどうかい}を{開|ひら}けるほど[[ヒロイ]]。
+a: 広い
+c: 広い / 広ろい / 広いい / 広ひろい
+en: Grandpa's garden is spacious enough for the frogs to hold a sports day.
+note: 「広い」の送りがなは「い」。音読みは「コウ」（広大）。
+
+id: g9-b01-028
+kind: yomi
+kanji: 用
+q: {祖父|そふ}は[[用心]]のため、よく{晴|は}れた{日|ひ}にも{傘|かさ}を{三本|さんぼん}{持|も}って{出|で}かける。
+a: ようじん
+c: ようじん / ようしん / もちいじん / ようこころ
+en: As a precaution, Grandpa heads out with three umbrellas even on perfectly clear days.
+note: 「用心」は、悪いことが起きないように気をつけること。「用」は「もちいる」とも読む。
+
+id: g9-b01-029
+kind: kaki
+kanji: 兄
+q: {金魚|きんぎょ}の[[キョウダイ]]は、えさの{時間|じかん}だけ{仲|なか}が{悪|わる}くなる。
+a: 兄弟
+c: 兄弟 / 兄第 / 元弟 / 兄台
+en: The goldfish siblings fall out with each other only at feeding time.
+note: 「兄弟」は、兄と弟のこと。「兄」は「あに」とも読む。
+
+id: g9-b01-030
+kind: yomi
+kanji: 矢
+q: {祖母|そぼ}の{家|いえ}のトイレには、{天井|てんじょう}を{指|さ}す[[矢]]じるしがかいてある。
+a: や
+c: や / よ / ゆ / ち
+en: In Grandma's bathroom, someone has drawn an arrow pointing straight at the ceiling.
+note: 「矢」は弓でとばすもの。「矢じるし」は「矢印」とも書く。
+
+id: g9-b01-031
+kind: doukun
+kanji: 台
+q: {弟|おとうと}は、{踏|ふ}み[[ダイ]]に{乗|の}って{金魚|きんぎょ}と{目|め}の{高|たか}さをそろえて{話|はな}している。
+a: 台
+c: 台 / 大 / 代 / 題
+en: Standing on a step stool, my little brother converses with the goldfish at eye level.
+note: 「踏み台」は、高いところに手をとどかせるための台。「大」は「大小」、「代」は「時代」、「題」は「題名」に使う。
+
+id: g9-b01-032
+kind: okuri
+kanji: 古
+q: {祖父|そふ}は、{新|あたら}しいくつより[[フルイ]]くつのほうが{速|はや}く{走|はし}れると{信|しん}じている。
+a: 古い
+c: 古い / 古るい / 古ふるい / 古かい
+en: Grandpa firmly believes he runs faster in old shoes than in new ones.
+note: 「古い」の送りがなは「い」。音読みは「コ」（古代）。
+
+id: g9-b01-033
+kind: kaki
+kanji: 半
+q: {弟|おとうと}はケーキを[[ハンブン]]に{切|き}って、{大|おお}きいほうをカエルにあげた。
+a: 半分
+c: 半分 / 半文 / 羊分 / 平分
+en: My little brother cut the cake in half and gave the larger piece to the frog.
+note: 「半分」は、二つに分けた一つ。「半」は「ハン」と読む（半日）。
+
+id: g9-b01-034
+kind: yomi
+kanji: 冬
+q: [[冬空]]の{下|した}、{青|あお}オニは{雪|ゆき}だるまに{自分|じぶん}のマフラーを{貸|か}してあげた。
+a: ふゆぞら
+c: ふゆぞら / ふゆそら / とうくう / ふゆから
+en: Beneath the winter sky, Ao-Oni lent the snowman a scarf.
+note: 「冬空」は冬の空。「冬」は「トウ」とも読む（冬季）。
+
+id: g9-b01-035
+kind: yomi
+kanji: 外
+q: {近所|きんじょ}の{金魚|きんぎょ}は、[[外国]]{語|ご}で{話|はな}しかけるとよく{泳|およ}ぐ。
+a: がいこく
+c: がいこく / そとこく / がいごく / げこく
+en: The neighbor's goldfish swims more briskly when addressed in a foreign language.
+note: 「外国」は自分の国でないよその国。「外」は「そと・ほか」とも読む。
+
+id: g9-b01-036
+kind: kaki
+kanji: 母
+q: {校長先生|こうちょうせんせい}の[[ボコウ]]は、この{学校|がっこう}のとなりの{池|いけ}だったらしい。
+a: 母校
+c: 母校 / 毎校 / 母交 / 母高
+en: The principal's alma mater, it seems, was the pond next to this school.
+note: 「母校」は自分が卒業した学校。「母」は「はは・ボ」と読む（父母）。
+
+id: g9-b01-037
+kind: okuri
+kanji: 合
+q: {父|ちち}のネクタイは、なぜか{毎日|まいにち}{金魚|きんぎょ}の{色|いろ}とぴったり[[アッテ]]いる。
+a: 合って
+c: 合って / 合て / 合あって / 合っって
+en: For some reason, Dad's necktie perfectly matches the color of the goldfish every single day.
+note: 「合う」は「う」を送る。「合って」の「っ」も送りがな。音読みは「ゴウ・ガッ」（試合・合同）。
+
+id: g9-b01-038
+kind: okuri
+kanji: 同
+q: {祖母|そぼ}は、{毎朝|まいあさ}[[オナジ]]カラスに「おはよう」とあいさつされている。
+a: 同じ
+c: 同じ / 同なじ / 同おなじ / 同し
+en: Every morning, Grandma is greeted with a "good morning" by the very same crow.
+note: 「同じ」は「じ」だけを送る。音読みは「ドウ」（同時）。
+
+id: g9-b01-039
+kind: okuri
+kanji: 行
+q: {青|あお}オニは、{毎朝|まいあさ}{電柱|でんちゅう}の{前|まえ}でラジオ{体操|たいそう}を[[オコナウ]]。
+a: 行う
+c: 行う / 行こなう / 行おこなう / 行うう
+en: Every morning, Ao-Oni performs radio calisthenics in front of a utility pole.
+note: 「行う」は「う」だけを送る。「行く（いく）」と区別する。音読みは「コウ・ギョウ」。
+
+id: g9-b01-040
+kind: okuri
+kanji: 多
+q: {祖父|そふ}の{冷蔵庫|れいぞうこ}の{中|なか}は、{食|た}べ{物|もの}よりカエルの{置物|おきもの}のほうが[[オオイ]]。
+a: 多い
+c: 多い / 多おい / 多いい / 多かい
+en: Grandpa's refrigerator contains more frog figurines than actual food.
+note: 「多い」の送りがなは「い」。音読みは「タ」（多数）。
+
+id: g9-b01-041
+kind: kaki
+kanji: 池
+q: {弟|おとうと}は、{動|うご}かなくなったカエルのおもちゃに{新|あたら}しい[[デンチ]]を{入|い}れて{拍手|はくしゅ}した。
+a: 電池
+c: 電池 / 電地 / 雷池 / 電他
+en: My little brother put a fresh battery in his motionless toy frog and gave it a round of applause.
+note: 「電池」は電気をためて出すもの。「池」は「いけ・チ」と読む。
+
+id: g9-b01-042
+kind: yomi
+kanji: 米
+q: {祖父|そふ}は[[新米]]を{炊|た}くと、{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}に{見|み}せてから{食|た}べる。
+a: しんまい
+c: しんまい / しんべい / しんごめ / あらまい
+en: Whenever Grandpa cooks the new season's rice, he shows the first bite to the goldfish before eating it.
+note: 「新米」は、その年にとれた米。「米」は「こめ・ベイ・マイ」と読む。
+
+id: g9-b01-043
+kind: kaki
+kanji: 毎
+q: {祖母|そぼ}は[[マイアサ]]、{庭|にわ}の{石|いし}に{天気予報|てんきよほう}を{読|よ}み{聞|き}かせている。
+a: 毎朝
+c: 毎朝 / 母朝 / 毎期 / 海朝
+en: Every morning, Grandma reads the weather forecast aloud to a stone in the garden.
+note: 「毎朝」は、朝ごと。「毎日」「毎年」の「毎」も同じ字。
+
+id: g9-b01-044
+kind: yomi
+kanji: 肉
+q: {金魚|きんぎょ}は、{祖母|そぼ}が[[牛肉]]を{焼|や}くにおいがすると、なぜか{水草|みずくさ}のかげにかくれる。
+a: ぎゅうにく
+c: ぎゅうにく / うしにく / ぎゅにく / ぎゅうじく
+en: Whenever Grandma grills beef, the goldfish inexplicably hides behind the water plants.
+note: 「牛肉」は牛の肉。「肉」は「ニク」と読む（肉食）。
+
+id: g9-b01-045
+kind: yomi
+kanji: 寺
+q: {山|やま}の[[寺]]の{鐘|かね}は、カラスが{来|く}ると{少|すこ}しだけ{小|ちい}さく{鳴|な}る。
+a: てら
+c: てら / たら / てか / とら
+en: The bell of the temple on the mountain rings a little more softly whenever the crows come.
+note: 「寺」は、お坊さんがいて仏をまつるところ。「寺」は「ジ」とも読む（寺院）。
+
+id: g9-b01-046
+kind: kaki
+kanji: 自
+q: {弟|おとうと}は、{鏡|かがみ}にうつった[[ジブン]]にじゃんけんで{負|ま}けたと{言|い}いはっている。
+a: 自分
+c: 自分 / 目分 / 白分 / 自文
+en: My little brother insists he lost at rock-paper-scissors to his own reflection in the mirror.
+note: 「自分」は、その人自身。「自」は「ジ・シ」と読む（自然）。
+
+id: g9-b01-047
+kind: kaki
+kanji: 色
+q: {祖父|そふ}は、{金魚|きんぎょ}の{水槽|すいそう}にだけ[[キイロ]]のカーテンをつけている。
+a: 黄色
+c: 黄色 / 黄包 / 横色 / 黄角
+en: Grandpa has hung yellow curtains on the goldfish tank, and nowhere else.
+note: 「黄色」は、たまごの黄身のような色。「色」は「いろ・ショク・シキ」と読む。
+
+id: g9-b01-048
+kind: doukun
+kanji: 西
+q: {祖父|そふ}は[[セイ]]{洋|よう}{風|ふう}のおじぎを{覚|おぼ}えて、{毎朝|まいあさ}カラスにだけ{見|み}せている。
+a: 西
+c: 西 / 星 / 晴 / 声
+en: Grandpa has learned a Western-style bow, and performs it each morning exclusively for the crows.
+note: 「西洋」は、ヨーロッパやアメリカのこと。「星」は「星座」、「晴」は「晴天」、「声」は「音声」に使う。
+
+id: g9-b01-049
+kind: doukun
+kanji: 地
+q: {青|あお}オニは、{近所|きんじょ}のコンビニまで{行|い}くのにも[[チ]]{図|ず}を{三枚|さんまい}{持|も}っていく。
+a: 地
+c: 地 / 池 / 知 / 治
+en: Ao-Oni brings three maps even for a trip to the convenience store around the corner.
+note: 「地図」は、土地のようすを図にあらわしたもの。「池」は「電池」、「知」は「知人」、「治」は「政治」に使う。
+
+id: g9-b01-050
+kind: doukun
+kanji: 当
+q: {弟|おとうと}は「カエルと{話|はな}せるのは{本|ほん}[[トウ]]だ」と{言|い}って、{今日|きょう}も{池|いけ}の{前|まえ}に{座|すわ}っている。
+a: 当
+c: 当 / 東 / 冬 / 答
+en: "It's true, I can talk to frogs," says my little brother, seated once again in front of the pond today.
+note: 「本当」は、うそでないこと。「東」は「東西」、「冬」は「冬季」、「答」は「回答」に使う。
+
+id: g9-b01-051
+kind: okuri
+kanji: 考
+q: {青|あお}オニは、{晩|ばん}ごはんのメニューを{三日前|みっかまえ}から[[カンガエル]]。
+a: 考える
+c: 考える / 考がえる / 考る / 考んがえる
+en: Ao-Oni begins contemplating the dinner menu three days in advance.
+note: 「考える」は「える」を送る。音読みは「コウ」（思考）。
+
+id: g9-b01-052
+kind: okuri
+kanji: 光
+q: {金魚|きんぎょ}のうろこは、{校長先生|こうちょうせんせい}にほめられると{少|すこ}しだけ[[ヒカル]]。
+a: 光る
+c: 光る / 光かる / 光ひかる / 光るる
+en: The goldfish's scales shimmer ever so slightly whenever the principal compliments them.
+note: 「光る」は「る」だけを送る。音読みは「コウ」（日光）。
+
+id: g9-b01-053
+kind: doukun
+kanji: 会
+q: {祖母|そぼ}とカラスの[[カイ]]{話|わ}は、だいたい{天気|てんき}の{話|はなし}で{終|お}わる。
+a: 会
+c: 会 / 回 / 海 / 界
+en: Conversations between Grandma and the crow usually end up being about the weather.
+note: 「会話」は、話をしあうこと。「回」は「回数」、「海」は「海岸」、「界」は「世界」に使う。
+
+id: g9-b01-054
+kind: doukun
+kanji: 交
+q: {近所|きんじょ}の[[コウ]]{番|ばん}のおまわりさんは、{迷子|まいご}のカメにもていねいに{名前|なまえ}を{聞|き}く。
+a: 交
+c: 交 / 校 / 高 / 考
+en: The officer at the neighborhood police box politely asks even a lost turtle for its name.
+note: 「交番」は、おまわりさんがいる小さな建物。「校」は「学校」、「高」は「高校」、「考」は「思考」に使う。

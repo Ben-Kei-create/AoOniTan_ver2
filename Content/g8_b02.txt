@@ -1,0 +1,462 @@
+# 8級の問題（追加分 b02）
+# 書き方は Content/README.md を参照
+
+id: g8-b02-001
+kind: yomi
+kanji: 県
+q: {青|あお}オニは[[県道]]のわきで、カタツムリの{行列|ぎょうれつ}が{通|とお}りすぎるのを{三時間|さんじかん}{待|ま}った。
+a: けんどう
+c: けんどう / げんどう / けんとう / けんみち
+en: By the side of the prefectural road, Ao-Oni waited three hours for a procession of snails to pass.
+note: 「県道」は、県がつくって管理している道路。「県」の音読みは「ケン」（県庁・県立）。
+
+id: g8-b02-002
+kind: bushu
+kanji: 庫
+q: {冷蔵庫|れいぞうこ}を{開|あ}けると、なぜか{祖父|そふ}の{帽子|ぼうし}がきちんと{冷|ひ}やしてあった。
+a: 广
+c: 广 / 車 / 厂 / 亠
+en: Upon opening the refrigerator, one found Grandpa's hat, for some reason, neatly chilled.
+note: 「庫」の部首は「广（まだれ）」。「店」「庭」「広」も同じ部首。
+
+id: g8-b02-003
+kind: yomi
+kanji: 湖
+q: {金魚|きんぎょ}は「{夏休|なつやす}みには[[湖]]を{見|み}に{行|い}きたい」と、{水槽|すいそう}の{中|なか}から{毎日|まいにち}うったえてくる。
+a: みずうみ
+c: みずうみ / いずみ / みなと / いけ
+en: Every day, from inside its tank, the goldfish pleads to be taken to see a lake over the summer holidays.
+note: 「湖」は、まわりを陸にかこまれた大きな池のようなところ。音読みは「コ」（湖水・湖面）。
+
+id: g8-b02-004
+kind: doukun
+kanji: 向
+q: {青|あお}オニはひどい{方|ほう}[[コウ]]{音痴|おんち}で、{自分|じぶん}の{家|いえ}の{玄関|げんかん}でもよく{迷|まよ}う。
+a: 向
+c: 向 / 行 / 光 / 公
+en: Ao-Oni has a dreadful sense of direction and often gets lost even in its own front hall.
+note: 「方向」は、むき・方角のこと。「向」は「むく・むかう」とも読む。
+
+id: g8-b02-005
+kind: okuri
+kanji: 幸
+q: {祖母|そぼ}は、{庭|にわ}のカエルにおじぎをされた{日|ひ}は、{一日中|いちにちじゅう}[[シアワセ]]な{気分|きぶん}なのだそうだ。
+a: 幸せ
+c: 幸せ / 幸わせ / 幸あわせ / 幸しあわせ
+en: On days when a frog in the garden bows to her, Grandma says she feels happy all day long.
+note: 「幸せ」の送りがなは「せ」。「幸い（さいわい）」と書くときは「い」を送る。音読みは「コウ」（幸運・幸福）。
+
+id: g8-b02-006
+kind: kaki
+kanji: 港
+q: {父|ちち}は[[クウコウ]]まで{行|い}って、{飛行機|ひこうき}ではなく{一羽|いちわ}のハトを{見送|みおく}った。
+a: 空港
+c: 空港 / 空航 / 空校 / 空工
+en: Dad went all the way to the airport to see off not an airplane, but a single pigeon.
+note: 「空港」は飛行機が発着するところ。「港」は「みなと」とも読む（港町）。
+
+id: g8-b02-007
+kind: yomi
+kanji: 号
+q: カエルの{親子|おやこ}は{横断歩道|おうだんほどう}で、[[信号]]が{青|あお}になってから{一礼|いちれい}して{渡|わた}る。
+a: しんごう
+c: しんごう / しんこう / ちんごう / しんごお
+en: At the crosswalk, the frog family waits for the signal to turn green, bows once, and then crosses.
+note: 「信号」は、色や光などで「進め」「止まれ」を知らせるもの。「号」の音読みは「ゴウ」（番号・記号）。
+
+id: g8-b02-008
+kind: yomi
+kanji: 根
+q: {毎朝|まいあさ}、{同|おな}じカラスが[[屋根]]の{上|うえ}で、{音楽|おんがく}もないのに{体操|たいそう}をしている。
+a: やね
+c: やね / やこん / おくね / いえね
+en: Every morning, the same crow does its exercises on the roof, though there is no music.
+note: 「屋根」は、家の上をおおうもの。「根」は「ね」と読み、音読みは「コン」（根気・大根）。
+
+id: g8-b02-009
+kind: doukun
+kanji: 祭
+q: {文化|ぶんか}[[サイ]]で{青|あお}オニのクラスはおばけやしきをやったが、いちばんこわがっていたのは{青|あお}オニだった。
+a: 祭
+c: 祭 / 西 / 細 / 才
+en: Ao-Oni's class ran a haunted house at the school festival, and the one most frightened was Ao-Oni.
+note: 「文化祭」は、学校で発表や展示をするお祭り。「祭」は「まつり」とも読む。
+
+id: g8-b02-010
+kind: yomi
+kanji: 皿
+q: {弟|おとうと}は[[小皿]]に{豆|まめ}を{一粒|ひとつぶ}だけのせて、「{本日|ほんじつ}のごちそう」と{名|な}づけた。
+a: こざら
+c: こざら / こさら / しょうざら / おざら
+en: My little brother placed a single bean on a small plate and christened it "Today's Feast."
+note: 「小皿」は小さな皿。「皿」は「さら」と読み、前にことばがつくと「ざら」とにごる（大皿・灰皿）。
+
+id: g8-b02-011
+kind: kaki
+kanji: 仕
+q: {父|ちち}の[[シゴト]]は、{夜|よる}になると{金魚|きんぎょ}に{絵本|えほん}を{読|よ}み{聞|き}かせることだと、{弟|おとうと}は{信|しん}じている。
+a: 仕事
+c: 仕事 / 使事 / 仕言 / 士事
+en: My little brother is convinced that Dad's job is reading picture books aloud to the goldfish at night.
+note: 「仕事」は、はたらいてすること。「仕」は「つかえる」の意味（仕える）。
+
+id: g8-b02-012
+kind: yomi
+kanji: 死
+q: {兄|あに}は{坂道|さかみち}を{転|ころ}がっていくおにぎりを、[[必死]]で{追|お}いかけて{隣町|となりまち}まで{行|い}った。
+a: ひっし
+c: ひっし / ひつし / ひし / ひっじ
+en: My big brother chased a rice ball rolling down the hill with all his might, all the way to the next town.
+note: 「必死」は、ありったけの力を出してがんばるようす。
+
+id: g8-b02-013
+kind: okuri
+kanji: 使
+q: カラスは{公園|こうえん}の{水飲|みずの}み{場|ば}を、{人間|にんげん}よりもずっと{上手|じょうず}に[[ツカウ]]。
+a: 使う
+c: 使う / 使かう / 使つかう / 使うう
+en: The crow uses the drinking fountain in the park far more skillfully than any human.
+note: 「使う」の送りがなは「う」。音読みは「シ」（使用・天使）。
+
+id: g8-b02-014
+kind: okuri
+kanji: 始
+q: {青|あお}オニは{毎朝|まいあさ}、{窓|まど}の{外|そと}のカタツムリにあいさつをしてから{一日|いちにち}を[[ハジメル]]。
+a: 始める
+c: 始める / 始じめる / 始めめる / 始はじめる
+en: Each morning, Ao-Oni begins the day by greeting the snail outside the window.
+note: 「始める」の送りがなは「める」。「始まる」も同じく「まる」を送る。音読みは「シ」（開始・始発）。
+
+id: g8-b02-015
+kind: bushu
+kanji: 指
+q: {兄|あに}は、{逆立|さかだ}ちしたカエルを{指|ゆび}{一本|いっぽん}で{支|ささ}える{夢|ゆめ}を{見|み}たと、{朝|あさ}から{自慢|じまん}している。
+a: 扌
+c: 扌 / 日 / 匕 / 口
+en: Since this morning my brother has been boasting of a dream in which he held up a handstanding frog with a single finger.
+note: 「指」の部首は左の「扌（てへん）」。「持」「拾」も同じ部首。
+
+id: g8-b02-016
+kind: yomi
+kanji: 歯
+q: {祖父|そふ}の{柱時計|はしらどけい}は[[歯車]]が{一|ひと}つ{足|た}りないので、{一時間|いちじかん}に{五十分|ごじっぷん}しか{進|すす}まない。
+a: はぐるま
+c: はぐるま / はくるま / しぐるま / ばぐるま
+en: Grandpa's wall clock is missing one gear, so it advances only fifty minutes every hour.
+note: 「歯車」は、まわりに歯のようなぎざぎざがついた車。「歯」の音読みは「シ」（歯科）。
+
+id: g8-b02-017
+kind: kaki
+kanji: 詩
+q: {金魚|きんぎょ}がずっと{口|くち}をぱくぱくさせているので、{弟|おとうと}はあの{金魚|きんぎょ}を[[シジン]]だと{思|おも}っている。
+a: 詩人
+c: 詩人 / 誌人 / 時人 / 試人
+en: Because the goldfish keeps opening and closing its mouth, my little brother believes it is a poet.
+note: 「詩人」は詩をつくる人。「詩」は、ことばのひびきや思いを短くあらわした文。
+
+id: g8-b02-018
+kind: yomi
+kanji: 次
+q: {兄|あに}の{日記帳|にっきちょう}は{三|さん}ページしか{書|か}いていないのに、りっぱな[[目次]]がついている。
+a: もくじ
+c: もくじ / めじ / もくつぎ / めつぎ
+en: My brother's diary has only three pages written in it, yet it comes with a splendid table of contents.
+note: 「目次」は、本の中身の見出しを順にならべたもの。「次」は「つぎ」とも読む。
+
+id: g8-b02-019
+kind: yomi
+kanji: 事
+q: {校長先生|こうちょうせんせい}が{名前|なまえ}を{呼|よ}ぶと、{池|いけ}のカエルが{全員|ぜんいん}「はい」と[[返事]]をした。
+a: へんじ
+c: へんじ / へんごと / はんじ / へんし
+en: When the principal called the roll, every frog in the pond answered, "Present."
+note: 「返事」は、呼ばれたりたずねられたりしてこたえること。「事」は「こと」とも読む。
+
+id: g8-b02-020
+kind: yomi
+kanji: 持
+q: {遠足|えんそく}の{日|ひ}、{弟|おとうと}はおやつではなく{自分|じぶん}の{枕|まくら}を[[持参]]した。
+a: じさん
+c: じさん / じざん / もちさん / ちさん
+en: On the day of the school outing, my little brother brought along not snacks but his own pillow.
+note: 「持参」は、品物を持って行くこと。「持」は「もつ」とも読む。
+
+id: g8-b02-021
+kind: doukun
+kanji: 式
+q: {入学|にゅうがく}[[シキ]]で、{新入生|しんにゅうせい}よりもずっと{緊張|きんちょう}していたのは{校長先生|こうちょうせんせい}だった。
+a: 式
+c: 式 / 色 / 識 / 織
+en: At the entrance ceremony, the one far more nervous than any new student was the principal.
+note: 「入学式」は、入学をいわう会。「式」は、決まったやり方でおこなう行事（卒業式・結婚式）。
+
+id: g8-b02-022
+kind: yomi
+kanji: 実
+q: リスは{秋|あき}に{木|き}の[[実]]を{三百個|さんびゃっこ}も{埋|う}めたが、どこに{埋|う}めたか{全部|ぜんぶ}{忘|わす}れた。
+a: み
+c: み / じつ / たね / か
+en: Over the autumn the squirrel buried three hundred nuts, and forgot where every last one of them was.
+note: 「木の実」は木になる実。「実」の音読みは「ジツ」（事実・実力）。
+
+id: g8-b02-023
+kind: kaki
+kanji: 写
+q: {祖父|そふ}は{毎年|まいとし}、{同|おな}じカタツムリと{並|なら}んで{記念|きねん}[[シャシン]]をとっている。
+a: 写真
+c: 写真 / 写心 / 車真 / 社真
+en: Every year, Grandpa poses for a commemorative photograph side by side with the same snail.
+note: 「写真」は、カメラでうつしとった絵。「写」は「うつす」とも読む。
+
+id: g8-b02-024
+kind: kaki
+kanji: 者
+q: {弟|おとうと}は{大|おお}きくなったら、カエル{専門|せんもん}のお[[イシャ]]さんになりたいそうだ。
+a: 医者
+c: 医者 / 医社 / 医車 / 意者
+en: My little brother says that when he grows up, he wishes to become a doctor who treats only frogs.
+note: 「医者」は病気やけがを治す人。「者」は「もの」とも読み、人をあらわす（学者・作者）。
+
+id: g8-b02-025
+kind: kaki
+kanji: 主
+q: {兄|あに}の{書|か}いた{物語|ものがたり}は、[[シュジンコウ]]が{最後|さいご}まで{布団|ふとん}から{出|で}てこない。
+a: 主人公
+c: 主人公 / 主人工 / 守人公 / 手人公
+en: In the story my brother wrote, the protagonist never once emerges from the futon.
+note: 「主人公」は、物語の中心になる人物。「主」は「ぬし・おも」とも読む。
+
+id: g8-b02-026
+kind: kaki
+kanji: 守
+q: {青|あお}オニが[[ルス]]の{間|あいだ}、{家|いえ}の{番|ばん}をしていたのは{庭|にわ}のカエルだった。
+a: 留守
+c: 留守 / 留主 / 留首 / 流守
+en: While Ao-Oni was away, it was the frog from the garden that kept watch over the house.
+note: 「留守」は、家をあけて出かけていること。「守」は「まもる」とも読む。
+
+id: g8-b02-027
+kind: yomi
+kanji: 取
+q: {祖父|そふ}は{金魚|きんぎょ}と{目|め}が{合|あ}うたびに、{帽子|ぼうし}を[[取って]]ていねいにあいさつする。
+a: とって
+c: とって / しゅって / ひって / うって
+en: Whenever Grandpa's eyes meet the goldfish's, he removes his hat and greets it courteously.
+note: 「取る」は、手にもつ・身につけていたものをはずすこと。音読みは「シュ」（取材）。
+
+id: g8-b02-028
+kind: bushu
+kanji: 酒
+q: {祖父|そふ}は{甘酒|あまざけ}を{飲|の}むと、なぜか{金魚|きんぎょ}に{敬語|けいご}で{話|はな}しかける。
+a: 酉
+c: 酉 / 氵 / 西 / 一
+en: Whenever Grandpa drinks amazake, for some reason he addresses the goldfish in honorific language.
+note: 「酒」の部首は右の「酉（とりへん）」。左の「氵」ではないので注意。甘酒は、米からつくるあまい飲み物。
+
+id: g8-b02-029
+kind: taigi
+kanji: 受
+given: 送信
+relation: 反対
+q: {祖父|そふ}が{夜空|よぞら}に{送信|そうしん}した「おやすみ」を、なぜか{隣|となり}の{家|いえ}のカラスが[[□信]]したらしい。
+a: 受
+c: 受 / 手 / 主 / 守
+en: The "good night" that Grandpa transmitted to the night sky was apparently received by the crow next door.
+note: 「送信（おくる）」の反対は「受信（うける）」。「受」は「うける」とも読む。
+
+id: g8-b02-030
+kind: yomi
+kanji: 州
+q: {渡|わた}り{鳥|どり}のカモは、[[本州]]の{地図|ちず}を{逆|さか}さまに{持|も}ったまま{飛|と}んでいった。
+a: ほんしゅう
+c: ほんしゅう / ほんしゅ / ほんす / もとしゅう
+en: The migrating duck flew off still holding its map of Honshu upside down.
+note: 「本州」は、日本でいちばん大きな島。「州」は「九州」のように、大きな地方をあらわす。
+
+id: g8-b02-031
+kind: okuri
+kanji: 拾
+q: カラスは{公園|こうえん}に{落|お}ちているボタンを[[ヒロウ]]のが{得意|とくい}で、もう{百個|ひゃっこ}も{持|も}っている。
+a: 拾う
+c: 拾う / 拾ろう / 拾ひろう / 拾うう
+en: The crow excels at picking up buttons dropped in the park, and already owns a hundred of them.
+note: 「拾う」の送りがなは「う」。音読みは「シュウ」（拾得）。
+
+id: g8-b02-032
+kind: taigi
+kanji: 終
+given: 始業
+relation: 反対
+q: {校長先生|こうちょうせんせい}は{始業|しぎょう}{式|しき}のあいさつが{長|なが}すぎて、そのまま[[□業]]{式|しき}のあいさつになった。
+a: 終
+c: 終 / 習 / 週 / 秋
+en: The principal's address at the opening ceremony ran so long that it became the address for the closing ceremony.
+note: 「始業（はじめる）」の反対は「終業（おわる）」。「終」は「おわる」とも読む。
+
+id: g8-b02-033
+kind: kaki
+kanji: 習
+q: {祖母|そぼ}は[[シュウジ]]の{時間|じかん}に、{半紙|はんし}いっぱいに「どんぐり」とだけ{書|か}いた。
+a: 習字
+c: 習字 / 集字 / 週字 / 拾字
+en: During calligraphy class, Grandma filled an entire sheet with the single word "acorn."
+note: 「習字」は、筆で字を書く練習。「習」は「ならう」とも読む。
+
+id: g8-b02-034
+kind: kaki
+kanji: 集
+q: {校長先生|こうちょうせんせい}が「{朝礼|ちょうれい}は{屋上|おくじょう}に[[シュウゴウ]]」と{言|い}ったら、カラスまで{来|き}てしまった。
+a: 集合
+c: 集合 / 拾合 / 週合 / 終合
+en: When the principal announced that morning assembly would gather on the rooftop, even the crows showed up.
+note: 「集合」は、一か所にあつまること。「集」は「あつまる・あつめる」とも読む。
+
+id: g8-b02-035
+kind: bushu
+kanji: 住
+q: カタツムリに{住所|じゅうしょ}をたずねると、{何|なに}も{言|い}わずに{背中|せなか}の{殻|から}を{見|み}せてくれた。
+a: 亻
+c: 亻 / 主 / 王 / 丶
+en: When asked for its address, the snail said nothing and simply showed the shell on its back.
+note: 「住」の部首は左の「亻（にんべん）」。「仕」「使」も同じ部首。
+
+id: g8-b02-036
+kind: taigi
+kanji: 重
+given: 軽量
+relation: 反対
+q: {父|ちち}は{軽量|けいりょう}の{傘|かさ}を{注文|ちゅうもん}したのに、とどいたのは[[□量]]が{十|じゅっ}キロもある{傘|かさ}だった。
+a: 重
+c: 重 / 住 / 十 / 中
+en: Dad ordered a lightweight umbrella, but the one that arrived weighed a full ten kilograms.
+note: 「軽量（かるい）」の反対は「重量（おもい）」。「重」は「おもい」とも読む。
+
+id: g8-b02-037
+kind: bushu
+kanji: 宿
+q: {夏休|なつやす}みの{宿題|しゅくだい}を、{弟|おとうと}は{庭|にわ}のカエルに{手伝|てつだ}ってもらうつもりらしい。
+a: 宀
+c: 宀 / 亻 / 百 / 冖
+en: My little brother apparently intends to have the frog in the garden help with his summer homework.
+note: 「宿」の部首は上の「宀（うかんむり）」。「守」「実」も同じ部首。
+
+id: g8-b02-038
+kind: kaki
+kanji: 所
+q: {夜中|よなか}に[[ダイドコロ]]で{物音|ものおと}がしたので{見|み}に{行|い}くと、{祖母|そぼ}がカエルとお{茶|ちゃ}を{飲|の}んでいた。
+a: 台所
+c: 台所 / 代所 / 大所 / 台処
+en: Hearing a noise in the kitchen at midnight, I went to look and found Grandma having tea with a frog.
+note: 「台所」は、料理をするところ。「所」は「ところ」と読み、音読みは「ショ」（住所・近所）。
+
+id: g8-b02-039
+kind: doukun
+kanji: 暑
+q: {真夏|まなつ}の[[アツ]]い{日|ひ}、{青|あお}オニは{冷蔵庫|れいぞうこ}に{頭|あたま}だけ{入|い}れて{本|ほん}を{読|よ}んでいた。
+a: 暑
+c: 暑 / 熱 / 厚 / 圧
+en: On a sweltering midsummer day, Ao-Oni sat reading a book with only its head inside the refrigerator.
+note: 気温が高いときは「暑い」。さわってあついものは「熱い」、はばがあるものは「厚い」。
+
+id: g8-b02-040
+kind: okuri
+kanji: 助
+q: {青|あお}オニは、ひっくり{返|かえ}ったダンゴムシを{見|み}つけると、どんなに{急|いそ}いでいても{必|かなら}ず[[タスケル]]。
+a: 助ける
+c: 助ける / 助すける / 助たすける / 助けける
+en: Whenever Ao-Oni finds a pill bug lying on its back, it always helps it, however great its hurry.
+note: 「助ける」の送りがなは「ける」。音読みは「ジョ」（助手・救助）。
+
+id: g8-b02-041
+kind: yomi
+kanji: 昭
+q: {祖父|そふ}は「[[昭和]]のカエルは、もっと{声|こえ}が{大|おお}きかった」と、よく{分|わ}からない{自慢|じまん}をする。
+a: しょうわ
+c: しょうわ / じょうわ / しょわ / しょうか
+en: "Frogs in the Showa era croaked much louder," Grandpa boasts, in a manner nobody quite understands.
+note: 「昭和」は日本の元号の一つ（1926〜1989年）。「昭」は「あきらか」の意味。
+
+id: g8-b02-042
+kind: okuri
+kanji: 消
+q: {弟|おとうと}は{部屋|へや}の{電気|でんき}を[[ケス]]{前|まえ}に、{金魚|きんぎょ}に「おやすみ」と{三回|さんかい}{言|い}う。
+a: 消す
+c: 消す / 消けす / 消すす / 消しす
+en: Before turning off the light in his room, my little brother says "good night" to the goldfish three times.
+note: 「消す」の送りがなは「す」。「消える」は「える」を送る。音読みは「ショウ」（消化・消防）。
+
+id: g8-b02-043
+kind: kaki
+kanji: 商
+q: {近所|きんじょ}の[[ショウテンガイ]]では、{毎週|まいしゅう}{日曜日|にちようび}にカラスが{一羽|いちわ}だけで{見回|みまわ}りをしている。
+a: 商店街
+c: 商店街 / 商店外 / 章店街 / 勝店街
+en: In the neighborhood shopping street, a lone crow makes its patrol every Sunday.
+note: 「商店街」は、お店がたくさんならんでいる通り。「商」は、品物を売り買いすること（商売・商品）。
+
+id: g8-b02-044
+kind: doukun
+kanji: 章
+q: {兄|あに}の{作文|さくぶん}は{文|ぶん}[[ショウ]]がとても{長|なが}いのに、{言|い}いたいことは「ねむい」だけだ。
+a: 章
+c: 章 / 正 / 商 / 勝
+en: My brother's composition is exceedingly long, yet all it has to say is "sleepy."
+note: 「文章」は、文をいくつもつなげて、考えなどをあらわしたもの。「章」は、まとまりのある文（第一章）。
+
+id: g8-b02-045
+kind: taigi
+kanji: 勝
+given: 連敗
+relation: 反対
+q: {兄|あに}はじゃんけんで{連敗|れんぱい}{中|ちゅう}だが、{庭|にわ}のカエルが{相手|あいて}のときだけは[[連□]]している。
+a: 勝
+c: 勝 / 小 / 商 / 章
+en: My brother is on a long losing streak at rock-paper-scissors, except against the frog in the garden, whom he beats every time.
+note: 「連敗（つづけてまける）」の反対は「連勝（つづけてかつ）」。「勝」は「かつ」とも読む。
+
+id: g8-b02-046
+kind: taigi
+kanji: 乗
+given: 下車
+relation: 反対
+q: カエルは{駅|えき}で[[□車]]するときより、{下車|げしゃ}するときのほうがうれしそうに{跳|は}ねる。
+a: 乗
+c: 乗 / 上 / 場 / 城
+en: At the station, the frog hops far more joyfully when getting off the train than when getting on.
+note: 「下車（おりる）」の反対は「乗車（のる）」。「乗」は「のる」とも読む。
+
+id: g8-b02-047
+kind: bushu
+kanji: 植
+q: {祖母|そぼ}は{毎朝|まいあさ}、ベランダの{植物|しょくぶつ}に{向|む}かって{短|みじか}い{歌|うた}を{歌|うた}って{聞|き}かせている。
+a: 木
+c: 木 / 直 / 目 / 十
+en: Every morning, Grandma sings a short song to the plants on the balcony.
+note: 「植」の部首は左の「木（きへん）」。植物は、草や木などのこと。
+
+id: g8-b02-048
+kind: yomi
+kanji: 申
+q: カエルは「{夜分|やぶん}に[[申]]しわけありません」と{言|い}いながら、{玄関|げんかん}から{入|はい}ってきた。
+a: もう
+c: もう / しん / のう / まお
+en: "My apologies for calling so late," said the frog, as it entered through the front door.
+note: 「申しわけない」は、あやまるときのていねいなことば。「申す」は「言う」のへりくだった言い方。音読みは「シン」（申告）。
+
+id: g8-b02-049
+kind: kaki
+kanji: 身
+q: カエルは{毎朝|まいあさ}、{柱|はしら}に{背中|せなか}をつけて[[シンチョウ]]をはかっているが、まだ{一度|いちど}も{伸|の}びていない。
+a: 身長
+c: 身長 / 身丁 / 心長 / 進長
+en: Every morning the frog measures its height with its back against a pillar, yet it has not grown even once.
+note: 「身長」は、せの高さ。「身」は「み」とも読む（中身・身近）。
+
+id: g8-b02-050
+kind: yomi
+kanji: 神
+q: {近所|きんじょ}の[[神社]]には、{毎朝|まいあさ}おさいせんの{代|か}わりにどんぐりを{一|ひと}つ{置|お}いていくリスがいる。
+a: じんじゃ
+c: じんじゃ / しんじゃ / じんしゃ / かみしゃ
+en: At the neighborhood shrine, there is a squirrel that leaves one acorn every morning in place of an offering.
+note: 「神社」は、神をまつるところ。「神」は「かみ」とも読む。

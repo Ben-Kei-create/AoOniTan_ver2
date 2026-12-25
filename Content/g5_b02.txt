@@ -1,0 +1,440 @@
+# 5級の問題（追加分 b02）
+# 書き方は Content/README.md を参照
+
+id: g5-b02-001
+kind: bushu
+kanji: 皇
+q: {青|あお}オニは{皇居|こうきょ}の{周|まわ}りを{走|はし}るランナーに、{一人|ひとり}ずつ{会釈|えしゃく}している。
+a: 白
+c: 白 / 王 / 日 / 自
+en: Ao-Oni offers a small bow to each and every runner circling the Imperial Palace.
+note: 「皇」の部首は「白（しろ）」。「王」ではないので注意。（皇居・皇室）
+
+id: g5-b02-002
+kind: yomi
+kanji: 紅
+q: {祖母|そぼ}は{雪|ゆき}だるまにも[[口紅]]をぬってあげないと{気|き}がすまない。
+a: くちべに
+c: くちべに / くちべり / こうべに / くちもみ
+en: Grandma cannot rest until even the snowman has had its lipstick applied.
+note: 「口紅」はくちびるにぬる紅。「紅」は「べに」「くれない」「コウ」と読む（紅茶・紅白）。
+
+id: g5-b02-003
+kind: taigi
+kanji: 降
+q: カエルは{電車|でんしゃ}に{乗車|じょうしゃ}するときより、[[□車]]するときのほうが{元気|げんき}にはねる。
+given: 乗車
+relation: 反対
+a: 降
+c: 降 / 停 / 発 / 洗
+en: The frog hops with far more vigor when getting off a train than when getting on.
+note: 「乗車」の反対は「降車（こうしゃ）」。「降」は「おりる」「ふる」とも読む。
+
+id: g5-b02-004
+kind: kaki
+kanji: 鋼
+q: {祖母|そぼ}が{焼|や}いたおせんべいは[[コウテツ]]のようにかたいが、{金魚|きんぎょ}には{大人気|だいにんき}だ。
+a: 鋼鉄
+c: 鋼鉄 / 綱鉄 / 網鉄 / 銅鉄
+en: The rice crackers Grandma bakes are as hard as steel, yet wildly popular with the goldfish.
+note: 「鋼鉄」は、きたえてかたくした鉄。「鋼」は「はがね」とも読む。「綱（つな）」と形が似ているので注意。
+
+id: g5-b02-005
+kind: yomi
+kanji: 穀
+q: カラスは{毎朝|まいあさ}、[[穀物]]の{名前|なまえ}を{一|ひと}つずつ{読|よ}み{上|あ}げてから{朝食|ちょうしょく}にする。
+a: こくもつ
+c: こくもつ / こくぶつ / ごくもつ / かくもつ
+en: Every morning the crow reads aloud the names of the grains, one by one, before taking breakfast.
+note: 「穀物」は、米・麦・豆など、主食にする作物。（穀類・雑穀）
+
+id: g5-b02-006
+kind: kaki
+kanji: 骨
+q: {父|ちち}は{転|ころ}んでも[[コッセツ]]しなかったことを、{三年|さんねん}たった{今|いま}も{自慢|じまん}している。
+a: 骨折
+c: 骨折 / 骨析 / 骨接 / 骨切
+en: Dad still boasts, three years on, that he once fell over without breaking a single bone.
+note: 「骨折」は、ほねが折れること。「骨」は「ほね」とも読む（骨組み）。
+
+id: g5-b02-007
+kind: okuri
+kanji: 困
+q: {校長先生|こうちょうせんせい}は、ほめられすぎると[[コマッタ]]{顔|かお}をして{逃|に}げていく。
+a: 困った
+c: 困った / 困まった / 困こまった / 困かった
+en: When praised too much, the principal puts on a troubled face and flees.
+note: 「困る」の送りがなは「る」（困った・困らない）。音読みは「コン」（困難）。
+
+id: g5-b02-008
+kind: onkuntype
+kanji: 砂
+q: {金魚|きんぎょ}の{夢|ゆめ}は、いつか[[砂場]]で{山|やま}を{作|つく}ることだ。
+a: ウ
+c: ア / イ / ウ / エ
+en: The goldfish's dream is to one day build a mountain in the sandbox.
+note: 「砂（すな）」も「場（ば）」も訓読みなので「訓と訓」。「砂」の音読みは「サ・シャ」（砂糖・土砂）。
+
+id: g5-b02-009
+kind: bushumei
+kanji: 座
+q: {青|あお}オニは{映画館|えいがかん}で、いつも{一番|いちばん}{前|まえ}の{座席|ざせき}をカラスにゆずる。
+a: まだれ
+c: まだれ / やまいだれ / がんだれ / しかばね
+en: At the cinema, Ao-Oni always gives up the front-row seat to a crow.
+note: 「座」の部首は「广（まだれ）」。（広・店・庫も同じ部首）
+
+id: g5-b02-010
+kind: kaki
+kanji: 済
+q: {弟|おとうと}は{兄|あに}から{借|か}りたどんぐり{三個|さんこ}を、{十年|じゅうねん}かけて[[ヘンサイ]]する{計画|けいかく}だ。
+a: 返済
+c: 返済 / 返斉 / 返再 / 返際
+en: My little brother plans to repay the three acorns he borrowed from his big brother over a period of ten years.
+note: 「返済」は、借りたお金や物を返すこと。「済」は「すむ・すます」とも読む（用が済む）。
+
+id: g5-b02-011
+kind: kaki
+kanji: 裁
+q: {池|いけ}のカエルたちは、だれが{一番|いちばん}{大|おお}きな{声|こえ}で{鳴|な}けるかを[[サイバン]]で{決|き}めようとしている。
+a: 裁判
+c: 裁判 / 栽判 / 載判 / 才判
+en: The frogs in the pond are trying to settle in court which of them can croak the loudest.
+note: 「裁判」は、裁判所が法にもとづいて争いを決めること。「裁」は「さばく」とも読む。「栽」「載」と形が似ている。
+
+id: g5-b02-012
+kind: yomi
+kanji: 策
+q: {祖父|そふ}は{毎朝|まいあさ}、{金魚|きんぎょ}ばちを{抱|かか}えて{公園|こうえん}を[[散策]]する。
+a: さんさく
+c: さんさく / さんさつ / さんざく / ちらさく
+en: Every morning Grandpa takes a stroll through the park, cradling the goldfish bowl.
+note: 「散策」は、ぶらぶら歩くこと。「策」は「サク」と読む（対策・政策）。
+
+id: g5-b02-013
+kind: yomi
+kanji: 冊
+q: {兄|あに}は、{雑誌|ざっし}の[[別冊]]{付録|ふろく}のほうが{本体|ほんたい}より{分厚|ぶあつ}いことに{感動|かんどう}している。
+a: べっさつ
+c: べっさつ / べつさつ / べっしょ / べっさい
+en: My big brother is moved that the magazine's bonus supplement is thicker than the magazine itself.
+note: 「別冊」は、雑誌などに別にそえた本。「冊」は「サツ」（一冊）のほか「サク」（短冊）とも読む。
+
+id: g5-b02-014
+kind: yomi
+kanji: 蚕
+q: {祖母|そぼ}は[[蚕]]に{毎晩|まいばん}、{昔話|むかしばなし}を{読|よ}み{聞|き}かせている。
+a: かいこ
+c: かいこ / かいご / かいろ / かいば
+en: Every night Grandma reads old folk tales aloud to the silkworms.
+note: 「蚕」は、まゆを作って絹糸のもとになる虫。音読みは「サン」（養蚕）。
+
+id: g5-b02-015
+kind: doukun
+kanji: 至
+q: {校長先生|こうちょうせんせい}から「[[シ]]{急|きゅう}、{校長室|こうちょうしつ}へ」と{呼|よ}ばれたが、{用事|ようじ}はおはぎが{余|あま}ったことだった。
+a: 至
+c: 至 / 支 / 志 / 止
+en: Summoned by the principal with "To my office, urgently," I found the matter was merely a surplus of ohagi.
+note: 「至急」は、とても急ぐこと。「至」は「いたる」とも読む（至る所）。
+
+id: g5-b02-016
+kind: taigi
+kanji: 私
+q: {校長先生|こうちょうせんせい}は{公用|こうよう}の{車|くるま}には{乗|の}らず、[[□用]]の{一輪車|いちりんしゃ}で{出張|しゅっちょう}に{行|い}く。
+given: 公用
+relation: 反対
+a: 私
+c: 私 / 個 / 仕 / 和
+en: The principal declines the official car and goes on business trips by private unicycle.
+note: 「公用」の反対は「私用（しよう）」。「私」は「わたくし」「わたし」とも読む。
+
+id: g5-b02-017
+kind: kaki
+kanji: 姿
+q: {金魚|きんぎょ}は{校長先生|こうちょうせんせい}の{話|はなし}を、ひれ{一|ひと}つ{動|うご}かさず、よい[[シセイ]]で{聞|き}いていた。
+a: 姿勢
+c: 姿勢 / 姿成 / 資勢 / 次勢
+en: The goldfish listened to the principal's speech with perfect posture, not moving a single fin.
+note: 「姿勢」は、体のかまえ。「姿」は「すがた」とも読む（後ろ姿）。
+
+id: g5-b02-018
+kind: kaki
+kanji: 視
+q: {霧|きり}で[[シカイ]]がゼロでも、{祖父|そふ}はにおいだけでパン{屋|や}にたどり{着|つ}く。
+a: 視界
+c: 視界 / 視海 / 試界 / 示界
+en: Even with zero visibility in the fog, Grandpa finds his way to the bakery by smell alone.
+note: 「視界」は、目で見える範囲。「視」は「よく見る」という意味（視力・視線）。
+
+id: g5-b02-019
+kind: yomi
+kanji: 詞
+q: カラスは{電線|でんせん}の{上|うえ}で、{仲間|なかま}に[[品詞]]の{見分|みわ}け{方|かた}を{教|おし}えている。
+a: ひんし
+c: ひんし / ひんじ / しなし / ほんし
+en: On the power line, the crow is teaching its friends how to tell the parts of speech apart.
+note: 「品詞」は、名詞・動詞のような、ことばの種類分け。「詞」は「シ」と読む（歌詞・作詞）。
+
+id: g5-b02-020
+kind: yomi
+kanji: 誌
+q: {青|あお}オニの{学級|がっきゅう}[[日誌]]には、{毎日|まいにち}「{雲|くも}がおいしそうだった」とだけ{書|か}いてある。
+a: にっし
+c: にっし / にちし / にっき / ひし
+en: Ao-Oni's class log contains just one entry each day: "The clouds looked delicious."
+note: 「日誌」は、毎日のできごとを書きとめる記録。「誌」は「シ」と読む（雑誌・週刊誌）。
+
+id: g5-b02-021
+kind: kaki
+kanji: 磁
+q: {父|ちち}は[[ジシャク]]で、{冷蔵庫|れいぞうこ}に{自分|じぶん}の{似顔絵|にがおえ}を{百枚|ひゃくまい}はっている。
+a: 磁石
+c: 磁石 / 滋石 / 慈石 / 字石
+en: Dad has used magnets to fix a hundred portraits of himself to the fridge.
+note: 「磁石」は、鉄を引きつける石や金属。「磁」は「ジ」と読む（磁気・磁力）。「滋」「慈」と形が似ている。
+
+id: g5-b02-022
+kind: yomi
+kanji: 射
+q: {池|いけ}の{水面|すいめん}に[[反射]]した{月|つき}を、カエルは{毎晩|まいばん}つかまえようとしている。
+a: はんしゃ
+c: はんしゃ / はんしゃく / へんしゃ / はんや
+en: Every night the frog tries to catch the moon reflected on the surface of the pond.
+note: 「反射」は、光などがはね返ること。「射」は「いる」とも読む（矢を射る）。
+
+id: g5-b02-023
+kind: okuri
+kanji: 捨
+q: {青|あお}オニはゴミを[[ステル]]{前|まえ}に、{一|ひと}つずつ「ありがとう」と{声|こえ}をかける。
+a: 捨てる
+c: 捨てる / 捨る / 捨すてる / 捨ってる
+en: Before throwing away any rubbish, Ao-Oni says "thank you" to each piece.
+note: 「捨てる」の送りがなは「てる」。音読みは「シャ」（取捨選択）。
+
+id: g5-b02-024
+kind: bushu
+kanji: 尺
+q: {祖父|そふ}は{尺八|しゃくはち}で、カラスの{鳴|な}きまねばかり{練習|れんしゅう}している。
+a: 尸
+c: 尸 / 人 / 乙 / 丿
+en: On his shakuhachi flute, Grandpa practices nothing but imitations of crow calls.
+note: 「尺」の部首は「尸（しかばね）」。（局・届・層も同じ部首）
+
+id: g5-b02-025
+kind: yoji
+kanji: 若
+q: {盆踊|ぼんおど}りの{輪|わ}には、[[老□男女]]だけでなく{金魚|きんぎょ}もカエルも{加|くわ}わった。
+a: 若
+c: 若 / 苦 / 者 / 着
+en: Joining the Bon dance circle were not only people of every age and sex, but goldfish and frogs as well.
+note: 「老若男女（ろうにゃくなんにょ）」は、年よりも若者も、男も女も、すべての人。ここでは「若」を「にゃく」と読む。
+
+id: g5-b02-026
+kind: jukugo
+kanji: 樹
+q: {青|あお}オニは{公園|こうえん}の[[樹木]]に、{一本|いっぽん}ずつあだ{名|な}をつけている。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Ao-Oni has given a nickname to each and every tree in the park.
+note: 「樹」も「木」も「き」の意味なので、同じような意味の字を重ねた熟語。
+
+id: g5-b02-027
+kind: kaki
+kanji: 収
+q: {金魚|きんぎょ}は、{水槽|すいそう}に{落|お}ちたえさを{一粒|ひとつぶ}のこらず[[カイシュウ]]する。
+a: 回収
+c: 回収 / 回集 / 回修 / 回州
+en: The goldfish retrieves every last pellet that falls into its tank.
+note: 「回収」は、使ったものや散らばったものを集めもどすこと。「収」は「おさめる」とも読む（収入）。
+
+id: g5-b02-028
+kind: yomi
+kanji: 宗
+q: {祖父|そふ}は、{自分|じぶん}で{考|かんが}えたスキップの[[宗家]]を{名乗|なの}っている。
+a: そうけ
+c: そうけ / しゅうけ / むねけ / そうか
+en: Grandpa styles himself the head of a school of skipping that he invented himself.
+note: 「宗家」は、芸道などで、その流派の中心となる家。「宗」は「シュウ」とも読む（宗教）。
+
+id: g5-b02-029
+kind: jukugo
+kanji: 就
+q: カエルは{池|いけ}の{見回|みまわ}り{係|がかり}として[[就職]]し、{初日|しょにち}から{居眠|いねむ}りした。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: The frog was hired as the pond's patrol officer and dozed off on day one.
+note: 「職に就く」で、下の字が上の字の目的語になっている。「就」は「つく」とも読む。
+
+id: g5-b02-030
+kind: bushu
+kanji: 衆
+q: {運動会|うんどうかい}の{綱引|つなひ}きで、{観衆|かんしゅう}は{青|あお}オニではなく{綱|つな}を{応援|おうえん}していた。
+a: 血
+c: 血 / 皿 / 罒 / 人
+en: In the sports-day tug-of-war, the spectators were cheering not for Ao-Oni but for the rope.
+note: 「衆」の部首は「血（ち）」。「罒（あみがしら）」とまちがえやすい。（大衆・民衆）
+
+id: g5-b02-031
+kind: bushumei
+kanji: 従
+q: {弟|おとうと}は{飼|か}い{犬|いぬ}の{命令|めいれい}に{素直|すなお}に{従|したが}い、{毎朝|まいあさ}{散歩|さんぽ}に{連|つ}れていかれる。
+a: ぎょうにんべん
+c: ぎょうにんべん / にんべん / ゆきがまえ / しんにょう
+en: My little brother obediently follows the dog's orders and is taken for a walk every morning.
+note: 「従」の部首は「彳（ぎょうにんべん）」。（役・後・得も同じ部首）
+
+id: g5-b02-032
+kind: yoji
+kanji: 縦
+q: {金魚|きんぎょ}は{水槽|すいそう}の{中|なか}を[[□横無尽]]に{泳|およ}ぎ{回|まわ}り、ときどき{自分|じぶん}のしっぽに{驚|おどろ}いている。
+a: 縦
+c: 縦 / 従 / 銃 / 重
+en: The goldfish swims freely in every direction about its tank, now and then startled by its own tail.
+note: 「縦横無尽（じゅうおうむじん）」は、思う存分、自由自在にふるまうこと。「縦」は「たて」とも読む。
+
+id: g5-b02-033
+kind: taigi
+kanji: 縮
+q: {祖母|そぼ}は{新聞|しんぶん}を{拡大|かくだい}コピーし、{祖父|そふ}は{同|おな}じ{新聞|しんぶん}を[[□小]]コピーして{財布|さいふ}に{入|い}れる。
+given: 拡大
+relation: 反対
+a: 縮
+c: 縮 / 減 / 低 / 宿
+en: Grandma makes enlarged copies of the newspaper; Grandpa makes reduced copies of the same paper to keep in his wallet.
+note: 「拡大」の反対は「縮小（しゅくしょう）」。「縮」は「ちぢむ・ちぢめる」とも読む。
+
+id: g5-b02-034
+kind: jukugo
+kanji: 熟
+q: {青|あお}オニは「わたしはまだ[[未熟]]{者|もの}です」と{言|い}いながら、{百年|ひゃくねん}も{同|おな}じ{団子屋|だんごや}を{続|つづ}けている。
+a: オ
+c: ア / イ / ウ / エ / オ
+en: "I am still a mere novice," says Ao-Oni, who has run the same dumpling shop for a hundred years.
+note: 「未（まだ〜ない）」が「熟」を打ち消している。「熟」は「うれる」とも読む（実が熟れる）。
+
+id: g5-b02-035
+kind: kaki
+kanji: 純
+q: {兄|あに}は[[タンジュン]]な{迷路|めいろ}ほど{迷|まよ}う。
+a: 単純
+c: 単純 / 単順 / 単準 / 短純
+en: The simpler the maze, the more lost my big brother gets.
+note: 「単純」は、しくみがこみ入っていないこと。「純」は「まじりけがない」という意味（純白・純金）。
+
+id: g5-b02-036
+kind: bushu
+kanji: 処
+q: カラスは{宿題|しゅくだい}の{処理|しょり}に{困|こま}ると、{電線|でんせん}の{上|うえ}で{三回|さんかい}まわる。
+a: 几
+c: 几 / 夂 / 卜 / 丿
+en: Whenever the crow is stumped on how to deal with its homework, it spins three times on the power line.
+note: 「処」の部首は「几（つくえ）」。「夂」ではないので注意。（処理・対処）
+
+id: g5-b02-037
+kind: bushumei
+kanji: 署
+q: {祖父|そふ}は{消防署|しょうぼうしょ}の{前|まえ}を{通|とお}るたびに、{消防車|しょうぼうしゃ}に{敬礼|けいれい}する。
+a: あみがしら
+c: あみがしら / めへん / わかんむり / くさかんむり
+en: Every time Grandpa passes the fire station, he salutes the fire engines.
+note: 「署」の部首は「罒（あみがしら）」。（罪・置も同じ部首）
+
+id: g5-b02-038
+kind: yomi
+kanji: 諸
+q: {父|ちち}は{南|みなみ}の[[諸島]]を{巡|めぐ}る{旅|たび}に{出|で}たが、{持|も}ち{帰|かえ}ったのは{貝|かい}がら{一|ひと}つだった。
+a: しょとう
+c: しょとう / しょしま / しょどう / じょとう
+en: Dad set off on a voyage around the southern islands and brought back a single seashell.
+note: 「諸島」は、あるあたりに集まっている島々。「諸」は「いろいろの・多くの」という意味（諸国・諸君）。
+
+id: g5-b02-039
+kind: okuri
+kanji: 除
+q: {青|あお}オニは、にんじんを[[ノゾイテ]]カレーを{作|つく}り、にんじんだけ{別|べつ}の{皿|さら}で{大事|だいじ}に{食|た}べる。
+a: 除いて
+c: 除いて / 除ぞいて / 除のぞいて / 除そいて
+en: Ao-Oni makes curry without the carrots, then savors the carrots alone on a separate plate.
+note: 「除く」の送りがなは「く」（除いて・除かない）。音読みは「ジョ」（除外・掃除）。
+
+id: g5-b02-040
+kind: yoji
+kanji: 承
+q: {弟|おとうと}の{作文|さくぶん}は[[起□転結]]がしっかりしているが、{四|よっ}つともお{昼|ひる}ごはんの{話|はなし}だ。
+a: 承
+c: 承 / 床 / 章 / 唱
+en: My little brother's essay has a solid four-part structure, though all four parts are about lunch.
+note: 「起承転結（きしょうてんけつ）」は、文章や話の組み立て方。「承」は「うけたまわる」とも読む。
+
+id: g5-b02-041
+kind: doukun
+kanji: 将
+q: {祖父|そふ}は{九十|きゅうじゅう}{歳|さい}になっても、[[ショウ]]{来|らい}の{夢|ゆめ}を{毎年|まいとし}{書|か}きかえている。
+a: 将
+c: 将 / 章 / 商 / 消
+en: Even at ninety, Grandpa rewrites his dream for the future every single year.
+note: 「将来」は、これから先。「将」は「ショウ」と読む（主将・大将）。
+
+id: g5-b02-042
+kind: kaki
+kanji: 傷
+q: {雪合戦|ゆきがっせん}で[[フショウ]]した{兄|あに}は、{雪|ゆき}だるまに{看病|かんびょう}されている。
+a: 負傷
+c: 負傷 / 負障 / 負将 / 負像
+en: Wounded in the snowball fight, my big brother is being nursed by a snowman.
+note: 「負傷」は、けがをすること。「傷」は「きず」とも読む（傷口）。
+
+id: g5-b02-043
+kind: doukun
+kanji: 障
+q: {父|ちち}のロボットは{故|こ}[[ショウ]]すると、なぜか{上手|じょうず}に{歌|うた}いだす。
+a: 障
+c: 障 / 章 / 証 / 唱
+en: Whenever Dad's robot breaks down, it inexplicably begins to sing rather well.
+note: 「故障」は、機械などがこわれて動かなくなること。「障」は「さわる」とも読む（気に障る）。
+
+id: g5-b02-044
+kind: onkuntype
+kanji: 蒸
+q: {祖母|そぼ}のやかんは、{毎朝|まいあさ}[[蒸気]]で「おはよう」と{書|か}いてくれる。
+a: ア
+c: ア / イ / ウ / エ
+en: Every morning, Grandma's kettle writes "Good morning" in steam.
+note: 「蒸（ジョウ）」も「気（キ）」も音読みなので「音と音」。「蒸」の訓読みは「むす」（蒸し暑い）。
+
+id: g5-b02-045
+kind: yoji
+kanji: 針
+q: {弟|おとうと}はアリにかまれた{話|はなし}を[[□小棒大]]に{語|かた}り、{最後|さいご}にはアリが{象|ぞう}ほどの{大|おお}きさになっていた。
+a: 針
+c: 針 / 金 / 鉄 / 細
+en: My little brother told the tale of his ant bite with such exaggeration that, by the end, the ant was the size of an elephant.
+note: 「針小棒大（しんしょうぼうだい）」は、針ほどの小さなことを棒のように大きく言うこと。「針」は「はり」とも読む。
+
+id: g5-b02-046
+kind: yomi
+kanji: 仁
+q: {玄関|げんかん}で[[仁王]]{立|だ}ちしていたのは、{門限|もんげん}を{守|まも}らせたい{金魚|きんぎょ}だった。
+a: におう
+c: におう / じんおう / にんおう / におお
+en: Standing squarely in the entryway like a temple guardian was the goldfish, determined to enforce the curfew.
+note: 「仁王」は、寺の門の両わきに立つ二体の像。「仁王立ち」は、その像のようにどっしり立つこと。「仁」は「ジン」とも読む（仁愛）。
+
+id: g5-b02-047
+kind: kaki
+kanji: 垂
+q: {青|あお}オニは、{壁|かべ}に[[スイチョク]]に{立|た}ったまま{昼寝|ひるね}をする{達人|たつじん}だ。
+a: 垂直
+c: 垂直 / 乗直 / 重直 / 睡直
+en: Ao-Oni is a master of napping while standing at a perfect right angle to the wall.
+note: 「垂直」は、直角に交わること。また、まっすぐ下に向いていること。「垂」は「たれる・たらす」とも読む。
+
+id: g5-b02-048
+kind: yomi
+kanji: 刻
+q: {父|ちち}は{大根|だいこん}に{家族|かぞく}{全員|ぜんいん}の{顔|かお}を[[刻んだ]]が、だれがだれだか{分|わ}からない。
+a: きざんだ
+c: きざんだ / けずんだ / こくんだ / かこんだ
+en: Dad carved the faces of the whole family into a daikon, though no one can tell who is who.
+note: 「刻む」は、細かく切る・ほりつけること。音読みは「コク」（時刻・彫刻）。

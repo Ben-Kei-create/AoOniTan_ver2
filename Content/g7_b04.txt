@@ -1,0 +1,451 @@
+# 7級の問題（追加分 b04）
+# 書き方は Content/README.md を参照
+
+id: g7-b04-001
+kind: kaki
+kanji: 敗
+q: {弟|おとうと}は{目玉焼|めだまや}きを{作|つく}るのに{十回|じゅっかい}[[シッパイ]]して、{最後|さいご}はゆで{卵|たまご}にした。
+a: 失敗
+c: 失敗 / 失配 / 矢敗 / 失販
+en: My little brother failed ten times at frying an egg, and in the end settled for a boiled one.
+note: 「失敗」は、うまくいかないこと。「敗」は「やぶれる」とも読む（勝敗）。
+
+id: g7-b04-002
+kind: kaki
+kanji: 梅
+q: カエルは[[ウメ]]の{花|はな}が{咲|さ}くたびに、{池|いけ}のほとりで{一句|いっく}よむ。
+a: 梅
+c: 梅 / 海 / 毎 / 枚
+en: Each time the plum blossoms open, the frog composes a haiku by the pond.
+note: 「梅」は、春のはじめに白や赤の花がさく木。音読みは「バイ」（紅梅）。
+
+id: g7-b04-003
+kind: yomi
+kanji: 博
+q: {祖父|そふ}は[[博物館]]の{恐竜|きょうりゅう}に、{毎週|まいしゅう}あいさつをしに{行|い}く。
+a: はくぶつかん
+c: はくぶつかん / ばくぶつかん / はかぶつかん / ひろぶつかん
+en: Every week, Grandpa goes to the museum to say hello to the dinosaur.
+note: 「博物館」は、むかしの物や自然の物を集めて見せるところ。「博」は「ハク」と読む。
+
+id: g7-b04-004
+kind: yomi
+kanji: 阪
+q: {青|あお}オニは[[大阪]]までの{道|みち}を、{金魚|きんぎょ}に{聞|き}きながら{進|すす}んだ。
+a: おおさか
+c: おおさか / おおざか / だいはん / おおはん
+en: Ao-Oni made the journey to Osaka by asking a goldfish for directions along the way.
+note: 「大阪」は近畿地方の府。「阪」は「さか」と読む。
+
+id: g7-b04-005
+kind: bushumei
+kanji: 飯
+q: {兄|あに}は{夕飯|ゆうはん}の{前|まえ}に、{茶|ちゃ}わんへ{今日|きょう}の{反省|はんせい}を{語|かた}りかける。
+a: しょくへん
+c: しょくへん / かねへん / いとへん / ごんべん
+en: Before supper, my big brother shares his reflections on the day with the rice bowl.
+note: 「飯」の部首は「飠（しょくへん）」。食べ物に関係する字につく（飲・館）。
+
+id: g7-b04-006
+kind: kaki
+kanji: 飛
+q: {校長先生|こうちょうせんせい}は[[ヒコウキ]]の{窓|まど}から、{雲|くも}にていねいに{一礼|いちれい}した。
+a: 飛行機
+c: 飛行機 / 非行機 / 飛向機 / 比行機
+en: From the airplane window, the principal bowed politely to a cloud.
+note: 「飛行機」は空をとぶ乗り物。「飛」は「とぶ」とも読む。
+
+id: g7-b04-007
+kind: okuri
+kanji: 必
+q: カラスたちは{毎朝|まいあさ}[[カナラズ]]{同|おな}じ{電線|でんせん}にとまって、{点呼|てんこ}をとる。
+a: 必ず
+c: 必ず / 必らず / 必ならず / 必かず
+en: Every morning without fail, the crows perch on the same power line and take roll call.
+note: 「必ず」の送りがなは「ず」だけ。音読みは「ヒツ」（必要）。
+
+id: g7-b04-008
+kind: doukun
+kanji: 票
+q: {学級会|がっきゅうかい}の{投|とう}[[ヒョウ]]で、{教室|きょうしつ}の{金魚|きんぎょ}が{学級委員|がっきゅういいん}に{選|えら}ばれた。
+a: 票
+c: 票 / 標 / 表 / 氷
+en: In the class vote, the classroom goldfish was elected class representative.
+note: 選挙などで入れるのは「投票」の「票」。「目標」は「標」、「発表」は「表」。
+
+id: g7-b04-009
+kind: kaki
+kanji: 標
+q: {父|ちち}の{今年|ことし}の[[モクヒョウ]]は、{庭|にわ}のアリ{全員|ぜんいん}の{名前|なまえ}を{覚|おぼ}えることだ。
+a: 目標
+c: 目標 / 目票 / 目表 / 木標
+en: Father's goal for this year is to learn the name of every ant in the garden.
+note: 「目標」は、目ざすところ。「標」は目じるしという意味（標識・標本）。
+
+id: g7-b04-010
+kind: taigi
+kanji: 不
+given: 安心
+relation: 反対
+q: {安心|あんしん}していたカエルも、{雨|あめ}が{一週間|いっしゅうかん}{降|ふ}らないと[[□安]]になって{空|そら}を{見上|みあ}げる。
+a: 不
+c: 不 / 無 / 未 / 非
+en: Even a frog at ease grows anxious and gazes at the sky when a week goes by without rain.
+note: 「安心」の反対は「不安」。「不」は「…でない」という意味（不便・不足）。
+
+id: g7-b04-011
+kind: yomi
+kanji: 夫
+q: {祖母|そぼ}は[[工夫]]をこらして、{麦茶|むぎちゃ}の{氷|こおり}をすべて{星|ほし}の{形|かたち}にした。
+a: くふう
+c: くふう / こうふ / こうふう / くぶう
+en: Grandma put her ingenuity to work and made every ice cube in the barley tea star-shaped.
+note: 「工夫」は、よいやり方を考え出すこと。「夫」は「おっと」とも読む。
+
+id: g7-b04-012
+kind: doukun
+kanji: 付
+q: {弟|おとうと}は{金魚|きんぎょ}の{水|すい}そうに、「{社長室|しゃちょうしつ}」と{書|か}いた{札|ふだ}を[[ツ]]けた。
+a: 付
+c: 付 / 着 / 就 / 突
+en: My little brother attached a sign reading "President's Office" to the goldfish tank.
+note: 物をくっつけるのは「付ける」。服を身につけるのは「着る」「着ける」。
+
+id: g7-b04-013
+kind: bushu
+kanji: 府
+q: {青|あお}オニは{都道府県|とどうふけん}の{名前|なまえ}を、{全部|ぜんぶ}{子守歌|こもりうた}にして{歌|うた}える。
+a: 广
+c: 广 / 寸 / 亻 / 厂
+en: Ao-Oni can sing the names of all the prefectures as a lullaby.
+note: 「府」の部首は「广（まだれ）」。ほかに「店」「庫」など。
+
+id: g7-b04-014
+kind: yomi
+kanji: 阜
+q: カエルの{夏休|なつやす}みの{旅行先|りょこうさき}は、{毎年|まいとし}[[岐阜]]の{同|おな}じ{田|た}んぼだ。
+a: ぎふ
+c: ぎふ / きふ / ぎふう / しふ
+en: Every year, the frog spends the summer holidays in the same rice paddy in Gifu.
+note: 「岐阜」は中部地方の県。「阜」は「フ」と読む。
+
+id: g7-b04-015
+kind: yomi
+kanji: 富
+q: {祖父|そふ}の{冷蔵庫|れいぞうこ}は{変化|へんか}に[[富む]]。{昨日|きのう}は{全部|ぜんぶ}の{段|だん}が{大根|だいこん}だった。
+a: とむ
+c: とむ / ふむ / とみる / ふうむ
+en: Grandpa's fridge is rich in variety. Yesterday, every shelf held daikon.
+note: 「富む」は、たくさんもっていること。音読みは「フ」「フウ」（豊富・富士山）。
+
+id: g7-b04-016
+kind: taigi
+kanji: 副
+given: 主食
+relation: 反対
+q: {主食|しゅしょく}がおにぎり{三|みっ}つなのに、{兄|あに}は[[□食]]もおにぎりにした。
+a: 副
+c: 副 / 朝 / 間 / 和
+en: The staple was three rice balls, and yet my big brother made the side dish rice balls too.
+note: 「主食」（ごはんやパン）の反対は「副食」（おかず）。「副」は、主なものにそえるという意味（副会長）。
+
+id: g7-b04-017
+kind: kaki
+kanji: 兵
+q: {弟|おとうと}のおもちゃの[[ヘイタイ]]は、{夜|よる}になると{一列|いちれつ}に{並|なら}んで{歯|は}をみがく。
+a: 兵隊
+c: 兵隊 / 兵体 / 平隊 / 丘隊
+en: At night, my little brother's toy soldiers line up in a row and brush their teeth.
+note: 「兵隊」は、軍隊の一人一人の人。「兵」は「ヒョウ」とも読む（兵庫県）。
+
+id: g7-b04-018
+kind: okuri
+kanji: 別
+q: {青|あお}オニは{駅|えき}で{雪|ゆき}だるまと[[ワカレル]]とき、{三十分|さんじゅっぷん}も{手|て}をふりつづけた。
+a: 別れる
+c: 別れる / 別かれる / 別る / 別れれる
+en: When parting from the snowman at the station, Ao-Oni kept waving for thirty minutes.
+note: 「別れる」の送りがなは「れる」。音読みは「ベツ」（特別・区別）。
+
+id: g7-b04-019
+kind: doukun
+kanji: 辺
+q: {祖母|そぼ}は「この[[ヘン]]に{宇宙人|うちゅうじん}がいたはずだ」と{言|い}って、{庭|にわ}の{石|いし}をめくった。
+a: 辺
+c: 辺 / 変 / 返 / 片
+en: "There ought to be an alien somewhere around here," said Grandma, turning over a garden stone.
+note: 「この辺」は、このあたり。「変」は「かわる」、「返」は「かえす」。
+
+id: g7-b04-020
+kind: kaki
+kanji: 変
+q: {校長先生|こうちょうせんせい}は{朝会|ちょうかい}で[[ヘンシン]]のポーズを{決|き}めたが、{何|なに}にもならなかった。
+a: 変身
+c: 変身 / 返身 / 辺身 / 変信
+en: At morning assembly, the principal struck a transformation pose, and turned into nothing at all.
+note: 「変身」は、すがたをかえること。「変」は「かわる」「かえる」とも読む。
+
+id: g7-b04-021
+kind: yomi
+kanji: 便
+q: {南極|なんきょく}のペンギンから、{青|あお}オニのもとに{毎月|まいつき}{冷|つめ}たい[[便り]]が{届|とど}く。
+a: たより
+c: たより / びんり / べんり / ふより
+en: Every month, a chilly letter arrives for Ao-Oni from a penguin in the Antarctic.
+note: 「便り」は手紙や知らせ。音読みは「ベン」「ビン」（便利・郵便）。
+
+id: g7-b04-022
+kind: bushumei
+kanji: 包
+q: {祖母|そぼ}はおかしの{包|つつ}み{紙|がみ}を{一枚|いちまい}も{捨|す}てず、{額|がく}に{入|い}れて{飾|かざ}っている。
+a: つつみがまえ
+c: つつみがまえ / くにがまえ / もんがまえ / ぎょうがまえ
+en: Grandma never throws away a single candy wrapper; each one gets framed and hung on the wall.
+note: 「包」の部首は「勹（つつみがまえ）」。中のものを外からつつむ形。
+
+id: g7-b04-023
+kind: shikibetsu
+kanji: 法
+q: 方□・□律・文□
+a: 法
+c: 法 / 向 / 規 / 章 / 化
+en: The frog studied the method, the law, and the grammar of croaking with the utmost seriousness.
+note: 方法（ほうほう）・法律（ほうりつ）・文法（ぶんぽう）。「法」は、きまりややり方。
+
+id: g7-b04-024
+kind: yomi
+kanji: 望
+q: カラスは[[望遠鏡]]で{月|つき}を{見|み}て、「{今夜|こんや}はまぶしすぎる」と{文句|もんく}を{言|い}った。
+a: ぼうえんきょう
+c: ぼうえんきょう / もうえんきょう / ぼうえんけい / のぞえんきょう
+en: Peering at the moon through a telescope, the crow complained, "Far too bright tonight."
+note: 「望遠鏡」は、遠くの物を大きく見る道具。「望」は「のぞむ」とも読む。
+
+id: g7-b04-025
+kind: kaki
+kanji: 牧
+q: {青|あお}オニは[[ボクジョウ]]の{牛|うし}たちに、{一頭|いっとう}ずつ{手紙|てがみ}を{書|か}いた。
+a: 牧場
+c: 牧場 / 木場 / 牧上 / 枚場
+en: Ao-Oni wrote a letter to each and every cow on the ranch.
+note: 「牧場」は牛や馬を放し飼いにするところ。「ぼくじょう」とも「まきば」とも読む。
+
+id: g7-b04-026
+kind: yomi
+kanji: 末
+q: {父|ちち}は[[週末]]になると、{庭|にわ}の{石|いし}に{名前|なまえ}をつけて{呼|よ}びかける。
+a: しゅうまつ
+c: しゅうまつ / しゅうみ / しゅまつ / しゅうばつ
+en: On weekends, Father gives names to the garden stones and calls out to them.
+note: 「週末」は週の終わり。「末」は「すえ」とも読む（月末・末っ子）。
+
+id: g7-b04-027
+kind: kaki
+kanji: 満
+q: [[マンゲツ]]の{夜|よる}、{祖父|そふ}はたぬきとならんで{月見|つきみ}だんごを{数|かぞ}えた。
+a: 満月
+c: 満月 / 万月 / 漫月 / 慢月
+en: On the night of the full moon, Grandpa sat beside a raccoon dog and counted moon-viewing dumplings.
+note: 「満月」は、まんまるの月。「満」は「みちる」「みたす」とも読む（満員）。
+
+id: g7-b04-028
+kind: yomi
+kanji: 未
+q: {弟|おとうと}は「[[未来]]の{自分|じぶん}へ」と{書|か}いた{手紙|てがみ}を、すぐに{自分|じぶん}で{開|あ}けた。
+a: みらい
+c: みらい / まつらい / びらい / みき
+en: My little brother wrote a letter addressed "To my future self," then promptly opened it himself.
+note: 「未来」は、これから先のこと。「未」は「まだ…ない」という意味（未定）。
+
+id: g7-b04-029
+kind: yomi
+kanji: 民
+q: {祖母|そぼ}が{語|かた}る[[民話]]には、なぜか{毎回|まいかい}{青|あお}オニが{出|で}てくる。
+a: みんわ
+c: みんわ / みんか / たみわ / めいわ
+en: For some reason, every folktale Grandma tells features Ao-Oni.
+note: 「民話」は、むかしから人々に語りつがれてきた話。「民」は「たみ」とも読む。
+
+id: g7-b04-030
+kind: taigi
+kanji: 無
+given: 有名
+relation: 反対
+q: {有名|ゆうめい}な{画家|がか}のカエルも、{池|いけ}を{一歩|いっぽ}{出|で}ると[[□名]]のカエルになる。
+a: 無
+c: 無 / 不 / 未 / 非
+en: Even a famous painter frog becomes an unknown frog the moment it steps out of the pond.
+note: 「有名」の反対は「無名」。「無」は「ない」という意味（無事・無理）。
+
+id: g7-b04-031
+kind: shikibetsu
+kanji: 約
+q: 予□・□束・節□
+a: 約
+c: 約 / 定 / 結 / 算 / 分
+en: Ao-Oni made a reservation, kept the promise, and economized on dumplings, all in one afternoon.
+note: 予約（よやく）・約束（やくそく）・節約（せつやく）。「約」は、とりきめる・切りつめる。
+
+id: g7-b04-032
+kind: okuri
+kanji: 勇
+q: {金魚|きんぎょ}は[[イサマシイ]]{顔|かお}で、{水|すい}そうのあわに{立|た}ち{向|む}かった。
+a: 勇ましい
+c: 勇ましい / 勇しい / 勇さましい / 勇い
+en: With a valiant expression, the goldfish stood up to the bubbles in its tank.
+note: 「勇ましい」の送りがなは「ましい」。音読みは「ユウ」（勇気）。
+
+id: g7-b04-033
+kind: shikibetsu
+kanji: 要
+q: 重□・□点・必□
+a: 要
+c: 要 / 大 / 用 / 主 / 力
+en: The principal summarized the key points of an important speech that no one found necessary.
+note: 重要（じゅうよう）・要点（ようてん）・必要（ひつよう）。「要」は、かなめ・大切なところ。
+
+id: g7-b04-034
+kind: yomi
+kanji: 養
+q: {母|はは}は「[[栄養]]をとりなさい」と{言|い}って、{植木|うえき}ばちにもサラダを{出|だ}す。
+a: えいよう
+c: えいよう / えいよ / えよう / えいゆう
+en: "Get your nutrients," says Mother, and serves a salad to the potted plant as well.
+note: 「栄養」は、体をそだてるもとになるもの。「養」は「やしなう」とも読む。
+
+id: g7-b04-035
+kind: bushumei
+kanji: 浴
+q: カエルは{海水浴|かいすいよく}に{行|い}っても、{浮|う}き{輪|わ}をけっして{手放|てばな}さない。
+a: さんずい
+c: さんずい / にすい / てへん / きへん
+en: Even at the beach, the frog absolutely refuses to let go of its swim ring.
+note: 「浴」の部首は「氵（さんずい）」。水に関係する字につく（海・泳）。
+
+id: g7-b04-036
+kind: kaki
+kanji: 利
+q: {祖父|そふ}は{図書館|としょかん}を[[リヨウ]]して、{毎日|まいにち}{同|おな}じ{絵本|えほん}を{借|か}りる。
+a: 利用
+c: 利用 / 理用 / 利要 / 里用
+en: Grandpa makes use of the library to borrow the same picture book every single day.
+note: 「利用」は、役に立つように使うこと。「利」は「きく」とも読む（便利・有利）。
+
+id: g7-b04-037
+kind: bushu
+kanji: 陸
+q: {宇宙船|うちゅうせん}が{校庭|こうてい}に{着陸|ちゃくりく}し、{中|なか}から{遅刻|ちこく}しそうな{校長先生|こうちょうせんせい}が{出|で}てきた。
+a: 阝
+c: 阝 / 土 / 儿 / 十
+en: A spaceship landed in the schoolyard, and out stepped the principal, nearly late.
+note: 「陸」の部首は「阝（こざとへん）」。ほかに「階」「院」など。
+
+id: g7-b04-038
+kind: yomi
+kanji: 良
+q: {兄|あに}はカブトムシの{家|いえ}の[[改良]]を{重|かさ}ね、ついに{二階建|にかいだ}てにした。
+a: かいりょう
+c: かいりょう / かいろう / かいよう / がいりょう
+en: My big brother kept improving the beetle's house until at last it had two floors.
+note: 「改良」は、悪いところを直してよくすること。「良」は「よい」とも読む。
+
+id: g7-b04-039
+kind: shikibetsu
+kanji: 料
+q: 給□・□金・材□
+a: 料
+c: 料 / 食 / 代 / 資 / 木
+en: With its wages, the crow paid the fee and bought materials for a rather luxurious nest.
+note: 給料（きゅうりょう）・料金（りょうきん）・材料（ざいりょう）。
+
+id: g7-b04-040
+kind: doukun
+kanji: 量
+q: {祖母|そぼ}は{毎朝|まいあさ}、{金魚|きんぎょ}のえさの{重|おも}さを{一粒|ひとつぶ}ずつ[[ハカ]]る。
+a: 量
+c: 量 / 計 / 測 / 図
+en: Every morning, Grandma weighs the goldfish food one flake at a time.
+note: 重さやかさは「量る」。時間は「計る」、長さや深さは「測る」。
+
+id: g7-b04-041
+kind: kaki
+kanji: 輪
+q: カラスは{拾|ひろ}った[[ユビワ]]を、{毎晩|まいばん}{月|つき}にかざして{自慢|じまん}している。
+a: 指輪
+c: 指輪 / 指話 / 指和 / 指論
+en: Every night, the crow holds the ring it found up to the moon and shows it off.
+note: 「指輪」は指にはめるわ。「輪」は「リン」とも読む（車輪・一輪車）。
+
+id: g7-b04-042
+kind: bushumei
+kanji: 類
+q: {兄|あに}は{図鑑|ずかん}の{鳥類|ちょうるい}のページで、カラスの{親友|しんゆう}の{名前|なまえ}をさがしている。
+a: おおがい
+c: おおがい / こめへん / いぬ / おおざと
+en: My big brother is searching the bird pages of the encyclopedia for the name of the crow's best friend.
+note: 「類」の部首は「頁（おおがい）」。ほかに「顔」「頭」など。
+
+id: g7-b04-043
+kind: yomi
+kanji: 令
+q: {校長先生|こうちょうせんせい}の[[号令]]で、{全校|ぜんこう}の{子|こ}どもと{池|いけ}のカモがいっせいに{右|みぎ}を{向|む}いた。
+a: ごうれい
+c: ごうれい / ごうりょう / こうれい / ごれい
+en: At the principal's command, the whole school and the ducks on the pond all turned right at once.
+note: 「号令」は、大きな声でみんなにさしずすること。「令」は言いつけという意味（命令）。
+
+id: g7-b04-044
+kind: taigi
+kanji: 冷
+given: 温水
+relation: 反対
+q: {温水|おんすい}プールが{苦手|にがて}な{金魚|きんぎょ}は、{毎朝|まいあさ}[[□水]]で{顔|かお}を{洗|あら}う。
+a: 冷
+c: 冷 / 海 / 雨 / 大
+en: The goldfish, no fan of heated pools, washes its face in cold water every morning.
+note: 「温水」の反対は「冷水」。「冷」は「つめたい」「ひやす」とも読む。
+
+id: g7-b04-045
+kind: kaki
+kanji: 例
+q: {国語|こくご}の[[レイブン]]に{出|で}てくる{青|あお}オニは、いつもかさを{忘|わす}れている。
+a: 例文
+c: 例文 / 礼文 / 列文 / 令文
+en: The Ao-Oni who appears in the Japanese-class example sentences is always forgetting an umbrella.
+note: 「例文」は、ことばの使い方を見せるための文。「例」は「たとえる」とも読む。
+
+id: g7-b04-046
+kind: okuri
+kanji: 連
+q: {弟|おとうと}は{金魚|きんぎょ}を{水|すい}そうごと{公園|こうえん}へ[[ツレテ]]いき、{景色|けしき}を{見|み}せてあげた。
+a: 連れて
+c: 連れて / 連て / 連れって / 連なて
+en: My little brother took the goldfish, tank and all, to the park to show it the scenery.
+note: 「連れる」の送りがなは「れる」。音読みは「レン」（連休・連続）。
+
+id: g7-b04-047
+kind: yomi
+kanji: 老
+q: その[[老人]]は{毎朝|まいあさ}、{公園|こうえん}のハトから{今日|きょう}の{天気|てんき}を{教|おそ}わっている。
+a: ろうじん
+c: ろうじん / ろうにん / ろじん / おいじん
+en: Every morning, that elderly person gets the day's weather forecast from the pigeons in the park.
+note: 「老人」は、年をとった人。「老」は「おいる」とも読む。
+
+id: g7-b04-048
+kind: shikibetsu
+kanji: 労
+q: 苦□・□働・□力
+a: 労
+c: 労 / 心 / 努 / 協 / 体
+en: After much hardship, the ants finished their labor with great effort, then took a nap.
+note: 苦労（くろう）・労働（ろうどう）・労力（ろうりょく）。「労」は、はたらく・ほねをおる。
+
+id: g7-b04-049
+kind: bushu
+kanji: 録
+q: {祖父|そふ}は{庭|にわ}のセミの{鳴|な}き{声|ごえ}を{毎年|まいとし}{録音|ろくおん}して、{年代順|ねんだいじゅん}にならべている。
+a: 金
+c: 金 / 彐 / 水 / 口
+en: Every year, Grandpa records the cicadas singing in the garden and arranges the recordings in chronological order.
+note: 「録」の部首は「金（かねへん）」。ほかに「鉄」「銀」など。

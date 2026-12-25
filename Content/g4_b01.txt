@@ -1,0 +1,488 @@
+# 4級の問題（b01）
+# 書き方は Content/README.md を参照
+
+id: g4-b01-001
+kind: yomi
+kanji: 握
+q: {祖父|そふ}は{庭|にわ}にいるアリの{数|かず}を、{一匹|いっぴき}{残|のこ}らず[[把握]]している。
+a: はあく
+c: はあく / はおく / ばあく / はやく
+en: Grandpa keeps precise track of every last ant in the garden.
+note: 「把握」は、しっかりとらえて理解すること。「握」は「にぎる」とも読む（握手・握力）。
+
+id: g4-b01-002
+kind: okuri
+kanji: 扱
+q: {弟|おとうと}は{拾|ひろ}ったどんぐりを、{国宝|こくほう}のようにていねいに[[アツカウ]]。
+a: 扱う
+c: 扱う / 扱かう / 扱つかう / 扱わう
+en: My little brother handles the acorn he found as carefully as a national treasure.
+note: 「扱う」は、物を手に取って使ったり、世話をしたりすること。送りがなは「う」だけ。
+
+id: g4-b01-003
+kind: goji
+kanji: 依
+q: カラスから「{光|ひか}る{物|もの}を{探|さが}してほしい」という{衣頼|いらい}が、{毎朝|まいあさ}{窓|まど}の{外|そと}に{届|とど}く。
+wrong: 衣
+a: 依
+c: 依 / 意 / 委 / 位
+en: Every morning, a request from the crows arrives outside the window: "Kindly find us something shiny."
+note: 人にたのむことは「依頼」。「依」は、たよる・よりかかる意味（依存）。「衣」は着るもの（衣服）。
+
+id: g4-b01-004
+kind: yomi
+kanji: 威
+q: {父|ちち}のくしゃみの[[威力]]で、{金魚|きんぎょ}が{水槽|すいそう}の{中|なか}で{一回転|いっかいてん}した。
+a: いりょく
+c: いりょく / いりょう / ぎりょく / いきょく
+en: Dad's sneeze was so powerful that the goldfish performed a full somersault in its tank.
+note: 「威力」は、人や物をおそれさせるほどの強い力。「威」は、おどす・いかめしい意味（威圧・権威）。
+
+id: g4-b01-005
+kind: yomi
+kanji: 為
+q: {校長先生|こうちょうせんせい}は、{廊下|ろうか}でスキップする[[行為]]を「{心|こころ}が{明|あか}るくなる」として{許可|きょか}した。
+a: こうい
+c: こうい / ぎょうい / こうため / こうえ
+en: The principal approved the act of skipping in the hallway, on the grounds that it brightens the heart.
+note: 「行為」は、人がする行い。「為」の音読みは「イ」（作為・人為）。
+
+id: g4-b01-006
+kind: kaki
+kanji: 偉
+q: {兄|あに}は{毎朝|まいあさ}、{鏡|かがみ}の{中|なか}の{自分|じぶん}に「{今日|きょう}も[[イダイ]]だな」と{声|こえ}をかける。
+a: 偉大
+c: 偉大 / 違大 / 緯大 / 囲大
+en: Every morning, my brother informs his reflection, "Magnificent again today."
+note: 「偉大」は、すぐれていてりっぱなこと。「偉」は「えらい」とも読む（偉人）。
+
+id: g4-b01-007
+kind: doukun
+kanji: 違
+q: {青|あお}オニは、{図書館|としょかん}で{本|ほん}に{話|はな}しかけるのはルール[[イ]]{反|はん}かどうか、{真剣|しんけん}に{悩|なや}んでいる。
+a: 違
+c: 違 / 意 / 位 / 異 / 囲
+en: Ao-Oni is seriously agonizing over whether talking to books in the library constitutes a violation of the rules.
+note: 「違反」は、きまりを守らないこと。「違」は「ちがう」とも読む。「異」は、ことなる（異常）。
+
+id: g4-b01-008
+kind: yomi
+kanji: 維
+q: {祖母|そぼ}は{健康|けんこう}[[維持]]のため、{毎朝|まいあさ}カエルといっしょにラジオ{体操|たいそう}をしている。
+a: いじ
+c: いじ / いち / ゆいじ / いし
+en: To maintain her health, Grandma does radio calisthenics with a frog every morning.
+note: 「維持」は、同じ状態をたもちつづけること。「維」の音読みは「イ」（繊維）。
+
+id: g4-b01-009
+kind: kaki
+kanji: 緯
+q: {弟|おとうと}は、{冷蔵庫|れいぞうこ}のプリンが{消|き}えた[[ケイイ]]を、{紙芝居|かみしばい}にして{説明|せつめい}した。
+a: 経緯
+c: 経緯 / 経違 / 経偉 / 継緯
+en: My brother explained the circumstances of the pudding's disappearance from the fridge in the form of a picture-card show.
+note: 「経緯」は、ものごとがそうなるまでのいきさつ。もとは、たて糸（経）とよこ糸（緯）。地図の「緯度」も同じ字。
+
+id: g4-b01-010
+kind: yomi
+kanji: 壱
+q: {祖父|そふ}は{金魚|きんぎょ}へのお{年玉|としだま}として、{袋|ふくろ}に「[[壱]]{万円|まんえん}」と{書|か}いた{紙|かみ}を{入|い}れた。
+a: いち
+c: いち / いし / きち / いき
+en: For the goldfish's New Year gift, Grandpa slipped into the envelope a sheet of paper reading "Ten thousand yen."
+note: 「壱」は「一」の代わりに使う字で、お金の書類などで書きかえを防ぐ（壱万円）。
+
+id: g4-b01-011
+kind: kaki
+kanji: 芋
+q: {父|ちち}は{畑|はたけ}でとれた[[サトイモ]]に{一|ひと}つずつ{名前|なまえ}をつけて、{名前|なまえ}で{呼|よ}んでいる。
+a: 里芋
+c: 里芋 / 里宇 / 里竿 / 理芋
+en: Dad has given each taro root from the field its own name, and addresses them accordingly.
+note: 「里芋」は、ねばりのあるイモ。「芋」は「いも」と読む（焼き芋）。
+
+id: g4-b01-012
+kind: taigi
+kanji: 陰
+given: 陰気
+relation: 反対
+q: {陰気|いんき}な{顔|かお}の{雪|ゆき}だるまに{帽子|ぼうし}をかぶせたら、{急|きゅう}に[[□気]]に{見|み}えてきた。
+a: 陽
+c: 陽 / 揚 / 様 / 容
+en: Once we put a hat on the gloomy-faced snowman, it suddenly looked rather cheerful.
+note: 「陰気（暗くて元気がない）」の反対は「陽気（明るくにぎやか）」。「陰」は「かげ」とも読む（日陰）。
+
+id: g4-b01-013
+kind: okuri
+kanji: 隠
+q: {弟|おとうと}はかくれんぼで、{金魚|きんぎょ}の{水槽|すいそう}のうしろに[[カクレタ]]つもりでいる。
+a: 隠れた
+c: 隠れた / 隠くれた / 隠た / 隠かくれた
+en: Playing hide-and-seek, my brother is convinced he has concealed himself behind the goldfish tank.
+note: 「隠れる」の送りがなは「れる」。音読みは「イン」（隠居）。
+
+id: g4-b01-014
+kind: shikibetsu
+kanji: 影
+q: □響・撮□・人□
+a: 影
+c: 影 / 映 / 景 / 栄 / 英
+en: A faint human figure appeared during the photo shoot, and its influence on the frog's mood was considerable.
+note: 影響（えいきょう）・撮影（さつえい）・人影（ひとかげ）。「影」は、かげ・すがた。
+
+id: g4-b01-015
+kind: yoji
+kanji: 鋭
+q: {校長先生|こうちょうせんせい}は、[[新進キエイ]]の{書道家|しょどうか}だというカラスに、{校門|こうもん}の{看板|かんばん}の{字|じ}をたのんだ。
+a: 気鋭
+c: 気鋭 / 気英 / 鬼鋭 / 機鋭
+en: The principal commissioned a crow, reputedly a rising star of calligraphy, to letter the sign at the school gate.
+note: 「新進気鋭」は、新しく現れて、意気ごみがするどく勢いがあること。「鋭」は「するどい」とも読む。
+
+id: g4-b01-016
+kind: jukugo
+kanji: 越
+q: {家|いえ}のネコは{毎晩|まいばん}{塀|へい}の{上|うえ}から[[越境]]し、{隣|となり}の{家|いえ}の{座布団|ざぶとん}で{寝|ね}ている。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Every night, our cat crosses the border via the top of the fence and sleeps on the neighbors' floor cushion.
+note: 「境を越える」で、下の字が上の字の目的語になっている（エ）。「越」は「こす・こえる」と読む。
+
+id: g4-b01-017
+kind: goji
+kanji: 援
+q: {運動会|うんどうかい}で、{祖父|そふ}は{孫|まご}ではなく{玉入|たまい}れのかごを{全力|ぜんりょく}で{応円|おうえん}していた。
+wrong: 円
+a: 援
+c: 援 / 園 / 延 / 宴
+en: At sports day, Grandpa cheered with all his might—not for his grandchild, but for the ball-toss basket.
+note: 声をかけてはげますことは「応援」。「援」は、たすける意味（救援・支援）。
+
+id: g4-b01-018
+kind: shikibetsu
+kanji: 煙
+q: □突・禁□・黒□
+a: 煙
+c: 煙 / 炎 / 縁 / 演 / 援
+en: The chimney declared itself a no-smoking zone, yet continued to emit black smoke with perfect composure.
+note: 煙突（えんとつ）・禁煙（きんえん）・黒煙（こくえん）。「煙」は、けむり。
+
+id: g4-b01-019
+kind: yomi
+kanji: 鉛
+q: [[鉛色]]の{空|そら}を{見上|みあ}げて、{青|あお}オニは「{今日|きょう}は{傘|かさ}より{長靴|ながぐつ}の{気分|きぶん}だ」とつぶやいた。
+a: なまりいろ
+c: なまりいろ / えんしょく / えんいろ / なまりしょく
+en: Gazing up at the leaden sky, Ao-Oni murmured, "Today feels less like an umbrella day and more like a rain-boots day."
+note: 「鉛色」は、なまりのような青みがかった灰色。音読みは「エン」（鉛筆・亜鉛）。
+
+id: g4-b01-020
+kind: jukugo
+kanji: 縁
+q: {兄|あに}は「{自分|じぶん}は{宿題|しゅくだい}とは[[無縁]]の{人生|じんせい}だ」と{言|い}い{張|は}り、{毎晩|まいばん}{母|はは}に{連|つ}れもどされる。
+a: オ
+c: ア / イ / ウ / エ / オ
+en: My brother insists he leads a life entirely unconnected to homework, and is hauled back to his desk by Mom every night.
+note: 「無」が下の「縁（つながり）」を打ち消している（オ）。「縁」は「ふち」とも読む（額縁）。
+
+id: g4-b01-021
+kind: kaki
+kanji: 汚
+q: {金魚|きんぎょ}は{水槽|すいそう}の{水|みず}の[[オセン]]に{気|き}づくと、{母|はは}の{方|ほう}をじっと{見|み}つめて{知|し}らせる。
+a: 汚染
+c: 汚染 / 汗染 / 汚線 / 尾染
+en: Whenever the goldfish notices its tank water becoming polluted, it alerts Mom by staring at her intently.
+note: 「汚染」は、よごれること。「汚」は「よごす・けがす・きたない」とも読む。
+
+id: g4-b01-022
+kind: doukun
+kanji: 押
+q: {祖父|そふ}は{自分|じぶん}の{家|いえ}のチャイムを[[オ]]すたびに、「ただいま」ではなく「ごめんください」と{言|い}う。
+a: 押
+c: 押 / 推 / 雄 / 折 / 負
+en: Every time Grandpa presses the doorbell of his own house, he announces "Excuse me" rather than "I'm home."
+note: ボタンなどに力を加えて動かすのは「押す」。「推す」は、すすめる（委員に推す）。「雄」は動物のおす。
+
+id: g4-b01-023
+kind: yomi
+kanji: 奥
+q: {兄|あに}は[[奥歯]]にはさまった{海苔|のり}を、{三十分|さんじゅっぷん}かけて{舌|した}だけで{取|と}り{出|だ}した。
+a: おくば
+c: おくば / おうし / おくし / おうば
+en: My brother spent thirty minutes extracting a scrap of seaweed from his back teeth using only his tongue.
+note: 「奥歯」は、口のおくのほうの歯。音読みは「オウ」（奥義）。
+
+id: g4-b01-024
+kind: kaki
+kanji: 憶
+q: {祖父|そふ}は{昨日|きのう}の{夕飯|ゆうはん}は{忘|わす}れるのに、{六十年前|ろくじゅうねんまえ}に{会|あ}ったカエルの{顔|かお}ははっきり[[キオク]]している。
+a: 記憶
+c: 記憶 / 記億 / 紀憶 / 記臆
+en: Grandpa forgets yesterday's dinner, yet clearly remembers the face of a frog he met sixty years ago.
+note: 「記憶」は、覚えておくこと。「憶」は心をあらわす「忄（りっしんべん）」の字。「億」は数の単位。
+
+id: g4-b01-025
+kind: kaki
+kanji: 菓
+q: {青|あお}オニは、お[[カシ]]の{箱|はこ}の{絵|え}が{中身|なかみ}より{大|おお}きいことに、{毎回|まいかい}{本気|ほんき}で{抗議|こうぎ}している。
+a: 菓子
+c: 菓子 / 果子 / 貨子 / 化子
+en: Every single time, Ao-Oni earnestly protests that the sweets pictured on the box are larger than the contents.
+note: 「菓子」は、おやつなどに食べるもの（和菓子・製菓）。「果」は木の実（果物）。
+
+id: g4-b01-026
+kind: kaki
+kanji: 暇
+q: {父|ちち}は[[キュウカ]]をとって、{一日|いちにち}じゅう{庭|にわ}のカタツムリの{競走|きょうそう}を{見守|みまも}った。
+a: 休暇
+c: 休暇 / 休眼 / 休仮 / 求暇
+en: Dad took a day off and devoted it entirely to overseeing a snail race in the garden.
+note: 「休暇」は、仕事や学校を休むこと。「暇」は「ひま」とも読む。
+
+id: g4-b01-027
+kind: yomi
+kanji: 箇
+q: {母|はは}は{金魚|きんぎょ}へのお{願|ねが}いを[[箇条]]{書|が}きにして、{水槽|すいそう}にはりつけた。
+a: かじょう
+c: かじょう / こじょう / かぞう / かしょう
+en: Mom wrote out her requests to the goldfish as a bulleted list and taped it to the tank.
+note: 「箇条書き」は、ことがらを一つずつ分けて書くこと。「箇」の音読みは「カ」（箇所）。
+
+id: g4-b01-028
+kind: bushu
+kanji: 雅
+q: {金魚|きんぎょ}は{今日|きょう}も、{餌|えさ}を{待|ま}つ{間|あいだ}だけ{優雅|ゆうが}に{泳|およ}いでいる。
+a: 隹
+c: 隹 / 牙 / 一 / 丨
+en: Today, as always, the goldfish swims elegantly—but only while waiting for its food.
+note: 「雅」の部首は右の「隹（ふるとり）」。「優雅」は、上品でゆったりしたようす。
+
+id: g4-b01-029
+kind: yomi
+kanji: 介
+q: {青|あお}オニは、{転|ころ}んだ{雪|ゆき}だるまを{一晩|ひとばん}じゅう[[介抱]]した。
+a: かいほう
+c: かいほう / けほう / かいぼう / かいほ
+en: Ao-Oni spent the entire night tending to a snowman that had taken a tumble.
+note: 「介抱」は、けが人や病人の世話をすること。「介」の音読みは「カイ」（紹介・介護）。
+
+id: g4-b01-030
+kind: kaki
+kanji: 戒
+q: {金魚|きんぎょ}はネコが{近|ちか}づくと、{水草|みずくさ}の{陰|かげ}で[[ケイカイ]]を{強|つよ}める。
+a: 警戒
+c: 警戒 / 警械 / 敬戒 / 警界
+en: Whenever the cat draws near, the goldfish heightens its vigilance from behind the water plants.
+note: 「警戒」は、よくないことが起こらないよう用心すること。「戒」は「いましめる」とも読む。
+
+id: g4-b01-031
+kind: bushu
+kanji: 皆
+q: {校長先生|こうちょうせんせい}は、{一日|いちにち}も{休|やす}まず{校門|こうもん}に{来|き}たカラスに{皆勤賞|かいきんしょう}をおくった。
+a: 白
+c: 白 / 比 / 日 / 匕
+en: The principal presented a perfect-attendance award to the crow that turned up at the school gate every single day.
+note: 「皆」の部首は下の「白（しろ）」。皆勤は、一日も休まず出席・出勤すること。
+
+id: g4-b01-032
+kind: kaki
+kanji: 壊
+q: {弟|おとうと}の{作|つく}った{砂|すな}の{城|しろ}は、{一匹|いっぴき}のカニによって{静|しず}かに[[ハカイ]]された。
+a: 破壊
+c: 破壊 / 破懐 / 波壊 / 破快
+en: The sandcastle my brother built was quietly demolished by a single crab.
+note: 「破壊」は、こわすこと。「壊」は「こわす・こわれる」とも読む。「懐」は「ふところ」。
+
+id: g4-b01-033
+kind: yomi
+kanji: 較
+q: {兄|あに}は{二本|にほん}のきゅうりを{一時間|いちじかん}[[比較]]して、{結局|けっきょく}{両方|りょうほう}{食|た}べた。
+a: ひかく
+c: ひかく / ひこう / ひきょう / ひがく
+en: My brother compared two cucumbers for a full hour and ended up eating both.
+note: 「比較」は、くらべること。「較」の音読みは「カク」。
+
+id: g4-b01-034
+kind: shikibetsu
+kanji: 獲
+q: □得・捕□・漁□
+a: 獲
+c: 獲 / 穫 / 確 / 護 / 拡
+en: The heron captured a single fish, declared it the day's catch, and accepted the acquisition with great solemnity.
+note: 獲得（かくとく）・捕獲（ほかく）・漁獲（ぎょかく）。「獲」は「える」とも読み、えものをとる意味。
+
+id: g4-b01-035
+kind: yomi
+kanji: 刈
+q: {弟|おとうと}は{夏|なつ}になると、{庭|にわ}の{植木|うえき}を{自分|じぶん}の{頭|あたま}と{同|おな}じ[[丸刈]]りに{整|ととの}える。
+a: まるが
+c: まるが / まるか / がんか / まるぎ
+en: Every summer, my brother trims the garden shrubs into the same close crop as his own hair.
+note: 「丸刈り」は、かみの毛を短くかりこむこと。「刈」は「かる」と読む（草刈り・稲刈り）。
+
+id: g4-b01-036
+kind: taigi
+kanji: 甘
+given: 甘口
+relation: 反対
+q: {父|ちち}は{甘口|あまくち}のカレーを{食|た}べながら、「{人生|じんせい}は[[□口]]だ」と{遠|とお}くを{見|み}つめた。
+a: 辛
+c: 辛 / 幸 / 平 / 半
+en: Eating his mild curry, Dad gazed into the distance and declared, "Life is spicy."
+note: 「甘口（味があまい）」の反対は「辛口（味がからい）」。「甘」は「あまい・あまえる」と読む。音読みは「カン」（甘味）。
+
+id: g4-b01-037
+kind: kaki
+kanji: 汗
+q: {青|あお}オニは、{金魚|きんぎょ}にじっと{見|み}つめられると、なぜか[[ヒヤアセ]]をかく。
+a: 冷や汗
+c: 冷や汗 / 冷や干 / 冷や汚 / 冷や肝
+en: For reasons unknown, Ao-Oni breaks into a cold sweat whenever the goldfish stares at it.
+note: 「冷や汗」は、こわいときやはずかしいときに出るあせ。「汗」の音読みは「カン」（発汗）。
+
+id: g4-b01-038
+kind: jukugo
+kanji: 乾
+q: {祖父|そふ}は{毎晩|まいばん}、{麦茶|むぎちゃ}で{庭|にわ}のカエルたちと[[乾杯]]している。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Every evening, Grandpa raises a toast of barley tea with the frogs in the garden.
+note: 「杯を乾（ほ）す」で、下の字が上の字の目的語になっている（エ）。「乾」は「かわく・かわかす」とも読む。
+
+id: g4-b01-039
+kind: goji
+kanji: 勧
+q: {祖母|そぼ}は{毎朝|まいあさ}、{近所|きんじょ}のカラスから「いっしょに{鳴|な}かないか」と{合唱団|がっしょうだん}への{歓誘|かんゆう}を{受|う}けている。
+wrong: 歓
+a: 勧
+c: 勧 / 観 / 官 / 完
+en: Every morning, a neighborhood crow invites Grandma to join its choir: "Won't you caw with us?"
+note: さそってすすめることは「勧誘」。「勧」は「すすめる」とも読む。「歓」は、よろこぶ（歓迎）。
+
+id: g4-b01-040
+kind: jukugo
+kanji: 歓
+q: {弟|おとうと}は{給食|きゅうしょく}にプリンが{出|で}ると、{立|た}ち{上|あ}がって[[歓喜]]のダンスをおどる。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Whenever pudding appears at school lunch, my brother rises to perform a dance of jubilation.
+note: 「歓（よろこぶ）」と「喜（よろこぶ）」で、同じような意味の字を重ねている（ア）。
+
+id: g4-b01-041
+kind: doukun
+kanji: 監
+q: {台所|だいどころ}では、ネコが{冷蔵庫|れいぞうこ}を{一日|いちにち}じゅう[[カン]]{視|し}している。
+a: 監
+c: 監 / 環 / 鑑 / 観 / 完
+en: In the kitchen, the cat keeps the refrigerator under surveillance all day long.
+note: 「監視」は、見はること。「監」は、見はる・とりしまる意味（監督）。「観」は、ながめる（観察）。
+
+id: g4-b01-042
+kind: shikibetsu
+kanji: 環
+q: □境・□状・一□
+a: 環
+c: 環 / 還 / 管 / 完 / 観
+en: As part of its commitment to the environment, the frog now swims only in circular laps around the pond.
+note: 環境（かんきょう）・環状（かんじょう）・一環（いっかん）。「環」は、わ・まわりをとりまく意味。
+
+id: g4-b01-043
+kind: doukun
+kanji: 鑑
+q: {弟|おとうと}は{分厚|ぶあつ}い{昆虫|こんちゅう}{図|ず}[[カン]]を{枕|まくら}にして、{毎日|まいにち}{昼寝|ひるね}をしている。
+a: 鑑
+c: 鑑 / 館 / 監 / 刊 / 環
+en: My brother takes a nap every day using a thick insect encyclopedia as his pillow.
+note: 「図鑑」は、絵や写真で説明した本。「鑑」は、手本・見分ける意味（鑑賞・年鑑）。
+
+id: g4-b01-044
+kind: yomi
+kanji: 含
+q: {祖母|そぼ}は、{金魚|きんぎょ}の{名前|なまえ}の{由来|ゆらい}を{聞|き}かれると、[[含]]み{笑|わら}いをするだけで{答|こた}えない。
+a: ふく
+c: ふく / がん / こも / ふむ
+en: Whenever asked how the goldfish got its name, Grandma merely smiles knowingly and offers no answer.
+note: 「含み笑い」は、声を出さずに口の中で笑うこと。「含」は「ふくむ・ふくめる」、音読みは「ガン」（含有）。
+
+id: g4-b01-045
+kind: yoji
+kanji: 奇
+q: {弟|おとうと}の{夏休|なつやす}みの{絵日記|えにっき}は[[キソウ天外]]すぎて、{先生|せんせい}が{三回|さんかい}{読|よ}み{返|かえ}した。
+a: 奇想
+c: 奇想 / 奇相 / 機想 / 起想
+en: My brother's summer picture diary was so wildly imaginative that the teacher read it three times over.
+note: 「奇想天外」は、ふつうでは思いつかないほど変わっていること。「奇」は、めずらしい・ふしぎの意味（奇数・奇妙）。
+
+id: g4-b01-046
+kind: yomi
+kanji: 祈
+q: {兄|あに}は{毎朝|まいあさ}、{目玉焼|めだまや}きの{黄身|きみ}が{割|わ}れないよう、フライパンに[[祈]]っている。
+a: いの
+c: いの / ねが / おが / いわ
+en: Every morning, my brother prays to the frying pan that the yolk of his fried egg will not break.
+note: 「祈る」は、神や仏などにねがうこと。音読みは「キ」（祈願）。
+
+id: g4-b01-047
+kind: yoji
+kanji: 鬼
+q: {青|あお}オニは[[疑心アンキ]]になり、{自分|じぶん}の{影|かげ}にまで「どちらさまですか」とたずねた。
+a: 暗鬼
+c: 暗鬼 / 安鬼 / 暗気 / 案鬼
+en: Consumed by suspicion, Ao-Oni went so far as to ask its own shadow, "And who might you be?"
+note: 「疑心暗鬼」は、うたがう心があると、何でもないことまでこわく思えること。「鬼」は「おに」とも読む。
+
+id: g4-b01-048
+kind: bushu
+kanji: 幾
+q: {校長先生|こうちょうせんせい}のネクタイは、{見|み}つめると{目|め}が{回|まわ}る{幾何学|きかがく}{模様|もよう}だ。
+a: 幺
+c: 幺 / 戈 / 人 / 糸
+en: The principal's necktie bears a geometric pattern that makes your head spin if you stare at it.
+note: 「幾」の部首は上の「幺（いとがしら）」。「幾」は「いく」とも読む（幾つ・幾日）。
+
+id: g4-b01-049
+kind: okuri
+kanji: 輝
+q: {雨上|あめあ}がりにはカタツムリの{殻|から}が{宝石|ほうせき}のように[[カガヤク]]ので、{本人|ほんにん}も{少|すこ}し{得意|とくい}げだ。
+a: 輝く
+c: 輝く / 輝やく / 輝がやく / 輝かがやく
+en: After the rain, the snail's shell gleams like a jewel, and the snail itself looks faintly smug about it.
+note: 「輝く」の送りがなは「く」だけ。音読みは「キ」（光輝）。
+
+id: g4-b01-050
+kind: yomi
+kanji: 儀
+q: {金魚|きんぎょ}たちは{祖母|そぼ}の{前|まえ}でだけ、お[[行儀]]よく{一列|いちれつ}に{並|なら}んで{泳|およ}ぐ。
+a: ぎょうぎ
+c: ぎょうぎ / こうぎ / ぎょうさ / ごうぎ
+en: Only in Grandma's presence do the goldfish swim politely in single file.
+note: 「行儀」は、立ち居ふるまいの作法。「儀」の音読みは「ギ」（礼儀・儀式）。
+
+id: g4-b01-051
+kind: bushu
+kanji: 戯
+q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{話|はなし}の{代|か}わりにお{遊戯|ゆうぎ}を{一曲|いっきょく}{披露|ひろう}した。
+a: 戈
+c: 戈 / 虍 / 一 / 弋
+en: At the morning assembly, the principal performed a children's dance routine in lieu of a speech.
+note: 「戯」の部首は右の「戈（ほこづくり）」。「遊戯」は、遊びやおどり。「戯」は「たわむれる」とも読む。
+
+id: g4-b01-052
+kind: okuri
+kanji: 詰
+q: {兄|あに}は{旅行|りょこう}かばんに、{着替|きが}えではなくカエルの{置物|おきもの}を{十個|じゅっこ}[[ツメタ]]。
+a: 詰めた
+c: 詰めた / 詰た / 詰つめた / 詰めめた
+en: Rather than a change of clothes, my brother packed his suitcase with ten frog figurines.
+note: 「詰める」の送りがなは「める」。「詰まる」「詰む」もある。音読みは「キツ」（詰問）。
+
+id: g4-b01-053
+kind: taigi
+kanji: 却
+given: 受理
+relation: 反対
+q: {弟|おとうと}の「{宿題|しゅくだい}を{金魚|きんぎょ}にやってもらう{案|あん}」は、{受理|じゅり}されるどころか{母|はは}に{即座|そくざ}に[[□下]]された。
+a: 却
+c: 却 / 脚 / 客 / 去
+en: Far from being accepted, my brother's proposal to have the goldfish do his homework was instantly rejected by Mom.
+note: 「受理（受けつける）」の反対は「却下（しりぞける）」。「却」は、しりぞける意味（返却・退却）。

@@ -1,0 +1,362 @@
+# 10級の問題（追加分 b02）
+# 書き方は Content/README.md を参照
+
+id: g10-b02-001
+kind: yomi
+kanji: 人
+q: カエルは{池|いけ}のほとりで、{毎晩|まいばん}[[人形]]に{子守歌|こもりうた}を{歌|うた}ってあげている。
+a: にんぎょう
+c: にんぎょう / じんぎょう / ひとぎょう / にんけい
+en: Every night by the pond, the frog sings lullabies to a doll.
+note: 「人形」は「にんぎょう」と読む。「人」は「ひと」「ジン」「ニン」とも読む（人間・名人）。
+
+id: g10-b02-002
+kind: kaki
+kanji: 水
+q: {青|あお}オニは[[ミズ]]たまりにうつった{雲|くも}に、ていねいにあいさつした。
+a: 水
+c: 水 / 氷 / 永 / 木
+en: Ao-Oni greeted the clouds reflected in the puddle with great courtesy.
+note: 「水たまり」の「水」は「みず」。音読みは「スイ」（水曜日・水田）。
+
+id: g10-b02-003
+kind: yomi
+kanji: 正
+q: カラスは[[正月]]になると、なぜか{羽|はね}にリボンを{結|むす}ぶ。
+a: しょうがつ
+c: しょうがつ / せいがつ / しょうげつ / せいげつ
+en: Every New Year, for reasons unknown, the crow ties ribbons on its wings.
+note: 「正月」は「しょうがつ」と読む。「正」は「ただしい」「セイ」とも読む（正門）。
+
+id: g10-b02-004
+kind: yomi
+kanji: 生
+q: {金魚|きんぎょ}は[[生]]まれて{初|はじ}めて{見|み}た{空|そら}に、{三回|さんかい}おじぎをした。
+a: う
+c: う / い / は / なま
+en: The goldfish bowed three times to the very first sky it had seen since being born.
+note: 「生まれる」は「うまれる」。「生」は「いきる」「はえる」「なま」「セイ」など、読み方が多い字。
+
+id: g10-b02-005
+kind: kaki
+kanji: 青
+q: {祖父|そふ}は[[アオ]]い{長靴|ながぐつ}をはいて、{雨|あめ}の{日|ひ}にだけ{池|いけ}を{見回|みまわ}る。
+a: 青
+c: 青 / 晴 / 清 / 静
+en: Grandpa patrols the pond only on rainy days, wearing blue rubber boots.
+note: 「青い」の「青」は「あお」。音読みは「セイ」（青年）。
+
+id: g10-b02-006
+kind: yomi
+kanji: 夕
+q: カラスは[[夕日]]に{向|む}かって、{今日|きょう}あったことを{三分|さんぷん}だけ{報告|ほうこく}する。
+a: ゆうひ
+c: ゆうひ / ゆうび / ゆうか / ゆうにち
+en: The crow faces the setting sun and reports on the day for exactly three minutes.
+note: 「夕日」は「ゆうひ」と読む。夕方にしずんでいく太陽のこと。（夕方・夕立）
+
+id: g10-b02-007
+kind: kaki
+kanji: 石
+q: {弟|おとうと}は{川原|かわら}で{拾|ひろ}った[[イシ]]に、「{部長|ぶちょう}」という{名前|なまえ}をつけた。
+a: 石
+c: 石 / 右 / 岩 / 砂
+en: My little brother named a stone he picked up on the riverbank "Department Head."
+note: 「石」は「いし」。音読みは「セキ」（化石・宝石）。
+
+id: g10-b02-008
+kind: kaki
+kanji: 赤
+q: {青|あお}オニは[[アカ]]い{毛糸|けいと}で、{金魚|きんぎょ}のために{小|ちい}さなマフラーを{編|あ}んだ。
+a: 赤
+c: 赤 / 走 / 去 / 夫
+en: Ao-Oni knitted a tiny scarf out of red yarn for the goldfish.
+note: 「赤い」の「赤」は「あか」。音読みは「セキ」（赤道）。
+
+id: g10-b02-009
+kind: yomi
+kanji: 千
+q: {祖母|そぼ}は{折|お}り{紙|がみ}で[[千]]{羽|ば}づるを{折|お}り、{一羽|いちわ}ずつに{名前|なまえ}をつけた。
+a: せん
+c: せん / ぜん / さん / てん
+en: Grandma folded a thousand paper cranes and gave each one of them a name.
+note: 「千羽づる」の「千」は「せん」。数の「千」は「せん」と読む（千円）。
+
+id: g10-b02-010
+kind: kaki
+kanji: 川
+q: カエルは[[カワ]]を{流|なが}れてきた{葉|は}っぱに、{切符|きっぷ}も{買|か}わずに{乗|の}りこんだ。
+a: 川
+c: 川 / 州 / 小 / 山
+en: The frog boarded a leaf drifting down the river without so much as buying a ticket.
+note: 「川」は「かわ」。音読みは「セン」（河川）。
+
+id: g10-b02-011
+kind: yomi
+kanji: 先
+q: カラスは{弟|おとうと}より[[先]]に{起|お}きて、{目覚|めざ}まし{時計|どけい}を{起|お}こしてあげる。
+a: さき
+c: さき / せん / まえ / さく
+en: The crow gets up before my little brother and kindly wakes the alarm clock.
+note: 「先に」は「さきに」と読む。音読みは「セン」（先生・先月）。
+
+id: g10-b02-012
+kind: yomi
+kanji: 早
+q: {父|ちち}は[[早口]]ことばを{言|い}いながら、{池|いけ}の{金魚|きんぎょ}を{数|かぞ}えている。
+a: はやくち
+c: はやくち / そうこう / はやぐち / さっこう
+en: Dad counts the goldfish in the pond while reciting tongue twisters.
+note: 「早口」は「はやくち」と読む。「早口ことば」は、言いにくいことばを早く言う遊び。「早」の音読みは「ソウ」（早朝）。
+
+id: g10-b02-013
+kind: kaki
+kanji: 草
+q: {青|あお}オニは[[クサ]]むらで、バッタに{道|みち}をたずねている。
+a: 草
+c: 草 / 早 / 花 / 茶
+en: Ao-Oni is asking a grasshopper for directions in the tall grass.
+note: 「草むら」の「草」は「くさ」。音読みは「ソウ」（草原）。
+
+id: g10-b02-014
+kind: kaki
+kanji: 足
+q: {金魚|きんぎょ}には[[アシ]]がないのに、なぜか{毎朝|まいあさ}くつ{下|した}をほしがる。
+a: 足
+c: 足 / 走 / 是 / 定
+en: Goldfish have no feet, and yet every morning ours asks for socks.
+note: 「足」は「あし」。音読みは「ソク」（遠足）。
+
+id: g10-b02-015
+kind: yomi
+kanji: 村
+q: {祖父|そふ}は[[村]]でいちばん{大|おお}きなかぶを、{毎晩|まいばん}{寝|ね}かしつけている。
+a: むら
+c: むら / そん / まち / もり
+en: Every night, Grandpa tucks in the biggest turnip in the village.
+note: 「村」は「むら」と読む。音読みは「ソン」（村長）。
+
+id: g10-b02-016
+kind: yomi
+kanji: 大
+q: カエルは{雨|あめ}の{日|ひ}になると、[[大声]]で{天気予報|てんきよほう}のまねをする。
+a: おおごえ
+c: おおごえ / だいせい / だいごえ / おおこえ
+en: On rainy days, the frog does impressions of the weather forecast in a loud voice.
+note: 「大声」は「おおごえ」と読む。「大」は「おおきい」「ダイ」「タイ」とも読む（大工・大会）。
+
+id: g10-b02-017
+kind: kaki
+kanji: 男
+q: {近所|きんじょ}の[[オトコ]]の{子|こ}は、カラスと{毎日|まいにち}じゃんけんをしては{負|ま}けている。
+a: 男
+c: 男 / 町 / 勇 / 甲
+en: The boy next door plays rock-paper-scissors with a crow every day, and loses every time.
+note: 「男の子」の「男」は「おとこ」。音読みは「ダン」「ナン」（男子・長男）。
+
+id: g10-b02-018
+kind: kaki
+kanji: 竹
+q: {祖母|そぼ}は[[タケ]]{林|ばやし}で、たけのこを{一本|いっぽん}ずつ{名前|なまえ}で{呼|よ}んでいる。
+a: 竹
+c: 竹 / 行 / 付 / 休
+en: In the bamboo grove, Grandma calls each bamboo shoot by its own name.
+note: 「竹」は「たけ」。音読みは「チク」（「竹林」は「ちくりん」とも読む）。
+
+id: g10-b02-019
+kind: yomi
+kanji: 中
+q: {弟|おとうと}は{池|いけ}の[[中]]にいる{金魚|きんぎょ}に、{算数|さんすう}の{宿題|しゅくだい}を{見|み}せている。
+a: なか
+c: なか / ちゅう / じゅう / なが
+en: My little brother is showing his math homework to the goldfish in the pond.
+note: 「中」は「なか」と読む。音読みは「チュウ」「ジュウ」（中学・一日中）。
+
+id: g10-b02-020
+kind: kaki
+kanji: 虫
+q: {校長先生|こうちょうせんせい}は[[ムシ]]めがねで、{自分|じぶん}のおにぎりを{一時間|いちじかん}も{観察|かんさつ}した。
+a: 虫
+c: 虫 / 中 / 史 / 忠
+en: The principal spent a full hour examining their own rice ball through a magnifying glass.
+note: 「虫めがね」の「虫」は「むし」。音読みは「チュウ」（昆虫）。
+
+id: g10-b02-021
+kind: yomi
+kanji: 町
+q: {青|あお}オニは[[町]]じゅうの{電柱|でんちゅう}に、{一本|いっぽん}ずつ「おはよう」と{声|こえ}をかけた。
+a: まち
+c: まち / ちょう / むら / たち
+en: Ao-Oni said "good morning" to every utility pole in town, one by one.
+note: 「町」は「まち」と読む。音読みは「チョウ」（町内・町長）。
+
+id: g10-b02-022
+kind: kaki
+kanji: 天
+q: カエルは[[テンキ]]がいい{日|ひ}ほど、なぜかかさを{持|も}って{出|で}かける。
+a: 天気
+c: 天気 / 天汽 / 夫気 / 大気
+en: The finer the weather, the more likely the frog is to head out with an umbrella.
+note: 「天気」は「てんき」。「天」は空のこと（天体・天の川）。
+
+id: g10-b02-023
+kind: kaki
+kanji: 田
+q: {祖父|そふ}は[[タ]]んぼのかかしに、{毎朝|まいあさ}{新聞|しんぶん}を{読|よ}んであげている。
+a: 田
+c: 田 / 由 / 甲 / 申
+en: Every morning, Grandpa reads the newspaper aloud to the scarecrow in the rice paddy.
+note: 「田んぼ」の「田」は「た」。音読みは「デン」（水田）。
+
+id: g10-b02-024
+kind: yomi
+kanji: 土
+q: {弟|おとうと}は[[土]]{曜日|ようび}になると、ダンゴムシといっしょに{昼寝|ひるね}をする。
+a: ど
+c: ど / と / つち / ぞ
+en: Every Saturday, my little brother takes a nap together with the pill bugs.
+note: 「土曜日」の「土」は「ど」。「土」は「つち」「ト」とも読む（土地）。
+
+id: g10-b02-025
+kind: yomi
+kanji: 二
+q: カラスは[[二人]]{分|ぶん}のおべんとうを、ひとりで{静|しず}かに{食|た}べた。
+a: ふたり
+c: ふたり / にじん / ふたにん / にひと
+en: The crow quietly ate a lunch meant for two, all by itself.
+note: 「二人」は「ふたり」と読む、とくべつな読み方。「二」は「ニ」「ふたつ」とも読む（二月）。
+
+id: g10-b02-026
+kind: yomi
+kanji: 日
+q: {祖母|そぼ}は[[日]]の{出|で}とともに{起|お}きて、トマトにおはようのあいさつをする。
+a: ひ
+c: ひ / にち / か / じつ
+en: Grandma rises with the sun and bids the tomatoes good morning.
+note: 「日の出」の「日」は「ひ」。「日」は「ニチ」「か」とも読む（日曜日・三日）。
+
+id: g10-b02-027
+kind: kaki
+kanji: 入
+q: {動物園|どうぶつえん}の[[イリグチ]]で、カエルが{切符|きっぷ}を{売|う}っていた。
+a: 入口
+c: 入口 / 人口 / 八口 / 入古
+en: At the entrance to the zoo, a frog was selling tickets.
+note: 「入口」は「いりぐち」。「入」は「はいる」「いれる」「ニュウ」とも読む（入学）。「人口」は「じんこう」。
+
+id: g10-b02-028
+kind: yomi
+kanji: 年
+q: カエルは{自分|じぶん}より[[年上]]の{石|いし}に、いつもていねいなことばで{話|はな}しかける。
+a: としうえ
+c: としうえ / ねんじょう / としじょう / ねんうえ
+en: The frog always addresses stones older than itself in polite language.
+note: 「年上」は「としうえ」と読む。「年」の音読みは「ネン」（一年生）。
+
+id: g10-b02-029
+kind: kaki
+kanji: 白
+q: {青|あお}オニは[[シロ]]い{紙|かみ}に{雲|くも}の{絵|え}をかいて、{空|そら}に{見|み}せてあげた。
+a: 白
+c: 白 / 自 / 百 / 日
+en: Ao-Oni drew some clouds on white paper and showed the picture to the sky.
+note: 「白い」の「白」は「しろ」。音読みは「ハク」（白鳥）。
+
+id: g10-b02-030
+kind: yomi
+kanji: 八
+q: {金魚|きんぎょ}は{毎朝|まいあさ}[[八]]{時|じ}ちょうどに、{水面|すいめん}で{大|おお}きなあくびをする。
+a: はち
+c: はち / や / よう / はっ
+en: Every morning at precisely eight o'clock, the goldfish gives a big yawn at the surface.
+note: 「八時」の「八」は「はち」。「八」は「やっつ」「よう（八日）」とも読む。
+
+id: g10-b02-031
+kind: kaki
+kanji: 百
+q: {祖母|そぼ}は[[ヒャク]]{円|えん}で{買|か}ったじょうろを、「{長老|ちょうろう}」と{呼|よ}んで{大切|たいせつ}にしている。
+a: 百
+c: 百 / 白 / 自 / 首
+en: Grandma calls the watering can she bought for a hundred yen "The Elder" and treasures it.
+note: 「百円」の「百」は「ひゃく」。「白」に一画多い形。
+
+id: g10-b02-032
+kind: yomi
+kanji: 文
+q: {青|あお}オニは{米|こめ}つぶ{一|ひと}つに、[[文字]]をていねいに{三|みっ}つも{書|か}いた。
+a: もじ
+c: もじ / ぶんじ / ふみじ / もんし
+en: Ao-Oni carefully wrote no fewer than three characters on a single grain of rice.
+note: 「文字」は「もじ」と読む。「文」は「ブン」とも読む（作文・文章）。
+
+id: g10-b02-033
+kind: kaki
+kanji: 木
+q: カラスは[[キ]]の{上|うえ}で、{毎晩|まいばん}{星|ほし}の{数|かず}を{数|かぞ}えている。
+a: 木
+c: 木 / 本 / 未 / 末
+en: Every night, the crow counts the stars from the top of a tree.
+note: 「木」は「き」。音読みは「モク」「ボク」（木曜日・大木）。
+
+id: g10-b02-034
+kind: kaki
+kanji: 本
+q: {校長先生|こうちょうせんせい}は[[ホン]]を{逆|さか}さまに{持|も}ったまま、{朝礼|ちょうれい}で{三十分|さんじゅっぷん}{話|はな}した。
+a: 本
+c: 本 / 木 / 休 / 体
+en: The principal held a book upside down and spoke at the morning assembly for thirty minutes.
+note: 「本」は「ホン」。「木」の下に横の線を足した形。（本屋・日本）
+
+id: g10-b02-035
+kind: yomi
+kanji: 名
+q: カエルはジャンプの[[名人]]なのに、{石段|いしだん}だけはエレベーターを{使|つか}う。
+a: めいじん
+c: めいじん / みょうじん / なじん / めいにん
+en: The frog is a master of the jump, yet takes the elevator whenever there are stone steps.
+note: 「名人」は「めいじん」と読む。うでまえがとてもすぐれた人のこと。「名」は「な」とも読む（名前）。
+
+id: g10-b02-036
+kind: kaki
+kanji: 目
+q: {青|あお}オニは[[メ]]を{閉|と}じたまま、{池|いけ}の{金魚|きんぎょ}の{数|かず}をぴたりと{当|あ}てた。
+a: 目
+c: 目 / 自 / 日 / 月
+en: With eyes closed, Ao-Oni guessed the exact number of goldfish in the pond.
+note: 「目」は「め」。音読みは「モク」（目次・注目）。
+
+id: g10-b02-037
+kind: yomi
+kanji: 立
+q: {祖父|そふ}は[[立]]ったまま{眠|ねむ}る{練習|れんしゅう}を、もう{三年|さんねん}も{続|つづ}けている。
+a: た
+c: た / りつ / たて / りっ
+en: Grandpa has been practicing sleeping on his feet for three years now.
+note: 「立つ」は「たつ」と読む。音読みは「リツ」（起立）。
+
+id: g10-b02-038
+kind: yomi
+kanji: 力
+q: {弟|おとうと}は[[力]]いっぱい{走|はし}って、{自分|じぶん}のかげを{追|お}いこそうとした。
+a: ちから
+c: ちから / りょく / りき / ちかり
+en: My little brother ran with all his might, trying to overtake his own shadow.
+note: 「力いっぱい」の「力」は「ちから」。音読みは「リョク」「リキ」（体力・力作）。
+
+id: g10-b02-039
+kind: kaki
+kanji: 林
+q: カラスは{毎週|まいしゅう}、[[ハヤシ]]の{中|なか}でどんぐりの{大会|たいかい}を{開|ひら}いている。
+a: 林
+c: 林 / 森 / 材 / 休
+en: Every week, the crow holds an acorn contest in the woods.
+note: 「林」は「はやし」。「木」が二つで林、三つで森。音読みは「リン」（山林）。
+
+id: g10-b02-040
+kind: yomi
+kanji: 六
+q: {祖母|そぼ}は[[六]]{月|がつ}になると、カタツムリに{傘|かさ}を{貸|か}してあげる。
+a: ろく
+c: ろく / む / むい / りく
+en: Every June, Grandma lends her umbrella to the snails.
+note: 「六月」の「六」は「ろく」。「六」は「むっつ」「むい（六日）」とも読む。

@@ -14,6 +14,8 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
     case shikibetsu // 漢字識別（3級）
     case onkun     // 音読みと訓読み（準2級・2級）
     case yojiimi   // 四字熟語の意味（準2級・2級）
+    case bushumei  // 部首名（5級・7級）
+    case onkuntype // 音と訓の組み合わせ（5級・6級）
 
     var id: String { rawValue }
 
@@ -32,6 +34,8 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .shikibetsu: return "漢字識別"
         case .onkun: return "音読みと訓読み"
         case .yojiimi: return "四字熟語の意味"
+        case .bushumei: return "部首名"
+        case .onkuntype: return "音と訓"
         }
     }
 
@@ -50,6 +54,8 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .shikibetsu: return "見破りの間"
         case .onkun: return "音と訓の間"
         case .yojiimi: return "意味の間"
+        case .bushumei: return "名前の間"
+        case .onkuntype: return "読み分けの間"
         }
     }
 
@@ -67,6 +73,8 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .shikibetsu: return "3つの□に共通して入る漢字は？"
         case .onkun: return "青い2つの語の読みは？（音読み・訓読み）"
         case .yojiimi: return "この意味にあてはまる四字熟語は？"
+        case .bushumei: return "この漢字の部首の名前は？"
+        case .onkuntype: return "青い熟語の読みは、ア〜エのどの組み合わせ？"
         }
     }
 
@@ -84,11 +92,16 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .shikibetsu: return "square.on.square"
         case .onkun: return "character.book.closed"
         case .yojiimi: return "text.magnifyingglass"
+        case .bushumei: return "tag"
+        case .onkuntype: return "arrow.triangle.branch"
         }
     }
 
     /// 選択肢をシャッフルしない形
-    var keepsChoiceOrder: Bool { self == .jukugo }
+    var keepsChoiceOrder: Bool { self == .jukugo || self == .onkuntype }
+
+    /// 漢字を文と分けて大きく出す形
+    var showsKanjiTile: Bool { self == .bushu || self == .bushumei }
 }
 
 /// 熟語の構成の5つの型（本番と同じ記号）
@@ -107,6 +120,25 @@ enum JukugoType: String, CaseIterable {
 
     static func label(for key: String) -> String {
         guard let t = JukugoType(rawValue: key) else { return key }
+        return "\(t.rawValue)　\(t.explanation)"
+    }
+}
+
+/// 音と訓の4つの組み合わせ（本番と同じ記号）
+enum OnkunType: String, CaseIterable {
+    case a = "ア", i = "イ", u = "ウ", e = "エ"
+
+    var explanation: String {
+        switch self {
+        case .a: return "音と音（音読み＋音読み）"
+        case .i: return "音と訓（音読み＋訓読み）"
+        case .u: return "訓と訓（訓読み＋訓読み）"
+        case .e: return "訓と音（訓読み＋音読み）"
+        }
+    }
+
+    static func label(for key: String) -> String {
+        guard let t = OnkunType(rawValue: key) else { return key }
         return "\(t.rawValue)　\(t.explanation)"
     }
 }

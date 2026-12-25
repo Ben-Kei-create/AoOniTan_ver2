@@ -1,0 +1,470 @@
+# 9級の問題（追加分 b03）
+# 書き方は Content/README.md を参照
+
+id: g9-b03-001
+kind: kaki
+kanji: 時
+q: {青|あお}オニの{部屋|へや}の[[トケイ]]は、{毎朝|まいあさ}「おやすみ」と{言|い}ってみんなを{起|お}こしてくれる。
+a: 時計
+c: 時計 / 持計 / 時軽 / 寺計
+en: The clock in Ao-Oni's room wakes everyone up each morning by saying "Good night."
+note: 「時計」は「とけい」と読む、とくべつな読み方のことば。「時」は「じ」「とき」とも読む。
+
+id: g9-b03-002
+kind: yomi
+kanji: 馬
+q: {公園|こうえん}の[[子馬]]は、ブランコの{順番|じゅんばん}をきちんと{並|なら}んで{待|ま}っている。
+a: こうま
+c: こうま / こば / しうま / こうば
+en: The foal at the park waits its turn for the swings, standing properly in line.
+note: 「子馬」は、馬の子ども。「馬」は「うま」、音読みは「バ」（馬車）。
+
+id: g9-b03-003
+kind: kaki
+kanji: 高
+q: {金魚|きんぎょ}は、となりの[[コウコウセイ]]のお{兄|にい}さんに、{毎日|まいにち}{算数|さんすう}を{教|おし}わっている。
+a: 高校生
+c: 高校生 / 高交生 / 考校生 / 高校正
+en: Every day, the goldfish is tutored in arithmetic by the high school student next door.
+note: 「高校生」は高校に通う生徒。「高」は「たかい」とも読む（高い山）。
+
+id: g9-b03-004
+kind: kaki
+kanji: 紙
+q: カラスから[[テガミ]]が{届|とど}いた。{中|なか}には{黒|くろ}い{羽|はね}が{一枚|いちまい}だけ{入|はい}っていた。
+a: 手紙
+c: 手紙 / 手神 / 手髪 / 手氏
+en: A letter arrived from the crow. Inside was a single black feather, and nothing else.
+note: 「手紙」は、用事や気持ちを書いて送る文。「紙」は「かみ」、音読みは「シ」（画用紙）。
+
+id: g9-b03-005
+kind: kaki
+kanji: 弱
+q: {青|あお}オニは{自分|じぶん}のことを[[ヨワムシ]]だと{言|い}うが、おばけやしきに{一人|ひとり}で{住|す}んでいる。
+a: 弱虫
+c: 弱虫 / 弓虫 / 弱中 / 強虫
+en: Ao-Oni insists on being a scaredy-cat, yet lives all alone in a haunted house.
+note: 「弱虫」は、こわがりで意気地のない人。「弱」は「よわい」、音読みは「ジャク」（強弱）。
+
+id: g9-b03-006
+kind: yomi
+kanji: 夏
+q: {雪|ゆき}だるまは、[[夏]]{休|やす}みの{宿題|しゅくだい}を{冷凍庫|れいとうこ}の{中|なか}でやっている。
+a: なつ
+c: なつ / か / あき / ふゆ
+en: The snowman does its summer-vacation homework inside the freezer.
+note: 「夏」は「なつ」。音読みは「カ」（夏季）。
+
+id: g9-b03-007
+kind: yomi
+kanji: 原
+q: おじいちゃんは[[原]]っぱのまん{中|なか}で、カエルたちに{正|ただ}しいおじぎのしかたを{教|おし}えている。
+a: はら
+c: はら / げん / のら / はま
+en: In the middle of the field, Grandpa teaches the frogs how to bow properly.
+note: 「原っぱ」は、草の生えた広い空き地。「原」は「はら」、音読みは「ゲン」（草原）。
+
+id: g9-b03-008
+kind: okuri
+kanji: 通
+q: {毎朝|まいあさ}、{家|いえ}の{前|まえ}をカメが{一匹|いっぴき}[[トオル]]。なぜかいつもランドセルをせおっている。
+a: 通る
+c: 通る / 通おる / 通とおる / 通うる
+en: Every morning a turtle passes in front of our house. For some reason, it is always wearing a school backpack.
+note: 「通る」の送りがなは「る」。音読みは「ツウ」（通学）。
+
+id: g9-b03-009
+kind: kaki
+kanji: 書
+q: [[トショシツ]]の{本|ほん}を、{金魚|きんぎょ}が{夜|よる}こっそり{読|よ}んでいるらしい。
+a: 図書室
+c: 図書室 / 図書質 / 図暑室 / 頭書室
+en: Rumor has it that the goldfish secretly reads the books in the school library at night.
+note: 「図書室」は、本をおいて読んだり借りたりする部屋。「書」は「かく」とも読む。
+
+id: g9-b03-010
+kind: kaki
+kanji: 家
+q: カラスは{自分|じぶん}を[[ガカ]]だと{思|おも}っていて、{毎日|まいにち}{電線|でんせん}の{上|うえ}で{空|そら}の{絵|え}を{描|か}いている。
+a: 画家
+c: 画家 / 画歌 / 絵家 / 画科
+en: The crow considers itself a painter and paints pictures of the sky every day from atop the power lines.
+note: 「画家」は、絵をかくことを仕事にしている人。「家」は「いえ」とも読む。
+
+id: g9-b03-011
+kind: okuri
+kanji: 帰
+q: カエルは{毎日|まいにち}、スキップで{池|いけ}に[[カエル]]。
+a: 帰る
+c: 帰る / 帰える / 帰かえる / 帰へる
+en: Every day, the frog skips its way home to the pond.
+note: 「帰る」の送りがなは「る」。「帰える」とは書かない。音読みは「キ」（帰国）。
+
+id: g9-b03-012
+kind: yomi
+kanji: 船
+q: {青|あお}オニは[[風船]]を{百個|ひゃっこ}{持|も}って、{少|すこ}しだけ{浮|う}いたまま{学校|がっこう}に{来|き}た。
+a: ふうせん
+c: ふうせん / ふうふね / かぜせん / ふせん
+en: Ao-Oni came to school holding a hundred balloons, floating ever so slightly off the ground.
+note: 「風船」は、空気などを入れてふくらませるもの。「船」は「ふね」、音読みは「セン」。
+
+id: g9-b03-013
+kind: kaki
+kanji: 黒
+q: {校長先生|こうちょうせんせい}は[[コクバン]]に{大|おお}きく「{本日|ほんじつ}はおひるね」とだけ{書|か}いた。
+a: 黒板
+c: 黒板 / 黒版 / 黒反 / 里板
+en: On the blackboard, the principal wrote in large letters only: "Today: naptime."
+note: 「黒板」は、チョークで字を書く黒い板。「黒」は「くろ」とも読む（黒い）。
+
+id: g9-b03-014
+kind: okuri
+kanji: 細
+q: おばあちゃんは、カレーのにんじんを{米粒|こめつぶ}より[[コマカク]]{切|き}る。
+a: 細かく
+c: 細かく / 細まかく / 細こまかく / 細かかく
+en: Grandma chops the carrots for curry finer than grains of rice.
+note: 「細かい」の送りがなは「かい」（細かく・細かな）。「細い（ほそい）」とまちがえないように。
+
+id: g9-b03-015
+kind: yomi
+kanji: 雪
+q: {弟|おとうと}の{作|つく}った[[雪]]だるまは、なぜか{毎朝|まいあさ}{少|すこ}しずつ{北|きた}へ{動|うご}いている。
+a: ゆき
+c: ゆき / せつ / ゆう / しも
+en: The snowman my little brother built has, for some reason, been moving a little farther north each morning.
+note: 「雪」は「ゆき」。音読みは「セツ」（新雪・積雪）。
+
+id: g9-b03-016
+kind: kaki
+kanji: 魚
+q: {夏祭|なつまつ}りですくった[[キンギョ]]が、{今|いま}ではお{父|とう}さんより{大|おお}きい。
+a: 金魚
+c: 金魚 / 金漁 / 全魚 / 金角
+en: The goldfish we scooped up at the summer festival is now bigger than Dad.
+note: 「金魚」は、赤や金色の小さな魚。「魚」は「さかな」「うお」とも読む。
+
+id: g9-b03-017
+kind: okuri
+kanji: 教
+q: カラスはおじいちゃんに、{毎晩|まいばん}しりとりのこつを[[オシエテ]]いる。
+a: 教えて
+c: 教えて / 教て / 教しえて / 教おしえて
+en: Every night, the crow teaches Grandpa the secrets of shiritori.
+note: 「教える」の送りがなは「える」（教えて・教えた）。音読みは「キョウ」（教室）。
+
+id: g9-b03-018
+kind: yomi
+kanji: 鳥
+q: {公園|こうえん}の[[小鳥]]たちは、{青|あお}オニの{頭|あたま}を{待|ま}ち{合|あ}わせ{場所|ばしょ}にしている。
+a: ことり
+c: ことり / こどり / しょうちょう / おどり
+en: The little birds in the park use Ao-Oni's head as their meeting spot.
+note: 「小鳥」は小さな鳥。「鳥」は「とり」、音読みは「チョウ」（白鳥）。
+
+id: g9-b03-019
+kind: yomi
+kanji: 強
+q: {風|かぜ}が[[強い]]{日|ひ}は、カエルたちが{手|て}をつないで{一列|いちれつ}で{歩|ある}く。
+a: つよい
+c: つよい / つらい / きょうい / ずよい
+en: On windy days, the frogs hold hands and walk in single file.
+note: 「強い」は「つよい」。音読みは「キョウ」（強弱）。
+
+id: g9-b03-020
+kind: yomi
+kanji: 組
+q: {兄|あに}は、カブトムシのための{小|ちい}さな{本|ほん}だなを{一晩|ひとばん}で[[組み立てた]]。
+a: くみたてた
+c: くみたてた / そみたてた / くみだてた / ぐみたてた
+en: My big brother assembled a tiny bookshelf for his rhinoceros beetle in a single night.
+note: 「組み立てる」は、部品を合わせて形にすること。「組」は「くみ」、音読みは「ソ」（組織）。
+
+id: g9-b03-021
+kind: yomi
+kanji: 雲
+q: {青|あお}オニは[[雲]]の{形|かたち}を{見|み}て、{明日|あした}の{給食|きゅうしょく}のメニューを{当|あ}てる。
+a: くも
+c: くも / うん / ぐも / きり
+en: Ao-Oni can predict tomorrow's school lunch menu just by looking at the shapes of the clouds.
+note: 「雲」は「くも」。音読みは「ウン」。「雨雲」は「あまぐも」と読む。
+
+id: g9-b03-022
+kind: kaki
+kanji: 買
+q: カエルは{晴|は}れた{日|ひ}には{一歩|いっぽ}も{外|そと}に{出|で}ず、{大雨|おおあめ}の{日|ひ}にだけ[[カイモノ]]に{出|で}かける。
+a: 買い物
+c: 買い物 / 売い物 / 貝い物 / 買い者
+en: The frog never steps outside on sunny days and goes shopping only when it pours.
+note: 「買い物」は、品物を買うこと。「買」は「かう」、音読みは「バイ」（売買）。
+
+id: g9-b03-023
+kind: yomi
+kanji: 朝
+q: [[今朝]]、{庭|にわ}のカラスが「おはよう」ではなく「いただきます」と{鳴|な}いた。
+a: けさ
+c: けさ / こんちょう / いまあさ / こんあさ
+en: This morning, the crow in the garden cawed not "Good morning" but "Let's eat."
+note: 「今朝」は「けさ」と読む、とくべつな読み方のことば。「朝」は「あさ」、音読みは「チョウ」（朝食）。
+
+id: g9-b03-024
+kind: yomi
+kanji: 場
+q: {駅前|えきまえ}の[[広場]]で、おじいちゃんとハトが{毎朝|まいあさ}いっしょに{体操|たいそう}をしている。
+a: ひろば
+c: ひろば / こうじょう / ひろじょう / ひろま
+en: Every morning, in the plaza in front of the station, Grandpa and the pigeons do their exercises together.
+note: 「広場」は、人が集まれる広い場所。「場」は「ば」、音読みは「ジョウ」（会場）。
+
+id: g9-b03-025
+kind: okuri
+kanji: 答
+q: {青|あお}オニは、どんな{問題|もんだい}にも「たぶん、カレー」と[[コタエル]]。
+a: 答える
+c: 答える / 答る / 答たえる / 答こたえる
+en: To every question, without exception, Ao-Oni answers, "Curry, probably."
+note: 「答える」の送りがなは「える」。音読みは「トウ」（解答）。
+
+id: g9-b03-026
+kind: kaki
+kanji: 絵
+q: {弟|おとうと}の[[エニッキ]]には、{毎日|まいにち}ちがうカエルの{顔|かお}が{描|か}いてあるが、{文|ぶん}はいつも「たのしかった」だけだ。
+a: 絵日記
+c: 絵日記 / 会日記 / 絵日紀 / 給日記
+en: Every page of my little brother's picture diary shows a different frog's face, but the text always says just "It was fun."
+note: 「絵日記」は、絵と文で書く日記。「絵」は音読みで「エ」「カイ」（絵画）。
+
+id: g9-b03-027
+kind: okuri
+kanji: 晴
+q: {校長先生|こうちょうせんせい}がくしゃみをすると、どんな{雨|あめ}の{日|ひ}でもすぐに[[ハレル]]らしい。
+a: 晴れる
+c: 晴れる / 晴る / 晴はれる / 晴れれる
+en: Apparently, whenever the principal sneezes, even the rainiest day clears up at once.
+note: 「晴れる」の送りがなは「れる」。音読みは「セイ」（晴天）。
+
+id: g9-b03-028
+kind: yomi
+kanji: 間
+q: [[昼間]]はねむってばかりの{金魚|きんぎょ}が、{夜|よる}になると{水槽|すいそう}の{中|なか}で{体操|たいそう}を{始|はじ}める。
+a: ひるま
+c: ひるま / ちゅうかん / ひるかん / ひるあいだ
+en: The goldfish, which does nothing but doze during the daytime, starts doing exercises in its tank once night falls.
+note: 「昼間」は、朝から夕方までの明るいあいだ。「間」は「あいだ」「ま」、音読みは「カン」（時間）。
+
+id: g9-b03-029
+kind: okuri
+kanji: 新
+q: {父|ちち}は[[アタラシイ]]くつを{買|か}うと、まず{一晩|ひとばん}、{玄関|げんかん}でくつに{話|はな}しかける。
+a: 新しい
+c: 新しい / 新い / 新らしい / 新たらしい
+en: Whenever Dad buys new shoes, he first spends a night talking to them in the entryway.
+note: 「新しい」の送りがなは「しい」。「新らしい」とは書かない。音読みは「シン」（新聞）。
+
+id: g9-b03-030
+kind: yomi
+kanji: 遠
+q: [[遠足]]の{日|ひ}、{青|あお}オニはリュックに{石|いし}を{十個|じっこ}だけつめてきた。
+a: えんそく
+c: えんそく / とおあし / えんあし / とおそく
+en: On the day of the school excursion, Ao-Oni showed up with a backpack holding nothing but ten stones.
+note: 「遠足」は、学校のみんなで遠くへ歩いて出かける行事。「遠」は「とおい」とも読む。
+
+id: g9-b03-031
+kind: okuri
+kanji: 楽
+q: カエルにとって、{雨|あめ}の{日|ひ}の{水|みず}たまりは{何|なに}より[[タノシイ]]{遊園地|ゆうえんち}だ。
+a: 楽しい
+c: 楽しい / 楽い / 楽のしい / 楽たのしい
+en: To the frog, a rainy-day puddle is the most delightful amusement park of all.
+note: 「楽しい」の送りがなは「しい」。音読みは「ガク」「ラク」（音楽・楽な）。
+
+id: g9-b03-032
+kind: kaki
+kanji: 話
+q: {夜中|よなか}に[[デンワ]]が{鳴|な}ったので{出|で}てみると、{庭|にわ}のカエルが「ケロ」とだけ{言|い}って{切|き}れた。
+a: 電話
+c: 電話 / 電語 / 雷話 / 電活
+en: The phone rang in the middle of the night; when I answered, the frog in the garden said only "Ribbit" and hung up.
+note: 「電話」は、はなれた人と話せる道具。「話」は「はなす」「はなし」とも読む。
+
+id: g9-b03-033
+kind: okuri
+kanji: 数
+q: {眠|ねむ}れない{夜|よる}、{青|あお}オニはひつじではなく、カエルを{千|せん}{匹|びき}まで[[カゾエル]]。
+a: 数える
+c: 数える / 数る / 数ぞえる / 数かぞえる
+en: On sleepless nights, Ao-Oni counts not sheep but frogs, all the way up to a thousand.
+note: 「数える」の送りがなは「える」。音読みは「スウ」（数字・算数）。
+
+id: g9-b03-034
+kind: yomi
+kanji: 鳴
+q: となりの{家|いえ}のニワトリは、{朝|あさ}ではなく{毎晩|まいばん}{九時|くじ}に[[鳴く]]。
+a: なく
+c: なく / めく / さく / ふく
+en: The rooster next door crows not in the morning but at nine o'clock every night.
+note: 鳥や虫が声を出すのは「鳴く」。ベルなどが音を出すのは「鳴る」。音読みは「メイ」（悲鳴）。
+
+id: g9-b03-035
+kind: kaki
+kanji: 聞
+q: おじいちゃんは[[シンブン]]を{読|よ}むふりをして、じつは{毎朝|まいあさ}カラスと{目|め}で{会話|かいわ}している。
+a: 新聞
+c: 新聞 / 新間 / 親聞 / 新関
+en: Grandpa pretends to read the newspaper, but in truth he holds a silent conversation with the crow every morning, using only his eyes.
+note: 「新聞」は、ニュースをのせて毎日くばられる紙。「聞」は「きく」とも読む（話を聞く）。
+
+id: g9-b03-036
+kind: yomi
+kanji: 読
+q: {秋|あき}は[[読書]]の{季節|きせつ}なので、{金魚|きんぎょ}も{水槽|すいそう}の{中|なか}で{本|ほん}を{開|ひら}いている。
+a: どくしょ
+c: どくしょ / とくしょ / よみしょ / どっしょ
+en: Autumn is the season for reading, so even the goldfish has a book open inside its tank.
+note: 「読書」は本を読むこと。「読」は「よむ」とも読む。
+
+id: g9-b03-037
+kind: yomi
+kanji: 頭
+q: {兄|あに}は[[石頭]]なので、{転|ころ}んでも{地面|じめん}のほうがへこむ。
+a: いしあたま
+c: いしあたま / せきとう / いしがしら / いしず
+en: My big brother is so hardheaded that when he falls, it's the ground that gets the dent.
+note: 「石頭」は、かたい頭。また、考えがかたくてがんこな人のこと。「頭」は「あたま」、音読みは「トウ」「ズ」。
+
+id: g9-b03-038
+kind: okuri
+kanji: 親
+q: {青|あお}オニは、となりの{家|いえ}のかかしと{十年|じゅうねん}も[[シタシク]]しているが、まだ{一度|いちど}も{返事|へんじ}をもらったことがない。
+a: 親しく
+c: 親しく / 親く / 親たしく / 親したしく
+en: Ao-Oni has been on close terms with the neighbor's scarecrow for ten whole years, yet has never once received a reply.
+note: 「親しい」の送りがなは「しい」（親しく・親しげ）。音読みは「シン」（親友）。
+
+id: g9-b03-039
+kind: yomi
+kanji: 顔
+q: {写真|しゃしん}をとるとき、カエルはいつもとびきりの[[笑顔]]を{見|み}せるが、{目|め}は{笑|わら}っていない。
+a: えがお
+c: えがお / しょうがん / えかお / わらかお
+en: Whenever a photo is taken, the frog flashes its brightest smile, though its eyes are not smiling.
+note: 「笑顔」は、にこにこした顔。「顔」は「かお」、音読みは「ガン」（洗顔）。
+
+id: g9-b03-040
+kind: doukun
+kanji: 線
+q: {校長先生|こうちょうせんせい}は、{運動場|うんどうじょう}のはしからはしまで、{定規|じょうぎ}なしでまっすぐな{直|ちょく}[[セン]]を{引|ひ}ける。
+a: 線
+c: 線 / 船 / 先 / 千
+en: The principal can draw a perfectly straight line from one end of the schoolyard to the other, no ruler required.
+note: 「直線」はまっすぐな線。「船（ふね）」「先（さき）」「千」も「セン」と読む。
+
+id: g9-b03-041
+kind: doukun
+kanji: 野
+q: {青|あお}オニは[[ヤ]]{菜|さい}の{中|なか}でピーマンにだけ、{毎朝|まいあさ}「おはよう」とあいさつをする。
+a: 野
+c: 野 / 夜 / 家 / 矢
+en: Of all the vegetables, Ao-Oni says "Good morning" to the green peppers alone, every single morning.
+note: 「野菜」は、畑でそだてて食べる草や根など。「野」は「の」とも読む（野原）。
+
+id: g9-b03-042
+kind: doukun
+kanji: 黄
+q: おばあちゃんは、{信号|しんごう}が[[キ]]{色|いろ}になるたびに{立|た}ち{止|ど}まって、{信号|しんごう}に{一回|いっかい}おじぎをする。
+a: 黄
+c: 黄 / 木 / 記 / 期
+en: Every time the traffic light turns yellow, Grandma stops and gives it a single bow.
+note: 「黄色」はレモンのような色。「黄」は音読みで「コウ」「オウ」（黄金）。
+
+id: g9-b03-043
+kind: doukun
+kanji: 番
+q: {交|こう}[[バン]]のおまわりさんは、{毎日|まいにち}{迷子|まいご}のカエルを{池|いけ}まで{送|おく}っている。
+a: 番
+c: 番 / 晩 / 板 / 万
+en: Every day, the officer at the police box escorts lost frogs back to the pond.
+note: 「交番」は、おまわりさんがいる小さな建物。「晩（ばん）」は夜のこと（今晩）。
+
+id: g9-b03-044
+kind: doukun
+kanji: 道
+q: {青|あお}オニは{雨|あめ}の{日|ひ}になると、[[ドウ]]{路|ろ}の{水|みず}たまりを{一|ひと}つずつ{数|かぞ}えながら{歩|ある}く。
+a: 道
+c: 道 / 同 / 動 / 堂
+en: On rainy days, Ao-Oni walks along counting the puddles in the road, one by one.
+note: 「道路」は、人や車が通る道。「道」は「みち」とも読む。
+
+id: g9-b03-045
+kind: doukun
+kanji: 電
+q: おじいちゃんは[[デン]]{車|しゃ}に{乗|の}ると、{必|かなら}ず{一番前|いちばんまえ}で{運転士|うんてんし}さんのまねをする。
+a: 電
+c: 電 / 田 / 伝 / 殿
+en: Whenever Grandpa rides the train, he stands at the very front and imitates the driver.
+note: 「電車」は電気で走る乗り物。「田（た）」も「デン」と読む（水田）。
+
+id: g9-b03-046
+kind: doukun
+kanji: 園
+q: {動物|どうぶつ}[[エン]]のペンギンは、{毎朝|まいあさ}{入口|いりぐち}に{一列|いちれつ}で{並|なら}んでお{客|きゃく}さんを{待|ま}っている。
+a: 園
+c: 園 / 円 / 遠 / 演
+en: Every morning, the penguins at the zoo line up in single file at the entrance to await the visitors.
+note: 「動物園」は、いろいろな動物を見せるところ。「円」「遠（とおい）」も「エン」と読む。
+
+id: g9-b03-047
+kind: doukun
+kanji: 語
+q: {金魚|きんぎょ}は{国|こく}[[ゴ]]のテストで、{名前|なまえ}だけ{書|か}いて{泳|およ}いでいってしまった。
+a: 語
+c: 語 / 後 / 午 / 五
+en: On the Japanese test, the goldfish wrote only its name and then swam away.
+note: 「国語」は、日本のことばを学ぶ教科。「語」は「かたる」とも読む。
+
+id: g9-b03-048
+kind: doukun
+kanji: 歌
+q: カエルの{夢|ゆめ}は、{雨|あめ}の{日|ひ}にだけ{舞台|ぶたい}に{立|た}つ[[カ]]{手|しゅ}になることだ。
+a: 歌
+c: 歌 / 火 / 花 / 家
+en: The frog's dream is to become a singer who takes the stage only on rainy days.
+note: 「歌手」は、歌をうたうことを仕事にしている人。「歌」は「うた」とも読む。
+
+id: g9-b03-049
+kind: doukun
+kanji: 曜
+q: {日|にち}[[ヨウ]]{日|び}になると、{父|ちち}はなぜか{庭|にわ}のカラスにていねいなことばで{話|はな}しかける。
+a: 曜
+c: 曜 / 用 / 洋 / 羊
+en: On Sundays, for some reason, Dad addresses the crow in the garden in the most polite language.
+note: 「日曜日」の「曜」は、週の日の名前に使う字（月曜日・火曜日）。
+
+id: g9-b03-050
+kind: doukun
+kanji: 理
+q: [[リ]]{科|か}の{時間|じかん}、{青|あお}オニはアサガオの{観察日記|かんさつにっき}に「{今日|きょう}も{青|あお}い」とだけ{書|か}いた。
+a: 理
+c: 理 / 里 / 利 / 裏
+en: During science class, Ao-Oni wrote only "Blue again today" in the morning-glory observation diary.
+note: 「理科」は、自然や生き物などを調べる教科。「里（さと）」も「リ」と読む。
+
+id: g9-b03-051
+kind: doukun
+kanji: 算
+q: カラスは[[サン]]{数|すう}が{得意|とくい}で、{毎日|まいにち}{電線|でんせん}にとまっている{仲間|なかま}の{数|かず}を{数|かぞ}えている。
+a: 算
+c: 算 / 三 / 山 / 産
+en: The crow excels at arithmetic and counts its companions perched on the power line every day.
+note: 「算数」は、数や計算を学ぶ教科。「三」「山」も「サン」と読む。
+
+id: g9-b03-052
+kind: doukun
+kanji: 週
+q: {校長先生|こうちょうせんせい}は{毎|まい}[[シュウ]]{月曜日|げつようび}、{朝礼|ちょうれい}でまったく{同|おな}じダジャレを{言|い}う。
+a: 週
+c: 週 / 集 / 習 / 終
+en: Every Monday at the morning assembly, the principal tells the very same pun.
+note: 「毎週」は、どの週も。「週」は七日をひとまとまりにした呼び名。

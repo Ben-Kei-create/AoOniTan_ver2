@@ -1,0 +1,467 @@
+# 7級の問題（追加分 b03）
+# 書き方は Content/README.md を参照
+
+id: g7-b03-001
+kind: okuri
+kanji: 照
+q: カエルは{懐中電灯|かいちゅうでんとう}で{自分|じぶん}の{顔|かお}を{下|した}から[[テラシ]]て、{池|いけ}の{仲間|なかま}に{怪談|かいだん}を{聞|き}かせた。
+a: 照らし
+c: 照らし / 照し / 照てらし / 照たらし
+en: Lighting its own face from below with a flashlight, the frog regaled its pond companions with a ghost story.
+note: 「照らす」は光を当てて明るくすること。送りがなは「らす」。音読みは「ショウ」（照明）。
+
+id: g7-b03-002
+kind: yomi
+kanji: 城
+q: {金魚|きんぎょ}の{水槽|すいそう}の{底|そこ}には{小|ちい}さな[[城下町]]の{模型|もけい}がしずんでいて、{金魚|きんぎょ}が{毎朝|まいあさ}{見回|みまわ}りをしている。
+a: じょうかまち
+c: じょうかまち / しろしたまち / せいかまち / じょうげまち
+en: At the bottom of the goldfish tank lies a tiny model castle town, which the goldfish patrols every morning.
+note: 「城下町」は、城のまわりに発達した町。「城」は「しろ」とも読む。
+
+id: g7-b03-003
+kind: kaki
+kanji: 縄
+q: {祖父|そふ}は{毎朝|まいあさ}、{庭|にわ}で[[ナワ]]とびを{百回|ひゃっかい}とんでから、{何事|なにごと}もなかったように{新聞|しんぶん}を{読|よ}む。
+a: 縄
+c: 縄 / 綱 / 編 / 線
+en: Every morning Grandpa skips rope a hundred times in the garden, then reads the paper as if nothing had happened.
+note: 「縄」は、わらなどをより合わせたひも。「縄とび」。音読みは「ジョウ」（縄文）。
+
+id: g7-b03-004
+kind: yomi
+kanji: 臣
+q: {学芸会|がくげいかい}の{劇|げき}で、{兄|あに}は[[大臣]]の{役|やく}なのに{一言|ひとこと}もしゃべらず、ずっとおだんごを{食|た}べていた。
+a: だいじん
+c: だいじん / たいしん / だいしん / おおおみ
+en: In the school play, my brother was cast as a minister, yet uttered not a single line and simply ate dumplings throughout.
+note: 「大臣」は、国の仕事を分けて受け持つ大事な役の人。「臣」は家来のこと（家臣）。
+
+id: g7-b03-005
+kind: doukun
+kanji: 信
+q: カラスは、{自分|じぶん}が{町|まち}でいちばん{歌|うた}がうまいと{固|かた}く[[シン]]じている。
+a: 信
+c: 信 / 真 / 進 / 新
+en: The crow firmly believes it is the finest singer in town.
+note: 「信じる」は、本当だと思って疑わないこと。（信用・自信）
+
+id: g7-b03-006
+kind: bushu
+kanji: 井
+q: {祖母|そぼ}は{毎晩|まいばん}{井戸|いど}をのぞきこんで、その{日|ひ}の{天気|てんき}を{報告|ほうこく}している。
+a: 二
+c: 二 / 一 / 十 / 亠
+en: Every night Grandma leans over the well to deliver a report on the day's weather.
+note: 「井」の部首は「二（に）」。井戸は、地面をほって水をくみ上げるところ。
+
+id: g7-b03-007
+kind: taigi
+kanji: 成
+given: 失敗
+relation: 反対
+q: {青|あお}オニは、こげて{真|ま}っ{黒|くろ}になったホットケーキも、{皿|さら}にのせれば{失敗|しっぱい}ではなく[[□功]]だと{言|い}いはる。
+a: 成
+c: 成 / 正 / 生 / 精
+en: Even a pancake charred jet-black, Ao-Oni insists, becomes a success rather than a failure once it is on a plate.
+note: 「失敗」の反対は「成功」。「成」は「なる」とも読む（成長・完成）。
+
+id: g7-b03-008
+kind: yomi
+kanji: 省
+q: {金魚|きんぎょ}は{水槽|すいそう}のすみで、{昨日|きのう}えさを{食|た}べすぎたことを{静|しず}かに[[反省]]している。
+a: はんせい
+c: はんせい / はんしょう / へんせい / はんしょ
+en: In a corner of the tank, the goldfish quietly reflects on having overeaten yesterday.
+note: 「反省」は、自分のしたことをふり返って考えること。「省」は「ショウ」とも読む（省略）。
+
+id: g7-b03-009
+kind: kaki
+kanji: 清
+q: カエルは[[セイリュウ]]で{平泳|ひらおよ}ぎの{練習|れんしゅう}をしているが、まだ{犬|いぬ}かきしかできない。
+a: 清流
+c: 清流 / 晴流 / 静流 / 青流
+en: The frog practices the breaststroke in a clear stream, yet so far has mastered only the doggy paddle.
+note: 「清流」は、すんだきれいな川の流れ。「清」は「きよい」とも読む（清書）。
+
+id: g7-b03-010
+kind: okuri
+kanji: 静
+q: {図書館|としょかん}では、カラスも{足音|あしおと}を{立|た}てずに[[シズカ]]に{歩|ある}いている。
+a: 静か
+c: 静か / 静ずか / 静しずか / 静づか
+en: In the library, even the crow walks quietly, its feet making no sound at all.
+note: 「静か」の送りがなは「か」。音読みは「セイ」（安静）。
+
+id: g7-b03-011
+kind: taigi
+kanji: 席
+given: 起立
+relation: 反対
+q: {校長先生|こうちょうせんせい}の「{起立|きりつ}」で{全員|ぜんいん}が{立|た}ち、「[[着□]]」で{全員|ぜんいん}がすわったが、{校長先生|こうちょうせんせい}だけは{立|た}ったまま{居眠|いねむ}りしていた。
+a: 席
+c: 席 / 石 / 積 / 責
+en: At the principal's "Stand," everyone rose; at "Be seated," everyone sat—except the principal, who had dozed off standing up.
+note: 「起立（立ち上がる）」の反対は「着席（席につく）」。
+
+id: g7-b03-012
+kind: kaki
+kanji: 積
+q: {祖父|そふ}は{自分|じぶん}のおにぎりの[[メンセキ]]を{定規|じょうぎ}ではかってから、ゆっくり{食|た}べる。
+a: 面積
+c: 面積 / 面績 / 面席 / 面赤
+en: Grandpa measures the area of his rice ball with a ruler before eating it at a leisurely pace.
+note: 「面積」は広さのこと。「積」は「つむ」とも読む（積み木）。
+
+id: g7-b03-013
+kind: doukun
+kanji: 折
+q: {祖母|そぼ}は{新聞紙|しんぶんし}でカブトを[[オ]]り、{金魚|きんぎょ}にかぶせようとしたが、ていねいに{断|ことわ}られた。
+a: 折
+c: 折 / 織 / 押 / 居
+en: Grandma folded a newspaper helmet and tried to place it on the goldfish, but was politely declined.
+note: 紙を曲げて形を作るのは「折る」。糸で布を作るのは「織る」。
+
+id: g7-b03-014
+kind: doukun
+kanji: 節
+q: {父|ちち}は[[セツ]]{電|でん}のため、{冷蔵庫|れいぞうこ}に「{開|あ}けたら{一言|ひとこと}あいさつ」と{書|か}いた{紙|かみ}をはった。
+a: 節
+c: 節 / 説 / 切 / 設
+en: To save electricity, Father taped a note to the refrigerator: "Kindly greet me when you open the door."
+note: 「節電」は、電気を使う量をへらすこと。「節」は、ほどよくおさえる意味（節約）。季節の「節」でもある。
+
+id: g7-b03-015
+kind: kaki
+kanji: 説
+q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{自分|じぶん}のくしゃみの{仕組|しく}みを{二十分|にじっぷん}かけて[[セツメイ]]した。
+a: 説明
+c: 説明 / 節明 / 設明 / 切明
+en: At the morning assembly, the principal spent twenty minutes explaining how their own sneeze works.
+note: 「説明」は、わかるように話すこと。（小説・説得）
+
+id: g7-b03-016
+kind: yomi
+kanji: 浅
+q: [[遠浅]]の{海|うみ}で、カエルたちが{潮干狩|しおひが}りの{順番待|じゅんばんま}ちの{列|れつ}を{作|つく}っている。
+a: とおあさ
+c: とおあさ / えんせん / とおせん / えんあさ
+en: On a beach that stays shallow far out to sea, the frogs have formed an orderly queue for clam digging.
+note: 「遠浅」は、岸から遠くまで海が浅いこと。「浅」の音読みは「セン」。
+
+id: g7-b03-017
+kind: kaki
+kanji: 戦
+q: {弟|おとうと}は、{給食|きゅうしょく}のプリンを{二|ふた}つもらう[[サクセン]]を、{夏休|なつやす}みのあいだずっと{練|ね}っていた。
+a: 作戦
+c: 作戦 / 作選 / 作線 / 昨戦
+en: My younger brother spent the entire summer vacation refining a strategy for obtaining two puddings at school lunch.
+note: 「作戦」は、うまくいくように前もって立てる計画。「戦」は「たたかう」とも読む。
+
+id: g7-b03-018
+kind: okuri
+kanji: 選
+q: {青|あお}オニはネクタイを[[エラブ]]のに{三時間|さんじかん}かけ、{結局|けっきょく}いつもの{青|あお}いネクタイにした。
+a: 選ぶ
+c: 選ぶ / 選らぶ / 選えらぶ / 選んぶ
+en: Ao-Oni spent three hours choosing a necktie and, in the end, went with the usual blue one.
+note: 「選ぶ」の送りがなは「ぶ」。音読みは「セン」（選手）。
+
+id: g7-b03-019
+kind: yomi
+kanji: 然
+q: {兄|あに}は{寝|ね}ぐせを「[[天然]]のパーマだ」と{言|い}いはって、{一日中|いちにちじゅう}{帽子|ぼうし}をかぶらなかった。
+a: てんねん
+c: てんねん / てんぜん / てんせん / でんねん
+en: My brother insisted his bed head was a natural perm and refused to wear a hat all day.
+note: 「天然」は、人の手が加わっていない、生まれつきのままのこと。「然」は「ゼン」とも読む（自然）。
+
+id: g7-b03-020
+kind: okuri
+kanji: 争
+q: {兄|あに}と{弟|おとうと}は、ケーキのいちごではなく、{皿|さら}のもようをめぐって[[アラソッ]]ている。
+a: 争っ
+c: 争っ / 争そっ / 争らそっ / 争あらそっ
+en: My brothers are quarreling not over the strawberry on the cake, but over the pattern on the plate.
+note: 「争う」の送りがなは「う」（争って・争わない）。音読みは「ソウ」（競争）。
+
+id: g7-b03-021
+kind: kaki
+kanji: 倉
+q: {祖父|そふ}の[[ソウコ]]には、{使|つか}わないしゃもじが{三百本|さんびゃっぽん}もしまってある。
+a: 倉庫
+c: 倉庫 / 創庫 / 想庫 / 送庫
+en: Grandpa's storehouse holds no fewer than three hundred rice paddles, none of them in use.
+note: 「倉庫」は、品物をしまっておく建物。「倉」は「くら」とも読む。
+
+id: g7-b03-022
+kind: kaki
+kanji: 巣
+q: {父|ちち}が{作|つく}った[[スバコ]]には、{鳥|とり}ではなく、{毎朝|まいあさ}{同|おな}じカエルが{入|はい}っている。
+a: 巣箱
+c: 巣箱 / 単箱 / 果箱 / 集箱
+en: The birdhouse Father built is occupied each morning not by a bird but by the same frog.
+note: 「巣箱」は、鳥が巣を作れるように木などで作った箱。「巣」の音読みは「ソウ」。
+
+id: g7-b03-023
+kind: kaki
+kanji: 束
+q: {青|あお}オニは、{誕生日|たんじょうび}の{祖母|そぼ}にブロッコリーの[[ハナタバ]]をおくった。
+a: 花束
+c: 花束 / 花東 / 花速 / 花策
+en: For Grandma's birthday, Ao-Oni presented a bouquet of broccoli.
+note: 「花束」は、花をたばねたもの。「束」の音読みは「ソク」（約束）。
+
+id: g7-b03-024
+kind: shikibetsu
+kanji: 側
+q: □面・両□・内□
+a: 側
+c: 側 / 親 / 外 / 足 / 手
+en: The frog examined the box from the side, from both sides, and from the inside, and pronounced it a thoroughly ordinary box.
+note: 側面（そくめん）・両側（りょうがわ）・内側（うちがわ）。「側」は、かたわら・がわ。
+
+id: g7-b03-025
+kind: okuri
+kanji: 続
+q: {祖父|そふ}は「あと{一回|いっかい}だけ」と{言|い}って、{同|おな}じ{手品|てじな}を{三時間|さんじかん}も[[ツヅケ]]た。
+a: 続け
+c: 続け / 続づけ / 続つづけ / 続ずけ
+en: Saying "just one more time," Grandpa kept performing the same magic trick for three hours.
+note: 「続ける」の送りがなは「ける」。音読みは「ゾク」（連続）。
+
+id: g7-b03-026
+kind: kaki
+kanji: 卒
+q: {弟|おとうと}は{幼稚園|ようちえん}を[[ソツギョウ]]する{日|ひ}に、{園長先生|えんちょうせんせい}へ{自作|じさく}の{俳句|はいく}を{十二句|じゅうにく}おくった。
+a: 卒業
+c: 卒業 / 率業 / 平業 / 辛業
+en: On the day he graduated from kindergarten, my little brother presented the director with twelve haiku of his own composition.
+note: 「卒業」は、学校などで決められた学習を終えること。
+
+id: g7-b03-027
+kind: yomi
+kanji: 孫
+q: {祖母|そぼ}は{金魚|きんぎょ}のことを「うちの[[孫]]」と{呼|よ}んで、{毎日|まいにち}おこづかいの{相談|そうだん}をしている。
+a: まご
+c: まご / そん / ひこ / むこ
+en: Grandma refers to the goldfish as "my grandchild" and consults it daily on matters of pocket money.
+note: 「孫」は、子どもの子ども。音読みは「ソン」（子孫）。
+
+id: g7-b03-028
+kind: bushu
+kanji: 帯
+q: {祖父|そふ}は{柔道|じゅうどう}の{黒|くろ}い{帯|おび}をしめてから、{金魚|きんぎょ}にえさをやる。
+a: 巾
+c: 巾 / 冖 / 一 / 十
+en: Grandpa ties on his black judo belt before feeding the goldfish.
+note: 「帯」の部首は「巾（はば）」。音読みは「タイ」（地帯・包帯）。
+
+id: g7-b03-029
+kind: yomi
+kanji: 隊
+q: アリの{行列|ぎょうれつ}の[[隊長]]は、{角砂糖|かくざとう}を{見|み}つけるたびに{敬礼|けいれい}している。
+a: たいちょう
+c: たいちょう / だいちょう / ついちょう / たいしょう
+en: The captain of the ant procession salutes every time it discovers a sugar cube.
+note: 「隊長」は、隊（まとまって行動する集まり）をまとめる人。（部隊・隊列）
+
+id: g7-b03-030
+kind: shikibetsu
+kanji: 達
+q: 上□・発□・□人
+a: 達
+c: 達 / 道 / 速 / 送 / 遊
+en: The crow's progress was so swift and its growth so remarkable that it is now a master of the hula hoop.
+note: 上達（じょうたつ）・発達（はったつ）・達人（たつじん）。「達」は、とどく・すぐれる。
+
+id: g7-b03-031
+kind: kaki
+kanji: 単
+q: {青|あお}オニは、{英語|えいご}の[[タンゴ]]カードの{裏|うら}に、すべて{自分|じぶん}の{似顔絵|にがおえ}をかいている。
+a: 単語
+c: 単語 / 担語 / 炭語 / 談語
+en: On the back of every English vocabulary card, Ao-Oni has drawn a self-portrait.
+note: 「単語」は、意味をもつ言葉のひとつひとつ。「単」は、ひとつ・ひとえ（単位）。
+
+id: g7-b03-032
+kind: yomi
+kanji: 置
+q: {祖父|そふ}の{部屋|へや}には{祖父|そふ}そっくりのタヌキの[[置物]]があり、{家族|かぞく}もときどきまちがえて{話|はな}しかける。
+a: おきもの
+c: おきもの / ちもつ / おくもの / おきぶつ
+en: Grandpa's room holds a tanuki figurine that looks exactly like him; the family occasionally addresses it by mistake.
+note: 「置物」は、床の間やたななどにかざっておくもの。「置」の音読みは「チ」（位置）。
+
+id: g7-b03-033
+kind: kaki
+kanji: 仲
+q: カラスは{公園|こうえん}のハトを[[ナカマ]]に{入|い}れてあげるかわりに、{毎朝|まいあさ}あいさつの{練習|れんしゅう}をさせている。
+a: 仲間
+c: 仲間 / 中間 / 伸間 / 件間
+en: In exchange for welcoming the park pigeons into its circle, the crow has them practice greetings every morning.
+note: 「仲間」は、いっしょに何かをする人たち。「中間」は「ちゅうかん」と読む別の言葉。
+
+id: g7-b03-034
+kind: yomi
+kanji: 沖
+q: {釣|つ}りに{出|で}かけた{父|ちち}は、[[沖]]で{大|おお}きな{長靴|ながぐつ}を{釣|つ}りあげ、それをはいて{帰|かえ}ってきた。
+a: おき
+c: おき / ちゅう / なか / うら
+en: Father went fishing, reeled in a large rubber boot offshore, and came home wearing it.
+note: 「沖」は、海や湖で岸から遠くはなれたところ。音読みは「チュウ」。
+
+id: g7-b03-035
+kind: yomi
+kanji: 兆
+q: {弟|おとうと}の{貯金箱|ちょきんばこ}には「[[一兆]]{円|えん}たまったら{開|あ}ける」と{書|か}いた{紙|かみ}がはってある。
+a: いっちょう
+c: いっちょう / いちちょう / いっちょ / いっきょう
+en: My little brother's piggy bank bears a note: "To be opened upon reaching one trillion yen."
+note: 「兆」は数の単位で、一億の一万倍。「きざし」の意味もある（前兆）。
+
+id: g7-b03-036
+kind: taigi
+kanji: 低
+given: 高温
+relation: 反対
+q: うちの{金魚|きんぎょ}は{夏|なつ}は{高温|こうおん}をきらい、{冬|ふゆ}は[[□温]]をきらう、とても{気|き}むずかしい{金魚|きんぎょ}だ。
+a: 低
+c: 低 / 底 / 抵 / 停
+en: Our goldfish dislikes high temperatures in summer and low temperatures in winter; it is a most particular goldfish.
+note: 「高温」の反対は「低温」。「低」は「ひくい」とも読む。
+
+id: g7-b03-037
+kind: kaki
+kanji: 底
+q: {祖母|そぼ}はなべの[[ソコ]]に{自分|じぶん}の{名前|なまえ}を{書|か}いて、だれにも{貸|か}さないと{宣言|せんげん}した。
+a: 底
+c: 底 / 低 / 庭 / 店
+en: Grandma wrote her name on the bottom of the pot and declared she would lend it to no one.
+note: 「底」は、いちばん下のところ。音読みは「テイ」（海底）。
+
+id: g7-b03-038
+kind: yomi
+kanji: 的
+q: {青|あお}オニの{散歩|さんぽ}には[[目的]]がないのに、{気|き}がつくといつも{同|おな}じだんご{屋|や}の{前|まえ}にいる。
+a: もくてき
+c: もくてき / めてき / もくまと / ぼくてき
+en: Ao-Oni's walks have no purpose, yet somehow they always end in front of the same dumpling shop.
+note: 「目的」は、目指すところ・ねらい。「的」は「まと」とも読む。
+
+id: g7-b03-039
+kind: yomi
+kanji: 典
+q: {祖父|そふ}は{分厚|ぶあつ}い[[辞典]]をまくらにして{昼寝|ひるね}し、{起|お}きると「{少|すこ}しかしこくなった」と{言|い}う。
+a: じてん
+c: じてん / じでん / じてい / しでん
+en: Grandpa naps with a thick dictionary for a pillow and, upon waking, announces that he has grown slightly wiser.
+note: 「辞典」は、言葉の意味や使い方を説明した本。（古典・式典）
+
+id: g7-b03-040
+kind: shikibetsu
+kanji: 伝
+q: □言・□説・□記
+a: 伝
+c: 伝 / 発 / 図 / 体 / 予
+en: The frog left behind a message, a legend, and a biography—all concerning the same lily pad.
+note: 伝言（でんごん）・伝説（でんせつ）・伝記（でんき）。「伝」は「つたえる」とも読む。
+
+id: g7-b03-041
+kind: yomi
+kanji: 徒
+q: {祖父|そふ}は{家|いえ}から[[徒歩]]{三十秒|さんじゅうびょう}のポストへ{行|い}くのにも、{毎回|まいかい}タクシーを{呼|よ}ぼうとする。
+a: とほ
+c: とほ / とぶ / とあるき / じょほ
+en: Even for the postbox thirty seconds away on foot, Grandpa tries to call a taxi every time.
+note: 「徒歩」は、乗り物を使わず歩くこと。（生徒）
+
+id: g7-b03-042
+kind: kaki
+kanji: 努
+q: カタツムリは{毎日|まいにち}[[ドリョク]]して、ついに{一日|いちにち}で{庭|にわ}を{半周|はんしゅう}できるようになった。
+a: 努力
+c: 努力 / 怒力 / 奴力 / 努刀
+en: Through daily effort, the snail can at last travel halfway round the garden in a single day.
+note: 「努力」は、目標に向かってがんばること。「努」は「つとめる」とも読む。
+
+id: g7-b03-043
+kind: bushumei
+kanji: 灯
+q: {夜|よる}の{公園|こうえん}で、カエルたちが{電灯|でんとう}の{下|した}に{集|あつ}まって{合唱|がっしょう}の{練習|れんしゅう}をしている。
+a: ひへん
+c: ひへん / れんが / にちへん / きへん
+en: In the park at night, the frogs gather beneath a street lamp to rehearse their chorus.
+note: 「灯」の部首は「火（ひへん）」。電灯・灯台。
+
+id: g7-b03-044
+kind: bushumei
+kanji: 働
+q: {父|ちち}の{会社|かいしゃ}では、{招|まね}き{猫|ねこ}も{社員|しゃいん}として{働|はたら}いていることになっている。
+a: にんべん
+c: にんべん / ぎょうにんべん / ちから / ひとやね
+en: At Father's company, the beckoning-cat figurine is officially counted as a working employee.
+note: 「働」の部首は「亻（にんべん）」。音読みは「ドウ」（労働）。
+
+id: g7-b03-045
+kind: yomi
+kanji: 特
+q: カタツムリは{誕生日|たんじょうび}だけ{兄|あに}の{手|て}のひらに{乗|の}せてもらい、[[特急]]{列車|れっしゃ}の{気分|きぶん}を{味|あじ}わう。
+a: とっきゅう
+c: とっきゅう / とくきゅう / どっきゅう / とっきょう
+en: On its birthday alone, the snail rides on my brother's palm and savors the sensation of an express train.
+note: 「特急」は「特別急行」を短くした言葉。（特別・特色）
+
+id: g7-b03-046
+kind: bushu
+kanji: 徳
+q: {校長先生|こうちょうせんせい}は{道徳|どうとく}の{時間|じかん}に、{落|お}とし{物|もの}のかさと{一時間|いちじかん}{話|はな}し{合|あ}った。
+a: 彳
+c: 彳 / 心 / 十 / 亻
+en: During moral education class, the principal held an hour-long discussion with a lost umbrella.
+note: 「徳」の部首は「彳（ぎょうにんべん）」。道徳・人徳。
+
+id: g7-b03-047
+kind: bushumei
+kanji: 栃
+q: {祖父|そふ}は{栃木県|とちぎけん}の{山|やま}で、{自分|じぶん}によく{似|に}た{石|いし}を{見|み}つけて{持|も}ち{帰|かえ}った。
+a: きへん
+c: きへん / のぎへん / てへん / うしへん
+en: In the mountains of Tochigi Prefecture, Grandpa found a stone bearing a striking resemblance to himself and brought it home.
+note: 「栃」の部首は「木（きへん）」。「栃」は「とち」と読み、栃木県に使う。
+
+id: g7-b03-048
+kind: bushu
+kanji: 奈
+q: {修学旅行|しゅうがくりょこう}で{奈良|なら}に{行|い}った{兄|あに}は、シカにおじぎを{返|かえ}されて{一日中|いちにちじゅう}{上機嫌|じょうきげん}だった。
+a: 大
+c: 大 / 示 / 木 / 二
+en: On the school trip to Nara, my brother received a return bow from a deer and remained in high spirits all day.
+note: 「奈」の部首は「大（だい）」。奈良県・神奈川県に使う。
+
+id: g7-b03-049
+kind: yomi
+kanji: 梨
+q: {祖母|そぼ}は[[梨]]をむくたびに、その{皮|かわ}で{金魚|きんぎょ}のぼうしを{作|つく}ろうとする。
+a: なし
+c: なし / り / かき / もも
+en: Every time Grandma peels a pear, she attempts to fashion a hat for the goldfish from the skin.
+note: 「梨」は果物のなし。音読みは「リ」。山梨県にも使う。
+
+id: g7-b03-050
+kind: doukun
+kanji: 熱
+q: {真冬|まふゆ}でも{祖父|そふ}は「このお{茶|ちゃ}は[[アツ]]すぎる」と{言|い}って、{一時間|いちじかん}ふうふう{吹|ふ}いている。
+a: 熱
+c: 熱 / 暑 / 厚 / 圧
+en: Even in the dead of winter, Grandpa declares, "This tea is too hot," and spends an hour blowing on it.
+note: 温度が高い物は「熱い」（熱いお茶）。気温が高いのは「暑い」、はばがあるのは「厚い」。
+
+id: g7-b03-051
+kind: yomi
+kanji: 念
+q: {兄|あに}は{初|はじ}めて{自転車|じてんしゃ}に{乗|の}れた[[記念]]に、{自転車|じてんしゃ}と{肩|かた}を{組|く}むようにして{写真|しゃしん}を{撮|と}った。
+a: きねん
+c: きねん / きえん / きなん / ぎねん
+en: To commemorate riding a bicycle for the first time, my brother posed for a photo with the bicycle, as if arm in arm.
+note: 「記念」は、思い出として残しておくこと。（念入り・残念）

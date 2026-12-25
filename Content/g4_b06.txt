@@ -1,0 +1,440 @@
+# 4級の問題（追加分 b06）
+# 書き方は Content/README.md を参照
+
+id: g4-b06-001
+kind: yomi
+kanji: 肪
+q: {金魚|きんぎょ}は{体|からだ}の[[脂肪]]を{気|き}にして、えさの{半分|はんぶん}をカラスに{分|わ}けている。
+a: しぼう
+c: しぼう / しほう / じぼう / しぼん
+en: Concerned about its body fat, the goldfish shares half of its food with a crow.
+note: 「脂肪」は、動物や植物にふくまれるあぶら。「肪」はほとんど「脂肪」だけに使う字。
+
+id: g4-b06-002
+kind: kaki
+kanji: 冒
+q: {祖父|そふ}は{懐中電灯|かいちゅうでんとう}と{水筒|すいとう}を{持|も}って、{冷蔵庫|れいぞうこ}の{奥|おく}へ[[ボウケン]]に{出|で}かけた。
+a: 冒険
+c: 冒険 / 帽険 / 冒検 / 防険
+en: Armed with a flashlight and a canteen, Grandpa set off on an expedition into the depths of the refrigerator.
+note: 「冒険」は、危ないことを承知で思いきってすること。「冒」は「おかす」とも読む（冒頭・感冒）。
+
+id: g4-b06-003
+kind: yomi
+kanji: 傍
+q: {庭|にわ}のカエルは、{兄|あに}と{弟|おとうと}のおやつをめぐる{口|くち}げんかを、{池|いけ}の{中|なか}から{静|しず}かに[[傍観]]していた。
+a: ぼうかん
+c: ぼうかん / ほうかん / ぼうけん / そうかん
+en: From the pond, the frog in the garden quietly looked on as my older and younger brothers bickered over a snack.
+note: 「傍観」は、そばで見ているだけで手を出さないこと。「傍」は「かたわら」とも読む（路傍・傍線）。
+
+id: g4-b06-004
+kind: bushu
+kanji: 帽
+q: {青|あお}オニは{帽子|ぼうし}を{三|みっ}つ{重|かさ}ねてかぶり、「これで{雨|あめ}の{日|ひ}も{安心|あんしん}だ」とうなずいた。
+a: 巾
+c: 巾 / 日 / 目 / 冂
+en: Ao-Oni stacked three hats one on top of another and nodded: "Now even rainy days hold no fear."
+note: 「帽」の部首は左の「巾（きんべん・はばへん）」。布に関係のある字につく（帳・幅）。
+
+id: g4-b06-005
+kind: yomi
+kanji: 凡
+q: {校長先生|こうちょうせんせい}は「[[平凡]]な{一日|いちにち}こそ{宝物|たからもの}です」と{話|はな}しながら、ゾウに{乗|の}って{登校|とうこう}してきた。
+a: へいぼん
+c: へいぼん / へいばん / ひらぼん / へいほん
+en: "An ordinary day is the greatest treasure," the principal remarked, arriving at school on the back of an elephant.
+note: 「平凡」は、ありふれていて特に変わったところがないこと。「凡」は「ボン・ハン」と読む（凡人・凡例）。
+
+id: g4-b06-006
+kind: shikibetsu
+kanji: 盆
+q: □地・□栽・旧□
+a: 盆
+c: 盆 / 益 / 盛 / 盤 / 皿
+en: In a quiet basin town, Grandpa trims his bonsai with great ceremony every year at the old-calendar Obon.
+note: 盆地（ぼんち）・盆栽（ぼんさい）・旧盆（きゅうぼん）。「盆」は、ふちの浅いおぼん。お盆の行事にも使う。
+
+id: g4-b06-007
+kind: goji
+kanji: 慢
+q: {祖父|そふ}は「{若|わか}いころは{百|ひゃく}メートルを{九秒|きゅうびょう}で{走|はし}った」と{自|じ}{漫|まん}するが、{証人|しょうにん}はカメしかいない。
+wrong: 漫
+a: 慢
+c: 慢 / 満 / 万 / 慣
+en: Grandpa boasts that he ran a hundred meters in nine seconds in his youth; the only witness is a tortoise.
+note: 得意になって話すのは「自慢」。「慢」はなまける・おごるの意味（我慢・怠慢）。「漫」は「漫画」の「マン」。
+
+id: g4-b06-008
+kind: kaki
+kanji: 漫
+q: {祖父|そふ}は{自分|じぶん}の{毎日|まいにち}を{四|よん}コマ[[マンガ]]にしているが、{四|よん}コマとも{昼寝|ひるね}をしている。
+a: 漫画
+c: 漫画 / 慢画 / 満画 / 万画
+en: Grandpa turns each of his days into a four-panel comic strip; in all four panels, he is napping.
+note: 「漫画」は、絵でお話やおもしろさを表したもの。「漫」は、とりとめがないの意味（漫然・散漫）。
+
+id: g4-b06-009
+kind: yomi
+kanji: 妙
+q: カラスは[[絶妙]]なタイミングで「カア」と{鳴|な}き、{校長先生|こうちょうせんせい}の{長|なが}いあいさつを{締|し}めくくった。
+a: ぜつみょう
+c: ぜつみょう / ぜっみょう / ぜつしょう / ぜつびょう
+en: With exquisite timing, the crow let out a single "caw," bringing the principal's lengthy address to a close.
+note: 「絶妙」は、このうえなくうまいこと。「妙」は「ミョウ」と読み、ふしぎ・すぐれているの意味（奇妙・妙案）。
+
+id: g4-b06-010
+kind: okuri
+kanji: 眠
+q: {金魚|きんぎょ}は{目|め}を{開|あ}けたまま[[ネムル]]ので、{弟|おとうと}は{毎晩|まいばん}「おやすみ」を{言|い}うタイミングに{迷|まよ}っている。
+a: 眠る
+c: 眠る / 眠むる / 眠ねむる / 眠るる
+en: Goldfish sleep with their eyes open, so every night my little brother agonizes over when to say "good night."
+note: 「眠る」の送りがなは「る」だけ。音読みは「ミン」（睡眠・安眠）。
+
+id: g4-b06-011
+kind: kaki
+kanji: 矛
+q: {兄|あに}は「{約束|やくそく}は{絶対|ぜったい}に{守|まも}らない」と{約束|やくそく}していて、{言|い}っていることが[[ムジュン]]している。
+a: 矛盾
+c: 矛盾 / 予盾 / 矛順 / 務盾
+en: My big brother has promised never to keep a promise, which is something of a contradiction.
+note: 「矛盾」は、つじつまが合わないこと。どんな盾も突き通す矛と、どんな矛も防ぐ盾を売った商人の話から。「矛」は「ほこ」とも読む。
+
+id: g4-b06-012
+kind: yoji
+kanji: 霧
+q: {弟|おとうと}の{夏休|なつやす}みの{宿題|しゅくだい}は、{八月|はちがつ}{三十一日|さんじゅういちにち}の{夜|よる}になってもまだ[[ゴリ霧中]]だ。
+a: 五里
+c: 五里 / 五理 / 後里 / 互里
+en: Even on the night of August thirty-first, my little brother remains utterly lost in a fog regarding his summer homework.
+note: 「五里霧中」は、深い霧の中で方角が分からないように、どうしてよいか分からないこと。「霧」は「きり」とも読む（濃霧）。
+
+id: g4-b06-013
+kind: bushu
+kanji: 娘
+q: {隣|となり}の{家|いえ}の{娘|むすめ}さんは、{毎朝|まいあさ}カラスに{英語|えいご}であいさつしている。
+a: 女
+c: 女 / 良 / 艮 / 丶
+en: The daughter of the family next door greets the crows in English every morning.
+note: 「娘」の部首は左の「女（おんなへん）」（姉・妹・婚）。
+
+id: g4-b06-014
+kind: okuri
+kanji: 茂
+q: {祖父|そふ}の{庭|にわ}は{草|くさ}が[[シゲリ]]すぎて、{道|みち}に{迷|まよ}ったカエルが{交番|こうばん}に{相談|そうだん}しに{来|き}た。
+a: 茂り
+c: 茂り / 茂げり / 茂しげり / 茂りり
+en: Grandpa's garden is so overgrown that a lost frog came to the police box for advice.
+note: 「茂る」は草木がたくさん生えること。送りがなは「る」だけで、「茂り」になる。音読みは「モ」（繁茂）。
+
+id: g4-b06-015
+kind: yoji
+kanji: 猛
+q: カエルは[[ユウモウ果敢]]にも、{庭|にわ}のホースの{水|みず}に{向|む}かって{一直線|いっちょくせん}に{跳|と}びこんでいった。
+a: 勇猛
+c: 勇猛 / 勇盲 / 優猛 / 勇網
+en: With dauntless courage, the frog leapt straight into the spray of the garden hose.
+note: 「勇猛果敢」は、勇ましく強く、思いきってものごとをするようす。「猛」は強くあらあらしいの意味（猛烈・猛暑）。
+
+id: g4-b06-016
+kind: kaki
+kanji: 網
+q: {夏|なつ}の{夜|よる}、[[アミド]]にはりついたカエルと{弟|おとうと}は、{一時間|いちじかん}も{見|み}つめ{合|あ}っていた。
+a: 網戸
+c: 網戸 / 綱戸 / 綿戸 / 編戸
+en: One summer night, my little brother and a frog clinging to the window screen gazed at each other for a full hour.
+note: 「網戸」は、虫が入らないように網をはった戸。「網」は「モウ」とも読む（通信網）。「綱」は「つな」。
+
+id: g4-b06-017
+kind: jukugo
+kanji: 黙
+q: {青|あお}オニは{図書館|としょかん}で[[黙読]]しているつもりだが、{口|くち}がずっと{動|うご}いている。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: Ao-Oni believes it is reading silently in the library, yet its lips never stop moving.
+note: 「黙って（声を出さずに）読む」で、上の字が下の字を説明している。
+
+id: g4-b06-018
+kind: shikibetsu
+kanji: 紋
+q: 指□・波□・家□
+a: 紋
+c: 紋 / 文 / 模 / 様 / 紙
+en: The detective found no fingerprints—only a ripple on the pond and a family crest drawn by a frog.
+note: 指紋（しもん）・波紋（はもん）・家紋（かもん）。「紋」は、もよう・しるしのこと。
+
+id: g4-b06-019
+kind: yomi
+kanji: 躍
+q: {弟|おとうと}が{逆上|さかあ}がりできた{回数|かいすう}は、{一日|いちにち}で[[飛躍]]{的|てき}にのびた。{昨日|きのう}まではゼロ{回|かい}だったのだ。
+a: ひやく
+c: ひやく / ひよう / とびやく / ひえき
+en: The number of backward pull-overs my little brother can do grew by leaps and bounds in a single day. Until yesterday, it was zero.
+note: 「飛躍」は、大きく進歩すること。「躍」は「おどる」とも読む（活躍・躍動）。
+
+id: g4-b06-020
+kind: kaki
+kanji: 雄
+q: {金魚|きんぎょ}の{水槽|すいそう}に{小|ちい}さな{山|やま}の{置物|おきもの}を{入|い}れたら、{急|きゅう}に[[ユウダイ]]な{景色|けしき}になった。
+a: 雄大
+c: 雄大 / 勇大 / 雄代 / 有大
+en: When we placed a tiny mountain ornament in the goldfish tank, the scenery suddenly became magnificent.
+note: 「雄大」は、大きくて堂々としているようす。「雄」は「おす」とも読む（英雄・雄弁）。
+
+id: g4-b06-021
+kind: okuri
+kanji: 与
+q: {祖母|そぼ}は{毎朝|まいあさ}、{庭|にわ}の{植木|うえき}に{水|みず}と{励|はげ}ましの{言葉|ことば}を[[アタエル]]。
+a: 与える
+c: 与える / 与たえる / 与あたえる / 与えるる
+en: Every morning, Grandma gives the garden plants water and words of encouragement.
+note: 「与える」は「える」を送る。音読みは「ヨ」（給与・関与）。
+
+id: g4-b06-022
+kind: yomi
+kanji: 誉
+q: {弟|おとうと}は{金魚係|きんぎょがかり}に{選|えら}ばれたことを、{人生|じんせい}{最大|さいだい}の[[名誉]]だと{思|おも}っている。
+a: めいよ
+c: めいよ / めいほ / みょうよ / めいよう
+en: My little brother regards his appointment as goldfish monitor as the greatest honor of his life.
+note: 「名誉」は、すぐれていると認められ、ほまれとされること。「誉」は「ほまれ」とも読む。
+
+id: g4-b06-023
+kind: doukun
+kanji: 溶
+q: {青|あお}オニは{火山|かざん}の[[ヨウ]]{岩|がん}をながめて、「チーズフォンデュに{似|に}ている」とつぶやいた。
+a: 溶
+c: 溶 / 容 / 様 / 要 / 洋
+en: Gazing at the volcano's lava, Ao-Oni murmured, "It resembles cheese fondue."
+note: 「溶岩」は、地下のマグマが地上に流れ出たもの。「溶」は「とける」とも読む（溶液）。「容」は入れ物・中身（容器）。
+
+id: g4-b06-024
+kind: yomi
+kanji: 腰
+q: {校長先生|こうちょうせんせい}は[[物腰]]がやわらかく、ハトにも{敬語|けいご}で{話|はな}しかける。
+a: ものごし
+c: ものごし / ぶつごし / ものこし / ぶつよう
+en: The principal has a gentle manner and addresses even pigeons in polite language.
+note: 「物腰」は、人に接するときの話し方や態度。「腰」は「ヨウ」とも読む（腰痛）。
+
+id: g4-b06-025
+kind: doukun
+kanji: 踊
+q: {祖父|そふ}は{盆|ぼん}[[オド]]りの{輪|わ}の{中|なか}で、{一人|ひとり}だけ{反対|はんたい}{向|む}きに{回|まわ}っていた。
+a: 踊
+c: 踊 / 躍 / 脅 / 驚 / 跳
+en: In the circle of Bon dancers, Grandpa alone was going around in the opposite direction.
+note: 「盆踊り」は、お盆に大勢で輪になっておどるもの。体を動かしておどるのは「踊る」、心がわくわくするのは「躍る」（胸が躍る）。
+
+id: g4-b06-026
+kind: yomi
+kanji: 謡
+q: {祖母|そぼ}が[[童謡]]を{歌|うた}いはじめると、{庭|にわ}のカエルたちが{必|かなら}ず{三番|さんばん}から{加|くわ}わってくる。
+a: どうよう
+c: どうよう / どうよ / どうおう / どうゆう
+en: Whenever Grandma begins singing a children's song, the frogs in the garden invariably join in from the third verse.
+note: 「童謡」は、子どものための歌。「謡」は「うたい・うたう」とも読む（民謡・歌謡）。
+
+id: g4-b06-027
+kind: kaki
+kanji: 翼
+q: {弟|おとうと}は{段|だん}ボールで[[ツバサ]]を{作|つく}り、「{今日|きょう}から{鳥|とり}として{生|い}きる」と{宣言|せんげん}したが、{夕飯|ゆうはん}には{人|ひと}として{戻|もど}ってきた。
+a: 翼
+c: 翼 / 翌 / 異 / 選
+en: My little brother fashioned wings from cardboard and declared he would live as a bird from now on; by dinnertime, he had returned as a human.
+note: 「翼」は鳥や飛行機のつばさ。音読みは「ヨク」（主翼・左翼）。「翌」は「翌日」の「ヨク」。
+
+id: g4-b06-028
+kind: yoji
+kanji: 雷
+q: うちの{屋根|やね}のカラスたちは、{一羽|いちわ}が「カア」と{鳴|な}くと{全員|ぜんいん}が{鳴|な}く、[[フワ雷同]]ぶりだ。
+a: 付和
+c: 付和 / 不和 / 府和 / 付話
+en: The crows on our roof are thorough conformists: when one caws, they all caw.
+note: 「付和雷同」は、自分の考えがなく、すぐ人の意見に同調すること。雷が鳴ると物がひびき合うようすから。
+
+id: g4-b06-029
+kind: okuri
+kanji: 頼
+q: {道|みち}に{迷|まよ}った{青|あお}オニは、{遠|とお}くのカラスの{声|こえ}だけを[[タヨリ]]に{家|いえ}まで{帰|かえ}った。
+a: 頼り
+c: 頼り / 頼より / 頼たより / 頼りり
+en: Having lost its way, Ao-Oni made it home guided solely by the distant cawing of crows.
+note: 「頼り」は、たのみにするもの。「頼る」「頼む」と同じ字。音読みは「ライ」（信頼・依頼）。
+
+id: g4-b06-030
+kind: jukugo
+kanji: 絡
+q: {祖母|そぼ}は{金魚|きんぎょ}がくしゃみをしただけで、{親|しん}せき{全員|ぜんいん}に[[連絡]]する。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: Grandma contacts every relative whenever the goldfish so much as sneezes.
+note: 「連（つらなる）」と「絡（つながる）」で、似た意味の字を重ねている。
+
+id: g4-b06-031
+kind: kaki
+kanji: 欄
+q: {弟|おとうと}はテストの[[クウラン]]に、{答|こた}えのかわりにカエルの{絵|え}をていねいにかいた。
+a: 空欄
+c: 空欄 / 空蘭 / 空覧 / 空乱
+en: In the blank spaces on his test, my little brother carefully drew frogs instead of answers.
+note: 「空欄」は、何も書かれていない欄。「欄」は、文字を書くためにしきった所（欄外・投書欄）。
+
+id: g4-b06-032
+kind: taigi
+kanji: 離
+given: 着陸
+relation: 反対
+q: {飛行機|ひこうき}が{着陸|ちゃくりく}するたびに{拍手|はくしゅ}する{祖父|そふ}は、[[□陸]]のときも{念|ねん}のため{拍手|はくしゅ}している。
+a: 離
+c: 離 / 理 / 利 / 里
+en: Grandpa, who applauds every time the plane lands, also applauds at takeoff, just to be safe.
+note: 「着陸（地上におりる）」の反対は「離陸（地上をはなれる）」。「離」は「はなれる・はなす」とも読む。
+
+id: g4-b06-033
+kind: kaki
+kanji: 粒
+q: {祖父|そふ}は{虫|むし}めがねを{使|つか}って、{一|ひと}つの[[コメツブ]]に{家族|かぞく}{全員|ぜんいん}の{名前|なまえ}を{書|か}いた。
+a: 米粒
+c: 米粒 / 米位 / 米泣 / 米立
+en: Using a magnifying glass, Grandpa wrote the names of the entire family on a single grain of rice.
+note: 「米粒」は、米のひとつぶ。「粒」の音読みは「リュウ」（粒子）。
+
+id: g4-b06-034
+kind: yomi
+kanji: 慮
+q: カラスは[[遠慮]]がちに{玄関|げんかん}のチャイムを{鳴|な}らし、{落|お}とし{物|もの}のハンカチを{届|とど}けてくれた。
+a: えんりょ
+c: えんりょ / えんろ / おんりょ / えんきょ
+en: Somewhat hesitantly, the crow rang the doorbell and returned a handkerchief we had dropped.
+note: 「遠慮」は、人に気をつかって、ひかえめにすること。「慮」は、よく考えるの意味（配慮・考慮）。
+
+id: g4-b06-035
+kind: shikibetsu
+kanji: 療
+q: 治□・医□・□法
+a: 療
+c: 療 / 寮 / 僚 / 料 / 了
+en: After the treatment, the medical team prescribed the scarecrow a new therapy: standing in the sun with a cheerful expression.
+note: 治療（ちりょう）・医療（いりょう）・療法（りょうほう）。「療」は、病気やけがをなおすこと。
+
+id: g4-b06-036
+kind: doukun
+kanji: 隣
+q: {祖母|そぼ}は{毎年|まいとし}、{近|きん}[[リン]]の{家|いえ}に「カラスのきげん{予報|よほう}」を{配|くば}っている。
+a: 隣
+c: 隣 / 林 / 輪 / 臨 / 倫
+en: Every year, Grandma hands out a "crow mood forecast" to the houses in the neighborhood.
+note: 「近隣」は、となり近所。「隣」は「となり・となる」とも読む（隣人）。
+
+id: g4-b06-037
+kind: goji
+kanji: 涙
+q: {父|ちち}は{弟|おとうと}の{運動会|うんどうかい}で、まだスタートもしていないのに{感動|かんどう}の{戻|なみだ}を{流|なが}していた。
+wrong: 戻
+a: 涙
+c: 涙 / 波 / 浪 / 液
+en: At my little brother's sports day, Dad was shedding tears of emotion before the race had even started.
+note: 「なみだ」は「涙」。「戻」は「もどる」で、形は似ているが別の字。「涙」の音読みは「ルイ」（感涙）。
+
+id: g4-b06-038
+kind: yomi
+kanji: 隷
+q: {祖父|そふ}は{年賀状|ねんがじょう}をすべて[[隷書]]で{書|か}くので、{受|う}け{取|と}った{人|ひと}はみんな{少|すこ}し{考|かんが}えこむ。
+a: れいしょ
+c: れいしょ / りょうしょ / れいがき / ないしょ
+en: Grandpa writes every New Year's card in clerical script, leaving everyone who receives one briefly lost in thought.
+note: 「隷書」は、漢字の古い書体の一つ。「隷」は「レイ」と読み、つきしたがうの意味（隷属）。
+
+id: g4-b06-039
+kind: yomi
+kanji: 齢
+q: {庭|にわ}のカメは[[年齢]]を{聞|き}かれると、いつも{首|くび}を{甲羅|こうら}に{引|ひ}っこめてしまう。
+a: ねんれい
+c: ねんれい / ねんりょう / ねんれき / ねんよう
+en: Whenever asked its age, the tortoise in the garden always withdraws its head into its shell.
+note: 「年齢」は、生まれてからの年数。「齢」は「レイ」と読む（高齢・樹齢）。
+
+id: g4-b06-040
+kind: kaki
+kanji: 麗
+q: {金魚|きんぎょ}は{毎朝|まいあさ}、[[カレイ]]なターンを{三回|さんかい}{決|き}めてから{朝|あさ}ごはんを{食|た}べる。
+a: 華麗
+c: 華麗 / 華礼 / 花麗 / 華齢
+en: Every morning, the goldfish executes three elegant turns before eating breakfast.
+note: 「華麗」は、はなやかで美しいこと。「麗」は「うるわしい」とも読む（美麗・端麗）。
+
+id: g4-b06-041
+kind: yomi
+kanji: 暦
+q: {祖父|そふ}は[[還暦]]のお{祝|いわ}いに、{赤|あか}いちゃんちゃんこではなく{赤|あか}いスキー{板|いた}をほしがった。
+a: かんれき
+c: かんれき / かんれい / かんりゃく / げんれき
+en: For his sixtieth-birthday celebration, Grandpa asked not for a red sleeveless jacket but for a pair of red skis.
+note: 「還暦」は、数え年で六十一歳（満六十歳）のこと。暦がひとまわりして元にもどることから。「暦」は「こよみ」とも読む。
+
+id: g4-b06-042
+kind: taigi
+kanji: 劣
+given: 優勢
+relation: 反対
+q: にらめっこで、{弟|おとうと}ははじめ{優勢|ゆうせい}だったが、{窓|まど}の{外|そと}のカラスのあくびを{見|み}て{笑|わら}ってしまい、{一気|いっき}に[[□勢]]になった。
+a: 劣
+c: 劣 / 列 / 烈 / 裂
+en: In the staring contest, my little brother held the upper hand at first, but he burst out laughing at a crow yawning outside the window and quickly fell behind.
+note: 「優勢（勢いがまさっている）」の反対は「劣勢（勢いがおとっている）」。「劣」は「おとる」とも読む。
+
+id: g4-b06-043
+kind: yomi
+kanji: 烈
+q: {青|あお}オニは[[熱烈]]な{拍手|はくしゅ}で{迎|むか}えられたが、{入|はい}った{会場|かいじょう}はとなりの{結婚式|けっこんしき}だった。
+a: ねつれつ
+c: ねつれつ / ねつれい / ねつれき / ねっれつ
+en: Ao-Oni was greeted with fervent applause, but the hall it had entered was hosting the wedding next door.
+note: 「熱烈」は、気持ちがはげしく熱いこと。「烈」は、はげしいの意味（強烈・猛烈）。
+
+id: g4-b06-044
+kind: jukugo
+kanji: 恋
+q: {兄|あに}が{夢中|むちゅう}で{読|よ}んでいる[[恋愛]]{小説|しょうせつ}は、カバーをはずすと{金魚|きんぎょ}の{飼|か}い{方|かた}の{本|ほん}だった。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: The romance novel my big brother was engrossed in turned out, once the cover came off, to be a guide to keeping goldfish.
+note: 「恋（こいする）」と「愛（あいする）」で、似た意味の字を重ねている。
+
+id: g4-b06-045
+kind: yomi
+kanji: 露
+q: {弟|おとうと}は{親|しん}せきの{前|まえ}で、{三|さん}か{月|げつ}{練習|れんしゅう}した「カエルのものまね」を[[披露]]した。
+a: ひろう
+c: ひろう / ひろ / ひろく / はろう
+en: In front of our relatives, my little brother performed the frog impression he had rehearsed for three months.
+note: 「披露」は、多くの人に広く見せること。「露」は「つゆ」とも読む（夜露・露天）。
+
+id: g4-b06-046
+kind: bushu
+kanji: 郎
+q: {結婚式|けっこんしき}で、{新郎|しんろう}はスピーチの{途中|とちゅう}から{四十分|よんじゅっぷん}も{金魚|きんぎょ}の{話|はなし}を{続|つづ}けた。
+a: 阝
+c: 阝 / 良 / 艮 / 丶
+en: At the wedding, the groom spent forty minutes of his speech talking about goldfish.
+note: 「郎」の部首は右の「阝（おおざと）」（都・部・郡）。
+
+id: g4-b06-047
+kind: kaki
+kanji: 惑
+q: カラスは「ご[[メイワク]]をおかけします」と{書|か}いた{紙|かみ}をくわえて、{屋根|やね}の{上|うえ}で{巣作|すづく}りを{始|はじ}めた。
+a: 迷惑
+c: 迷惑 / 迷感 / 迷或 / 迷戒
+en: Holding in its beak a sign reading "We apologize for the inconvenience," the crow began building a nest on the roof.
+note: 「迷惑」は、人がいやな思いをしたり困ったりすること。「惑」は「まどう」とも読む（当惑・誘惑）。
+
+id: g4-b06-048
+kind: kaki
+kanji: 腕
+q: {祖母|そぼ}の{折|お}り{紙|がみ}の[[ウデマエ]]はすごく、ツルを{折|お}ると{今|いま}にも{飛|と}び{立|た}ちそうに{見|み}える。
+a: 腕前
+c: 腕前 / 碗前 / 椀前 / 脱前
+en: Grandma's skill at origami is remarkable; the cranes she folds look ready to take flight at any moment.
+note: 「腕前」は、身につけた技のたしかさ。「腕」の音読みは「ワン」（腕力・手腕）。

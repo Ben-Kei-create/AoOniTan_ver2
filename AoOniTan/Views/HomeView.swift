@@ -196,35 +196,46 @@ struct HomeView: View {
     }
 }
 
-/// 級の切り替え（3つを同じ幅で並べる）
+/// 級の切り替え。10の級を横にスクロールして選ぶ。選んだ級は真ん中に寄る。
 struct GradeSelector: View {
     @Binding var selection: Grade
     @Namespace private var pill
 
     var body: some View {
-        HStack(spacing: 0) {
-            ForEach(Grade.allCases) { grade in
-                Button {
-                    withAnimation(.spring(response: 0.3, dampingFraction: 0.85)) { selection = grade }
-                } label: {
-                    Text(grade.title)
-                        .font(.system(size: 15, weight: .bold, design: .rounded))
-                        .foregroundStyle(selection == grade ? Color.white : Ao.deep)
-                        .frame(maxWidth: .infinity)
-                        .padding(.vertical, 10)
-                        .background {
-                            if selection == grade {
-                                Capsule().fill(Ao.blue).matchedGeometryEffect(id: "pill", in: pill)
+        ScrollViewReader { proxy in
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 2) {
+                    ForEach(Grade.allCases) { grade in
+                        Button {
+                            withAnimation(.spring(response: 0.3, dampingFraction: 0.85)) {
+                                selection = grade
+                                proxy.scrollTo(grade, anchor: .center)
                             }
+                        } label: {
+                            Text(grade.title)
+                                .font(.system(size: 15, weight: .bold, design: .rounded))
+                                .foregroundStyle(selection == grade ? Color.white : Ao.deep)
+                                .padding(.horizontal, 16)
+                                .padding(.vertical, 10)
+                                .background {
+                                    if selection == grade {
+                                        Capsule().fill(Ao.blue).matchedGeometryEffect(id: "pill", in: pill)
+                                    }
+                                }
+                                .contentShape(Capsule())
                         }
-                        .contentShape(Capsule())
+                        .buttonStyle(.plain)
+                        .id(grade)
+                        .accessibilityAddTraits(selection == grade ? .isSelected : [])
+                    }
                 }
-                .buttonStyle(.plain)
-                .accessibilityAddTraits(selection == grade ? .isSelected : [])
+                .padding(4)
             }
+            .scrollBounceBehavior(.basedOnSize, axes: .horizontal)
+            .background(Capsule().fill(Color.white))
+            .overlay(Capsule().stroke(Ao.sky.opacity(0.3), lineWidth: 1))
+            .clipShape(Capsule())
+            .onAppear { proxy.scrollTo(selection, anchor: .center) }
         }
-        .padding(4)
-        .background(Capsule().fill(Color.white))
-        .overlay(Capsule().stroke(Ao.sky.opacity(0.3), lineWidth: 1))
     }
 }

@@ -1,0 +1,488 @@
+# 4級の問題（追加分 b05）
+# 書き方は Content/README.md を参照
+
+id: g4-b05-001
+kind: yomi
+kanji: 峠
+q: {祖父|そふ}は{毎朝|まいあさ}、{裏山|うらやま}の[[峠]]まで{歩|ある}いて、カラスにだけ{挨拶|あいさつ}して{帰|かえ}ってくる。
+a: とうげ
+c: とうげ / たおげ / みね / さか
+en: Every morning, Grandpa walks up to the mountain pass behind the house, greets only the crows, and comes home.
+note: 「峠」は、山道をのぼりつめて下りになるところ。「峠を越す」は、いちばん大変な時期が過ぎること。日本で作られた字（国字）。
+
+id: g4-b05-002
+kind: kaki
+kanji: 突
+q: {昼休|ひるやす}みに、{校長先生|こうちょうせんせい}が[[トツゼン]]{校庭|こうてい}で{逆立|さかだ}ちを{始|はじ}めた。
+a: 突然
+c: 突然 / 凸然 / 特然 / 突前
+en: At lunch break, the principal suddenly began doing handstands in the schoolyard.
+note: 「突然」は、思いがけなく急に起こるようす。「突」は「つく」とも読む（突く・突進）。
+
+id: g4-b05-003
+kind: taigi
+kanji: 鈍
+given: 敏感
+relation: 反対
+q: {金魚|きんぎょ}は{天気|てんき}の{変化|へんか}に{敏感|びんかん}だが、{飼|か}い{主|ぬし}の{父|ちち}はおどろくほど[[□感]]だ。
+a: 鈍
+c: 鈍 / 曇 / 頓 / 純
+en: The goldfish is sensitive to changes in the weather; its owner, Father, is astonishingly oblivious.
+note: 「敏感（感じやすい）」の反対は「鈍感（感じにくい）」。「鈍」は「にぶい」とも読む。
+
+id: g4-b05-004
+kind: yomi
+kanji: 曇
+q: {青|あお}オニは[[曇天]]の{日|ひ}にかぎって、{張|は}り{切|き}ってサングラスをかけて{出|で}かける。
+a: どんてん
+c: どんてん / うんてん / どんでん / くもてん
+en: Ao-Oni puts on sunglasses with great enthusiasm, but only on overcast days.
+note: 「曇天」は、くもった空・くもりの天気。「曇」は「くもる」とも読む。
+
+id: g4-b05-005
+kind: bushu
+kanji: 弐
+q: {祖父|そふ}は{孫|まご}へのお{年玉|としだま}の{袋|ふくろ}に、{筆|ふで}で「{金|きん}{弐千円|にせんえん}{也|なり}」と{書|か}いた。
+a: 弋
+c: 弋 / 二 / 貝 / 戈
+en: On his grandchild's New Year's money envelope, Grandpa brushed "The sum of two thousand yen" in formal numerals.
+note: 「弐」の部首は「弋（しきがまえ）」で、「二」ではない。弐は、証書などで「二」の代わりに使う字。
+
+id: g4-b05-006
+kind: kaki
+kanji: 悩
+q: {兄|あに}は{朝食|ちょうしょく}をパンにするかごはんにするかで、{哲学者|てつがくしゃ}のような[[クノウ]]の{表情|ひょうじょう}を{見|み}せる。
+a: 苦悩
+c: 苦悩 / 苦脳 / 苦能 / 句悩
+en: Choosing between bread and rice for breakfast, my brother wears the anguished look of a philosopher.
+note: 「苦悩」は、苦しみなやむこと。「悩」は「なやむ」とも読む。形の似た「脳」（のう）に注意。
+
+id: g4-b05-007
+kind: taigi
+kanji: 濃
+given: 希薄
+relation: 反対
+q: {山頂|さんちょう}の{空気|くうき}は{希薄|きはく}だが、{山小屋|やまごや}のおばあさんの{味噌汁|みそしる}の{味|あじ}はおどろくほど[[□厚]]だ。
+a: 濃
+c: 濃 / 農 / 脳 / 能
+en: The air at the summit is thin; the miso soup of the old woman at the mountain hut is astonishingly rich.
+note: 「希薄（うすい）」の反対は「濃厚（こい）」。「濃」は「こい」とも読む。
+
+id: g4-b05-008
+kind: kaki
+kanji: 杯
+q: カエルたちは{雨|あめ}が{降|ふ}るたびに、はすの{葉|は}の{上|うえ}で[[カンパイ]]している。
+a: 乾杯
+c: 乾杯 / 乾敗 / 完杯 / 乾配
+en: Every time it rains, the frogs raise a toast on the lotus leaves.
+note: 「乾杯」は、さかずきをあげて祝うこと。「杯」は「さかずき」とも読み、「一杯」「優勝杯」などにも使う。
+
+id: g4-b05-009
+kind: yomi
+kanji: 輩
+q: この{小|ちい}さな{村|むら}は、なぜか{口笛|くちぶえ}の{名人|めいじん}ばかりを[[輩出]]している。
+a: はいしゅつ
+c: はいしゅつ / ひしゅつ / ばいしゅつ / はいでつ
+en: For reasons unknown, this little village keeps producing nothing but master whistlers.
+note: 「輩出」は、すぐれた人が次々に世に出ること。「輩」は「先輩」「後輩」の「ハイ」。
+
+id: g4-b05-010
+kind: doukun
+kanji: 拍
+q: {発表会|はっぴょうかい}で{弟|おとうと}がおじぎをすると、なぜか{池|いけ}のカエルたちまで[[ハク]]{手|しゅ}した。
+a: 拍
+c: 拍 / 泊 / 迫 / 薄 / 博
+en: When my little brother bowed at the recital, for some reason even the frogs in the pond applauded.
+note: 「拍手」は、手をたたくこと。「拍」はリズムの単位にも使う（拍子）。
+
+id: g4-b05-011
+kind: yomi
+kanji: 泊
+q: {祖母|そぼ}は{旅館|りょかん}に[[宿泊]]すると、まず{部屋|へや}のまくらのかたさを{全部|ぜんぶ}{比|くら}べる。
+a: しゅくはく
+c: しゅくはく / しゅくばく / しゅくぱく / やどはく
+en: Whenever she stays at an inn, Grandma first compares the firmness of every pillow in the room.
+note: 「宿泊」は、旅先などでとまること。「泊」は「とまる・とめる」とも読む。
+
+id: g4-b05-012
+kind: doukun
+kanji: 迫
+q: {校長先生|こうちょうせんせい}の{朝礼|ちょうれい}の{話|はなし}には、なぜか{怪獣映画|かいじゅうえいが}のような[[ハク]]{力|りょく}がある。
+a: 迫
+c: 拍 / 泊 / 迫 / 薄 / 博
+en: The principal's morning-assembly talks somehow carry the overwhelming force of a monster movie.
+note: 「迫力」は、人の心にせまってくる強い力。「迫」は「せまる」とも読む。
+
+id: g4-b05-013
+kind: yoji
+kanji: 薄
+q: {祖父|そふ}の{手作|てづく}りの{竹|たけ}とんぼは[[ハクリ多売]]で、{一本|いっぽん}{十円|じゅうえん}で{近所|きんじょ}の{子|こ}どもに{売|う}れている。
+a: 薄利
+c: 薄利 / 博利 / 薄理 / 白利
+en: Grandpa's handmade bamboo-copters follow a low-margin, high-volume model: ten yen apiece to the neighborhood kids.
+note: 「薄利多売」は、もうけを少なくして、たくさん売ること。「薄」は「うすい」とも読む。
+
+id: g4-b05-014
+kind: kaki
+kanji: 爆
+q: {青|あお}オニが{真顔|まがお}で{読|よ}み{上|あ}げた{天気予報|てんきよほう}に、{教室中|きょうしつじゅう}が[[バクショウ]]した。
+a: 爆笑
+c: 爆笑 / 暴笑 / 爆焼 / 博笑
+en: The whole classroom burst into laughter at the weather forecast Ao-Oni read aloud with a perfectly straight face.
+note: 「爆笑」は、大勢がどっと笑うこと。「爆」は「爆発」の「バク」。
+
+id: g4-b05-015
+kind: bushu
+kanji: 髪
+q: {父|ちち}は{散髪|さんぱつ}のあと、{必|かなら}ず{鏡|かがみ}の{前|まえ}で{三十秒|さんじゅうびょう}だけ{決|き}めポーズをとる。
+a: 髟
+c: 髟 / 彡 / 長 / 友
+en: After every haircut, Father strikes a pose in front of the mirror for exactly thirty seconds.
+note: 「髪」の部首は「髟（かみがしら）」。散髪は、かみを切ってととのえること。
+
+id: g4-b05-016
+kind: kaki
+kanji: 抜
+q: {弟|おとうと}はかくれんぼが[[バツグン]]にうまく、{鬼|おに}の{番|ばん}になっても{自分|じぶん}がかくれてしまう。
+a: 抜群
+c: 抜群 / 抜郡 / 伐群 / 抜軍
+en: My little brother is outstandingly good at hide-and-seek—so good that even when he is "it," he goes and hides.
+note: 「抜群」は、多くの中でとびぬけてすぐれていること。「抜」は「ぬく」とも読む。
+
+id: g4-b05-017
+kind: yomi
+kanji: 罰
+q: {祖母|そぼ}は「ごはんつぶを{残|のこ}すと[[罰]]が{当|あ}たる」と{言|い}って、{金魚|きんぎょ}のえさまで{一|ひと}つぶずつ{数|かぞ}えている。
+a: ばち
+c: ばち / ばん / ばく / ぼう
+en: Grandma says leaving a single grain of rice will bring divine punishment, so she counts even the goldfish's food one flake at a time.
+note: 「罰が当たる」は、悪いことのむくいを受けること。「罰」は「バツ」とも読む（罰金・処罰）。
+
+id: g4-b05-018
+kind: shikibetsu
+kanji: 般
+q: 一□・全□・諸□
+a: 般
+c: 般 / 搬 / 盤 / 版 / 販
+en: Having weighed the general public, the matter as a whole, and sundry circumstances, the crow postponed its bath.
+note: 一般（いっぱん）・全般（ぜんぱん）・諸般（しょはん）。「般」は、ものごとの種類や全体をあらわす。
+
+id: g4-b05-019
+kind: kaki
+kanji: 販
+q: {駅前|えきまえ}で、{青|あお}オニが{手作|てづく}りのツノカバーを[[ハンバイ]]している。
+a: 販売
+c: 販売 / 飯売 / 般売 / 販買
+en: In front of the station, Ao-Oni is selling handmade horn covers.
+note: 「販売」は、品物を売ること。「販」は「市販」「通販」の「ハン」。
+
+id: g4-b05-020
+kind: shikibetsu
+kanji: 搬
+q: □入・運□・□出
+a: 搬
+c: 搬 / 般 / 販 / 版 / 板
+en: The piano was carried in, transported, and carried out again—all because the cat preferred the old spot.
+note: 搬入（はんにゅう）・運搬（うんぱん）・搬出（はんしゅつ）。「搬」は、物をはこぶこと。
+
+id: g4-b05-021
+kind: goji
+kanji: 範
+q: {兄|あに}は「{早寝早起|はやねはやお}きの{模犯|もはん}を{見|み}せる」と{宣言|せんげん}し、{夕方|ゆうがた}の{五時|ごじ}に{寝|ね}た。
+wrong: 犯
+a: 範
+c: 範 / 販 / 般 / 判
+en: Declaring he would set an example of early to bed and early to rise, my brother went to sleep at five in the evening.
+note: 手本になるのは「模範」。「犯」は罪をおかすこと（犯人）。
+
+id: g4-b05-022
+kind: yomi
+kanji: 繁
+q: カラスが{店番|みせばん}をはじめてから、{祖父|そふ}の{駄菓子屋|だがしや}はなぜか[[繁盛]]している。
+a: はんじょう
+c: はんじょう / ほんじょう / ばんじょう / はんもり
+en: Ever since a crow started minding the counter, Grandpa's candy shop has been thriving for some reason.
+note: 「繁盛」は、店などがにぎわって栄えること。「盛」を「ジョウ」と読むことに注意。
+
+id: g4-b05-023
+kind: yomi
+kanji: 盤
+q: {公園|こうえん}で{見|み}つけた[[円盤]]は、よく{見|み}ると{祖父|そふ}がなくしたお{盆|ぼん}だった。
+a: えんばん
+c: えんばん / えんぱん / まるばん / えんはん
+en: The flying saucer found in the park turned out, on closer inspection, to be the tray Grandpa had lost.
+note: 「円盤」は、まるくて平たい形のもの。「盤」は「基盤」「地盤」などにも使う。
+
+id: g4-b05-024
+kind: kaki
+kanji: 彼
+q: {祖母|そぼ}はお[[ヒガン]]になると、{金魚|きんぎょ}の{分|ぶん}までおはぎを{作|つく}る。
+a: 彼岸
+c: 彼岸 / 被岸 / 披岸 / 皮岸
+en: Every equinox week, Grandma makes sweet rice cakes, with a share set aside for the goldfish.
+note: 「彼岸」は、春分・秋分の日を中心にした七日間。「彼」は「かれ」とも読む。
+
+id: g4-b05-025
+kind: jukugo
+kanji: 疲
+q: {運動会|うんどうかい}の{翌日|よくじつ}、{一番|いちばん}[[疲労]]していたのは、{応援|おうえん}していただけの{校長先生|こうちょうせんせい}だった。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: The day after sports day, the most exhausted person was the principal, who had only been cheering.
+note: 「疲（つかれる）」と「労（つかれる・ほねおる）」で、同じような意味の字を重ねた熟語。
+
+id: g4-b05-026
+kind: doukun
+kanji: 被
+q: {台風|たいふう}による[[ヒ]]{害|がい}は、{青|あお}オニのツノに{引|ひ}っかかったくつ{下|した}{一枚|いちまい}だけだった。
+a: 被
+c: 被 / 避 / 疲 / 彼 / 皮
+en: The only damage from the typhoon was a single sock snagged on Ao-Oni's horn.
+note: 「被害」は、損害を受けること。「被」は「こうむる」とも読む。
+
+id: g4-b05-027
+kind: jukugo
+kanji: 避
+q: {父|ちち}は「[[避暑]]だ」と{言|い}って、{冷蔵庫|れいぞうこ}の{前|まえ}に{座|すわ}りこんでいる。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Calling it a summer retreat, Father has planted himself in front of the refrigerator.
+note: 「暑さを避ける」で、下の字が上の字の目的語になっている。「避」は「さける」とも読む。
+
+id: g4-b05-028
+kind: yoji
+kanji: 尾
+q: {兄|あに}の{言|い}い{訳|わけ}は[[シュビ一貫]]していて、{十年間|じゅうねんかん}ずっと「ねこがやった」だ。
+a: 首尾
+c: 首尾 / 主尾 / 首備 / 酒尾
+en: My brother's excuse has been perfectly consistent for ten years: "The cat did it."
+note: 「首尾一貫」は、始めから終わりまで考えや態度が変わらないこと。「尾」は「お」とも読む（尾根）。
+
+id: g4-b05-029
+kind: shikibetsu
+kanji: 微
+q: □笑・□妙・軽□
+a: 微
+c: 微 / 徴 / 敏 / 備 / 尾
+en: The scarecrow gave a faint smile—a subtle, very slight change that no crow noticed.
+note: 微笑（びしょう）・微妙（びみょう）・軽微（けいび）。「微」は、ごくわずか・かすかという意味。
+
+id: g4-b05-030
+kind: kaki
+kanji: 匹
+q: {近所|きんじょ}のカラスの{記憶力|きおくりょく}は、{校長先生|こうちょうせんせい}に[[ヒッテキ]]する。
+a: 匹敵
+c: 匹敵 / 匹適 / 比敵 / 必敵
+en: The memory of the neighborhood crow rivals that of the principal.
+note: 「匹敵」は、力などが同じくらいであること。「匹」は「ひき」とも読む（三匹）。
+
+id: g4-b05-031
+kind: kaki
+kanji: 描
+q: {弟|おとうと}の{作文|さくぶん}は、{朝|あさ}ごはんの{目玉焼|めだまや}きの[[ビョウシャ]]だけで{原稿用紙|げんこうようし}{五枚|ごまい}をこえた。
+a: 描写
+c: 描写 / 猫写 / 描者 / 秒写
+en: My brother's essay ran past five manuscript pages on the description of his breakfast fried egg alone.
+note: 「描写」は、ありさまを文や絵でえがき表すこと。「描」は「えがく」とも読む。
+
+id: g4-b05-032
+kind: yomi
+kanji: 浜
+q: {青|あお}オニは[[砂浜]]に{大|おお}きな{字|じ}で「{本日休業|ほんじつきゅうぎょう}」と{書|か}いて、{昼寝|ひるね}を{始|はじ}めた。
+a: すなはま
+c: すなはま / すなばま / さひん / しゃはま
+en: Ao-Oni wrote "Closed Today" in huge letters on the sandy beach and settled in for a nap.
+note: 「砂浜」は、すなの多い海べ。「浜」は音読みで「ヒン」（海浜）。
+
+id: g4-b05-033
+kind: yomi
+kanji: 敏
+q: {祖父|そふ}はふだんはのんびりしているが、{焼|や}きいも{屋|や}の{声|こえ}がすると{急|きゅう}に[[機敏]]になる。
+a: きびん
+c: きびん / きみん / きばん / ぎびん
+en: Grandpa is usually laid-back, but the moment he hears the roasted-sweet-potato vendor, he becomes remarkably nimble.
+note: 「機敏」は、動きや判断がすばやいこと。「敏」は「敏感」「俊敏」などにも使う。
+
+id: g4-b05-034
+kind: okuri
+kanji: 怖
+q: {青|あお}オニは{見|み}た{目|め}に{反|はん}して、{夜|よる}のトイレがとても[[コワイ]]らしい。
+a: 怖い
+c: 怖い / 怖わい / 怖かい / 怖るい
+en: Despite appearances, Ao-Oni is apparently terrified of going to the bathroom at night.
+note: 「怖い」の送りがなは「い」だけ。音読みは「フ」（恐怖）。
+
+id: g4-b05-035
+kind: jukugo
+kanji: 浮
+q: {会社|かいしゃ}の[[浮沈]]をかけた{会議|かいぎ}で、{社長|しゃちょう}は{金魚|きんぎょ}の{名前|なまえ}を{考|かんが}えていた。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: At a meeting on which the company's fate rested, the president was busy thinking up a name for the goldfish.
+note: 「浮（うく）」と「沈（しずむ）」で、反対の意味の字を重ねた熟語。栄えることとおとろえること。
+
+id: g4-b05-036
+kind: taigi
+kanji: 普
+given: 特殊
+relation: 反対
+q: {兄|あに}は{自分|じぶん}の{悩|なや}みを{特殊|とくしゅ}だと{思|おも}っていたが、「{月曜日|げつようび}がつらい」は[[□遍]]{的|てき}な{悩|なや}みだった。
+a: 普
+c: 普 / 譜 / 府 / 浮
+en: My brother thought his troubles were unique, but "Mondays are hard" turned out to be a universal one.
+note: 「特殊（ふつうとちがう）」の反対は「普遍（すべてに共通する）」。「普」は「普通」の「フ」。
+
+id: g4-b05-037
+kind: yomi
+kanji: 腐
+q: {校長先生|こうちょうせんせい}は{毎朝|まいあさ}、[[豆腐]]を{一丁|いっちょう}{持|も}って{校門|こうもん}に{立|た}っている。{理由|りゆう}は{誰|だれ}も{知|し}らない。
+a: とうふ
+c: とうふ / ずふ / とうぶ / まめふ
+en: Every morning, the principal stands at the school gate holding a single block of tofu. No one knows why.
+note: 「豆腐」の「腐」は「フ」。訓読みでは「くさる」（腐る）。
+
+id: g4-b05-038
+kind: bushu
+kanji: 敷
+q: {祖母|そぼ}は{座敷|ざしき}の{真|ま}ん{中|なか}で、{毎晩|まいばん}{金魚|きんぎょ}に{昔話|むかしばなし}を{聞|き}かせている。
+a: 攵
+c: 攵 / 方 / 寸 / 田
+en: Every night, in the middle of the tatami parlor, Grandma tells old folktales to the goldfish.
+note: 「敷」の部首は「攵（のぶん・ぼくづくり）」。座敷は、たたみをしいた客間。
+
+id: g4-b05-039
+kind: yomi
+kanji: 膚
+q: カエルは[[皮膚]]でも{呼吸|こきゅう}ができるので、{兄|あに}は{少|すこ}しうらやましがっている。
+a: ひふ
+c: ひふ / ひぶ / かわふ / ひりょ
+en: Frogs can also breathe through their skin, which makes my brother a little jealous.
+note: 「皮膚」は、体の表面をおおう皮。「膚」は訓読みで「はだ」。
+
+id: g4-b05-040
+kind: yomi
+kanji: 賦
+q: {弟|おとうと}には、どんなに{散|ち}らかった{部屋|へや}でもすぐに{眠|ねむ}れるという[[天賦]]の{才|さい}がある。
+a: てんぷ
+c: てんぷ / てんぞく / てんばい / てんぼ
+en: My little brother possesses a natural gift: he can fall asleep instantly in even the messiest room.
+note: 「天賦」は、生まれつき天からあたえられたもの。「賦」は「月賦」などにも使う。
+
+id: g4-b05-041
+kind: bushu
+kanji: 舞
+q: {青|あお}オニは{日本舞踊|にほんぶよう}を{習|なら}いはじめてから、ふつうに{歩|ある}くときもすり{足|あし}になった。
+a: 舛
+c: 舛 / 夕 / 无 / 丿
+en: Since taking up classical Japanese dance, Ao-Oni shuffles even when simply walking.
+note: 「舞」の部首は「舛（まいあし）」。舞踊は、おどりのこと。
+
+id: g4-b05-042
+kind: kaki
+kanji: 幅
+q: {父|ちち}の{犬小屋|いぬごや}づくりは{予定|よてい}より[[オオハバ]]におくれ、{完成|かんせい}したころには{子犬|こいぬ}がすっかり{大|おお}きくなっていた。
+a: 大幅
+c: 大幅 / 大副 / 大帽 / 太幅
+en: Father's doghouse project fell far behind schedule; by the time it was finished, the puppy had grown quite large.
+note: 「大幅」は、数量や変化がとても大きいこと。「幅」は音読みで「フク」（振幅・全幅）。
+
+id: g4-b05-043
+kind: okuri
+kanji: 払
+q: {祖父|そふ}は{毎朝|まいあさ}、{庭|にわ}の{石|いし}のほこりをほうきで[[ハラッテ]]から{話|はな}しかける。
+a: 払って
+c: 払って / 払らって / 払はって / 払て
+en: Every morning, Grandpa dusts off the stones in the garden with a broom before striking up a conversation with them.
+note: 「払う」の送りがなは「う」で、「払って」となる。音読みは「フツ」（払拭）。
+
+id: g4-b05-044
+kind: goji
+kanji: 噴
+q: {公園|こうえん}の{憤水|ふんすい}の{前|まえ}で、{青|あお}オニが{毎日|まいにち}{同|おな}じ{時間|じかん}に{歌|うた}の{練習|れんしゅう}をしている。
+wrong: 憤
+a: 噴
+c: 噴 / 墳 / 奮 / 粉
+en: In front of the park fountain, Ao-Oni practices singing at the same time every day.
+note: 水をふき上げるのは「噴水」。「憤」は、いきどおること（憤慨）。
+
+id: g4-b05-045
+kind: yomi
+kanji: 柄
+q: {近所|きんじょ}のねこは[[横柄]]な{態度|たいど}で、{毎朝|まいあさ}{兄|あに}の{布団|ふとん}のまん{中|なか}で{寝|ね}ている。
+a: おうへい
+c: おうへい / おうがら / よこへい / おうべい
+en: With an arrogant air, the neighborhood cat sleeps in the very middle of my brother's futon every morning.
+note: 「横柄」は、えらそうでいばった態度。「柄」は「がら・え」とも読む（人柄・ほうきの柄）。
+
+id: g4-b05-046
+kind: kaki
+kanji: 壁
+q: {古|ふる}い[[ヘキガ]]をよく{見|み}ると、すみっこに{青|あお}オニそっくりの{顔|かお}がかいてあった。
+a: 壁画
+c: 壁画 / 璧画 / 癖画 / 壁描
+en: On close inspection of the ancient mural, a face exactly like Ao-Oni's turned up in one corner.
+note: 「壁画」は、かべに描かれた絵。「壁」は「かべ」とも読む。
+
+id: g4-b05-047
+kind: kaki
+kanji: 捕
+q: {兄|あに}は{夏休|なつやす}みの{自由研究|じゆうけんきゅう}で、{家|いえ}の{中|なか}のほこりを[[ホカク]]して{名前|なまえ}をつけた。
+a: 捕獲
+c: 捕獲 / 補獲 / 捕穫 / 浦獲
+en: For his summer research project, my brother captured the dust bunnies in our house and gave them names.
+note: 「捕獲」は、生き物などをとらえること。「捕」は「とらえる・つかまえる」とも読む。
+
+id: g4-b05-048
+kind: goji
+kanji: 舗
+q: {村|むら}の{道|みち}がきれいに{補装|ほそう}されたので、カエルたちは{毎晩|まいばん}そこで{合唱|がっしょう}の{練習|れんしゅう}をしている。
+wrong: 補
+a: 舗
+c: 舗 / 捕 / 浦 / 保
+en: Now that the village road has been neatly paved, the frogs rehearse their chorus on it every night.
+note: 道の表面をかためるのは「舗装」。「補」は、おぎなうこと（補足）。
+
+id: g4-b05-049
+kind: yoji
+kanji: 抱
+q: {祖母|そぼ}の{昔|むかし}の{失敗談|しっぱいだん}に、{家族|かぞく}みんなが[[ホウフク絶倒]]した。
+a: 抱腹
+c: 抱腹 / 抱服 / 包腹 / 報腹
+en: Grandma's tales of her old blunders left the whole family doubled over with laughter.
+note: 「抱腹絶倒」は、腹をかかえて転げまわるほど大笑いすること。「抱」は「だく・かかえる」とも読む。
+
+id: g4-b05-050
+kind: yomi
+kanji: 峰
+q: {青|あお}オニの{家|いえ}の{窓|まど}からは、{雪|ゆき}をかぶった[[連峰]]と、となりのカラスの{巣|す}が{見|み}える。
+a: れんぽう
+c: れんぽう / れんほう / れんみね / れんぼう
+en: From Ao-Oni's window one can see a snow-capped mountain range—and the neighbor crow's nest.
+note: 「連峰」は、つらなっている山々。「峰」は「みね」とも読む。
+
+id: g4-b05-051
+kind: kaki
+kanji: 砲
+q: {祖父|そふ}のくしゃみは、{遠|とお}くで[[タイホウ]]を{撃|う}ったような{音|おと}がする。
+a: 大砲
+c: 大砲 / 大泡 / 大抱 / 大胞
+en: Grandpa's sneezes sound like a cannon going off in the distance.
+note: 「大砲」は、大きな弾を遠くへうち出す昔の兵器。「砲」は「鉄砲」「砲丸」の「ホウ」。
+
+id: g4-b05-052
+kind: okuri
+kanji: 忙
+q: {年末|ねんまつ}になると、{金魚|きんぎょ}まで[[イソガシイ]]ふりをして{水槽|すいそう}をぐるぐる{回|まわ}る。
+a: 忙しい
+c: 忙しい / 忙がしい / 忙い / 忙そがしい
+en: When the year-end rolls around, even the goldfish pretends to be busy, circling its tank again and again.
+note: 「忙しい」の送りがなは「しい」。音読みは「ボウ」（多忙・繁忙）。
+
+id: g4-b05-053
+kind: yomi
+kanji: 坊
+q: {目覚|めざ}まし{時計|どけい}を{十個|じゅっこ}{並|なら}べたのに、{兄|あに}は{今朝|けさ}も[[寝坊]]した。
+a: ねぼう
+c: ねぼう / しんぼう / ねむぼう / ねぼん
+en: Despite lining up ten alarm clocks, my brother overslept again this morning.
+note: 「寝坊」は、朝おそくまでねていること。「坊」は「坊主」「赤ん坊」などにも使う。

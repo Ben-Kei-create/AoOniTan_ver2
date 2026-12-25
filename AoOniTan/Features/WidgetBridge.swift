@@ -50,6 +50,7 @@ enum WidgetBridge {
             instruction: {
                 guard let q = first else { return "" }
                 if q.kind == .bushu, let k = q.kanji { return "「\(k)」の部首は？" }
+                if q.kind == .bushumei, let k = q.kanji { return "「\(k)」の部首の名前は？" }
                 return q.instruction
             }(),
             sentence: sentence

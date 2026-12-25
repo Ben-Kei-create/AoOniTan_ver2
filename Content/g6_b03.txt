@@ -1,0 +1,451 @@
+# 6級の問題（追加分 b03）
+# 書き方は Content/README.md を参照
+
+id: g6-b03-001
+kind: yomi
+kanji: 断
+q: {青|あお}オニは、[[横断]]{歩道|ほどう}の{白|しろ}いところだけを{踏|ふ}んで、{一歩|いっぽ}ずつ{真剣|しんけん}にわたる。
+a: おうだん
+c: おうだん / おうたん / よこだん / おうざん
+en: Ao-Oni crosses the crosswalk with grave concentration, stepping only on the white stripes.
+note: 「横断」は道などを横切ること。「断」は「ことわる」「たつ」とも読む（断る・油断）。
+
+id: g6-b03-002
+kind: onkuntype
+kanji: 常
+q: {祖父|そふ}は{真冬|まふゆ}でもアロハシャツを{着|き}て、「{心|こころ}はいつも[[常夏]]だ」と{言|い}いはる。
+a: ウ
+c: ア / イ / ウ / エ
+en: Even in the dead of winter Grandpa wears an aloha shirt, insisting, "In my heart, it is always summer."
+note: 「常夏（とこなつ）」は「とこ」も「なつ」も訓読みなので、訓と訓。一年じゅう夏のようであること。
+
+id: g6-b03-003
+kind: okuri
+kanji: 得
+q: {祖父|そふ}は、カラスと{毎朝|まいあさ}{話|はな}すことで{人生|じんせい}の{教訓|きょうくん}を[[エル]]と{信|しん}じている。
+a: 得る
+c: 得る / 得える / 得うる / 得れる
+en: Grandpa is convinced that his morning chats with a crow yield valuable lessons about life.
+note: 「得る」の送りがなは「る」だけ。音読みは「トク」（得意・得点）。
+
+id: g6-b03-004
+kind: yomi
+kanji: 採
+q: {弟|おとうと}は{夏休|なつやす}みの{自由研究|じゆうけんきゅう}で、{校長先生|こうちょうせんせい}のくしゃみの{音|おと}を[[採集]]した。
+a: さいしゅう
+c: さいしゅう / さいしゅ / さいじゅう / せいしゅう
+en: For his summer research project, my little brother collected recordings of the principal's sneezes.
+note: 「採集」は、研究などのために集めること（昆虫採集）。「採」は「とる」とも読む。
+
+id: g6-b03-005
+kind: okuri
+kanji: 混
+q: {祖母|そぼ}は、なっとうを{百回|ひゃっかい}[[マゼル]]まで、{誰|だれ}とも{口|くち}をきかない。
+a: 混ぜる
+c: 混ぜる / 混る / 混ぜぜる / 混まぜる
+en: Grandma speaks to no one until she has stirred her natto a hundred times.
+note: 「混ぜる」「混じる」「混ざる」。音読みは「コン」（混雑・混合）。
+
+id: g6-b03-006
+kind: yomi
+kanji: 寄
+q: カラスは、{一年間|いちねんかん}{拾|ひろ}い{集|あつ}めたボタンを{全部|ぜんぶ}{図書館|としょかん}に[[寄付]]した。
+a: きふ
+c: きふ / きぶ / よりふ / きほ
+en: The crow donated every button it had gathered over the year to the library.
+note: 「寄付」は、お金や品物を差し出すこと。「寄」は「よる」「よせる」とも読む。
+
+id: g6-b03-007
+kind: kaki
+kanji: 規
+q: {校長先生|こうちょうせんせい}は、ろうかを{走|はし}ってはいけないという[[キソク]]を{守|まも}るため、{毎日|まいにち}{競歩|きょうほ}で{移動|いどう}している。
+a: 規則
+c: 規則 / 器則 / 規側 / 起則
+en: To obey the no-running-in-the-halls rule, the principal gets around by racewalking every day.
+note: 「規則」は、守るべききまり。「規」は「きまり・ものさし」の意味（定規・規定）。
+
+id: g6-b03-008
+kind: yomi
+kanji: 眼
+q: {金魚|きんぎょ}は{毎週|まいしゅう}、{目|め}のけんさのために[[眼科]]へ{通|かよ}っている。もちろん{泳|およ}いで。
+a: がんか
+c: がんか / めか / がんが / ごんか
+en: Every week the goldfish visits the eye doctor for a checkup. By swimming, naturally.
+note: 「眼科」は、目の病気をみる病院の科。「眼」は「まなこ」とも読む（肉眼・眼球）。
+
+id: g6-b03-009
+kind: okuri
+kanji: 移
+q: {父|ちち}は{引|ひ}っこしのたびに、{庭|にわ}の{石|いし}を{一|ひと}つずつ{新|あたら}しい{家|いえ}へ[[ウツス]]。
+a: 移す
+c: 移す / 移つす / 移うす / 移すす
+en: Every time we move, Father transfers the garden stones to the new house, one at a time.
+note: 「移す」「移る」。送りがなは「す」「る」だけ。音読みは「イ」（移動・移転）。
+
+id: g6-b03-010
+kind: yomi
+kanji: 経
+q: {祖父|そふ}には、カエルと{将棋|しょうぎ}をして{負|ま}けた[[経験]]が{三回|さんかい}ある。
+a: けいけん
+c: けいけん / けいげん / けんけい / けいかん
+en: Grandpa has lost at shogi to a frog on three separate occasions.
+note: 「経験」は、実際にやってみること。「経」は「へる」とも読む（経由・経る）。
+
+id: g6-b03-011
+kind: yomi
+kanji: 液
+q: {青|あお}オニは「プリンは[[液体]]か{固体|こたい}か」で、{三日|みっか}{考|かんが}えこんだ。
+a: えきたい
+c: えきたい / えきだい / せきたい / えいたい
+en: Ao-Oni spent three days pondering whether pudding is a liquid or a solid.
+note: 「液体」は、水のように決まった形をもたないもの。「液」は、しる・水分のこと（血液・液状）。
+
+id: g6-b03-012
+kind: kaki
+kanji: 険
+q: {祖父|そふ}は、{自分|じぶん}の{入|い}れ{歯|ば}にまで[[ホケン]]をかけている。
+a: 保険
+c: 保険 / 保検 / 保験 / 補険
+en: Grandpa has even taken out insurance on his dentures.
+note: 「保険」は、もしものときにお金を受け取れるしくみ。「険」は「けわしい」とも読む（危険）。「検（しらべる）」「験（ためす）」と区別。
+
+id: g6-b03-013
+kind: kaki
+kanji: 基
+q: {青|あお}オニはおじぎの[[キホン]]を{百回|ひゃっかい}{練習|れんしゅう}したが、まだツノが{床|ゆか}にささってしまう。
+a: 基本
+c: 基本 / 起本 / 期本 / 基木
+en: Ao-Oni has practiced the basics of bowing a hundred times, yet the horns still end up stuck in the floor.
+note: 「基本」は、ものごとの土台となる大事なところ。「基」は「もと」とも読む（基地・基準）。
+
+id: g6-b03-014
+kind: onkuntype
+kanji: 現
+q: {刑事|けいじ}ドラマが{好|す}きな{弟|おとうと}は、{冷蔵庫|れいぞうこ}のおやつが{消|き}えた[[現場]]をテープでかこった。
+a: イ
+c: ア / イ / ウ / エ
+en: My little brother, a fan of detective dramas, taped off the scene where the snack vanished from the fridge.
+note: 「現場（げんば）」は「げん」が音読み、「ば」が訓読みなので、音と訓。
+
+id: g6-b03-015
+kind: kaki
+kanji: 許
+q: カラスは{校長先生|こうちょうせんせい}の[[キョカ]]をもらって、{朝礼|ちょうれい}で{五分間|ごふんかん}カーカー{鳴|な}いた。
+a: 許可
+c: 許可 / 許化 / 虚可 / 許加
+en: With the principal's permission, the crow cawed for five minutes at the morning assembly.
+note: 「許可」は、してよいとゆるすこと。「許」は「ゆるす」とも読む（許す・特許）。
+
+id: g6-b03-016
+kind: jukugo
+kanji: 救
+q: {金魚|きんぎょ}は{泳|およ}ぎが{得意|とくい}なのに、{念|ねん}のため{小|ちい}さな[[救命]]{具|ぐ}をつけている。
+a: エ
+c: ア / イ / ウ / エ / オ
+en: Although the goldfish is an excellent swimmer, it wears a tiny life jacket just in case.
+note: 「命を救う」で、下の字が上の字の目的語になっている。救命具は、おぼれないための道具。
+
+id: g6-b03-017
+kind: yomi
+kanji: 婦
+q: となりのカエルの[[夫婦]]は、{毎朝|まいあさ}{同|おな}じ{石|いし}の{上|うえ}でそろってラジオ{体操|たいそう}をする。
+a: ふうふ
+c: ふうふ / ふふ / ふうぶ / おっとふ
+en: Every morning, the frog couple next door does radio calisthenics side by side on the same stone.
+note: 「夫婦」は、結婚している二人。「婦」は女の人の意味（婦人）。
+
+id: g6-b03-018
+kind: jukugo
+kanji: 停
+q: {青|あお}オニの{乗|の}ったバスは、カメが{道|みち}をわたり{終|お}えるまで{十分間|じゅっぷんかん}[[停止]]した。
+a: ア
+c: ア / イ / ウ / エ / オ
+en: The bus Ao-Oni was riding came to a halt for a full ten minutes while a turtle finished crossing the road.
+note: 「停（とまる）」と「止（とまる）」で、にた意味の字を重ねた熟語。
+
+id: g6-b03-019
+kind: bushu
+kanji: 堂
+q: {校長先生|こうちょうせんせい}は、だれもいない{講堂|こうどう}の{真|ま}ん{中|なか}で、{一人|ひとり}でスキップの{練習|れんしゅう}をしていた。
+a: 土
+c: 土 / 口 / 冖 / 小
+en: In the middle of the empty auditorium, the principal was practicing skipping, alone.
+note: 「堂」の部首は下の「土（つち）」。講堂は、式や集会をする大きな部屋。
+
+id: g6-b03-020
+kind: yomi
+kanji: 提
+q: {兄|あに}は{反省文|はんせいぶん}のかわりに、{反省|はんせい}している{自分|じぶん}の{似顔絵|にがおえ}を[[提出]]した。
+a: ていしゅつ
+c: ていしゅつ / てしゅつ / ていしゅう / だいしゅつ
+en: Instead of a written apology, my older brother handed in a portrait of himself looking remorseful.
+note: 「提出」は、書類などを出すこと。「提」は「さげる」とも読む（提案・前提）。
+
+id: g6-b03-021
+kind: kaki
+kanji: 過
+q: {急行|きゅうこう}{電車|でんしゃ}は、ホームで{手|て}をふる{青|あお}オニの{前|まえ}を{三秒|さんびょう}で[[ツウカ]]した。
+a: 通過
+c: 通過 / 通化 / 通科 / 痛過
+en: The express train swept past the platform, and the waving Ao-Oni, in three seconds flat.
+note: 「通過」は、止まらずに通りすぎること。「過」は「すぎる」「すごす」とも読む（過去）。
+
+id: g6-b03-022
+kind: doukun
+kanji: 検
+q: {金魚|きんぎょ}は{年|ねん}に{一度|いちど}の{健康|けんこう}[[ケン]]{査|さ}で、{体重|たいじゅう}を{一|いち}グラム{単位|たんい}ではかられる。
+a: 検
+c: 検 / 険 / 験 / 件
+en: At its annual health checkup, the goldfish is weighed to the nearest gram.
+note: 「検査」は、よいか悪いかを調べること。「検」は調べる、「険」はけわしい、「験」はためす。
+
+id: g6-b03-023
+kind: doukun
+kanji: 測
+q: カエルは{毎朝|まいあさ}、ものさしで{池|いけ}の{深|ふか}さを[[ハカ]]って{日記|にっき}に{書|か}いている。
+a: 測
+c: 測 / 計 / 量 / 図
+en: Every morning the frog measures the depth of the pond with a ruler and records it in a diary.
+note: 長さ・深さ・高さは「測る」。時間は「計る」、重さは「量る」、くふうするのは「図る」。
+
+id: g6-b03-024
+kind: yomi
+kanji: 程
+q: {校長先生|こうちょうせんせい}の{旅行|りょこう}の[[日程]]{表|ひょう}には、「{昼寝|ひるね}」が{五回|ごかい}も{書|か}いてある。
+a: にってい
+c: にってい / にちてい / じってい / ひてい
+en: The principal's travel itinerary lists "nap" no fewer than five times.
+note: 「日程」は、仕事や旅行の日ごとの予定。「程」は「ほど」とも読む（程度）。
+
+id: g6-b03-025
+kind: kaki
+kanji: 絶
+q: {青|あお}オニは「{明日|あした}は[[ゼッタイ]]に{早起|はやお}きする」と{言|い}って、{目覚|めざ}まし{時計|どけい}を{十二個|じゅうにこ}ならべた。
+a: 絶対
+c: 絶対 / 絶体 / 舌対 / 絶待
+en: "Tomorrow I will absolutely get up early," declared Ao-Oni, lining up twelve alarm clocks.
+note: 「絶対」は、かならず・ほかとくらべようがないこと。「絶体絶命」の「体」と区別。「絶」は「たえる」とも読む。
+
+id: g6-b03-026
+kind: yomi
+kanji: 属
+q: {青|あお}オニのツノは、{近|ちか}くで{見|み}ると[[金属]]のようにピカピカ{光|ひか}っている。
+a: きんぞく
+c: きんぞく / きんしょく / かねぞく / きんそく
+en: Up close, Ao-Oni's horns gleam like polished metal.
+note: 「金属」は、鉄や銅のように光って電気を通すもの。「属」は、なかまに入ること（所属）。
+
+id: g6-b03-027
+kind: jukugo
+kanji: 貸
+q: {兄|あに}と{弟|おとうと}は、{消|け}しゴム{一|ひと}つの[[貸借]]をめぐって、{三日間|みっかかん}{口|くち}をきいていない。
+a: イ
+c: ア / イ / ウ / エ / オ
+en: My older and younger brothers have not spoken for three days, all over the lending and borrowing of one eraser.
+note: 「貸（かす）」と「借（かりる）」で、反対の意味の字を重ねた熟語。「たいしゃく」と読む。
+
+id: g6-b03-028
+kind: yomi
+kanji: 統
+q: {祖父|そふ}の{家|いえ}には、{元日|がんじつ}の{朝|あさ}に{庭|にわ}のカエルとあいさつをする[[伝統]]がある。
+a: でんとう
+c: でんとう / でんどう / てんとう / でんとく
+en: Grandpa's household has a tradition of exchanging New Year's greetings with the garden frogs on the morning of January first.
+note: 「伝統」は、昔から受けつがれてきたならわし。「統」は一つにまとめること（統一）。
+
+id: g6-b03-029
+kind: kaki
+kanji: 税
+q: {金魚|きんぎょ}たちの{国|くに}では、ひれの{大|おお}きさに{合|あ}わせて[[ゼイキン]]が{決|き}まるらしい。
+a: 税金
+c: 税金 / 説金 / 脱金 / 悦金
+en: In the land of goldfish, taxes are apparently set according to the size of one's fins.
+note: 「税金」は、国や町に納めるお金。「税」は「のぎへん」の字。形のにた「説」「脱」と区別。
+
+id: g6-b03-030
+kind: yomi
+kanji: 証
+q: {弟|おとうと}は、{寝坊|ねぼう}していないことを[[証明]]するため、{毎朝|まいあさ}カラスにサインをもらっている。
+a: しょうめい
+c: しょうめい / せいめい / しょうみょう / しょめい
+en: To prove he hasn't overslept, my little brother gets a crow to sign for him every morning.
+note: 「証明」は、正しいことをはっきり示すこと。「証」は、あかしの意味（証人・保証）。
+
+id: g6-b03-031
+kind: kaki
+kanji: 貿
+q: カエルたちは、{池|いけ}のむこうのアメンボと、どんぐりの[[ボウエキ]]をしている。
+a: 貿易
+c: 貿易 / 貿役 / 防易 / 貿益
+en: The frogs conduct an acorn trade with the water striders across the pond.
+note: 「貿易」は、外国と品物を売り買いすること。「貿」は「貝」がつく、お金に関係のある字。
+
+id: g6-b03-032
+kind: doukun
+kanji: 報
+q: テレビの{天気|てんき}{予|よ}[[ホウ]]によると、{明日|あした}は{午後|ごご}からカエルがふるそうだ。
+a: 報
+c: 報 / 方 / 放 / 法
+en: According to the TV weather forecast, frogs will fall from the sky tomorrow afternoon.
+note: 「予報」は、前もって知らせること。「報」は知らせる意味（報告・情報）。
+
+id: g6-b03-033
+kind: yomi
+kanji: 象
+q: {校長先生|こうちょうせんせい}の{第一|だいいち}[[印象]]は、「よく{動|うご}くまゆげ」だった。
+a: いんしょう
+c: いんしょう / いんぞう / いんしょ / いんじょう
+en: My first impression of the principal: "eyebrows that move a lot."
+note: 「印象」は、見たり聞いたりして心に残る感じ。「象」は「ゾウ」とも読む（対象・気象）。
+
+id: g6-b03-034
+kind: bushu
+kanji: 喜
+q: {祖母|そぼ}は、{庭|にわ}にスズメが{一羽|いちわ}{来|き}ただけで{大喜|おおよろこ}びして、お{赤飯|せきはん}をたいた。
+a: 口
+c: 口 / 士 / 豆 / 十
+en: When a single sparrow visited the garden, Grandma was so overjoyed that she cooked celebratory red rice.
+note: 「喜」の部首は「口（くち）」。「よろこぶ」と読む（喜ぶ・歓喜）。
+
+id: g6-b03-035
+kind: kaki
+kanji: 費
+q: {青|あお}オニは、{旅行|りょこう}の[[ヒヨウ]]をすべてどんぐりで{払|はら}おうとして、{窓口|まどぐち}で{断|ことわ}られた。
+a: 費用
+c: 費用 / 比用 / 費要 / 非用
+en: Ao-Oni tried to pay for the entire trip in acorns and was politely refused at the counter.
+note: 「費用」は、何かをするのにかかるお金。「費」は「ついやす」とも読む（会費・消費）。
+
+id: g6-b03-036
+kind: taigi
+kanji: 復
+given: 往路
+relation: 反対
+q: {祖父|そふ}は{散歩|さんぽ}の{往路|おうろ}では{前|まえ}を{向|む}いて{歩|ある}き、[[□路]]ではなぜか{後|うし}ろ{向|む}きで{歩|ある}く。
+a: 復
+c: 復 / 副 / 福 / 腹
+en: On the outbound leg of his walk Grandpa faces forward; on the way back, for some reason, he walks backward.
+note: 「往路（行き）」の反対は「復路（帰り）」。「復」は、もとにもどる意味（往復・回復）。
+
+id: g6-b03-037
+kind: yomi
+kanji: 営
+q: {駅前|えきまえ}のパン{屋|や}は、カラスが{鳴|な}き{始|はじ}める{朝|あさ}{四時|よじ}から[[営業]]している。
+a: えいぎょう
+c: えいぎょう / えいごう / えぎょう / えいこう
+en: The bakery by the station is open for business from four in the morning, when the crows begin to caw.
+note: 「営業」は、店を開けて商売をすること。「営」は「いとなむ」とも読む。
+
+id: g6-b03-038
+kind: doukun
+kanji: 評
+q: カエルの{歌声|うたごえ}は、{池|いけ}のまわりではなかなか[[ヒョウ]]{判|ばん}がいいらしい。
+a: 評
+c: 評 / 表 / 票 / 標
+en: Around the pond, the frog's singing voice apparently enjoys quite a good reputation.
+note: 「評判」は、世の中の人のうわさや、よしあしの見方。「評」は、ねうちを決める意味（評価）。
+
+id: g6-b03-039
+kind: taigi
+kanji: 減
+given: 増加
+relation: 反対
+q: {青|あお}オニのおやつの{量|りょう}は、{増加|ぞうか}することはあっても、[[□少]]したことは{一度|いちど}もない。
+a: 減
+c: 減 / 現 / 原 / 限
+en: Ao-Oni's snack portions have been known to increase, but never once have they decreased.
+note: 「増加」の反対は「減少」。「減」は「へる」「へらす」とも読む。
+
+id: g6-b03-040
+kind: taigi
+kanji: 備
+given: 用意
+relation: 同じ
+q: {兄|あに}は{遠足|えんそく}の{用意|ようい}を{一|いっ}か{月|げつ}{前|まえ}から{始|はじ}め、{前日|ぜんじつ}にはリュックを{三回|さんかい}も[[準□]]しなおした。
+a: 備
+c: 備 / 美 / 鼻 / 費
+en: My older brother began getting ready for the field trip a month ahead, and on the eve he repacked his backpack three times.
+note: 「用意」と同じような意味の言葉は「準備」。「備」は「そなえる」とも読む。
+
+id: g6-b03-041
+kind: kaki
+kanji: 貯
+q: {祖父|そふ}は{毎朝|まいあさ}{一円玉|いちえんだま}を{一枚|いちまい}ずつ[[チョキン]]し、{四十年|よんじゅうねん}かけてついに{自転車|じてんしゃ}を{買|か}った。
+a: 貯金
+c: 貯金 / 著金 / 貯今 / 庁金
+en: Grandpa saved one one-yen coin every morning, and after forty years he finally bought a bicycle.
+note: 「貯金」は、お金をためること。「貯」は、ためる・たくわえる意味（貯水）。
+
+id: g6-b03-042
+kind: jukugo
+kanji: 夢
+q: {青|あお}オニは、ツノが{全部|ぜんぶ}ブロッコリーになる[[悪夢]]を{見|み}て、{夜中|よなか}に{飛|と}び{起|お}きた。
+a: ウ
+c: ア / イ / ウ / エ / オ
+en: Ao-Oni bolted awake in the night from a nightmare in which every horn had turned into broccoli.
+note: 「悪い夢」で、上の字が下の字の意味をくわしくしている。「あくむ」と読む。
+
+id: g6-b03-043
+kind: okuri
+kanji: 飼
+q: {校長先生|こうちょうせんせい}は{校長室|こうちょうしつ}で{金魚|きんぎょ}を[[カッテ]]いて、{毎朝|まいあさ}{一緒|いっしょ}に{校歌|こうか}を{歌|うた}っている。
+a: 飼って
+c: 飼って / 飼かって / 飼て / 飼うって
+en: The principal keeps a goldfish in the principal's office, and every morning the two sing the school song together.
+note: 「飼う」の送りがなは「う」で、「飼って」「飼います」と形が変わる。音読みは「シ」（飼育）。
+
+id: g6-b03-044
+kind: onkuntype
+kanji: 豊
+q: {今年|ことし}は[[豊作]]だったので、{祖父|そふ}はかかしにも{新|あたら}しいぼうしをプレゼントした。
+a: ア
+c: ア / イ / ウ / エ
+en: The harvest was so plentiful this year that Grandpa presented the scarecrow with a new hat as well.
+note: 「豊作（ほうさく）」は「ほう」も「さく」も音読みなので、音と音。
+
+id: g6-b03-045
+kind: onkuntype
+kanji: 墓
+q: {肝|きも}だめしで{夜|よる}の[[墓場]]に{行|い}ったら、{青|あお}オニが{一人|ひとり}でお{弁当|べんとう}を{食|た}べていた。
+a: ウ
+c: ア / イ / ウ / エ
+en: We went to the graveyard at night as a test of courage, only to find Ao-Oni eating a boxed lunch alone.
+note: 「墓場（はかば）」は「はか」も「ば」も訓読みなので、訓と訓。
+
+id: g6-b03-046
+kind: kaki
+kanji: 解
+q: {青|あお}オニは、{兄弟|きょうだい}げんかを、じゃんけん{百回|ひゃっかい}{勝負|しょうぶ}で[[カイケツ]]した。
+a: 解決
+c: 解決 / 回決 / 解結 / 開決
+en: Ao-Oni settled the sibling quarrel with a hundred-round match of rock-paper-scissors.
+note: 「解決」は、もめごとや問題がかたづくこと。「解」は「とく」「とける」とも読む（解答・理解）。
+
+id: g6-b03-047
+kind: bushu
+kanji: 幹
+q: {父|ちち}は{忘年会|ぼうねんかい}の{幹事|かんじ}になり、{会場|かいじょう}を{自分|じぶん}の{家|いえ}の{押|お}し{入|い}れに{決|き}めた。
+a: 干
+c: 干 / 日 / 十 / 人
+en: Put in charge of the year-end party, Father chose the venue: the closet in our house.
+note: 「幹」の部首は「干（かん・いちじゅう）」。幹事は、会の世話をする役。
+
+id: g6-b03-048
+kind: taigi
+kanji: 禁
+given: 許可
+relation: 反対
+q: {校長先生|こうちょうせんせい}は{図書室|としょしつ}での{昼寝|ひるね}を{許可|きょか}するつもりだったが、{会議|かいぎ}の{結果|けっか}[[□止]]になった。
+a: 禁
+c: 禁 / 金 / 近 / 勤
+en: The principal had intended to permit napping in the library, but after the meeting it was prohibited instead.
+note: 「許可」の反対は「禁止」。「禁」は、してはいけないと止めること。
+
+id: g6-b03-049
+kind: bushu
+kanji: 準
+q: {父|ちち}は{町内|ちょうない}のあっちむいてホイ{大会|たいかい}で、{準決勝|じゅんけっしょう}まで{勝|か}ち{進|すす}んだ。
+a: 氵
+c: 氵 / 隹 / 十 / 一
+en: Father advanced as far as the semifinals of the neighborhood "look that way" tournament.
+note: 「準」の部首は「氵（さんずい）」。準決勝は、決勝の一つ前の試合。

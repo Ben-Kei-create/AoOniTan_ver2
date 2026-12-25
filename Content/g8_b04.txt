@@ -1,0 +1,460 @@
+# 8級の問題（追加分 b04）
+# 書き方は Content/README.md を参照
+
+id: g8-b04-001
+kind: bushu
+kanji: 畑
+q: {祖母|そぼ}の{畑|はたけ}では、カボチャが{毎年|まいとし}{一列|いちれつ}にならんで、{記念写真|きねんしゃしん}をとっているように{見|み}える。
+a: 田
+c: 田 / 火 / 十 / 口
+en: In Grandma's field, the pumpkins line up every year as though posing for a commemorative photograph.
+note: 「畑」の部首は「田（た）」。左の「火」ではない。
+
+id: g8-b04-002
+kind: yomi
+kanji: 発
+q: {青|あお}オニの{乗|の}ったバスは、{運転手|うんてんしゅ}さんがあくびを{三回|さんかい}してから[[出発]]した。
+a: しゅっぱつ
+c: しゅっぱつ / しゅつはつ / でぱつ / しゅっぱち
+en: The bus Ao-Oni boarded departed only after the driver had yawned three times.
+note: 「出発」は目的地に向かって出かけること。「発」はほかに「発見（はっけん）」などに使う。
+
+id: g8-b04-003
+kind: kaki
+kanji: 反
+q: カラスの{会議|かいぎ}では、{一羽|いちわ}だけが{夕|ゆう}ごはんの{時間|じかん}に[[ハンタイ]]した。
+a: 反対
+c: 反対 / 半対 / 坂対 / 板対
+en: At the crows' meeting, a single crow objected to the dinner schedule.
+note: 「反対」は、ある考えにさからうこと。「反」を「半」「坂」とまちがえない。
+
+id: g8-b04-004
+kind: yomi
+kanji: 坂
+q: {祖父|そふ}は{長|なが}い[[坂道]]をのぼるとき、{自分|じぶん}で「よいしょ」の{歌|うた}を{作曲|さっきょく}する。
+a: さかみち
+c: さかみち / はんみち / さかどう / ばんどう
+en: Whenever he climbs a long slope, Grandpa composes his own heave-ho song.
+note: 「坂道」は坂になっている道。音読みは「ハン」（急坂）。
+
+id: g8-b04-005
+kind: kaki
+kanji: 板
+q: {校長先生|こうちょうせんせい}は[[コクバン]]に{大|おお}きく「{本日|ほんじつ}は{晴|は}れ」とだけ{書|か}いて、{満足|まんぞく}そうに{帰|かえ}った。
+a: 黒板
+c: 黒板 / 黒坂 / 黒反 / 黒版
+en: The principal wrote only "Sunny today" in large letters on the blackboard, then went home looking satisfied.
+note: 「黒板」の「板」は「いた」とも読む（まな板）。「坂」「反」とまちがえない。
+
+id: g8-b04-006
+kind: yomi
+kanji: 皮
+q: {弟|おとうと}はバナナの[[皮]]を、{毎回|まいかい}きれいな{星|ほし}の{形|かたち}にむく。
+a: かわ
+c: かわ / はだ / から / かさ
+en: My little brother always peels his banana into a perfect star shape.
+note: 「皮」は動物や植物の外がわをおおうもの。音読みは「ヒ」（皮肉）。
+
+id: g8-b04-007
+kind: taigi
+kanji: 悲
+given: 楽しい
+relation: 反対
+q: {青|あお}オニは{楽|たの}しい{歌|うた}を{歌|うた}うと{泣|な}き、[[□しい]]{歌|うた}を{歌|うた}うとなぜかおどりだす。
+a: 悲
+c: 悲 / 非 / 飛 / 秘
+en: When Ao-Oni sings a cheerful song, Ao-Oni weeps; when singing a sad one, Ao-Oni inexplicably begins to dance.
+note: 「楽しい」の反対は「悲しい」。音読みは「ヒ」（悲鳴）。
+
+id: g8-b04-008
+kind: okuri
+kanji: 美
+q: {青|あお}オニは、{夕焼|ゆうや}けに{光|ひか}る{自分|じぶん}のツノを{鏡|かがみ}で{見|み}て、「[[ウツクシイ]]」とつぶやいた。
+a: 美しい
+c: 美しい / 美い / 美くしい / 美つくしい
+en: Gazing into the mirror at Ao-Oni's own horns glowing in the sunset, Ao-Oni murmured, "Beautiful."
+note: 「美しい」は「しい」を送る。音読みは「ビ」（美人・美化）。
+
+id: g8-b04-009
+kind: kaki
+kanji: 鼻
+q: ゾウは{長|なが}い[[ハナ]]で、{動物園|どうぶつえん}の{窓|まど}をていねいにふいてくれる。
+a: 鼻
+c: 鼻 / 息 / 花 / 自
+en: The elephant carefully wipes the zoo's windows with its long trunk.
+note: 「鼻」は顔の真ん中にある、においをかぐところ。同じ読みの「花」とまちがえない。
+
+id: g8-b04-010
+kind: yomi
+kanji: 筆
+q: {兄|あに}の[[筆箱]]には、えんぴつが{一本|いっぽん}もなく、ちくわが{一本|いっぽん}{入|はい}っていた。
+a: ふでばこ
+c: ふでばこ / ひつばこ / ふでばく / ひっこ
+en: My older brother's pencil case held not a single pencil, only one chikuwa.
+note: 「筆箱」はえんぴつなどを入れる箱。音読みは「ヒツ」（毛筆）。
+
+id: g8-b04-011
+kind: kaki
+kanji: 氷
+q: {青|あお}オニは{麦茶|むぎちゃ}に[[コオリ]]を{十二個|じゅうにこ}{入|い}れて、{歯|は}をカチカチ{鳴|な}らしている。
+a: 氷
+c: 氷 / 水 / 永 / 泳
+en: Ao-Oni has dropped twelve ice cubes into the barley tea and is now teeth-chattering away.
+note: 「氷」は「水」に点がつく字。音読みは「ヒョウ」（氷山）。
+
+id: g8-b04-012
+kind: yomi
+kanji: 部
+q: {青|あお}オニはジグソーパズルの{最後|さいご}の[[部分]]だけを、{三年|さんねん}かけてさがしている。
+a: ぶぶん
+c: ぶぶん / ぶわけ / べぶん / ぶふん
+en: Ao-Oni has spent three years hunting for the final piece of a jigsaw puzzle, and only that piece.
+note: 「部分」は全体の中の一つの区切り。「部」は「全部（ぜんぶ）」にも使う。
+
+id: g8-b04-013
+kind: doukun
+kanji: 秒
+q: {金魚|きんぎょ}は{三|さん}[[ビョウ]]ごとに{水槽|すいそう}の{同|おな}じ{場所|ばしょ}を{見|み}て、{毎回|まいかい}おどろいている。
+a: 秒
+c: 秒 / 病 / 平 / 描
+en: Every three seconds, the goldfish glances at the same spot in the tank and is astonished every single time.
+note: 「秒」は時間の単位。「病（病気）」「平（平等）」も「ビョウ」と読む。
+
+id: g8-b04-014
+kind: bushu
+kanji: 病
+q: {校長先生|こうちょうせんせい}は{病院|びょういん}の{待合室|まちあいしつ}で、{見知|みし}らぬカエルと{将棋|しょうぎ}を{三局|さんきょく}さした。
+a: 疒
+c: 疒 / 广 / 冫 / 丙
+en: In the hospital waiting room, the principal played three games of shogi with a frog they had never met.
+note: 「病」の部首は「疒（やまいだれ）」。「广（まだれ）」とまちがえない。
+
+id: g8-b04-015
+kind: yomi
+kanji: 品
+q: {祖母|そぼ}の{店|みせ}では、どの[[品物]]にも「たぶん{大丈夫|だいじょうぶ}」と{書|か}いた{紙|かみ}がはってある。
+a: しなもの
+c: しなもの / ひんもの / しなぶつ / ひんぶつ
+en: At Grandma's shop, every item bears a little note that reads "Probably fine."
+note: 「品物」は売り買いするもの。音読みは「ヒン」（作品・上品）。
+
+id: g8-b04-016
+kind: taigi
+kanji: 負
+given: 勝ち
+relation: 反対
+q: カエルのすもう{大会|たいかい}では、{勝|か}ちよりも、きれいな[[□け]]{方|かた}をした{者|もの}がほめられる。
+a: 負
+c: 負 / 員 / 受 / 追
+en: At the frog sumo tournament, those who lose gracefully earn more praise than those who win.
+note: 「勝ち」の反対は「負け」。音読みは「フ」（勝負）。
+
+id: g8-b04-017
+kind: taigi
+kanji: 表
+given: 裏面
+relation: 反対
+q: {祖母|そぼ}のせんべいは{裏面|りめん}にだけしょうゆがぬってあり、[[□面]]はまっさらだ。
+a: 表
+c: 表 / 衣 / 長 / 毛
+en: Grandma's rice crackers are brushed with soy sauce only on the back; the front is perfectly bare.
+note: 「裏面（うらがわ）」の反対は「表面（おもてがわ）」。「表」は「おもて」とも読む。
+
+id: g8-b04-018
+kind: kaki
+kanji: 服
+q: カラスは{結婚式|けっこんしき}に{呼|よ}ばれても、{黒|くろ}い[[ヨウフク]]しか{持|も}っていないので{安心|あんしん}している。
+a: 洋服
+c: 洋服 / 羊服 / 洋福 / 様服
+en: Even when invited to a wedding, the crow remains calm, since it owns nothing but black clothes.
+note: 「洋服」は西洋ふうの服。「服」を「福」とまちがえない。
+
+id: g8-b04-019
+kind: yomi
+kanji: 福
+q: {祖父|そふ}は{商店街|しょうてんがい}の[[福引き]]で、{自分|じぶん}が{昔|むかし}{寄付|きふ}した{置物|おきもの}を{当|あ}てた。
+a: ふくびき
+c: ふくびき / ふくひき / ほくびき / ぷくびき
+en: At the shopping street's prize draw, Grandpa won an ornament he himself had donated long ago.
+note: 「福引き」はくじを引いて景品をもらうこと。「福」は幸せのこと（幸福）。
+
+id: g8-b04-020
+kind: yomi
+kanji: 物
+q: {父|ちち}の[[荷物]]は、{旅行|りょこう}のたびに{枕|まくら}が{三|みっ}つ{入|はい}っていて、とても{重|おも}い。
+a: にもつ
+c: にもつ / にぶつ / かもつ / にもの
+en: Father's luggage is always heavy, because he packs three pillows for every trip.
+note: 「荷物」は持ち運ぶもの。「物」は「もの」「ブツ」とも読む（動物）。
+
+id: g8-b04-021
+kind: okuri
+kanji: 平
+q: {祖父|そふ}は{毎朝|まいあさ}、{庭|にわ}の{砂|すな}を[[タイラ]]にならしてから、カエルにおじぎをする。
+a: 平ら
+c: 平ら / 平いら / 平たいら / 平らら
+en: Every morning, Grandpa rakes the garden sand perfectly flat, then bows to a frog.
+note: 「平ら」は「ら」を送る。音読みは「ヘイ」「ビョウ」（平和・平等）。
+
+id: g8-b04-022
+kind: okuri
+kanji: 返
+q: {弟|おとうと}は{図書館|としょかん}で{借|か}りた{本|ほん}に、なぜかリボンをかけて[[カエシ]]に{行|い}った。
+a: 返し
+c: 返し / 返えし / 返かし / 返かえし
+en: For reasons unknown, my little brother tied a ribbon around the library book before going to return it.
+note: 「返す」は「す」を送る（返し・返した）。音読みは「ヘン」（返事）。
+
+id: g8-b04-023
+kind: kaki
+kanji: 勉
+q: カエルは[[ベンキョウ]]を{始|はじ}める{前|まえ}に、{必|かなら}ず{池|いけ}を{三周|さんしゅう}{泳|およ}ぐ。
+a: 勉強
+c: 勉強 / 便強 / 勉境 / 免強
+en: Before beginning to study, the frog always swims three laps of the pond.
+note: 「勉強」は学ぶこと。「勉」を「便」「免」とまちがえない。
+
+id: g8-b04-024
+kind: bushu
+kanji: 放
+q: {放課後|ほうかご}、{青|あお}オニは{一人|ひとり}で{校庭|こうてい}の{鉄棒|てつぼう}に{今日|きょう}の{出来事|できごと}を{報告|ほうこく}している。
+a: 攵
+c: 攵 / 方 / 亠 / 女
+en: After school, Ao-Oni stands alone by the horizontal bar in the schoolyard, reporting the day's events to it.
+note: 「放」の部首は「攵（のぶん・ぼくづくり）」。左の「方」ではない。
+
+id: g8-b04-025
+kind: kaki
+kanji: 味
+q: {母|はは}はカレーの[[アジミ]]を{十回|じゅっかい}して、そのたびに「まだわからない」と{言|い}う。
+a: 味見
+c: 味見 / 未見 / 味身 / 妹見
+en: Mother tastes the curry ten times, declaring each time, "I still can't tell."
+note: 「味見」は少し食べて味をたしかめること。「味」は「ミ」とも読む（意味）。
+
+id: g8-b04-026
+kind: yomi
+kanji: 命
+q: {金魚|きんぎょ}は、えさの{時間|じかん}になると[[命]]がけの{顔|かお}で{水面|すいめん}にあがってくる。
+a: いのち
+c: いのち / いのり / いぶき / いかり
+en: When feeding time comes, the goldfish rises to the surface wearing an expression of life-or-death resolve.
+note: 「命がけ」は命をかけるほど一生けんめいなこと。音読みは「メイ」（生命）。
+
+id: g8-b04-027
+kind: yomi
+kanji: 面
+q: {雨|あめ}の{日|ひ}、カラスは[[地面]]に{落|お}ちていた{傘|かさ}を{見|み}つけて、{一羽|いちわ}で{雨宿|あまやど}りをしていた。
+a: じめん
+c: じめん / ちめん / じおも / じつら
+en: On a rainy day, a crow found an umbrella lying on the ground and sheltered beneath it, all alone.
+note: 「地面」は土地の表面。「面」は「おもて」「つら」とも読む。
+
+id: g8-b04-028
+kind: bushu
+kanji: 問
+q: {校長先生|こうちょうせんせい}は{家庭訪問|かていほうもん}で、なぜか{一番|いちばん}{長|なが}く{金魚|きんぎょ}と{話|はな}していた。
+a: 口
+c: 口 / 門 / 日 / 一
+en: During the home visit, the principal for some reason spent the longest time chatting with the goldfish.
+note: 「問」の部首は「口（くち）」。外がわの「門」ではない。
+
+id: g8-b04-029
+kind: yomi
+kanji: 役
+q: {毎朝|まいあさ}、にわとりより{早|はや}く{起|お}きて{鳴|な}くのが、{祖父|そふ}の{大事|だいじ}な[[役目]]だ。
+a: やくめ
+c: やくめ / えきめ / やくもく / えきもく
+en: Waking before the rooster and crowing every morning is Grandpa's important duty.
+note: 「役目」は受け持った仕事。「役」は「役者（やくしゃ）」などにも使う。
+
+id: g8-b04-030
+kind: kaki
+kanji: 薬
+q: {青|あお}オニは[[メグスリ]]をさすとき、なぜか{口|くち}も{大|おお}きく{開|あ}けてしまう。
+a: 目薬
+c: 目薬 / 目楽 / 目草 / 目葉
+en: Whenever Ao-Oni applies eye drops, for some reason Ao-Oni's mouth opens wide as well.
+note: 「目薬」は目にさす薬。「薬」を「楽」とまちがえない。音読みは「ヤク」（薬局）。
+
+id: g8-b04-031
+kind: yomi
+kanji: 由
+q: {夏休|なつやす}みの[[自由]]{研究|けんきゅう}で、{弟|おとうと}は{一か月|いっかげつ}ずっと{雲|くも}に{名前|なまえ}をつけていた。
+a: じゆう
+c: じゆう / じよう / じゆん / しゆう
+en: For his summer independent-research project, my little brother spent a whole month naming clouds.
+note: 「自由」は自分の思うとおりにできること。「理由（りゆう）」も同じ読み。
+
+id: g8-b04-032
+kind: kaki
+kanji: 油
+q: {父|ちち}は{自転車|じてんしゃ}のチェーンに[[アブラ]]をさしながら、「{君|きみ}もがんばっているね」と{話|はな}しかけている。
+a: 油
+c: 油 / 由 / 笛 / 抽
+en: Oiling his bicycle chain, Father tells it, "You're working hard too, aren't you?"
+note: 「油」は「さんずい」に「由」。音読みは「ユ」（石油）。
+
+id: g8-b04-033
+kind: yomi
+kanji: 有
+q: {近所|きんじょ}の{池|いけ}には、{毎朝|まいあさ}{同|おな}じ{時間|じかん}にあくびをする[[有名]]なカエルがいる。
+a: ゆうめい
+c: ゆうめい / ゆめい / うめい / ゆうみょう
+en: The pond nearby is home to a famous frog that yawns at exactly the same time every morning.
+note: 「有名」は名前がよく知られていること。「有る（ある）」とも読む。
+
+id: g8-b04-034
+kind: okuri
+kanji: 遊
+q: {弟|おとうと}は{雪|ゆき}だるまと[[アソブ]]{約束|やくそく}を、{夏|なつ}になってもおぼえている。
+a: 遊ぶ
+c: 遊ぶ / 遊そぶ / 遊すぶ / 遊ぼぶ
+en: My little brother still remembers his promise to play with the snowman, even now that summer has arrived.
+note: 「遊ぶ」は「ぶ」を送る（遊ばない・遊びます）。音読みは「ユウ」（遊園地）。
+
+id: g8-b04-035
+kind: kaki
+kanji: 予
+q: {青|あお}オニの{手帳|てちょう}には、{今週|こんしゅう}の[[ヨテイ]]として「くしゃみ」とだけ{書|か}いてある。
+a: 予定
+c: 予定 / 矛定 / 予庭 / 余定
+en: Ao-Oni's planner lists only one item on this week's schedule: "Sneeze."
+note: 「予定」は前もって決めておくこと。「予」を「矛」とまちがえない。
+
+id: g8-b04-036
+kind: yomi
+kanji: 羊
+q: {祖母|そぼ}は[[羊毛]]で、{金魚|きんぎょ}のための{小|ちい}さなマフラーを{編|あ}んでいる。
+a: ようもう
+c: ようもう / ようげ / ひつじげ / ようも
+en: Grandma is knitting a tiny muffler for the goldfish out of wool.
+note: 「羊毛」は羊の毛。「羊」は「ひつじ」とも読む。
+
+id: g8-b04-037
+kind: taigi
+kanji: 洋
+given: 和食
+relation: 反対
+q: {青|あお}オニは{朝|あさ}は{和食|わしょく}、{昼|ひる}は[[□食]]、{夜|よる}はなぜか{冷|ひ}やしたトマトを{一個|いっこ}だけ{食|た}べる。
+a: 洋
+c: 洋 / 羊 / 様 / 陽
+en: Ao-Oni eats Japanese food for breakfast, Western food for lunch, and, for some reason, a single chilled tomato for dinner.
+note: 「和食（日本の料理）」の反対は「洋食（西洋の料理）」。
+
+id: g8-b04-038
+kind: doukun
+kanji: 葉
+q: {秋|あき}になると、カエルは{池|いけ}にうかぶ{紅|こう}[[ヨウ]]を{一枚|いちまい}ずつ{数|かぞ}え、{毎年|まいとし}とちゅうでねむってしまう。
+a: 葉
+c: 葉 / 洋 / 陽 / 様
+en: Each autumn, the frog counts the red leaves floating on the pond one by one, and every year falls asleep partway through.
+note: 「紅葉（こうよう）」は秋に木の葉が赤や黄色になること。「葉」は「は」とも読む。
+
+id: g8-b04-039
+kind: doukun
+kanji: 陽
+q: {青|あお}オニは{毎朝|まいあさ}、{太|たい}[[ヨウ]]に{向|む}かって{今日|きょう}の{天気|てんき}をたずねている。
+a: 陽
+c: 陽 / 洋 / 葉 / 様
+en: Every morning, Ao-Oni turns toward the sun and politely asks what the weather will be today.
+note: 「太陽」はお日さま。「陽」は日の光のこと。「洋」「葉」「様」も「ヨウ」と読む。
+
+id: g8-b04-040
+kind: doukun
+kanji: 様
+q: {祖父|そふ}のセーターのしま{模|も}[[ヨウ]]は、{近|ちか}くで{見|み}ると、カエルの{顔|かお}がずらりとならんだものだった。
+a: 様
+c: 様 / 洋 / 葉 / 陽
+en: Up close, the striped pattern on Grandpa's sweater turned out to be row upon row of frog faces.
+note: 「模様」は、ものの表面のかたちや色の組み合わせ。「様」は「さま」とも読む。
+
+id: g8-b04-041
+kind: okuri
+kanji: 落
+q: {校長先生|こうちょうせんせい}の{帽子|ぼうし}からは、{朝礼|ちょうれい}のたびにどんぐりが{一|ひと}つ[[オチル]]。
+a: 落ちる
+c: 落ちる / 落る / 落いる / 落おちる
+en: At every morning assembly, a single acorn falls from the principal's hat.
+note: 「落ちる」は「ちる」を送る。音読みは「ラク」（落下）。
+
+id: g8-b04-042
+kind: yomi
+kanji: 流
+q: {川|かわ}を[[流れる]]スイカを、{祖父|そふ}が{岸|きし}から「{待|ま}ちなさい」と{叱|しか}りながら{見送|みおく}っている。
+a: ながれる
+c: ながれる / はなれる / こぼれる / くずれる
+en: From the riverbank, Grandpa watches a watermelon float downstream, scolding it with "Wait right there."
+note: 「流れる」は水などが動いていくこと。音読みは「リュウ」（電流）。
+
+id: g8-b04-043
+kind: bushu
+kanji: 旅
+q: {青|あお}オニは{旅行|りょこう}のおみやげに、いつも{自分|じぶん}の{写真|しゃしん}を{一枚|いちまい}だけ{買|か}ってくる。
+a: 方
+c: 方 / 亠 / 人 / 衣
+en: As a souvenir from every trip, Ao-Oni always buys just one photograph of Ao-Oni.
+note: 「旅」の部首は「方（ほうへん・かたへん）」。
+
+id: g8-b04-044
+kind: doukun
+kanji: 両
+q: {兄|あに}は[[リョウ]]{手|て}にソフトクリームを{持|も}ったまま、{犬|いぬ}に{自己紹介|じこしょうかい}をしている。
+a: 両
+c: 両 / 料 / 良 / 量
+en: With a soft-serve cone in each hand, my older brother is introducing himself to a dog.
+note: 「両手」は左右の手。「料（料理）」「良（良心）」「量（重量）」も「リョウ」と読む。
+
+id: g8-b04-045
+kind: kaki
+kanji: 緑
+q: カエルは[[ミドリ]]{色|いろ}のネクタイをしめて、{池|いけ}の{会議|かいぎ}に{出|で}かけた。
+a: 緑
+c: 緑 / 録 / 縁 / 線
+en: The frog knotted a green necktie and set off for the pond meeting.
+note: 「緑」は「いとへん」の字。「録」「縁」とまちがえない。音読みは「リョク」（新緑）。
+
+id: g8-b04-046
+kind: yomi
+kanji: 礼
+q: {雨|あめ}の{日|ひ}の[[朝礼]]で、{校長先生|こうちょうせんせい}は{傘|かさ}をさしたカエルたちに{向|む}かって{話|はな}した。
+a: ちょうれい
+c: ちょうれい / あされい / ちょうれつ / ちょれい
+en: At the rainy-day morning assembly, the principal addressed a crowd of frogs holding umbrellas.
+note: 「朝礼」は学校や会社の朝の集まり。「礼」は「お礼」などにも使う。
+
+id: g8-b04-047
+kind: kaki
+kanji: 列
+q: {近所|きんじょ}のパン{屋|や}の[[ギョウレツ]]は、よく{見|み}ると{全員|ぜんいん}ハトだった。
+a: 行列
+c: 行列 / 行例 / 行別 / 行烈
+en: On closer inspection, the queue outside the neighborhood bakery consisted entirely of pigeons.
+note: 「行列」は順にならんだ列。「列」を「例」「別」とまちがえない。
+
+id: g8-b04-048
+kind: kaki
+kanji: 練
+q: {青|あお}オニは{毎晩|まいばん}、{鏡|かがみ}の{前|まえ}で「おはよう」の[[レンシュウ]]を{百回|ひゃっかい}してからねむる。
+a: 練習
+c: 練習 / 連習 / 錬習 / 練週
+en: Every night before bed, Ao-Oni practices saying "Good morning" a hundred times in front of the mirror.
+note: 「練習」はくり返して身につけること。「練」は「いとへん」。「連」とまちがえない。
+
+id: g8-b04-049
+kind: yomi
+kanji: 路
+q: {祖母|そぼ}の{家|いえ}の{前|まえ}の[[道路]]では、{毎朝|まいあさ}カタツムリたちがゆっくりと{行進|こうしん}している。
+a: どうろ
+c: どうろ / どうりょ / みちろ / どろ
+en: Every morning, a procession of snails marches slowly along the road in front of Grandma's house.
+note: 「道路」は人や車が通る道。「路」は「じ」とも読む（家路）。
+
+id: g8-b04-050
+kind: yomi
+kanji: 和
+q: {近所|きんじょ}のカラスは、[[和食]]のお{店|みせ}の{前|まえ}でだけ、なぜか{礼儀|れいぎ}{正|ただ}しく{並|なら}ぶ。
+a: わしょく
+c: わしょく / なごしょく / わじき / かしょく
+en: For reasons unknown, the neighborhood crows line up politely only in front of Japanese restaurants.
+note: 「和食」は日本の料理。「和」は「平和（へいわ）」などにも使う。
