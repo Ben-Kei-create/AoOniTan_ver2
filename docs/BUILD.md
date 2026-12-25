@@ -19,7 +19,7 @@ git pull origin main
 ```sh
 python3 Scripts/build_content.py --check
 ```
-「合計 124問」と出れば OK。原稿（`Content/*.txt`）を直したら `--check` なしで実行すると `AoOniTan/Resources/questions.json` が作り直されます。
+「合計 2302問」と出て、どの級も網羅が100%なら OK。原稿（`Content/*.txt`）を直したら `--check` なしで実行すると `AoOniTan/Resources/questions.json` が作り直されます。
 
 ## 3. Xcode で開く
 `AoOniTan.xcodeproj` を開きます。プロジェクトは `AoOniTan` フォルダをまるごと読みこむ形式なので、追加したファイルは自動で入ります（XcodeGen は不要）。
