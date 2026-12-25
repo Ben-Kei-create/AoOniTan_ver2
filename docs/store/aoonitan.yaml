@@ -1,0 +1,152 @@
+# asc-submit（Ben-Kei-create/asc-submit）用のフォーマット。apps/aoonitan.yaml に置いて使う。
+format_version: 1
+
+app:
+  bundle_id: "com.fumiakiMogi777.AoOniTan"
+  platform: "IOS"
+  sku: "aoonitan-ios"
+  primary_locale: "ja"
+  content_rights: "DOES_NOT_USE_THIRD_PARTY_CONTENT"
+  primary_category: "EDUCATION"
+  secondary_category: "REFERENCE"
+
+version:
+  version_string: "1.0"
+  build_number: "1"
+  copyright: "2026 Fumiaki"
+  release_type: "AFTER_APPROVAL"
+  uses_non_exempt_encryption: false
+
+localizations:
+  ja:
+    name: "AoOniTan 青オニの漢字"
+    subtitle: "笑ってるうちに3級〜2級の漢字"
+    promotional_text: "一生使わなそうなのに、ちゃんと実在する言葉で作ったシュールな例文。青オニと毎日10問、1分で終わる漢字の勝負。3級・準2級・2級の配当漢字をすべて収録。"
+    description: |
+      笑ってるうちに、漢字が身につく。
+
+      AoOniTan は、青オニといっしょに解く漢字のクイズです。例文はぜんぶ、一生使わなそうなのにちゃんと実在する言葉で作った、シュールな一文。フリガナつきで、日本語の下にはなぜかオシャレな英語の訳も添えています。
+
+      ■ 毎日10問「青オニ戦」
+      1日1回、1分で終わる10問。同じ日・同じ級なら同じ問題なので、友だちと点数を比べられます。続けた日数は「青い炎」になり、1日休んでもお守りが炎を守ってくれます。
+
+      ■ 本番に近い出題の形
+      3級・準2級・2級の大問の形にそろえました。
+      ・読み、書き取り、送りがな
+      ・同音・同訓異字、漢字識別
+      ・熟語の構成、部首（3級）
+      ・四字熟語、四字熟語の意味
+      ・対義語・類義語、音読みと訓読み、誤字訂正
+
+      ■ 3級・準2級・2級の配当漢字をすべて収録
+      963問。答えた結果から次に出す日を決めるので、忘れかけた問題から出てきます。まちがえた問題は「復習」でもう一度。
+
+      ■ 道場
+      大問ごとに10問ずつ練習できます。
+
+      ■ そのほか
+      ・ホーム画面のウィジェットに今日の1問と連続日数
+      ・夜に青オニがせかしてくる通知（オンにしたときだけ）
+      ・結果を画像でシェア（答えは入りません）
+      ・iCloud で同じアカウントの iPhone に記録がそろう
+      ・広告を消す買い切り
+
+      ※ 本アプリは個人が作った学習アプリで、検定を実施する団体とは関係ありません。
+    keywords: "漢字,クイズ,3級,準2級,2級,四字熟語,読み,書き取り,部首,対義語,熟語,勉強,高校,中学"
+    support_url: "https://www.givetex.org/apps/aoonitan/support/"
+    privacy_policy_url: "https://www.givetex.org/apps/aoonitan/privacy/"
+    marketing_url: "https://www.givetex.org/apps/aoonitan/"
+
+screenshots:
+  base_dir: "screenshots/aoonitan"
+  sets:
+    ja:
+      APP_IPHONE_67:
+        - "ja/01.png"
+        - "ja/02.png"
+        - "ja/03.png"
+        - "ja/04.png"
+        - "ja/05.png"
+
+age_rating:
+  alcoholTobaccoOrDrugUseOrReferences: "NONE"
+  contests: "NONE"
+  gamblingSimulated: "NONE"
+  gunsOrOtherWeapons: "NONE"
+  horrorOrFearThemes: "NONE"
+  matureOrSuggestiveThemes: "NONE"
+  medicalOrTreatmentInformation: "NONE"
+  profanityOrCrudeHumor: "NONE"
+  sexualContentGraphicAndNudity: "NONE"
+  sexualContentOrNudity: "NONE"
+  violenceCartoonOrFantasy: "NONE"
+  violenceRealistic: "NONE"
+  violenceRealisticProlongedGraphicOrSadistic: "NONE"
+  gambling: false
+  unrestrictedWebAccess: false
+  userGeneratedContent: false
+  messagingAndChat: false
+  advertising: true
+  lootBox: false
+  healthOrWellnessTopics: false
+  parentalControls: false
+  ageAssurance: false
+
+pricing:
+  base_territory: "JPN"
+  price: 0
+
+availability:
+  territories: "all"
+  available_in_new_territories: true
+
+review:
+  contact_first_name: "${ASC_CONTACT_FIRST_NAME}"
+  contact_last_name: "${ASC_CONTACT_LAST_NAME}"
+  contact_email: "${ASC_CONTACT_EMAIL}"
+  contact_phone: "${ASC_CONTACT_PHONE}"
+  demo_account_required: false
+  notes: |
+    ログインは不要です。ホームで級を選び「開始」を押すと、今日の10問が始まります。
+    広告を消す買い切りは、ホーム右上の設定 >「広告を消す（買い切り）」から購入でき、
+    設定 >「記録と問題について」>「購入を復元」で復元できます。
+    夜の通知は、設定でオンにしたときだけ許可をたずねます。
+
+in_app_purchases:
+  - product_id: "com.fumiakiMogi777.AoOniTan.removeads"
+    type: "NON_CONSUMABLE"
+    reference_name: "Remove Ads"
+    review_note: "設定 >「広告を消す（買い切り）」から購入できます。購入すると広告バーが消えます。"
+    review_screenshot: "screenshots/aoonitan/iap/removeads.png"
+    localizations:
+      ja: { name: "広告を消す", description: "画面の下の広告バーを消します（買い切り）" }
+
+app_privacy:
+  collects_data: true
+  data_types:
+    - type: "識別子 > デバイスID"
+      purposes: ["他社の広告"]
+      linked_to_user: false
+      used_for_tracking: true
+    - type: "使用状況データ > 広告データ"
+      purposes: ["他社の広告"]
+      linked_to_user: false
+      used_for_tracking: true
+    - type: "位置情報 > おおよその位置"
+      purposes: ["他社の広告"]
+      linked_to_user: false
+      used_for_tracking: false
+    - type: "診断"
+      purposes: ["アプリの機能"]
+      linked_to_user: false
+      used_for_tracking: false
+
+manual_notes:
+  - "課金アイテムの値段は本人が決める（ここでは書いていない）。"
+  - "App のプライバシーは AdMob の公式の申告ガイドで確認してから入力する。"
+  - "サポート・プライバシーのページ（GiveTeX /apps/aoonitan/）はまだ公開していない。文面のたたき台は docs/store/privacy.md と support.md。"
+  - "スクショ未作成（6.9インチ 1320x2868 を5枚）。課金の審査用スクショも未作成。"
+
+source:
+  repo: "Ben-Kei-create/AoOniTan_ver2"
+  files: "project.xcproj、Config/Info.plist、PrivacyInfo.xcprivacy、Features/Purchases.swift、Ads/"
