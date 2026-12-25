@@ -160,6 +160,18 @@ struct QuestionLabelTests {
         }
     }
 
+    @Test("10〜8級は、漢字の少ないやさしい指示になる")
+    func kidInstruction() {
+        let yomi = Fixtures.question(grade: .g10, kind: .yomi)
+        #expect(yomi.instruction == QuestionKind.yomi.kidInstruction)
+        #expect(yomi.instruction != QuestionKind.yomi.instruction)
+        let taigi = Fixtures.question(grade: .g8, kind: .taigi, answer: "軽", choices: ["軽", "細", "浅", "弱"],
+                                      given: "重い", relation: "反対")
+        #expect(taigi.instruction == "「重い」と はんたいの いみに なるように、□に 入る かん字は？")
+        // 7級からはふつうの指示
+        #expect(Fixtures.question(grade: .g7, kind: .yomi).instruction == QuestionKind.yomi.instruction)
+    }
+
     @Test("全問：指示が空でない")
     func everyQuestionHasInstruction() {
         let bad = Fixtures.bank.all.filter { $0.instruction.isEmpty }

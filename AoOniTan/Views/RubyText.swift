@@ -15,6 +15,9 @@ struct RubyText: View {
     var highlight: String? = nil
     var tappable: Bool = false
     var selectedID: Int? = nil
+    /// 誤字訂正で、いま選んでいる（まだ決めていない）単位
+    /// （メンバーごとのイニシャライザは宣言順に渡すので、呼び出し側と同じ順に置く）
+    var pickedID: Int? = nil
     var correctID: Int? = nil
     var onTap: ((RubyUnit) -> Void)? = nil
 
@@ -33,7 +36,7 @@ struct RubyText: View {
             }
         }
         .accessibilityElement(children: tappable ? .contain : .ignore)
-        .accessibilityLabel(tappable ? "" : RubyMarkup.plainText(markup))
+        .accessibilityLabel(tappable ? "" : spokenText)
     }
 
     @ViewBuilder
@@ -48,7 +51,7 @@ struct RubyText: View {
         VStack(spacing: 0) {
             Text(reading.isEmpty ? " " : reading)
                 .font(.system(size: size * 0.42, weight: .semibold, design: .rounded))
-                .foregroundStyle(unit.isTarget ? Ao.blue : Ao.sky)
+                .foregroundStyle(unit.isTarget ? Ao.blue : Ao.inkSoft)
                 .lineLimit(1)
                 .fixedSize()
             if unit.isTarget {
@@ -61,14 +64,29 @@ struct RubyText: View {
             }
         }
         .padding(.horizontal, unit.isTarget ? 3 : 0)
-        .padding(.horizontal, tappable ? 1 : 0)
+        .padding(.horizontal, tappable ? 2 : 0)
+        .padding(.vertical, tappable ? 4 : 0)
+        .contentShape(Rectangle())
         .background {
             if unit.id == correctID {
                 RoundedRectangle(cornerRadius: 6).fill(Ao.hit.opacity(0.25))
             } else if unit.id == selectedID {
                 RoundedRectangle(cornerRadius: 6).fill(Ao.miss.opacity(0.25))
+            } else if unit.id == pickedID {
+                RoundedRectangle(cornerRadius: 6).fill(Ao.sky.opacity(0.3))
             }
         }
+    }
+
+    /// VoiceOver で読む文。フリガナのある語は読みで読み、推測による読みまちがいを防ぐ。
+    private var spokenText: String {
+        RubyMarkup.parse(markup).map { token -> String in
+            switch token {
+            case .plain(let text): return text
+            case .ruby(_, let reading): return reading
+            case .target(let text): return "、\(text.replacingOccurrences(of: "□", with: "空欄"))、"
+            }
+        }.joined()
     }
 
     private func isHighlighted(_ unit: RubyUnit) -> Bool {

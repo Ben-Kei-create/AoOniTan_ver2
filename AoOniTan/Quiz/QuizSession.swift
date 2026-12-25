@@ -39,8 +39,10 @@ final class QuizSession {
     private(set) var phase: Phase = .answering
     private(set) var choices: [String] = []
     private(set) var selectedChoice: String?
-    /// 誤字訂正でタップした単位
+    /// 誤字訂正で、答えとして決めた単位
     private(set) var tappedUnitID: Int?
+    /// 誤字訂正で、いま選んでいる単位（「この字にする」を押すまでは選び直せる）
+    private(set) var pickedUnit: RubyUnit?
     private(set) var oniLine = ""
 
     @ObservationIgnored private let onAnswer: (Question, Bool) -> Void
@@ -68,9 +70,15 @@ final class QuizSession {
         }
     }
 
-    /// 誤字訂正：文の中の字をタップ
+    /// 誤字訂正：文の中の字をタップして選ぶ（まだ答えにはしない）
     func tap(_ unit: RubyUnit) {
         guard let q = current, q.kind == .goji, phase == .answering else { return }
+        pickedUnit = unit
+    }
+
+    /// 誤字訂正：選んだ字で答える
+    func confirmTap() {
+        guard let q = current, q.kind == .goji, phase == .answering, let unit = pickedUnit else { return }
         tappedUnitID = unit.id
         if let wrong = q.wrong, unit.base.contains(wrong) {
             phase = .pickCorrect
@@ -86,7 +94,8 @@ final class QuizSession {
     }
 
     func next() {
-        guard phase != .finished else { return }
+        // 答え合わせのときだけ進める（「次へ」を素早く2回押しても1問しか進まない）
+        guard case .feedback = phase else { return }
         if isLast {
             phase = .finished
             return
@@ -94,6 +103,7 @@ final class QuizSession {
         index += 1
         selectedChoice = nil
         tappedUnitID = nil
+        pickedUnit = nil
         phase = .answering
         prepareChoices()
     }

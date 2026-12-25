@@ -30,11 +30,12 @@ enum WidgetBridge {
         let sentence: String = {
             guard let q = first else { return "" }
             var text = q.prompt
-            // ルビは外し、出題箇所は［ ］に
+            // ルビは外し（小学生向けの級は読みにする）、出題箇所は［ ］に
             text = RubyMarkup.parse(text).map { token -> String in
                 switch token {
                 case .plain(let t): return t
-                case .ruby(let base, _): return base
+                // 小学生向けの級は、ルビのある語を読みにして漢字を減らす
+                case .ruby(let base, let reading): return grade.isKids ? reading : base
                 case .target(let t): return "［\(t)］"
                 }
             }.joined()

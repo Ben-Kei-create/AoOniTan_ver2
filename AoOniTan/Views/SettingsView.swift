@@ -1,5 +1,6 @@
 import SwiftUI
 import StoreKit
+import UserNotifications
 
 /// 設定。よく触るものだけを上に、めったに触らないものは「記録と問題について」へ。
 struct SettingsView: View {
@@ -64,12 +65,19 @@ struct SettingsView: View {
         }
         .navigationTitle("設定")
         .task { await purchases.loadProduct() }
+        .task {
+            // iPhone の設定で通知を切っていたら、開くたびに知らせる
+            let settings = await UNUserNotificationCenter.current().notificationSettings()
+            notificationDenied = store.reminderOn && settings.authorizationStatus == .denied
+        }
         .onChange(of: store.reminderOn) { _, on in
             Task {
                 if on {
                     let ok = await Reminder.requestPermission()
                     notificationDenied = !ok
                     if !ok { store.reminderOn = false }
+                } else {
+                    notificationDenied = false
                 }
                 AppSync.refresh(bank: bank, store: store)
             }
@@ -81,6 +89,7 @@ struct SettingsView: View {
 /// めったに触らない設定
 private struct SettingsMoreView: View {
     @Environment(ProgressStore.self) private var store
+    @Environment(QuestionBank.self) private var bank
     @EnvironmentObject private var adConsent: AdConsentManager
     @Environment(Purchases.self) private var purchases
     @State private var confirmReset = false
@@ -123,7 +132,10 @@ private struct SettingsMoreView: View {
         }
         .navigationTitle("記録と問題について")
         .confirmationDialog("記録をすべて消しますか？", isPresented: $confirmReset, titleVisibility: .visible) {
-            Button("消す", role: .destructive) { store.resetAll() }
+            Button("消す", role: .destructive) {
+                store.resetAll()
+                AppSync.refresh(bank: bank, store: store)   // ウィジェットの連続日数も消す
+            }
         } message: {
             Text("連続日数と、問題ごとの記録が消えます。")
         }

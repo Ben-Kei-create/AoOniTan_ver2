@@ -57,6 +57,8 @@ struct ResultView: View {
                     }
                     .font(.system(size: 15, weight: .bold, design: .rounded))
                     .foregroundStyle(Ao.inkSoft)
+                    .frame(minWidth: 88, minHeight: 44)
+                    .contentShape(Rectangle())
                 }
             }
         }
@@ -71,10 +73,12 @@ struct ResultView: View {
                 Text("\(session.score) / \(session.questions.count)")
                     .font(Ao.title(48))
                     .foregroundStyle(Ao.deep)
+                    .accessibilityLabel("\(session.questions.count)問中\(session.score)問正解")
 
                 MarkRow(marks: session.marks, total: session.questions.count, size: 22)
+                    .accessibilityHidden(true)   // 上の点数と同じことを二度読まないように
 
-                Text("青オニ「\(line)」")
+                Text("青オニ「\(session.finalLine())」")
                     .font(.system(size: 16, weight: .semibold, design: .rounded))
                     .foregroundStyle(Ao.ink)
                     .multilineTextAlignment(.center)
@@ -134,6 +138,11 @@ struct ResultView: View {
                         .transition(.opacity.combined(with: .offset(y: 8)))
                 }
 
+                if case .dojo = session.config.mode {
+                    Button("道場へもどる") { path.removeLast() }
+                        .buttonStyle(AoPrimaryButtonStyle())
+                }
+
                 Button("ホームへ") { path.removeAll() }
                     .buttonStyle(AoPrimaryButtonStyle())
             }
@@ -143,12 +152,18 @@ struct ResultView: View {
             guard !saved else { return }
             saved = true
             line = session.finalLine()
-            if isDaily, store.todayRecord() == nil {
+            if isDaily, !session.questions.isEmpty, store.todayRecord() == nil {
                 store.finishDaily(grade: session.config.grade, marks: session.marks, oniLine: line,
                                   featuredID: session.questions.first?.id)
                 AppSync.refresh(bank: bank, store: store)
             }
-            if isDaily, let record = store.todayRecord() {
+        }
+        .task {
+            // シェア画像は、画面がふわっと出る動きが終わってから作る（動きがカクつかないように）
+            guard isDaily, shareImage == nil else { return }
+            try? await Task.sleep(for: .milliseconds(600))
+            guard !Task.isCancelled else { return }
+            if let record = store.todayRecord() {
                 shareImage = AppSync.shareImage(bank: bank, store: store, record: record)
             }
         }

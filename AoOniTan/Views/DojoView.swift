@@ -12,7 +12,9 @@ struct DojoView: View {
                 Text("\(store.grade.title)の道場")
                     .font(Ao.title(24))
                     .foregroundStyle(Ao.deep)
-                Text("本番の大問ごとに稽古できる。青オニは\(store.grade.oniPersona)モード。")
+                Text(store.grade.isKids
+                     ? "もんだいの しゅるいごとに れんしゅうできるよ。"
+                     : "本番の大問ごとに稽古できる。青オニは\(store.grade.oniPersona)モード。")
                     .font(.system(size: 13))
                     .foregroundStyle(Ao.inkSoft)
 

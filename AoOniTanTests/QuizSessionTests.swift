@@ -177,6 +177,10 @@ struct QuizSessionTests {
         let unit = try #require(units.first { $0.id == id })
         #expect(unit.base == "衣頼")
         session.tap(unit)
+        #expect(session.phase == .answering)        // 選んだだけでは答えにならない
+        #expect(session.pickedUnit?.id == id)
+        #expect(session.tappedUnitID == nil)
+        session.confirmTap()
         #expect(session.phase == .pickCorrect)
         #expect(session.tappedUnitID == id)
         session.choose("依")
@@ -190,22 +194,49 @@ struct QuizSessionTests {
         let units = RubyMarkup.units(goji.prompt)
         let unit = try #require(units.first { $0.base.contains("衣") })
         session.tap(unit)
+        session.confirmTap()
         session.choose("意")
         #expect(session.phase == .feedback(correct: false))
     }
 
-    @Test("誤字訂正：ちがう字をタップするとその場で不正解")
+    @Test("誤字訂正：ちがう字で答えると不正解。決める前なら選び直せる")
     func gojiTapWrongPlace() throws {
         let log = AnswerLog()
         let session = makeSession([goji], log: log)
         let units = RubyMarkup.units(goji.prompt)
         let other = try #require(units.first { !$0.base.contains("衣") })
+        let right = try #require(units.first { $0.base.contains("衣") })
         session.tap(other)
+        session.tap(right)                          // 選び直し
+        #expect(session.pickedUnit?.id == right.id)
+        session.tap(other)
+        session.confirmTap()
         #expect(session.phase == .feedback(correct: false))
         #expect(log.entries.map(\.correct) == [false])
-        // もう一度タップしても数えない
+        // もう一度タップして決めても数えない
         session.tap(other)
+        session.confirmTap()
         #expect(session.marks == [false])
+    }
+
+    @Test("誤字訂正：選ばずに決めても何も起きない")
+    func gojiConfirmWithoutPick() {
+        let session = makeSession([goji])
+        session.confirmTap()
+        #expect(session.phase == .answering)
+        #expect(session.marks.isEmpty)
+    }
+
+    @Test("答える前に next を呼んでも進まない（「次へ」の2回押し）")
+    func nextOnlyFromFeedback() {
+        let session = makeSession(three)
+        session.next()
+        #expect(session.index == 0)
+        session.choose("かんじ")
+        session.next()
+        session.next()                              // 2回目は答えていないので進まない
+        #expect(session.index == 1)
+        #expect(session.phase == .answering)
     }
 
     @Test("誤字訂正以外ではタップしても何も起きない")
@@ -213,8 +244,10 @@ struct QuizSessionTests {
         let session = makeSession(three)
         let unit = try #require(RubyMarkup.units(three[0].prompt).first)
         session.tap(unit)
+        session.confirmTap()
         #expect(session.phase == .answering)
         #expect(session.tappedUnitID == nil)
+        #expect(session.pickedUnit == nil)
     }
 
     @Test("全部の誤字訂正の問題：まちがった字を見つけて正しい字を選べば正解になる")
@@ -227,6 +260,7 @@ struct QuizSessionTests {
             let id = try #require(session.wrongUnitID(in: units), "\(q.id)")
             let unit = try #require(units.first { $0.id == id })
             session.tap(unit)
+            session.confirmTap()
             #expect(session.phase == .pickCorrect, "\(q.id)")
             session.choose(q.answer)
             #expect(session.phase == .feedback(correct: true), "\(q.id)")

@@ -77,6 +77,8 @@ struct MarkRow: View {
                     .frame(width: size, height: size)
             }
         }
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(total)問中\(marks.filter { $0 }.count)問正解")
     }
 
     private func color(at i: Int) -> Color {

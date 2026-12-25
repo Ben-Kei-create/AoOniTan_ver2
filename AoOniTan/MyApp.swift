@@ -32,7 +32,10 @@ struct AoOniTanApp: App {
             }
             .task { await purchases.start() }
             .onChange(of: scenePhase, initial: true) { _, phase in
-                if phase == .active { AppSync.refresh(bank: bank, store: store) }
+                if phase == .active {
+                    store.refreshDay()
+                    AppSync.refresh(bank: bank, store: store)
+                }
             }
             .onChange(of: store.grade) { _, _ in AppSync.refresh(bank: bank, store: store) }
         }

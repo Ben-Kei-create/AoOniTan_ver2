@@ -26,6 +26,7 @@ struct Question: Codable, Identifiable, Hashable {
 
     /// 問題の上に出す指示
     var instruction: String {
+        if grade.isKids { return kidInstruction }
         if kind == .taigi, let given {
             let rel = relation == "同じ" ? "類義語" : "対義語"
             if answer.count == 1 { return "「\(given)」の\(rel)になるよう、□に入る漢字は？" }
@@ -35,6 +36,16 @@ struct Question: Codable, Identifiable, Hashable {
             return "四字熟語のカタカナを漢字に直すと？"
         }
         return kind.instruction
+    }
+
+    /// 小学生向けの級（10〜8級）の指示。漢字を少なくする。
+    private var kidInstruction: String {
+        if kind == .taigi, let given {
+            let rel = relation == "同じ" ? "にた いみ" : "はんたいの いみ"
+            if answer.count == 1 { return "「\(given)」と \(rel)に なるように、□に 入る かん字は？" }
+            return "「\(given)」と \(rel)の ことばは？"
+        }
+        return kind.kidInstruction
     }
 
     /// 選択肢の表示文字

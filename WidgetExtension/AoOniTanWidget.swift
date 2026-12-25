@@ -54,12 +54,32 @@ private enum WColor {
     static let ice = Color(red: 0.90, green: 0.95, blue: 1.00)
 }
 
+/// アプリの DayKey と同じ形（yyyy-MM-dd、端末の暦）
+private func widgetDayKey(_ date: Date) -> String {
+    let c = Calendar.current.dateComponents([.year, .month, .day], from: date)
+    return String(format: "%04d-%02d-%02d", c.year ?? 0, c.month ?? 0, c.day ?? 0)
+}
+
 struct AoWidgetView: View {
     let entry: AoEntry
     @Environment(\.widgetFamily) private var family
+    @Environment(\.widgetRenderingMode) private var renderingMode
+
+    /// 0時をまたいでアプリをまだ開いていないときは、前の日の中身を出さない
+    private var snapshot: WidgetSnapshot? {
+        guard var s = entry.snapshot else { return nil }
+        let today = widgetDayKey(entry.date)
+        if s.day == today { return s }
+        let yesterday = widgetDayKey(entry.date.addingTimeInterval(-86_400))
+        if !(s.day == yesterday && s.doneToday) { s.streak = 0 }
+        s.doneToday = false
+        s.score = nil
+        s.sentence = ""
+        return s
+    }
 
     var body: some View {
-        let s = entry.snapshot
+        let s = snapshot
         VStack(alignment: .leading, spacing: 6) {
             HStack(spacing: 4) {
                 Image(systemName: "flame.fill")
@@ -91,9 +111,9 @@ struct AoWidgetView: View {
             Spacer(minLength: 0)
             Text(statusLine(s))
                 .font(.system(size: 11, weight: .bold, design: .rounded))
-                .foregroundStyle(WColor.deep)
+                .foregroundStyle(renderingMode == .fullColor ? WColor.deep : .white)
                 .padding(.horizontal, 8).padding(.vertical, 4)
-                .background(Capsule().fill(.white))
+                .background(Capsule().fill(renderingMode == .fullColor ? Color.white : Color.white.opacity(0.25)))
         }
         .widgetURL(URL(string: "aoonitan://daily"))
         .containerBackground(for: .widget) {

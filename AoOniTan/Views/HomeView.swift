@@ -98,7 +98,7 @@ struct HomeView: View {
                         } label: {
                             Label("もう10問", systemImage: "plus")
                                 .font(.system(size: 15, weight: .bold, design: .rounded))
-                                .padding(.horizontal, 14).padding(.vertical, 10)
+                                .padding(.horizontal, 14).padding(.vertical, 12)
                                 .background(Capsule().stroke(.white, lineWidth: 1.5))
                                 .foregroundStyle(.white)
                         }
@@ -118,7 +118,7 @@ struct HomeView: View {
                             .foregroundStyle(Ao.deep)
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 14)
-                            .background(RoundedRectangle(cornerRadius: 16).fill(.white))
+                            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(.white))
                     }
                     .buttonStyle(.plain)
                 }
@@ -134,21 +134,23 @@ struct HomeView: View {
                         Image(systemName: "shield.lefthalf.filled")
                             .font(.system(size: 12, weight: .bold))
                             .padding(.leading, 4)
-                            .accessibilityLabel("お守り \(store.charms)つ")
                     }
                 }
+                    .accessibilityElement(children: .ignore)
                     .font(.system(size: 15, weight: .heavy, design: .rounded))
                     .foregroundStyle(.white)
                     .padding(.horizontal, 10).padding(.vertical, 6)
                     .background(Capsule().fill(.white.opacity(0.15)))
                     .padding(14)
-                    .accessibilityLabel("\(streak)日連続")
+                    .accessibilityLabel(store.charms > 0 ? "\(streak)日連続、お守り\(store.charms)つ" : "\(streak)日連続")
             }
         }
         .overlay(alignment: .bottomTrailing) {
             if let record = store.todayRecord() {
                 AoOniFace(mood: record.score == record.marks.count ? .happy : .smug, size: 92)
                     .offset(x: -6, y: 10)
+                    .allowsHitTesting(false)   // 絵の透明な部分が「もう10問」のタップを横取りしないように
+                    .accessibilityHidden(true)
                     .transition(.scale(scale: 0.6).combined(with: .opacity))
             }
         }
@@ -217,6 +219,7 @@ struct GradeSelector: View {
                                 .foregroundStyle(selection == grade ? Color.white : Ao.deep)
                                 .padding(.horizontal, 16)
                                 .padding(.vertical, 10)
+                                .frame(minHeight: 44)
                                 .background {
                                     if selection == grade {
                                         Capsule().fill(Ao.blue).matchedGeometryEffect(id: "pill", in: pill)

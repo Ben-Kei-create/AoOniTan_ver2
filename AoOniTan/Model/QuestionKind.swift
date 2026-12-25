@@ -69,12 +69,25 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .yoji: return "□に入る漢字は？"
         case .taigi: return "当てはまる熟語は？"
         case .bushu: return "この漢字の部首は？"
-        case .goji: return "まちがって使われている漢字をタップ"
+        case .goji: return "まちがって使われている漢字をタップして「この字にする」"
         case .shikibetsu: return "3つの□に共通して入る漢字は？"
         case .onkun: return "青い2つの語の読みは？（音読み・訓読み）"
         case .yojiimi: return "この意味にあてはまる四字熟語は？"
         case .bushumei: return "この漢字の部首の名前は？"
         case .onkuntype: return "青い熟語の読みは、ア〜エのどの組み合わせ？"
+        }
+    }
+
+    /// 小学生向けの級（10〜8級）で出す、やさしい言い方の指示
+    var kidInstruction: String {
+        switch self {
+        case .yomi: return "あおい 字の よみは？"
+        case .kaki: return "カタカナを かん字に なおすと？"
+        case .okuri: return "カタカナを かん字と おくりがなに なおすと？"
+        case .doukun: return "カタカナに あう かん字は？"
+        case .bushu: return "この かん字の ぶしゅは？"
+        case .taigi: return "あてはまる ことばは？"
+        default: return instruction
         }
     }
 

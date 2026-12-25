@@ -80,7 +80,21 @@ python3 Scripts/build_content.py --check
 - シミュレーターで試すとき：File > New > File… > StoreKit Configuration File で同じ製品IDの非消耗型を足し、Product > Scheme > Edit Scheme > Run > Options の StoreKit Configuration にそのファイルを選ぶ。
 - 設定画面に「広告を消す（値段）」、「記録と問題について」の中に「購入を復元」が出る。買うと広告バーが消える。
 
-## 9. 申請前に本人がすること
+## 9. 単体テスト（AoOniTanTests）
+
+テストのコードは AoOniTanTests/ にあります（Swift Testing、約110個）。テスト用のターゲットはまだプロジェクトにないので、一度だけ足します。
+
+1. Finder で AoOniTanTests フォルダを、いったん AoOniTanTests_src などの名前に変える（Xcode が同じ名前のフォルダを作るため）
+2. Xcode の File > New > Target > iOS「Unit Testing Bundle」。Testing System は Swift Testing、Product Name は AoOniTanTests、Target to be Tested は AoOniTan
+3. 自動で作られた AoOniTanTests.swift を消し、AoOniTanTests_src の8ファイルを新しい AoOniTanTests フォルダへ移す（Target Membership は AoOniTanTests だけ）
+4. テストターゲットの設定をアプリに合わせる：Swift Language Version 5、Default Actor Isolation は MainActor、iOS 17.0
+5. iPhone のシミュレーターを選んで ⌘U
+
+テストは iCloud の記録を一時的に退避して戻します。念のため、本人の実機ではなくシミュレーターで動かしてください。
+
+問題データのテストは、Mac でも `python3 Scripts/test_content.py` で動きます。GitHub に push すると、同じテストが自動で走ります（.github/workflows/content.yml）。
+
+## 10. 申請前に本人がすること
 - `PRODUCT_BUNDLE_IDENTIFIER` が仮（devplaceholder…）なので、正式なものに変える（例：`com.fumiakiMogi777.AoOniTan`）。
 - アプリアイコンを入れる（`ArtworkPrompts/IMAGE_LIST.md` の1）。
 - 問題の照合（`docs/KANJI_TO_CHECK.md`）。級ごとの配当漢字の一覧は、公式の級別漢字表（2020年2月発表）と一覧サイトで照合済み。問題文そのもの（読み・部首・熟語の構成など）は未照合。

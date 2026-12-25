@@ -1,4 +1,5 @@
 import SwiftUI
+import Accessibility   // AccessibilityNotification（答え合わせの読み上げ）
 
 struct QuizView: View {
     let config: QuizConfig
@@ -12,7 +13,11 @@ struct QuizView: View {
         ZStack {
             Ao.background.ignoresSafeArea()
             if let session {
-                if session.phase == .finished {
+                if session.questions.isEmpty {
+                    ContentUnavailableView("問題を読みこめませんでした",
+                                           systemImage: "exclamationmark.triangle",
+                                           description: Text("アプリを開き直してみてください。"))
+                } else if session.phase == .finished {
                     ResultView(session: session, path: $path)
                         .transition(.softRise)
                 } else {
@@ -100,6 +105,7 @@ extension AnyTransition {
 
 private struct QuizStage: View {
     let session: QuizSession
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var feedbackCorrect: Bool? {
         if case .feedback(let correct) = session.phase { return correct }
@@ -117,7 +123,7 @@ private struct QuizStage: View {
                 if let q = session.current {
                     QuestionScreen(session: session, question: q)
                         .id(q.id)
-                        .transition(.questionDrift)
+                        .transition(reduceMotion ? AnyTransition.opacity : .questionDrift)
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
@@ -139,6 +145,13 @@ private struct QuizStage: View {
             if case .feedback(let correct) = new { return correct ? .success : .error }
             if new == .pickCorrect { return .selection }
             return nil
+        }
+        .onChange(of: session.phase) { _, new in
+            // VoiceOver：答え合わせの結果を読み上げる
+            if case .feedback(let correct) = new, let q = session.current {
+                let text = correct ? "正解" : "ざんねん。答えは\(q.label(for: q.answer))"
+                AccessibilityNotification.Announcement(text).post()
+            }
         }
     }
 }
@@ -182,7 +195,10 @@ private struct QuestionScreen: View {
     let session: QuizSession
     let question: Question
     @Environment(ProgressStore.self) private var store
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var shake: CGFloat = 0
+    /// 問題文の大きさ。「設定」の文字サイズに合わせ、はみ出さないよう上限をつける
+    @ScaledMetric(relativeTo: .title2) private var promptSize: CGFloat = 22
 
     private var isFeedback: Bool {
         if case .feedback = session.phase { return true }
@@ -211,6 +227,14 @@ private struct QuestionScreen: View {
 
                 promptCard
 
+                if question.kind == .goji, session.phase == .answering, session.pickedUnit != nil {
+                    Button("この字にする") {
+                        withAnimation(Motion.panel) { session.confirmTap() }
+                    }
+                    .buttonStyle(AoPrimaryButtonStyle())
+                    .transition(.opacity.combined(with: .offset(y: 8)))
+                }
+
                 if showChoices {
                     choiceGrid
                         .transition(.opacity.combined(with: .offset(y: 12)))
@@ -219,10 +243,11 @@ private struct QuestionScreen: View {
             .padding(.horizontal, 20)
             .padding(.bottom, 24)
             .animation(Motion.panel, value: showChoices)
+            .animation(Motion.panel, value: session.pickedUnit != nil)
         }
         .scrollIndicators(.hidden)
         .onChange(of: session.phase) { _, new in
-            if case .feedback(false) = new {
+            if case .feedback(false) = new, !reduceMotion {
                 withAnimation(.linear(duration: 0.4)) { shake += 1 }
             }
         }
@@ -253,13 +278,14 @@ private struct QuestionScreen: View {
                 RubyText(
                     markup: question.prompt,
                     showRuby: store.showRuby,
-                    size: 22,
+                    size: min(promptSize, 32),
                     targetReading: (question.kind == .yomi && isFeedback) ? question.answer : nil,
                     targetReadings: (question.kind == .onkun && isFeedback) ? question.answer.components(separatedBy: "・") : nil,
                     blankFill: ((question.kind == .yoji || question.kind == .taigi) && isFeedback) ? question.answer : nil,
                     highlight: question.kind.showsKanjiTile ? question.kanji : nil,
                     tappable: question.kind == .goji && session.phase == .answering,
                     selectedID: question.kind == .goji ? session.tappedUnitID : nil,
+                    pickedID: (question.kind == .goji && session.phase == .answering) ? session.pickedUnit?.id : nil,
                     correctID: (question.kind == .goji && session.phase != .answering) ? session.wrongUnitID(in: units) : nil,
                     onTap: { unit in withAnimation(Motion.panel) { session.tap(unit) } }
                 )
@@ -291,7 +317,10 @@ private struct QuestionScreen: View {
     }
 
     private var choiceGrid: some View {
-        let columns = (question.kind == .jukugo || question.kind == .onkun || question.kind == .onkuntype)
+        // 長い選択肢（送りがな・部首名・長い読みなど）は、語の途中で折れないよう1列にする
+        let longest = session.choices.map { question.label(for: $0).count }.max() ?? 0
+        let oneColumn = [.jukugo, .onkun, .onkuntype].contains(question.kind) || longest > 5
+        let columns = oneColumn
             ? [GridItem(.flexible())]
             : [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
         return LazyVGrid(columns: columns, spacing: 12) {
@@ -303,6 +332,7 @@ private struct QuestionScreen: View {
                 }
                 .buttonStyle(ChoiceButtonStyle())
                 .disabled(isFeedback)
+                .accessibilityValue(accessibilityValue(for: choice))
                 .modifier(Shake(animatableData: choice == session.selectedChoice && choice != question.answer ? shake : 0))
             }
         }
@@ -311,6 +341,13 @@ private struct QuestionScreen: View {
     /// ア〜オの説明つきで、1列に左寄せで並べる形
     private var isListChoice: Bool {
         question.kind == .jukugo || question.kind == .onkuntype
+    }
+
+    private func accessibilityValue(for choice: String) -> String {
+        guard isFeedback else { return "" }
+        if choice == question.answer { return "正解" }
+        if choice == session.selectedChoice { return "選んだ答え、不正解" }
+        return ""
     }
 
     /// 本番のマークシートと同じく、ア〜オの記号をつける形
@@ -327,7 +364,7 @@ private struct QuestionScreen: View {
             if usesKanaMarks && index < marks.count {
                 Text(marks[index])
                     .font(.system(size: 13, weight: .bold, design: .rounded))
-                    .foregroundStyle(Ao.sky)
+                    .foregroundStyle(Ao.blue)
             }
             Text(question.label(for: choice))
                 .font(.system(size: (question.kind == .jukugo || question.kind == .onkuntype) ? 15 : (question.kind == .onkun || question.kind == .yojiimi ? 19 : 22),
@@ -337,9 +374,15 @@ private struct QuestionScreen: View {
                 Image(systemName: "checkmark.circle.fill")
                     .font(.system(size: 18, weight: .bold))
                     .transition(.scale(scale: 0.4).combined(with: .opacity))
+            } else if isMiss {
+                // 色だけに頼らず、まちがいも記号で見せる
+                Image(systemName: "xmark.circle.fill")
+                    .font(.system(size: 18, weight: .bold))
+                    .foregroundStyle(Ao.miss)
+                    .transition(.scale(scale: 0.4).combined(with: .opacity))
             }
         }
-        .foregroundStyle(isAnswer ? Ao.deep : (dimmed ? Ao.inkSoft.opacity(0.6) : Ao.ink))
+        .foregroundStyle(isAnswer ? Ao.deep : (dimmed ? Ao.inkSoft : Ao.ink))
         .frame(maxWidth: .infinity, minHeight: isListChoice ? 46 : 66,
                alignment: isListChoice ? .leading : .center)
         .padding(.horizontal, 14)
@@ -350,10 +393,11 @@ private struct QuestionScreen: View {
         )
         .overlay(
             RoundedRectangle(cornerRadius: 18, style: .continuous)
-                .stroke(isAnswer ? Ao.hit : Ao.sky.opacity(0.28), lineWidth: isAnswer ? 1.5 : 1)
+                .stroke(isAnswer ? Ao.hit : (isMiss ? Ao.miss : Ao.sky.opacity(0.28)),
+                        lineWidth: (isAnswer || isMiss) ? 1.5 : 1)
         )
         .scaleEffect(dimmed ? 0.97 : 1)
-        .opacity(dimmed ? 0.7 : 1)
+        .opacity(dimmed ? 0.85 : 1)
     }
 }
 
@@ -387,7 +431,7 @@ private struct FeedbackPanel: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .firstTextBaseline, spacing: 12) {
-                Text(correct ? "正解" : "ざんねん")
+                Text(correct ? (question.grade.isKids ? "せいかい！" : "正解") : "ざんねん")
                     .font(Ao.title(24))
                     .foregroundStyle(correct ? Ao.blue : Ao.miss)
                 Text(answerText)
@@ -402,7 +446,7 @@ private struct FeedbackPanel: View {
                     .foregroundStyle(Ao.ink)
                     .fixedSize(horizontal: false, vertical: true)
             }
-            Button(isLast ? "結果を見る" : "次へ", action: onNext)
+            Button(nextTitle, action: onNext)
                 .buttonStyle(AoPrimaryButtonStyle())
                 .padding(.top, 2)
         }
@@ -416,6 +460,11 @@ private struct FeedbackPanel: View {
                 .shadow(color: Ao.deep.opacity(0.14), radius: 20, x: 0, y: -6)
                 .ignoresSafeArea(edges: .bottom)
         )
+    }
+
+    private var nextTitle: String {
+        if question.grade.isKids { return isLast ? "けっかを 見る" : "つぎへ" }
+        return isLast ? "結果を見る" : "次へ"
     }
 
     private var answerText: String {
@@ -438,32 +487,40 @@ private struct ShikibetsuWords: View {
 
     var body: some View {
         let words = prompt.components(separatedBy: "・")
-        HStack(spacing: 14) {
-            ForEach(Array(words.enumerated()), id: \.offset) { _, word in
-                HStack(spacing: 2) {
-                    ForEach(Array(word.enumerated()), id: \.offset) { _, ch in
-                        if ch == "□" {
-                            ZStack {
-                                RoundedRectangle(cornerRadius: 6, style: .continuous)
-                                    .fill(fill == nil ? Color.white : Ao.hit.opacity(0.18))
-                                RoundedRectangle(cornerRadius: 6, style: .continuous)
-                                    .strokeBorder(Ao.blue, style: StrokeStyle(lineWidth: 2, dash: fill == nil ? [4, 3] : []))
-                                if let fill {
-                                    Text(fill).font(.system(size: 26, weight: .heavy)).foregroundStyle(Ao.deep)
-                                }
+        // 小さい画面で3つ並ばないときは縦に並べる
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 14) { wordViews(words) }
+            VStack(spacing: 10) { wordViews(words) }
+        }
+        .frame(maxWidth: .infinity)
+        .padding(.vertical, 8)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(prompt.replacingOccurrences(of: "□", with: fill ?? "空欄"))
+    }
+
+    @ViewBuilder
+    private func wordViews(_ words: [String]) -> some View {
+        ForEach(Array(words.enumerated()), id: \.offset) { _, word in
+            HStack(spacing: 2) {
+                ForEach(Array(word.enumerated()), id: \.offset) { _, ch in
+                    if ch == "□" {
+                        ZStack {
+                            RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                .fill(fill == nil ? Color.white : Ao.hit.opacity(0.18))
+                            RoundedRectangle(cornerRadius: 6, style: .continuous)
+                                .strokeBorder(Ao.blue, style: StrokeStyle(lineWidth: 2, dash: fill == nil ? [4, 3] : []))
+                            if let fill {
+                                Text(fill).font(.system(size: 26, weight: .heavy)).foregroundStyle(Ao.deep)
                             }
-                            .frame(width: 34, height: 34)
-                        } else {
-                            Text(String(ch))
-                                .font(.system(size: 28, weight: .bold))
-                                .foregroundStyle(Ao.ink)
                         }
+                        .frame(width: 34, height: 34)
+                    } else {
+                        Text(String(ch))
+                            .font(.system(size: 28, weight: .bold))
+                            .foregroundStyle(Ao.ink)
                     }
                 }
             }
         }
-        .frame(maxWidth: .infinity)
-        .padding(.vertical, 8)
-        .accessibilityLabel(prompt.replacingOccurrences(of: "□", with: "空欄"))
     }
 }

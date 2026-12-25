@@ -61,9 +61,13 @@ final class ProgressStore {
         didSet { defaults.set(reminderHour, forKey: Keys.reminderHour) }
     }
 
+    /// 今日の日付。日付が変わったら更新して、ホームの「今日」の表示を作り直させる
+    private(set) var dayKey = DayKey.string(for: Date())
+
     @ObservationIgnored private let defaults: UserDefaults
     @ObservationIgnored private let cloud = NSUbiquitousKeyValueStore.default
     @ObservationIgnored private var observer: NSObjectProtocol?
+    @ObservationIgnored private var dayObserver: NSObjectProtocol?
 
     private enum Keys {
         static let snapshot = "ao.progress.v1"
@@ -103,6 +107,19 @@ final class ProgressStore {
         ) { [weak self] _ in
             Task { @MainActor in self?.pullCloud() }
         }
+        dayObserver = NotificationCenter.default.addObserver(
+            forName: .NSCalendarDayChanged,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor in self?.refreshDay() }
+        }
+    }
+
+    /// 日付が変わっていたら dayKey を進める（アプリを開いたまま0時をまたいだときなど）
+    func refreshDay(now: Date = Date()) {
+        let key = DayKey.string(for: now)
+        if key != dayKey { dayKey = key }
     }
 
     // MARK: - 記録
@@ -150,11 +167,13 @@ final class ProgressStore {
     }
 
     func todayRecord(now: Date = Date()) -> DailyRecord? {
-        snap.history[DayKey.string(for: now)]
+        _ = dayKey   // 日付が変わったら表示を作り直すため
+        return snap.history[DayKey.string(for: now)]
     }
 
     /// 昨日やっていなければ 0 として見せる（お守りで守れるときは続いている）
     func currentStreak(now: Date = Date()) -> Int {
+        _ = dayKey
         guard let last = snap.lastDailyDay else { return 0 }
         let today = DayKey.string(for: now)
         let yesterday = DayKey.string(for: now.addingTimeInterval(-86_400))
@@ -171,6 +190,7 @@ final class ProgressStore {
 
     /// 昨日だけ休んでいて、お守りを持っているとき
     func canCharmSave(now: Date = Date()) -> Bool {
+        _ = dayKey
         guard charms > 0, snap.streak > 0, let last = snap.lastDailyDay else { return false }
         return last == DayKey.string(for: now.addingTimeInterval(-2 * 86_400))
     }
