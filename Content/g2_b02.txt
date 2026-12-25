@@ -87,7 +87,7 @@ kanji: 柵
 q: {牧場|ぼくじょう}のヤギは[[サク]]の{外|そと}に{出|で}たがらない。{外|そと}の{草|くさ}は{信用|しんよう}していないらしい。
 a: 柵
 c: 柵 / 策 / 索 / 冊
-en: The goat on the farm refuses to leave the fence. It apparently does not trust the grass outside.
+en: The goat on the farm has no wish to go beyond the fence. Apparently, it does not trust the grass out there.
 note: 「柵」は「サク」（鉄柵）。
 
 id: g2-b02-011
@@ -95,7 +95,7 @@ kind: yomi
 kanji: 刹
 q: {祖父|そふ}は[[古刹]]めぐりが{趣味|しゅみ}だが、{写真|しゃしん}には{毎回|まいかい}{自分|じぶん}の{指|ゆび}しか{写|うつ}っていない。
 a: こさつ
-c: こさつ / こせつ / ふるさつ / こせち
+c: こさつ / こしゃつ / ふるさつ / こさく
 en: Grandpa's hobby is touring ancient temples, yet every photo he takes shows only his own finger.
 note: 「古刹」は古くて由緒のある寺。「刹」は「セツ」とも読む（刹那）。
 
@@ -134,7 +134,7 @@ kind: kaki
 kanji: 餌
 q: {金魚|きんぎょ}に[[エサ]]をやると、{毎回|まいかい}{小|ちい}さくおじぎをしてから{食|た}べる。
 a: 餌
-c: 餌 / 飼 / 飴 / 餅
+c: 餌 / 飼 / 飾 / 餅
 en: Whenever I feed the goldfish, it gives a small bow before eating.
 note: 「餌」は「え」とも読む（餌食）。音読みは「ジ」。形の似た「飼」に注意。
 
@@ -224,7 +224,7 @@ kind: yomi
 kanji: 須
 q: {祖母|そぼ}によると、{旅行|りょこう}に[[必須]]の{持|も}ち{物|もの}は{梅干|うめぼ}しだけらしい。
 a: ひっす
-c: ひっす / ひっしゅ / ひっすう / ひっしゅう
+c: ひっす / ひっそ / ひっすう / ひっしゅう
 en: According to Grandma, the only essential item for travel is pickled plums.
 note: 「須」の音読みは「ス」。常用漢字表に訓読みはない。「必須」は、かならず必要なこと。
 
@@ -308,7 +308,7 @@ kanji: 箋
 q: {祖母|そぼ}は{金魚|きんぎょ}への{手紙|てがみ}を、{毎回|まいかい}{三枚|さんまい}の{便浅|びんせん}に{書|か}く。
 wrong: 浅
 a: 箋
-c: 箋 / 線 / 先 / 船
+c: 箋 / 銭 / 線 / 選
 en: Grandma writes her letters to the goldfish on three sheets of stationery every time.
 note: 手紙を書く紙は「便箋」。「浅」はあさい（浅瀬）。
 
@@ -318,7 +318,7 @@ kanji: 膳
 q: {給食|きゅうしょく}の[[配膳]]{係|がかり}になった{青|あお}オニは、{自分|じぶん}の{皿|さら}にだけプリンを{三個|さんこ}のせた。
 a: エ
 c: ア / イ / ウ / エ / オ
-en: Appointed to serve school lunch, Ao-Oni placed three puddings on his own plate alone.
+en: Appointed to serve school lunch, Ao-Oni put three puddings on exactly one plate: Ao-Oni's own.
 note: 「膳を配る」で、下の字が上の字の目的語になっている。
 
 id: g2-b02-036
@@ -401,7 +401,7 @@ q: {祖父|そふ}は[[元旦]]に、{今年|ことし}の{目標|もくひょ�
 a: がんたん
 c: がんたん / げんたん / がんだん / もとたん
 en: On New Year's morning, Grandpa announced his goals for the year to his bonsai.
-note: 「元旦」は元日の朝（元日）。「旦」は「ダン」とも読む（旦那）。
+note: 「元旦」は元日の朝のこと（元日の意味でも使う）。「旦」は「ダン」とも読む（旦那）。
 
 id: g2-b02-045
 kind: yomi
@@ -427,7 +427,7 @@ kanji: 諦
 q: {弟|おとうと}は{逆上|さかあ}がりを[[アキラメ]]ず、{鉄棒|てつぼう}と{三時間|さんじかん}{話|はな}し{合|あ}った。
 a: 諦め
 c: 諦め / 諦らめ / 諦きらめ / 諦あめ
-en: Refusing to give up on the back hip circle, my little brother held a three-hour discussion with the horizontal bar.
+en: Refusing to give up on the pullover, my little brother held a three-hour discussion with the horizontal bar.
 note: 「諦める」の音読みは「テイ」（諦念）。
 
 id: g2-b02-048
@@ -445,7 +445,7 @@ kanji: 塡
 q: {青|あお}オニは{冷蔵庫|れいぞうこ}のプリンを{食|た}べてしまった{分|ぶん}を、{手作|てづく}りの{茶碗蒸|ちゃわんむ}しで[[ホテン]]した。
 a: 補塡
 c: 補塡 / 補添 / 補典 / 補転
-en: To make up for the pudding he ate from the fridge, Ao-Oni replaced it with homemade chawanmushi.
+en: Having eaten the pudding in the fridge, Ao-Oni made up for it with homemade chawanmushi.
 note: 「補塡」は、足りない分をおぎなうこと。「填」と書くこともある。
 
 id: g2-b02-050

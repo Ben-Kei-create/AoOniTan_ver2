@@ -24,7 +24,7 @@ kanji: 那
 q: {青|あお}オニはくしゃみをした[[刹那]]、{自分|じぶん}の{名前|なまえ}を{忘|わす}れた。
 a: せつな
 c: せつな / さつな / せつだ / さつだ
-en: In the very instant he sneezed, Ao-Oni forgot his own name.
+en: In the very instant of a sneeze, Ao-Oni forgot Ao-Oni's own name.
 note: 「刹那」は、きわめて短い時間。「那」は「ナ」（旦那）。
 
 id: g2-b03-004
@@ -87,7 +87,7 @@ kanji: 箸
 q: {青|あお}オニは[[ハシ]]の{持|も}ち{方|かた}がとても{美|うつく}しいが、{食|た}べているのはいつもスープだ。
 a: 箸
 c: 箸 / 著 / 緒 / 署
-en: Ao-Oni holds his chopsticks with exquisite grace, though what he eats is invariably soup.
+en: Ao-Oni holds chopsticks with exquisite grace, though the meal is invariably soup.
 note: 「箸」は竹かんむり。形の似た「著（あらわす）」に注意。
 
 id: g2-b03-011
@@ -95,7 +95,7 @@ kind: doukun
 kanji: 氾
 q: {兄|あに}の{部屋|へや}には、{一度|いちど}も{読|よ}まないマンガが[[ハン]]{濫|らん}している。
 a: 氾
-c: 氾 / 汎 / 範 / 販
+c: 氾 / 犯 / 範 / 販
 en: My brother's room is overflowing with comics he has never once read.
 note: 「氾濫」は、水があふれること。物があふれて出回ることにも使う。
 
@@ -132,7 +132,7 @@ kanji: 肘
 q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}の{話|はなし}が{長|なが}くなると、{台|だい}に[[ヒジ]]をついて{語|かた}り{出|だ}す。
 a: 肘
 c: 肘 / 肝 / 討 / 封
-en: When his morning-assembly speech runs long, the principal props an elbow on the podium and settles in.
+en: When the morning-assembly speech runs long, the principal props an elbow on the podium and settles in.
 note: 「肘」は月（にくづき）に「寸」。形の似た「肝（きも）」に注意。
 
 id: g2-b03-016
@@ -150,7 +150,7 @@ kanji: 蔽
 q: {弟|おとうと}は{零点|れいてん}のテストを{植木鉢|うえきばち}の{下|した}に[[隠蔽]]したが、{三日後|みっかご}に{芽|め}が{出|で}た。
 a: いんぺい
 c: いんぺい / いんへい / おんぺい / いんぱい
-en: My brother hid his zero-point test under a flowerpot. Three days later, it sprouted.
+en: My little brother hid his test with a score of zero under a flowerpot. Three days later, it sprouted.
 note: 「隠蔽」は、都合の悪いことをおおいかくすこと。「蔽」は「ヘイ」（遮蔽）。
 
 id: g2-b03-018
@@ -189,7 +189,7 @@ kanji: 哺
 q: {青|あお}オニは{図鑑|ずかん}を{読|よ}んで、{自分|じぶん}が[[哺乳]]{類|るい}かどうかを{三時間|さんじかん}{考|かんが}えた。
 a: エ
 c: ア / イ / ウ / エ / オ
-en: After reading a field guide, Ao-Oni spent three hours pondering whether he is a mammal.
+en: After reading a field guide, Ao-Oni spent three hours pondering whether an ogre counts as a mammal.
 note: 「乳を哺（ふく）ませる」で、下の字が上の字の目的語になっている。
 
 id: g2-b03-022
@@ -225,7 +225,7 @@ kanji: 睦
 q: {青|あお}オニとカエルの[[親睦]]{会|かい}は、{今年|ことし}も{無言|むごん}のまま{終|お}わった。
 a: ア
 c: ア / イ / ウ / エ / オ
-en: Once again this year, the friendship gathering between Ao-Oni and the frogs ended in complete silence.
+en: Once again this year, the friendship gathering between Ao-Oni and the frog ended in complete silence.
 note: 「親（したしい）」も「睦（むつまじい）」も、仲がよい意味の字。
 
 id: g2-b03-026
@@ -254,7 +254,7 @@ kanji: 冥
 q: {教|おし}え{子|ご}のカエルが{跳|と}び{箱|ばこ}を{十段|じゅうだん}{跳|と}んだ。{校長先生|こうちょうせんせい}は「{教師|きょうし}[[冥利]]に{尽|つ}きる」と{泣|な}いた。
 a: みょうり
 c: みょうり / めいり / みょうに / めいに
-en: His former pupil, a frog, cleared a ten-tier vaulting box. "This is what makes teaching worthwhile," said the principal, weeping.
+en: A frog the principal once taught cleared a ten-tier vaulting box. "This is what makes teaching worthwhile," said the principal, weeping.
 note: 「冥利に尽きる」は、その立場にいてこの上なく幸せだということ。「冥」は「メイ」（冥福）とも読む。
 
 id: g2-b03-029
@@ -318,7 +318,7 @@ kanji: 瘍
 q: {心配性|しんぱいしょう}の{青|あお}オニは、{胃|い}[[潰瘍]]にならないかを{毎晩|まいばん}{心配|しんぱい}している。
 a: かいよう
 c: かいよう / かいしょう / かいとう / きよう
-en: Ao-Oni, a natural worrier, lies awake every night worrying that he might get a stomach ulcer.
+en: Ao-Oni, a natural worrier, frets every night about getting a stomach ulcer.
 note: 「瘍」の音読みは「ヨウ」（腫瘍）。常用漢字表に訓読みはない。「潰瘍」は、胃の内側などがただれてくずれること。
 
 id: g2-b03-036
@@ -329,7 +329,7 @@ relation: 反対
 q: {祖父|そふ}の{畑|はたけ}は{肥沃|ひよく}な{土|つち}だが、{隣|となり}の{青|あお}オニの{畑|はたけ}は[[□□]]の{地|ち}で、なぜかサボテンだけが{元気|げんき}だ。
 a: 不毛
 c: 不毛 / 豊富 / 肥満 / 良質
-en: Grandpa's field has rich, fertile soil; the neighboring Ao-Oni's field is barren land where, oddly, only cacti thrive.
+en: Grandpa's field has rich, fertile soil; the field of Ao-Oni next door is barren land where, oddly, only cacti thrive.
 note: 「肥沃（土地がこえている）」の反対は「不毛」。
 
 id: g2-b03-037
@@ -356,7 +356,7 @@ kanji: 藍
 q: {青|あお}オニは[[出藍]]の{誉|ほま}れにあこがれて、{先生|せんせい}より{青|あお}く{見|み}えるよう[[藍]]で{染|そ}めたはちまきを{巻|ま}いている。
 a: しゅつらん・あい
 c: しゅつらん・あい / しゅつあい・あい / でらん・あい / しゅつらん・らん
-en: Yearning for the glory of the pupil who outshines the master, Ao-Oni wears a headband dyed in indigo so as to look bluer than his teacher.
+en: Yearning for the glory of the pupil who outshines the master, Ao-Oni wears a headband dyed in indigo so as to look bluer than the teacher.
 note: 「藍」は音読み「ラン」、訓読み「あい」。「出藍の誉れ」は、弟子が先生よりすぐれること（「青は藍より出でて藍より青し」から）。
 
 id: g2-b03-040
@@ -401,7 +401,7 @@ kanji: 瑠
 q: {青|あお}オニは、{自分|じぶん}の{肌|はだ}の{色|いろ}を「[[ルリ]]{色|いろ}」と{呼|よ}んでほしいらしい。
 a: 瑠璃
 c: 瑠璃 / 流璃 / 瑠離 / 留理
-en: Ao-Oni, it seems, would prefer that the color of his skin be referred to as "lapis lazuli."
+en: Ao-Oni, it seems, would prefer that blue skin be referred to as "lapis lazuli."
 note: 「瑠璃」は青い宝石、またその色。どちらの字も王（たまへん）。
 
 id: g2-b03-045

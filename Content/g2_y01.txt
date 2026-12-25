@@ -1,0 +1,145 @@
+# 2級 四字熟語の意味（yojiimi）g2-y01-001〜015、読み g2-y01-016
+
+id: g2-y01-001
+kind: yojiimi
+kanji: 虎
+q: {強|つよ}い{者|もの}が{機会|きかい}をねらって、じっと{様子|ようす}をうかがっているさま。
+a: 虎視眈々
+c: 虎視眈々 / 単刀直入 / 傍若無人 / 意気揚々
+en: Watching intently and biding one's time, like a tiger eyeing its prey.
+note: 「虎視眈々（こしたんたん）」。虎が獲物をねらって鋭い目で見下ろす意から。「虎」は2級。
+
+id: g2-y01-002
+kind: yojiimi
+kanji: 眉
+q: {顔|かお}かたちがととのっていて、すぐれて{美|うつく}しいこと。
+a: 眉目秀麗
+c: 眉目秀麗 / 厚顔無恥 / 品行方正 / 大胆不敵
+en: Possessing finely shaped features and a strikingly handsome face.
+note: 「眉目秀麗（びもくしゅうれい）」。「眉目」は顔かたちのこと。「眉」は2級。「品行方正」は行いが正しいこと。
+
+id: g2-y01-003
+kind: yojiimi
+kanji: 曖
+q: {物事|ものごと}の{内容|ないよう}や{実体|じったい}がぼんやりしていて、はっきりしないさま。
+a: 曖昧模糊
+c: 曖昧模糊 / 理路整然 / 明朗快活 / 一騎当千
+en: Hazy and indistinct, with no clear substance to grasp.
+note: 「曖昧模糊（あいまいもこ）」。「曖」「昧」は2級。「理路整然」は反対に、話の筋道がきちんと通っていること。
+
+id: g2-y01-004
+kind: yojiimi
+kanji: 拳
+q: {人|ひと}の{教|おし}えなどを{心|こころ}にしっかりととどめて、{決|けっ}して{忘|わす}れないこと。
+a: 拳拳服膺
+c: 拳拳服膺 / 馬耳東風 / 換骨奪胎 / 朝三暮四
+en: Holding another's teachings firmly to one's heart and never letting them slip away.
+note: 「拳拳服膺（けんけんふくよう）」。「拳拳」はうやうやしくささげ持つさま、「服膺」は胸にとどめて忘れない意。「拳」は2級。「馬耳東風」は反対に、人の意見を聞き流すこと。
+
+id: g2-y01-005
+kind: yojiimi
+kanji: 傲
+q: おごりたかぶって、{人|ひと}を{見下|みくだ}すさま。
+a: 傲岸不遜
+c: 傲岸不遜 / 温厚篤実 / 謹厳実直 / 平身低頭
+en: Haughty and overbearing, looking down upon everyone else.
+note: 「傲岸不遜（ごうがんふそん）」。「傲」「遜」は2級。「平身低頭」はひたすらへりくだってあやまること。
+
+id: g2-y01-006
+kind: yojiimi
+kanji: 玩
+q: めずらしいものなどに{心|こころ}をうばわれて、{大切|たいせつ}な{志|こころざし}を{失|うしな}うこと。
+a: 玩物喪志
+c: 玩物喪志 / 初志貫徹 / 臥薪嘗胆 / 一挙両得
+en: Losing one's noble aims by becoming infatuated with curious trinkets.
+note: 「玩物喪志（がんぶつそうし）」。「玩」は2級。「初志貫徹」は反対に、はじめの志をつらぬき通すこと。
+
+id: g2-y01-007
+kind: yojiimi
+kanji: 稽
+q: {言|い}うことに{根拠|こんきょ}がなく、でたらめなこと。
+a: 荒唐無稽
+c: 荒唐無稽 / 理路整然 / 用意周到 / 三寒四温
+en: Wild and groundless, with no basis in reality whatsoever.
+note: 「荒唐無稽（こうとうむけい）」。「稽」は2級。「用意周到」は準備が行き届いていること。
+
+id: g2-y01-008
+kind: yojiimi
+kanji: 罵
+q: {口|くち}ぎたなく{相手|あいて}をののしること。また、そのことば。
+a: 罵詈雑言
+c: 罵詈雑言 / 美辞麗句 / 金科玉条 / 異口同音
+en: Hurling foul abuse at someone; or the vile words themselves.
+note: 「罵詈雑言（ばりぞうごん）」。「罵」は2級。「美辞麗句」は美しく飾ったことば。
+
+id: g2-y01-009
+kind: yojiimi
+kanji: 戴
+q: ともに{生|い}きてはいられないと{思|おも}うほど、{恨|うら}みや{憎|にく}しみが{深|ふか}いこと。
+a: 不倶戴天
+c: 不倶戴天 / 意気投合 / 一蓮托生 / 和気藹々
+en: Harboring a hatred so deep that the two of you could never share the same sky.
+note: 「不倶戴天（ふぐたいてん）」。「倶（とも）に天を戴（いただ）かず」と読む。「戴」は2級。「一蓮托生」は最後まで行動や運命をともにすること。
+
+id: g2-y01-010
+kind: yojiimi
+kanji: 毀
+q: ほめることと、けなすこと。{世間|せけん}のさまざまな{評判|ひょうばん}。
+a: 毀誉褒貶
+c: 毀誉褒貶 / 栄枯盛衰 / 千載一遇 / 公平無私
+en: Praise and censure alike; the world's ever-shifting verdicts.
+note: 「毀誉褒貶（きよほうへん）」。「毀」は2級、「褒」は準2級。「栄枯盛衰」は栄えたりおとろえたりすること。
+
+id: g2-y01-011
+kind: yojiimi
+kanji: 袖
+q: {何|なに}もしないで、ただかたわらで{見|み}ていること。
+a: 袖手傍観
+c: 袖手傍観 / 率先垂範 / 東奔西走 / 一意専心
+en: Standing idly by with one's hands tucked in one's sleeves, merely watching.
+note: 「袖手傍観（しゅうしゅぼうかん）」。袖に手を入れたまま、そばで見ている意。「袖」は2級。「率先垂範」は人の先に立って手本を示すこと。
+
+id: g2-y01-012
+kind: yojiimi
+kanji: 斬
+q: {思|おも}いつきがきわだって{目|め}あたらしく、{人|ひと}の{意表|いひょう}をつくさま。
+a: 斬新奇抜
+c: 斬新奇抜 / 旧態依然 / 千篇一律 / 平穏無事
+en: Strikingly novel and delightfully unconventional, catching everyone off guard.
+note: 「斬新奇抜（ざんしんきばつ）」。「斬」は2級。「旧態依然」「千篇一律」はどちらも反対に、変わりばえがしないこと。
+
+id: g2-y01-013
+kind: yojiimi
+kanji: 采
+q: {手|て}をたたき、{声|こえ}をあげてさかんにほめたたえること。
+a: 拍手喝采
+c: 拍手喝采 / 冷汗三斗 / 意気消沈 / 自問自答
+en: Clapping and cheering, showering someone with enthusiastic praise.
+note: 「拍手喝采（はくしゅかっさい）」。「采」は2級、「喝」は準2級。「冷汗三斗」はひどく恥ずかしい思いやおそろしい思いをすること。
+
+id: g2-y01-014
+kind: yojiimi
+kanji: 瞭
+q: ちょっと{見|み}ただけで、すぐにはっきりとわかるさま。
+a: 一目瞭然
+c: 一目瞭然 / 曖昧模糊 / 五里霧中 / 暗中模索
+en: So plain that a single glance makes everything perfectly clear.
+note: 「一目瞭然（いちもくりょうぜん）」。「瞭」は2級。「五里霧中」「暗中模索」はどちらも、手がかりがなくどうしてよいかわからないこと。
+
+id: g2-y01-015
+kind: yojiimi
+kanji: 錦
+q: {上等|じょうとう}な{着物|きもの}を{着|き}て、おいしいものを{食|た}べる、ぜいたくな{暮|く}らし。
+a: 錦衣玉食
+c: 錦衣玉食 / 粗衣粗食 / 質実剛健 / 晴耕雨読
+en: Dressing in fine brocade and dining on exquisite fare; a life of lavish comfort.
+note: 「錦衣玉食（きんいぎょくしょく）」。錦の衣服と玉のようにりっぱな食事の意。「錦」は2級。「粗衣粗食」は反対に、質素な暮らし。
+
+id: g2-y01-016
+kind: yomi
+kanji: 淫
+q: [[淫雨]]が{十日|とおか}も{降|ふ}り{続|つづ}き、{水槽|すいそう}の{金魚|きんぎょ}は{窓|まど}の{外|そと}を{見|み}て「{外|そと}のほうが{広|ひろ}い{水槽|すいそう}みたいだ」とつぶやいた。
+a: いんう
+c: いんう / えんう / いんあめ / ようう
+en: After ten days of ceaseless rain, the goldfish gazed out the window and murmured that the outdoors now resembled a rather spacious aquarium.
+note: 「淫雨（いんう）」は、長く降り続く雨。「淫」には「度をこす」という意味がある。「淫」は2級。

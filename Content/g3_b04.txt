@@ -13,7 +13,7 @@ note: 「鋳造」は、とかした金属を型に流しこんで物をつく�
 id: g3-b04-002
 kind: kaki
 kanji: 駐
-q: {祖父|そふ}は{三輪車|さんりんしゃ}で{買|か}い{物|もの}に{来|き}て、スーパーの[[チュウシャジョウ]]に{堂々|どうどう}と{停|と}めた。
+q: {祖父|そふ}は{三輪車|さんりんしゃ}で{買|か}い{物|もの}に{来|き}て、スーパーの[[チュウシャジョウ]]に{堂々|どうどう}と{止|と}めた。
 a: 駐車場
 c: 駐車場 / 注車場 / 柱車場 / 駐者場
 en: Grandpa rode to the supermarket on a tricycle and parked it in the lot with great dignity.
@@ -181,7 +181,7 @@ kind: kaki
 kanji: 豚
 q: {兄|あに}に{高級|こうきゅう}な{万年筆|まんねんひつ}を{贈|おく}るのは[[ブタ]]に{真珠|しんじゅ}だった。{今|いま}、それで{背中|せなか}をかいている。
 a: 豚
-c: 豚 / 啄 / 塚 / 逐
+c: 豚 / 遂 / 塚 / 逐
 en: Giving my brother a fine fountain pen was pearls before swine. He is currently using it to scratch his back.
 note: 「豚に真珠」は、値打ちがわからない人に貴重なものをあたえてもむだだということ。音読みは「トン」（養豚）。
 
@@ -280,7 +280,7 @@ kind: kaki
 kanji: 藩
 q: {近所|きんじょ}のネコは{自分|じぶん}をこの{町内|ちょうない}の[[ハンシュ]]だと{思|おも}っているらしく、{毎朝|まいあさ}{塀|へい}の{上|うえ}を{見回|みまわ}る。
 a: 藩主
-c: 藩主 / 班主 / 番主 / 播主
+c: 藩主 / 班主 / 番主 / 判主
 en: The neighborhood cat appears to consider itself the feudal lord of our block, and inspects the top of the wall every morning.
 note: 「藩主」は、江戸時代に藩をおさめた大名。「藩」は大名の領地（廃藩置県）。
 
@@ -311,7 +311,7 @@ kind: kaki
 kanji: 碑
 q: {町内会|ちょうないかい}は、{祖父|そふ}が{巨大|きょだい}な{大根|だいこん}を{抜|ぬ}いた{場所|ばしょ}に[[キネンヒ]]を{建|た}てた。
 a: 記念碑
-c: 記念碑 / 記念卑 / 記念牌 / 記念披
+c: 記念碑 / 記念卑 / 記念被 / 記念披
 en: The neighborhood association erected a monument on the spot where Grandpa pulled up a giant daikon.
 note: 「碑」は、文字をきざんで立てた石（石碑・碑文）。部首は「石（いしへん）」。
 
@@ -456,7 +456,7 @@ kind: yomi
 kanji: 芳
 q: {弟|おとうと}のテストの{結果|けっか}は[[芳しく]]なかったが、{名前|なまえ}の{字|じ}だけは{先生|せんせい}にほめられた。
 a: かんばしく
-c: かんばしく / こうばしく / いさましく / うるわしく
+c: かんばしく / けわしく / いさましく / うるわしく
 en: My little brother's test results were less than stellar, but the teacher did praise the handwriting of his name.
 note: 「芳しくない」は、よくない・思わしくないこと。音読みは「ホウ」（芳香）。「香ばしい（こうばしい）」とまちがえやすい。
 

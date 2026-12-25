@@ -16,7 +16,7 @@ kanji: 炎
 q: {青|あお}オニは[[エンテンカ]]でも、{律儀|りちぎ}にネクタイをしめて{盆踊|ぼんおど}りに{出|で}かける。
 a: 炎天下
 c: 炎天下 / 炎転下 / 延天下 / 煙天下
-en: Even under the blazing sun, Ao-Oni dutifully knots his tie before heading to the Bon dance.
+en: Even under the blazing sun, Ao-Oni dutifully knots a tie before heading to the Bon dance.
 note: 「炎天下」は、夏の焼けつくような日ざしの下。「炎」は「ほのお」とも読む。
 
 id: g3-b01-003
@@ -34,7 +34,7 @@ kanji: 殴
 q: {校長室|こうちょうしつ}に{飾|かざ}られた{座右|ざゆう}の{銘|めい}は、{校長先生|こうちょうせんせい}{本人|ほんにん}にも{読|よ}めない[[ナグリ]]{書|が}きだ。
 a: 殴り
 c: 殴り / 殴ぐり / 殴なぐり / 殴りり
-en: The motto framed in the principal's office is a scrawl so wild that even the principal himself cannot read it.
+en: The motto framed in the principal's office is a scrawl so wild that not even the principal can read it.
 note: 「殴り書き」は、らんぼうに書きなぐること。「殴る」の送りがなは「る」だけ。音読みは「オウ」（殴打）。
 
 id: g3-b01-005
@@ -42,7 +42,7 @@ kind: yomi
 kanji: 乙
 q: {祖父|そふ}は{冷|さ}めた{味噌汁|みそしる}を「これもまた[[乙]]なものだ」と{言|い}って、{三杯|さんばい}おかわりした。
 a: おつ
-c: おつ / いつ / こう / おと
+c: おつ / おち / こう / えつ
 en: "This, too, has a certain charm," said Grandpa of the cold miso soup, and had three more bowls.
 note: 「乙な」は、ちょっと変わっていて味わいがあるようす。「甲乙つけがたい」の「乙」も同じ字。
 
@@ -88,8 +88,8 @@ kanji: 餓
 q: {弟|おとうと}は{毎日|まいにち}{四時間目|よじかんめ}になると{強|つよ}い{飢餓感|きがかん}を{訴|うった}え、{消|け}しゴムをじっと{見|み}つめ{始|はじ}める。
 a: 食
 c: 食 / 我 / 戈 / 人
-en: Every day in fourth period, my brother complains of an intense sense of starvation and begins gazing at his eraser.
-note: 「餓」の部首は左の「𩙿（しょくへん）」で、部首としては「食」。飢餓感は、ひどくおなかがすいた感じ。
+en: Every day in fourth period, my brother complains of feeling utterly famished and begins gazing at his eraser.
+note: 「餓」の部首は左の「しょくへん」で、部首の字としては「食」。飢餓感は、ひどくおなかがすいた感じ。
 
 id: g3-b01-011
 kind: kaki
@@ -152,7 +152,7 @@ kanji: 肝
 q: {青|あお}オニは「{節分|せつぶん}の{夜|よる}は{外|そと}に{出|で}ない」と[[肝]]に{銘|めい}じている。
 a: きも
 c: きも / かん / はら / むね
-en: Ao-Oni has engraved one rule on his heart: never go outside on the night of Setsubun.
+en: Ao-Oni has taken one rule firmly to heart: never go outside on the night of Setsubun.
 note: 「肝に銘じる」は、心に深くきざんで忘れないようにすること。音読みは「カン」（肝心）。
 
 id: g3-b01-018
@@ -243,7 +243,7 @@ kanji: 棄
 q: {運動会|うんどうかい}のパン{食|く}い{競走|きょうそう}を、{青|あお}オニは「パンがかわいそう」と{言|い}って[[棄権]]した。
 a: エ
 c: ア / イ / ウ / エ / オ
-en: Ao-Oni withdrew from the bread-snatching race at sports day. "The bread deserves better," he said.
+en: Ao-Oni withdrew from the bread-snatching race at sports day, explaining that the bread deserved better.
 note: 「権（権利）を棄てる」で、下の字が上の字の目的語になっている。
 
 id: g3-b01-028
@@ -261,7 +261,7 @@ kanji: 犠
 q: {青|あお}オニは{睡眠|すいみん}を[[ギセイ]]にして、{一晩中|ひとばんじゅう}{金魚|きんぎょ}の{恋|こい}の{相談|そうだん}に{乗|の}った。
 a: 犠牲
 c: 犠牲 / 儀牲 / 犠生 / 議性
-en: Sacrificing his sleep, Ao-Oni spent the entire night counseling a goldfish on matters of the heart.
+en: Sacrificing sleep, Ao-Oni spent the entire night counseling a goldfish on matters of the heart.
 note: 「犠牲」は、目的のために大切なものをささげること。「儀」は「儀式」の字。
 
 id: g3-b01-030
@@ -374,7 +374,7 @@ kanji: 掲
 q: {青|あお}オニは{今年|ことし}の{目標|もくひょう}として、「{豆|まめ}に{負|ま}けない」を{玄関|げんかん}に[[カカゲタ]]。
 a: 掲げた
 c: 掲げた / 掲た / 掲かげた / 掲がけた
-en: Ao-Oni hung his resolution for the year in the entryway: "Do not lose to beans."
+en: Ao-Oni hung the year's resolution in the entryway: "Do not lose to beans."
 note: 「掲げる」は、人目につくように高く示すこと。音読みは「ケイ」（掲示・掲載）。
 
 id: g3-b01-042

@@ -25,12 +25,12 @@ VERIFIED = CONTENT / "verified.txt"
 PREFIX = {"g3": "3", "p2": "p2", "g2": "2"}
 LISTS = CONTENT / "kanji_lists"
 GRADE_TITLE = {"3": "3級", "p2": "準2級", "2": "2級"}
-KINDS = ["yomi", "kaki", "okuri", "doukun", "jukugo", "yoji", "taigi", "bushu", "goji", "shikibetsu", "onkun"]
+KINDS = ["yomi", "kaki", "okuri", "doukun", "jukugo", "yoji", "taigi", "bushu", "goji", "shikibetsu", "onkun", "yojiimi"]
 # 本番の大問に合わせ、級ごとに出す形を決める（2026年度の試験問題例による）
 GRADE_KINDS = {
     "3": {"yomi", "doukun", "shikibetsu", "jukugo", "bushu", "taigi", "okuri", "yoji", "goji", "kaki"},
-    "p2": {"yomi", "onkun", "jukugo", "yoji", "taigi", "doukun", "goji", "okuri", "kaki"},
-    "2": {"yomi", "onkun", "jukugo", "yoji", "taigi", "doukun", "goji", "okuri", "kaki"},
+    "p2": {"yomi", "onkun", "yojiimi", "jukugo", "yoji", "taigi", "doukun", "goji", "okuri", "kaki"},
+    "2": {"yomi", "onkun", "yojiimi", "jukugo", "yoji", "taigi", "doukun", "goji", "okuri", "kaki"},
 }
 JUKUGO_CHOICES = ["ア", "イ", "ウ", "エ", "オ"]
 KANA = re.compile(r"^[\u3041-\u309F\u30A0-\u30FFー]+$")
@@ -140,6 +140,16 @@ def validate(b, errors):
                 err(f"選択肢は「おんよみ・くんよみ」の形のひらがな: {c}")
         if b.get("wrong"):
             err("wrong は誤字訂正だけ")
+    elif kind == "yojiimi":
+        # 四字熟語の意味（準2級・2級の問2）：意味の文を読んで、あてはまる四字熟語を選ぶ
+        if targets:
+            err("四字熟語の意味に [[ ]] は使わない（q: は意味の文）")
+        if len(a) != 4 or not all(len(c) == 4 for c in choices):
+            err("四字熟語の意味は、答えも選択肢も四字熟語")
+        if b["kanji"] not in a:
+            err("kanji: の字が答えの四字熟語に入っていない")
+        if b.get("wrong"):
+            err("wrong は誤字訂正だけ")
     elif kind == "goji":
         if targets:
             err("誤字訂正に [[ ]] は使わない")
@@ -230,7 +240,7 @@ def validate(b, errors):
     outside = plain(TARGET.sub("", q))
     if kind == "bushu" and a == b["kanji"]:
         outside = outside.replace(a, "")
-    if kind in ("kaki", "okuri", "doukun", "yoji", "taigi", "bushu", "goji", "shikibetsu") and a in outside:
+    if kind in ("kaki", "okuri", "doukun", "yoji", "taigi", "bushu", "goji", "shikibetsu", "yojiimi") and a in outside:
         err(f"答え「{a}」が問題文の中に出ている")
 
     if b["kanji"] and len(b["kanji"]) != 1:
@@ -327,7 +337,7 @@ def main():
             what = {"yomi": "級・読み", "kaki": "級・表記", "okuri": "級・送りがな", "doukun": "級・使い分け",
                     "jukugo": "級・構成の型", "yoji": "級・四字熟語の表記", "taigi": "級・対義/類義の組",
                     "bushu": "級・部首", "goji": "級・誤字と正字",
-                    "shikibetsu": "級・3つの熟語がすべて実在するか", "onkun": "級・音読みと訓読み"}[b["kind"]]
+                    "shikibetsu": "級・3つの熟語がすべて実在するか", "onkun": "級・音読みと訓読み", "yojiimi": "級・四字熟語の意味"}[b["kind"]]
             lines.append(f"| {b['id']} | {b['kanji']} | {b['kind']} | {b['a']} | {what} |")
         lines.append("")
     OUT_CHECK.parent.mkdir(parents=True, exist_ok=True)

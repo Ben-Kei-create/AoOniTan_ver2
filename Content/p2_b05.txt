@@ -23,7 +23,7 @@ kind: yomi
 kanji: 丙
 q: {青|あお}オニのおでん{審査|しんさ}は{甲|こう}・{乙|おつ}・[[丙]]の{三段階|さんだんかい}で、ちくわぶは{毎年|まいとし}いちばん{下|した}の{評価|ひょうか}だ。
 a: へい
-c: へい / べい / ほう / ひょう
+c: へい / べい / ほう / へん
 en: Ao-Oni grades oden on a three-tier scale, and the chikuwabu receives the lowest mark every single year.
 note: 甲・乙・丙は、ものの順番や等級を表す（甲がいちばん上）。「丙」の音読みは「ヘイ」で、常用漢字表に訓読みはない。
 
@@ -33,7 +33,7 @@ kanji: 併
 q: {町内|ちょうない}のカラスの{会|かい}とハトの{会|かい}が、ついに[[合併]]した。{新|しん}{会長|かいちょう}はスズメだ。
 a: がっぺい
 c: がっぺい / ごうへい / がっへい / ごうぺい
-en: The neighborhood crow society and pigeon society have finally merged. The new chairman is a sparrow.
+en: The neighborhood crow society and pigeon society have finally merged. The new chair is a sparrow.
 note: 「合併」は二つ以上のものが一つになること。「併」は「あわせる」とも読む（併用・併記）。
 
 id: p2-b05-005
@@ -114,7 +114,7 @@ kind: yomi
 kanji: 剖
 q: {弟|おとうと}は{自由研究|じゆうけんきゅう}で{大根|だいこん}を[[解剖]]し、{断面図|だんめんず}を{百枚|ひゃくまい}{描|か}いた。
 a: かいぼう
-c: かいぼう / かいほう / げぼう / かいばい
+c: かいぼう / かいぼく / げぼう / かいばい
 en: For his summer science project, my little brother dissected a daikon radish and drew a hundred cross-sections.
 note: 「解剖」は、生物のからだを切りひらいて中を調べること。「剖」の音読みは「ボウ」で、常用漢字表に訓読みはない。
 
@@ -132,7 +132,7 @@ kind: yomi
 kanji: 朴
 q: {青|あお}オニは「なぜ{空|そら}は{青|あお}いのか」という[[素朴]]な{疑問|ぎもん}を、{鏡|かがみ}の{前|まえ}で{口|くち}にした。
 a: そぼく
-c: そぼく / そはく / すぼく / そぼう
+c: そぼく / そもく / すぼく / そぼう
 en: Standing before the mirror, Ao-Oni voiced a simple question: why is the sky blue?
 note: 「素朴」は飾りけがなく、ありのままなこと。「朴」の音読みは「ボク」（純朴・質朴）。
 
@@ -143,7 +143,7 @@ q: {我|わ}が{家|や}の{猫|ねこ}は、{父|ちち}のことを{下|げ}[[
 a: 僕
 c: 僕 / 撲 / 朴 / 牧
 en: Our cat is under the impression that Dad is its servant.
-note: 「下僕」は召し使いのこと。「僕」は自分をさす「ぼく」にも使う（公僕）。
+note: 「下僕」は召し使いのこと。「僕」は召し使いの意味（公僕）のほか、自分をさす「ぼく」にも使う。
 
 id: p2-b05-017
 kind: goji
@@ -189,7 +189,7 @@ q: {兄|あに}と{弟|おとうと}のあいだで、{最後|さいご}のプ�
 a: 摩擦
 c: 摩擦 / 磨擦 / 魔擦 / 摩察
 en: Friction has broken out between my older and younger brothers over the last pudding.
-note: 「摩擦」はこすれ合うこと。また、意見がぶつかり合うこと。（摩天楼）
+note: 「摩擦」はこすれ合うこと。また、意見がぶつかり合うこと。「摩」はこする意味（摩耗・摩天楼）。
 
 id: p2-b05-022
 kind: yoji
@@ -206,15 +206,15 @@ kanji: 抹
 q: {変装|へんそう}は{完璧|かんぺき}だったが、ツノが{帽子|ぼうし}から{出|で}ていることに、{青|あお}オニは[[一抹]]の{不安|ふあん}を{覚|おぼ}えた。
 a: いちまつ
 c: いちまつ / いちまい / ひとまつ / いっさつ
-en: His disguise was flawless, yet Ao-Oni felt a faint unease about his horns poking out of his hat.
-note: 「一抹」はほんの少し。「抹」はこすって消す意味もある（抹消・抹茶）。
+en: The disguise was flawless, yet Ao-Oni felt a faint unease about the horns poking out of the hat.
+note: 「一抹」はほんの少し。「抹」はぬりけす意味（抹消）や、粉にする意味（抹茶）がある。
 
 id: p2-b05-024
 kind: kaki
 kanji: 岬
 q: カラスは{毎夕|まいゆう}、[[ミサキ]]の{先|さき}で{夕日|ゆうひ}に{向|む}かって{一句|いっく}{詠|よ}む。
 a: 岬
-c: 岬 / 峠 / 崎 / 岸
+c: 岬 / 峠 / 峡 / 岸
 en: Every evening, the crow stands at the tip of the cape and composes a haiku to the setting sun.
 note: 「岬」は海につき出た陸地の先。「峠（とうげ）」と書き分ける。
 
@@ -251,9 +251,9 @@ kind: yomi
 kanji: 耗
 q: {青|あお}オニは{金魚|きんぎょ}とのにらめっこで、{一日分|いちにちぶん}の{体力|たいりょく}を[[消耗]]した。
 a: しょうもう
-c: しょうもう / しょうこう / しょうぼう / しょうも
+c: しょうもう / しょうろう / しょうぼう / しょうも
 en: A staring contest with the goldfish used up a whole day's worth of Ao-Oni's stamina.
-note: 「消耗」は使ってへらすこと。「耗」は「モウ」のほか「コウ」とも読む（摩耗）。
+note: 「消耗」は使ってへらすこと。「耗」の音読みは「モウ」（摩耗・損耗）。
 
 id: p2-b05-029
 kind: kaki
@@ -271,7 +271,7 @@ q: {校長|こうちょう}の{誕生会|たんじょうかい}で、カエル�
 a: 愉快
 c: 愉快 / 諭快 / 癒快 / 輸快
 en: At the principal's birthday party, a frog choir sang a jolly tune for three hours straight.
-note: 「愉快」は楽しく気持ちがよいこと。（愉悦）
+note: 「愉快」は楽しく気持ちがよいこと。「愉」は楽しむ意味（愉悦）。
 
 id: p2-b05-031
 kind: yomi
@@ -355,7 +355,7 @@ kanji: 窯
 q: {青|あお}オニは[[カマモト]]で、ツノの{形|かたち}をした{湯|ゆ}のみを{特注|とくちゅう}した。
 a: 窯元
 c: 窯元 / 釜元 / 鎌元 / 窪元
-en: At the pottery workshop, Ao-Oni had a teacup custom-made in the shape of his horn.
+en: At the pottery workshop, Ao-Oni had a teacup custom-made in the shape of Ao-Oni's own horn.
 note: 「窯元」は焼き物を窯で焼いて作るところ。「窯」は「ヨウ」とも読む（窯業）。「釜」はご飯をたく道具。
 
 id: p2-b05-040
@@ -382,7 +382,7 @@ kanji: 痢
 q: {青|あお}オニはかき{氷|ごおり}を{十杯|じゅっぱい}{食|た}べても[[下痢]]をしない、{鉄|てつ}の{胃袋|いぶくろ}の{持|も}ち{主|ぬし}だ。
 a: げり
 c: げり / かり / げつ / げいり
-en: Ao-Oni can eat ten bowls of shaved ice without the slightest stomach trouble. He has a stomach of iron.
+en: Ao-Oni can eat ten bowls of shaved ice without the slightest stomach trouble—a stomach of iron, truly.
 note: 「下痢」は、おなかをこわして便がゆるくなること。「痢」の音読みは「リ」（赤痢）で、常用漢字表に訓読みはない。
 
 id: p2-b05-043
@@ -418,7 +418,7 @@ kanji: 硫
 q: {温泉|おんせん}から{上|あ}がった{青|あお}オニは、{三日間|みっかかん}ほのかに[[硫黄]]のにおいがした。
 a: いおう
 c: いおう / りゅうおう / ゆおう / いこう
-en: After his hot-spring bath, Ao-Oni smelled faintly of sulfur for three days.
+en: After a soak in the hot spring, Ao-Oni smelled faintly of sulfur for three days.
 note: 「硫黄」は特別な読み方。「硫」の音読みは「リュウ」（硫酸）。
 
 id: p2-b05-047
@@ -462,7 +462,7 @@ kind: kaki
 kanji: 倫
 q: {青|あお}オニは{節分|せつぶん}の{豆|まめ}まきについて、[[リンリ]]{的|てき}に{問題|もんだい}があると{訴|うった}えた。
 a: 倫理
-c: 倫理 / 輪理 / 論理 / 林理
+c: 倫理 / 輪理 / 倫利 / 林理
 en: Ao-Oni has raised ethical concerns about the bean-throwing ritual of Setsubun.
 note: 「倫理」は人として守るべき道。（人倫・倫理観）
 
@@ -499,7 +499,7 @@ kanji: 鈴
 q: {青|あお}オニはツノに[[風鈴]]を、{腰|こし}に[[鈴]]をつるして、{夏|なつ}を{全身|ぜんしん}で{表現|ひょうげん}している。
 a: ふうりん・すず
 c: ふうりん・すず / ふうれい・すず / ふうりん・りん / ふうすず・りん
-en: Ao-Oni hangs a wind chime from his horn and a bell from his waist, expressing summer with his entire being.
+en: With a wind chime dangling from one horn and a bell at the waist, Ao-Oni expresses summer with every fiber of being.
 note: 「鈴」の音読みは「リン」（風鈴）と「レイ」（予鈴）、訓読みは「すず」。
 
 id: p2-b05-056

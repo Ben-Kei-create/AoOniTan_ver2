@@ -43,7 +43,7 @@ kanji: 縫
 q: {青|あお}オニは[[サイホウ]]が{得意|とくい}で、{自分|じぶん}のトラ{柄|がら}パンツを{毎年|まいとし}{手作|てづく}りしている。
 a: 裁縫
 c: 裁縫 / 才縫 / 裁逢 / 栽縫
-en: Ao-Oni is a skilled sewer; every year he makes his own tiger-print underpants by hand.
+en: Ao-Oni is a gifted hand at sewing and makes a fresh pair of tiger-print underpants by hand every year.
 note: 「裁縫」は布を切ったりぬったりして衣服をつくること。「縫」は「ぬう」とも読む。
 
 id: g3-b05-006
@@ -71,7 +71,7 @@ q: {弟|おとうと}は{文|ぶん}[[ボウ]]{具|ぐ}{店|てん}で、{三時
 a: 房
 c: 房 / 防 / 坊 / 棒 / 忘
 en: My little brother spent three full hours at the stationery shop, sniffing erasers.
-note: 「文房具」は筆記用具など。「房」は「ふさ」とも読む（ブドウの房）。（冷房・暖房）
+note: 「文房具」は筆記用具など。「房」は音読み「ボウ」（冷房・暖房）、訓読み「ふさ」（ブドウの房）。
 
 id: g3-b05-009
 kind: yomi
@@ -97,7 +97,7 @@ kanji: 謀
 q: {青|あお}オニは、{素手|すで}でウナギをつかむという[[無謀]]な{挑戦|ちょうせん}を{毎年|まいとし}{続|つづ}けている。
 a: オ
 c: ア / イ / ウ / エ / オ
-en: Every year, Ao-Oni renews his reckless attempt to catch an eel with his bare hands.
+en: Every year, Ao-Oni renews the reckless attempt to catch an eel bare-handed.
 note: 「無」が「謀（はかりごと・よく考えること）」を打ち消している。「無謀」は先をよく考えないこと。
 
 id: g3-b05-012
@@ -160,7 +160,7 @@ kind: yomi
 kanji: 又
 q: {父|ちち}の{話|はなし}は、{今日|きょう}も[[又]]{同|おな}じ{武勇伝|ぶゆうでん}から{始|はじ}まった。
 a: また
-c: また / まだ / さら / ゆう
+c: また / まだ / さら / なお
 en: Today, once again, Dad's story began with the very same heroic tale.
 note: 「又」は「また」と読む（又聞き）。
 
@@ -189,7 +189,7 @@ kanji: 免
 q: {祖父|そふ}は{八十歳|はちじっさい}で{船|ふね}の[[メンキョ]]を{取|と}り、{公園|こうえん}の{池|いけ}のアヒルボートで{練習|れんしゅう}している。
 a: 免許
 c: 免許 / 面許 / 免挙 / 綿許
-en: At eighty, Grandpa earned his boating license, and now practices in the swan boats on the park pond.
+en: At eighty, Grandpa earned his boating license, and now practices in the duck-shaped pedal boats on the park pond.
 note: 「免許」は、ある資格をみとめて許すこと。「免」は「まぬかれる」とも読む（免除）。
 
 id: g3-b05-022
@@ -207,7 +207,7 @@ kanji: 誘
 q: カエルは{毎晩|まいばん}、{池|いけ}の{仲間|なかま}をカラオケに[[サソウ]]。{全員|ぜんいん}が{同|おな}じ{曲|きょく}を{歌|うた}う。
 a: 誘う
 c: 誘う / 誘そう / 誘さう / 誘る
-en: Every night, the frog invites his pond friends to karaoke. They all sing the same song.
+en: Every night, the frog invites its pond friends to karaoke. They all sing the same song.
 note: 「誘う」は送りがな「う」。音読みは「ユウ」（勧誘・誘導）。
 
 id: g3-b05-024
@@ -216,7 +216,7 @@ kanji: 憂
 q: {青|あお}オニは{秋|あき}になると、{窓辺|まどべ}で[[憂い]]を{帯|お}びた{目|め}をしてサンマを{待|ま}つ。
 a: うれい
 c: うれい / うとい / ゆうい / うらい
-en: When autumn comes, Ao-Oni waits by the window for saury, his eyes tinged with melancholy.
+en: When autumn comes, Ao-Oni waits by the window for saury, eyes tinged with melancholy.
 note: 「憂い」は心配や悲しみ。「憂える」とも使う。音読みは「ユウ」（憂慮）。
 
 id: g3-b05-025
@@ -258,11 +258,11 @@ note: 「抑（おさえる・下げる）」と「揚（あげる）」で、�
 id: g3-b05-029
 kind: yomi
 kanji: 裸
-q: {青|あお}オニは{一年中|いちねんじゅう}[[裸足]]だが、{冬|ふゆ}だけは{靴下|くつした}を{耳|みみ}につける。
-a: はだし
-c: はだし / はだかあし / らそく / はだあし
-en: Ao-Oni goes barefoot all year round, though in winter he wears socks on his ears.
-note: 「裸足」は特別な読み方で「はだし」。「裸」は「はだか」、音読みは「ラ」（裸眼）。
+q: {祖父|そふ}は、{向|む}かいの{山|やま}にいるカエルの{表情|ひょうじょう}まで[[裸眼]]で{読|よ}み{取|と}れると{自慢|じまん}している。
+a: らがん
+c: らがん / らげん / はだかめ / かがん
+en: Grandpa boasts that he can read the facial expressions of frogs on the mountain opposite with the naked eye.
+note: 「裸眼」はめがねなどを使わない、そのままの目。「裸」は音読み「ラ」、訓読み「はだか」（丸裸）。
 
 id: g3-b05-030
 kind: yomi
@@ -288,7 +288,7 @@ kanji: 隆
 q: {弟|おとうと}の{寝|ね}ぐせは{毎朝|まいあさ}[[リュウキ]]して、{頭|あたま}の{上|うえ}に{小|ちい}さな{山脈|さんみゃく}をつくる。
 a: 隆起
 c: 隆起 / 竜起 / 流起 / 隆期
-en: Every morning, my little brother's bed hair uplifts into a small mountain range atop his head.
+en: Every morning, my little brother's bed hair rises up into a small mountain range atop his head.
 note: 「隆起」は土地などが高く盛り上がること。「隆」は高く盛んな意味（隆盛）。
 
 id: g3-b05-033
@@ -323,7 +323,7 @@ kind: yomi
 kanji: 糧
 q: {祖母|そぼ}は、{金魚|きんぎょ}のあくびを{一日|いちにち}の{心|こころ}の[[糧]]にしている。
 a: かて
-c: かて / りょう / えさ / ろう
+c: かて / えさ / たね / ささえ
 en: Grandma draws her daily spiritual sustenance from the goldfish's yawns.
 note: 「心の糧」は、心を豊かにしてくれるもの。音読みは「リョウ・ロウ」（食糧・兵糧）。
 
@@ -351,7 +351,7 @@ kanji: 零
 q: {零下|れいか}の{朝|あさ}でも、{青|あお}オニは{池|いけ}のカエルたちにアイスを{配|くば}って{回|まわ}る。
 a: 雨
 c: 雨 / 令 / 一 / 冫
-en: Even on mornings below freezing, Ao-Oni makes his rounds handing out ice cream to the frogs in the pond.
+en: Even on mornings below freezing, Ao-Oni makes the rounds handing out ice cream to the frogs in the pond.
 note: 「零」の部首は上の「雨（あめかんむり）」。「零下」は0度より低いこと。
 
 id: g3-b05-040
@@ -398,7 +398,7 @@ kanji: 炉
 q: {青|あお}オニは{冬|ふゆ}になると、[[暖炉]]の{前|まえ}で{自分|じぶん}のトラ{柄|がら}パンツをていねいにたたむ。
 a: だんろ
 c: だんろ / だんか / なんろ / だんりょ
-en: When winter arrives, Ao-Oni sits before the fireplace and neatly folds his tiger-print underpants.
+en: When winter arrives, Ao-Oni sits before the fireplace and neatly folds a pair of tiger-print underpants.
 note: 「暖炉」は部屋をあたためる炉。「炉」は音読み「ロ」（炉辺・原子炉）。
 
 id: g3-b05-045
@@ -435,7 +435,7 @@ kanji: 漏
 q: {青|あお}オニがこらえていた{笑|わら}い{声|ごえ}が、ついに{鼻|はな}から[[モレタ]]。
 a: 漏れた
 c: 漏れた / 漏た / 漏れれた / 漏もれた
-en: The laughter Ao-Oni had been holding in finally escaped through his nose.
+en: The laugh Ao-Oni had been stifling finally leaked out through the nose.
 note: 「漏れる」「漏らす」「漏る」。音読みは「ロウ」（漏電）。
 
 id: g3-b05-049

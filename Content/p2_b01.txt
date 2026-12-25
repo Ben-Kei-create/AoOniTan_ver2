@@ -24,7 +24,7 @@ kanji: 逸
 q: {校長|こうちょう}には、{遠足|えんそく}で{山|やま}をめざしたのに{海|うみ}に{着|つ}いたという[[イツワ]]がある。
 a: 逸話
 c: 逸話 / 逸和 / 壱話 / 乙話
-en: The principal is the subject of a certain anecdote: he set out for the mountains on a school trip and arrived at the sea.
+en: The principal is the subject of a certain anecdote: a school trip that set out for the mountains and arrived at the sea.
 note: 「逸話」はあまり知られていない興味深い話。「逸」は「イツ」（逸品・秀逸）。
 
 id: p2-b01-004
@@ -68,7 +68,7 @@ kind: onkun
 kanji: 猿
 q: {動物園|どうぶつえん}の[[類人猿]]は{父|ちち}よりずっと{上手|じょうず}に{傘|かさ}をたたみ、{隣|となり}の[[猿]]に{手本|てほん}を{見|み}せている。
 a: るいじんえん・さる
-c: るいじんえん・さる / るいにんえん・さる / るいじんえん・ましら / るいじんさる・えん
+c: るいじんえん・さる / るいにんえん・さる / るいじんおん・さる / るいじんさる・えん
 en: The great apes at the zoo fold umbrellas far more neatly than Dad does, and demonstrate the technique for the monkeys next door.
 note: 「猿」の音読みは「エン」（類人猿・犬猿の仲）、訓読みは「さる」。
 
@@ -95,9 +95,9 @@ kind: yomi
 kanji: 虞
 q: {天気予報|てんきよほう}によると、{明日|あした}は{庭|にわ}にカエルが{大集合|だいしゅうごう}する[[虞]]があるらしい。
 a: おそれ
-c: おそれ / うれい / ためらい / わずらい
+c: おそれ / ほまれ / ためらい / わずらい
 en: According to the forecast, there is a risk of a mass gathering of frogs in the garden tomorrow.
-note: 「虞」はよくないことが起こる心配。ふつうは「恐れ」とも書く。
+note: 「虞」は、よくないことが起こるかもしれないという心配。今は「恐れ」「おそれ」と書くことも多い。
 
 id: p2-b01-012
 kind: kaki
@@ -133,7 +133,7 @@ kind: kaki
 kanji: 拐
 q: {弟|おとうと}は{冷蔵庫|れいぞうこ}のプリンが[[ユウカイ]]されたと{言|い}って、{家族全員|かぞくぜんいん}に{事情聴取|じじょうちょうしゅ}を{始|はじ}めた。
 a: 誘拐
-c: 誘拐 / 融解 / 誘解 / 遊拐
+c: 誘拐 / 誘解 / 遊拐 / 誘怪
 en: Claiming that his pudding had been abducted from the fridge, my little brother began questioning every member of the family.
 note: 「誘拐」は人をだまして連れ去ること。「拐」は「カイ」。同じ読みの「融解（とけること）」と書き分ける。
 
@@ -197,7 +197,7 @@ kanji: 括
 q: {母|はは}は{一年分|いちねんぶん}の{納豆|なっとう}を{一活|いっかつ}で{注文|ちゅうもん}した。
 wrong: 活
 a: 括
-c: 括 / 喝 / 渇 / 割
+c: 括 / 喝 / 渇 / 褐
 en: Mom ordered a whole year's supply of natto in one lump sum.
 note: まとめてひとつにするのは「一括」。「括」は「くくる」とも読む。
 
@@ -207,7 +207,7 @@ kanji: 喝
 q: カラスが{電線|でんせん}に{一列|いちれつ}に{並|なら}ぶと、{祖父|そふ}は[[拍手□采]]を{送|おく}った。
 a: 喝
 c: 喝 / 渇 / 褐 / 活
-en: When the crows lined up in a neat row on the power line, Grandpa gave them a standing ovation.
+en: When the crows lined up in a neat row on the power line, Grandpa burst into rapturous applause.
 note: 「拍手喝采」は、手をたたいて大いにほめそやすこと。
 
 id: p2-b01-024
@@ -242,7 +242,7 @@ kind: yomi
 kanji: 且
 q: {校長|こうちょう}のあいさつは{短|みじか}く、[[且つ]]{意味|いみ}がよく{分|わ}からない。
 a: かつ
-c: かつ / また / なお / さらに
+c: かつ / なお / ただ / もし
 en: The principal's address was brief, and moreover, rather incomprehensible.
 note: 「且つ」は「その上」「同時に」という意味。
 
@@ -252,7 +252,7 @@ kanji: 缶
 q: {青|あお}オニは{締|し}め{切|き}りの{前|まえ}になると、{押|お}し{入|い}れに[[カンヅメ]]になる。
 a: 缶詰
 c: 缶詰 / 缶積 / 館詰 / 巻詰
-en: Whenever a deadline looms, Ao-Oni shuts himself away in the closet.
+en: Whenever a deadline looms, Ao-Oni holes up in the closet.
 note: 「缶詰になる」は、ある場所にこもって仕事などをすること。「缶」は「カン」。
 
 id: p2-b01-029
@@ -261,7 +261,7 @@ kanji: 陥
 q: {迷路|めいろ}の{入|い}り{口|ぐち}に{立|た}っただけで、{青|あお}オニはもう{混乱|こんらん}に[[オチイッタ]]。
 a: 陥った
 c: 陥った / 陥いった / 陥ちいった / 陥いた
-en: Ao-Oni had merely stepped up to the entrance of the maze when he fell into confusion.
+en: Ao-Oni had merely stepped up to the entrance of the maze and was already lost in confusion.
 note: 「陥る」「陥れる」。音読みは「カン」（欠陥・陥落）。
 
 id: p2-b01-030
@@ -278,9 +278,9 @@ kind: yomi
 kanji: 棺
 q: {博物館|はくぶつかん}の[[石棺]]を{見|み}た{弟|おとうと}は、「{大|おお}きなお{弁当箱|べんとうばこ}だ」と{言|い}った。
 a: せっかん
-c: せっかん / いしかん / せきかん / しゃっかん
+c: せっかん / いしかん / いしひつぎ / しゃっかん
 en: Upon seeing the stone sarcophagus at the museum, my little brother remarked, "What a big lunch box."
-note: 「石棺」は石で作ったひつぎ。「棺」は「カン」、訓読みは「ひつぎ」。
+note: 「石棺」は石で作ったひつぎ。「棺」の音読みは「カン」で、常用漢字表に訓読みはない。
 
 id: p2-b01-032
 kind: yomi
@@ -325,7 +325,7 @@ kanji: 飢
 q: {青|あお}オニは{知識|ちしき}に[[ウエテ]]いて、{冷蔵庫|れいぞうこ}の{説明書|せつめいしょ}まで{読|よ}みこんでいる。
 a: 飢えて
 c: 飢えて / 飢て / 飢うえて / 飢いて
-en: Ao-Oni is so hungry for knowledge that he has studied the refrigerator manual cover to cover.
+en: So hungry for knowledge is Ao-Oni that even the refrigerator manual has been studied cover to cover.
 note: 「飢える」は食べ物がなくて苦しむこと。強くほしがる意味にも使う。音読みは「キ」（飢餓）。
 
 id: p2-b01-037
@@ -510,9 +510,9 @@ kind: yoji
 kanji: 侯
 q: {金魚|きんぎょ}は[[王□貴族]]のような{顔|かお}をして、{高級|こうきゅう}なえさしか{食|た}べない。
 a: 侯
-c: 侯 / 候 / 后 / 公
+c: 侯 / 候 / 后 / 光
 en: With the air of royalty and nobility, the goldfish deigns to eat only premium food.
-note: 「王侯貴族」は、王や大名、身分の高い人々。形の似た「候」と区別する。
+note: 「王侯貴族」は、王や諸侯など身分の高い人々。形の似た「候」と区別する。
 
 id: p2-b01-057
 kind: doukun
@@ -538,7 +538,7 @@ kanji: 衡
 q: {青|あお}オニは{両手|りょうて}にどら{焼|や}きを{一|ひと}つずつ{持|も}って、{心|こころ}の[[均衡]]を{保|たも}っている。
 a: きんこう
 c: きんこう / きんぎょう / きんかん / ぎんこう
-en: Holding a dorayaki in each hand, Ao-Oni maintains his inner equilibrium.
+en: Holding a dorayaki in each hand, Ao-Oni maintains a perfect inner equilibrium.
 note: 「均衡」はつり合いがとれていること。「衡」は「コウ」（平衡・度量衡）。
 
 id: p2-b01-060

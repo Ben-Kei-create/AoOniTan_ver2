@@ -1,0 +1,181 @@
+# 準2級 四字熟語の意味（yojiimi）p2-y01-001〜020
+
+id: p2-y01-001
+kind: yojiimi
+kanji: 悠
+q: {世間|せけん}のわずらわしさから{離|はな}れ、{思|おも}うままにのんびりと{暮|く}らすこと。
+a: 悠々自適
+c: 悠々自適 / 意気消沈 / 用意周到 / 自業自得
+en: Living at one's own leisurely pace, far removed from the bother of the world.
+note: 「悠々自適（ゆうゆうじてき）」。「悠」は準2級。「意気消沈」は元気をなくすこと、「用意周到」は準備が行き届いていること。
+
+id: p2-y01-002
+kind: yojiimi
+kanji: 唯
+q: {世|よ}の{中|なか}で{自分|じぶん}だけがすぐれていると{思|おも}いあがること。
+a: 唯我独尊
+c: 唯我独尊 / 付和雷同 / 大器晩成 / 温故知新
+en: Believing oneself to be the only truly superior being under heaven.
+note: 「唯我独尊（ゆいがどくそん）」。もとは仏教のことば「天上天下唯我独尊」から。「唯」は準2級。「付和雷同」は自分の考えがなく他人に同調すること。
+
+id: p2-y01-003
+kind: yojiimi
+kanji: 頑
+q: ひどくかたくなで、{自分|じぶん}の{考|かんが}えをどこまでも{押|お}し{通|とお}すこと。
+a: 頑固一徹
+c: 頑固一徹 / 優柔不断 / 臨機応変 / 異口同音
+en: Being thoroughly stubborn and pushing one's own views through to the very end.
+note: 「頑固一徹（がんこいってつ）」。「頑」「徹」は準2級。「優柔不断」は反対に、ぐずぐずして決められないこと。
+
+id: p2-y01-004
+kind: yojiimi
+kanji: 剛
+q: {見|み}た{目|め}はものやわらかだが、{心|こころ}の{中|なか}はしっかりしていて{強|つよ}いこと。
+a: 外柔内剛
+c: 外柔内剛 / 傍若無人 / 半信半疑 / 一石二鳥
+en: Gentle on the outside, yet firm and strong within.
+note: 「外柔内剛（がいじゅうないごう）」。「剛」は準2級。「傍若無人」は人前でも勝手気ままにふるまうこと。
+
+id: p2-y01-005
+kind: yojiimi
+kanji: 砕
+q: {力|ちから}の{限|かぎ}りをつくして、{一生|いっしょう}けんめいに{努力|どりょく}すること。
+a: 粉骨砕身
+c: 粉骨砕身 / 油断大敵 / 我田引水 / 馬耳東風
+en: Striving with every ounce of one's strength, as if grinding one's very bones to powder.
+note: 「粉骨砕身（ふんこつさいしん）」。骨を粉にし、身をくだくほど努力する意。「砕」は準2級。「我田引水」は自分に都合のよいように物事を進めること。
+
+id: p2-y01-006
+kind: yojiimi
+kanji: 羅
+q: {宇宙|うちゅう}に{存在|そんざい}する、すべてのものや{現象|げんしょう}。
+a: 森羅万象
+c: 森羅万象 / 千差万別 / 一期一会 / 七転八倒
+en: Every thing and every phenomenon that exists in the universe.
+note: 「森羅万象（しんらばんしょう）」。「羅」は準2級。「千差万別」はさまざまな違いがあること。
+
+id: p2-y01-007
+kind: yojiimi
+kanji: 偏
+q: どの{主義|しゅぎ}や{党派|とうは}にもかたよらず、{公平|こうへい}で{中立|ちゅうりつ}の{立場|たちば}をとること。
+a: 不偏不党
+c: 不偏不党 / 群雄割拠 / 右往左往 / 針小棒大
+en: Leaning toward no doctrine or party, and holding a fair and neutral position.
+note: 「不偏不党（ふへんふとう）」。「偏」は準2級。「群雄割拠」は多くの実力者が各地で勢力をふるうこと。
+
+id: p2-y01-008
+kind: yojiimi
+kanji: 忍
+q: {苦|くる}しいことにもじっと{耐|た}え、{気持|きも}ちがぐらつかないこと。
+a: 堅忍不抜
+c: 堅忍不抜 / 意志薄弱 / 朝令暮改 / 美辞麗句
+en: Enduring every hardship patiently, with a resolve that never wavers.
+note: 「堅忍不抜（けんにんふばつ）」。「忍」は準2級。「意志薄弱」は反対に、意志が弱くがまんができないこと。
+
+id: p2-y01-009
+kind: yojiimi
+kanji: 窮
+q: {追|お}いつめられて、{苦|くる}しまぎれに{思|おも}いついたひとつの{手段|しゅだん}。
+a: 窮余一策
+c: 窮余一策 / 一挙両得 / 単刀直入 / 言語道断
+en: A single desperate measure dreamed up when one has been backed into a corner.
+note: 「窮余一策（きゅうよのいっさく）」。「窮余」は困りはてたあげく。「窮」は準2級。「一挙両得」は一つのことで二つの利益を得ること。
+
+id: p2-y01-010
+kind: yojiimi
+kanji: 衷
+q: {日本風|にほんふう}と{西洋風|せいようふう}のものを、ほどよく{取|と}り{合|あ}わせること。
+a: 和洋折衷
+c: 和洋折衷 / 古今東西 / 才色兼備 / 首尾一貫
+en: Blending Japanese and Western styles in just the right measure.
+note: 「和洋折衷（わようせっちゅう）」。「衷」は準2級。「古今東西」はいつでもどこでも、の意。
+
+id: p2-y01-011
+kind: yojiimi
+kanji: 謹
+q: きわめてまじめで、{正直|しょうじき}で{誠実|せいじつ}なこと。
+a: 謹厳実直
+c: 謹厳実直 / 厚顔無恥 / 大胆不敵 / 天真爛漫
+en: Being exceedingly earnest, honest, and sincere.
+note: 「謹厳実直（きんげんじっちょく）」。「謹」は準2級。「厚顔無恥」はあつかましく恥知らずなこと。
+
+id: p2-y01-012
+kind: yojiimi
+kanji: 懲
+q: よい{行|おこな}いをすすめ、{悪|わる}い{行|おこな}いをこらしめること。
+a: 勧善懲悪
+c: 勧善懲悪 / 弱肉強食 / 本末転倒 / 晴耕雨読
+en: Encouraging good deeds and chastising wicked ones.
+note: 「勧善懲悪（かんぜんちょうあく）」。「懲」は準2級。「弱肉強食」は強い者が弱い者を食い物にすること。
+
+id: p2-y01-013
+kind: yojiimi
+kanji: 患
+q: {国内|こくない}の{心配|しんぱい}ごとと、{外国|がいこく}との{間|あいだ}に{起|お}こるやっかいなできごと。
+a: 内憂外患
+c: 内憂外患 / 前途洋洋 / 日進月歩 / 有名無実
+en: Worries at home and vexations from abroad, all arriving at once.
+note: 「内憂外患（ないゆうがいかん）」。「患」は準2級。「前途洋洋」は将来が大きく開けていること。
+
+id: p2-y01-014
+kind: yojiimi
+kanji: 壮
+q: {実力|じつりょく}{以上|いじょう}の{大|おお}きなことを{言|い}うこと。また、そのことば。
+a: 大言壮語
+c: 大言壮語 / 不言実行 / 温厚篤実 / 電光石火
+en: Talking far bigger than one's actual ability; or the boastful words themselves.
+note: 「大言壮語（たいげんそうご）」。「壮」は準2級。「不言実行」はあれこれ言わずに、だまって実行すること。
+
+id: p2-y01-015
+kind: yojiimi
+kanji: 妄
+q: {深|ふか}く{考|かんが}えずに、{軽|かる}はずみに{行動|こうどう}すること。
+a: 軽挙妄動
+c: 軽挙妄動 / 熟慮断行 / 沈思黙考 / 起承転結
+en: Acting rashly, without so much as a moment's careful thought.
+note: 「軽挙妄動（けいきょもうどう）」。「妄」は準2級。「熟慮断行」は反対に、よく考えたうえで思い切って行うこと。
+
+id: p2-y01-016
+kind: yojiimi
+kanji: 迅
+q: {行動|こうどう}がすばやく、{激|はげ}しいこと。
+a: 疾風迅雷
+c: 疾風迅雷 / 泰然自若 / 優柔不断 / 平穏無事
+en: Swift and fierce in action, like a gale followed by a thunderclap.
+note: 「疾風迅雷（しっぷうじんらい）」。速い風と激しい雷の意から。「迅」は準2級。「泰然自若」は落ち着いていて物事に動じないこと。
+
+id: p2-y01-017
+kind: yojiimi
+kanji: 呉
+q: {仲|なか}の{悪|わる}い{者|もの}どうしが、{同|おな}じ{場所|ばしょ}に{居合|いあ}わせること。
+a: 呉越同舟
+c: 呉越同舟 / 以心伝心 / 一心同体 / 異口同音
+en: Bitter rivals finding themselves aboard the very same vessel.
+note: 「呉越同舟（ごえつどうしゅう）」。仲の悪かった呉と越の人が同じ舟に乗り合わせた故事から。「呉」は準2級。
+
+id: p2-y01-018
+kind: yojiimi
+kanji: 竜
+q: {初|はじ}めは{勢|いきお}いがよいが、{終|お}わりは{振|ふ}るわないこと。
+a: 竜頭蛇尾
+c: 竜頭蛇尾 / 大器晩成 / 首尾一貫 / 一日千秋
+en: Beginning with a dragon's head and ending with a snake's tail.
+note: 「竜頭蛇尾（りゅうとうだび）」。「竜」「蛇」は準2級。「首尾一貫」は初めから終わりまで方針が変わらないこと。
+
+id: p2-y01-019
+kind: yojiimi
+kanji: 充
+q: {持|も}っている{本|ほん}が、{非常|ひじょう}に{多|おお}いこと。
+a: 汗牛充棟
+c: 汗牛充棟 / 青天白日 / 三寒四温 / 十人十色
+en: Owning so many books that oxen would sweat to haul them and they would fill a house to the rafters.
+note: 「汗牛充棟（かんぎゅうじゅうとう）」。車に積めば牛が汗をかき、積み上げれば棟木に届くほど蔵書が多い意。「充」「棟」は準2級。
+
+id: p2-y01-020
+kind: yojiimi
+kanji: 奔
+q: {目的|もくてき}のために、あちこち{忙|いそが}しくかけ{回|まわ}ること。
+a: 東奔西走
+c: 東奔西走 / 無為無策 / 意気投合 / 半死半生
+en: Dashing busily hither and thither in pursuit of one's goal.
+note: 「東奔西走（とうほんせいそう）」。「奔」は準2級。「無為無策」は何の手も打たずにいること。

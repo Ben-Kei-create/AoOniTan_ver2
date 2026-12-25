@@ -6,7 +6,7 @@ kanji: 嗅
 q: {青|あお}オニは{新|あたら}しい{本|ほん}を{買|か}うと、まず{三分間|さんぷんかん}においを[[嗅ぐ]]。
 a: かぐ
 c: かぐ / きゅうぐ / すぐ / なぐ
-en: Whenever Ao-Oni buys a new book, he spends the first three minutes sniffing it.
+en: Whenever Ao-Oni buys a new book, the first three minutes are devoted to sniffing it.
 note: 音読みは「キュウ」（嗅覚）。
 
 id: g2-yomi-02
@@ -39,11 +39,11 @@ note: 「頓」は「トン」（頓着・頓挫）。
 id: g2-yomi-05
 kind: yomi
 kanji: 捗
-q: {青|あお}オニは{宿題|しゅくだい}がまったく[[捗らない]]ので、{鉛筆|えんぴつ}に{名前|なまえ}をつけた。
-a: はかどらない
-c: はかどらない / すすまらない / ちょくらない / はかばらない
-en: Making zero progress on his homework, Ao-Oni decided to name his pencil.
-note: 音読みは「チョク」（進捗）。
+q: {青|あお}オニは{宿題|しゅくだい}の[[進捗]]がまったくないので、{鉛筆|えんぴつ}に{名前|なまえ}をつけた。
+a: しんちょく
+c: しんちょく / しんしょう / しんとく / しんちょう
+en: With zero progress on the homework, Ao-Oni decided to give the pencil a name.
+note: 「進捗」は物事がはかどること。「捗」の音読みは「チョク」。常用漢字表に訓読みはない（「はかどる」は表外の読み）。
 
 id: g2-yomi-06
 kind: yomi
@@ -66,11 +66,11 @@ note: 「謎」は訓読みの「なぞ」だけを覚えればよい。
 id: g2-yomi-08
 kind: yomi
 kanji: 妖
-q: {青|あお}オニは{鏡|かがみ}の{前|まえ}で、[[妖艶]]なポーズの{研究|けんきゅう}をしている。
-a: ようえん
-c: ようえん / ようしょく / ばいえん / ようえい
-en: In front of the mirror, Ao-Oni is researching bewitching poses.
-note: 「妖艶」はなまめかしく美しいこと。「妖」は「あやしい」、「艶」は「つや」とも読む。
+q: {青|あお}オニは{鏡|かがみ}の{前|まえ}で、[[妖怪]]らしい{怖|こわ}い{顔|かお}の{練習|れんしゅう}をしている。
+a: ようかい
+c: ようかい / ようけ / ようがい / やかい
+en: In front of the mirror, Ao-Oni is rehearsing a properly spooky yokai face.
+note: 「妖怪」はばけもの。「妖」の音読みは「ヨウ」、訓読みは「あやしい」。
 
 id: g2-kaki-01
 kind: kaki
@@ -114,7 +114,7 @@ kanji: 拳
 q: {青|あお}オニは[[コブシ]]をぐっと{握|にぎ}りしめ、{静|しず}かにおにぎりを{作|つく}った。
 a: 拳
 c: 拳 / 券 / 巻 / 挙
-en: Clenching his fist with resolve, Ao-Oni quietly made a rice ball.
+en: Clenching a fist with resolve, Ao-Oni quietly made a rice ball.
 note: 音読みは「ケン」（拳法）。
 
 id: g2-kaki-06
@@ -264,11 +264,11 @@ note: 「傲岸不遜」は、えらそうにして人を見下すこと。「�
 id: g2-yoji-03
 kind: yoji
 kanji: 鶴
-q: ハトの{群|む}れの{中|なか}に{青|あお}オニが{一人|ひとり}。「これぞ[[群鶏□□]]」と{本人|ほんにん}は{言|い}っている。
+q: ハトの{群|む}れの{中|なか}に{青|あお}オニが{一人|ひとり}。「これぞ[[鶏群□□]]」と{本人|ほんにん}は{言|い}っている。
 a: 一鶴
-c: 一鶴 / 一鷹 / 一羽 / 一鴨
-en: One Ao-Oni amid a flock of pigeons. "A crane among chickens," he says of himself.
-note: 「群鶏一鶴」は、多くの凡人の中に一人だけすぐれた人がいること。
+c: 一鶴 / 一羽 / 一翼 / 一角
+en: One Ao-Oni amid a flock of pigeons. "A crane among chickens," Ao-Oni remarks, without a trace of modesty.
+note: 「鶏群一鶴（けいぐんいっかく）」は、多くの凡人の中に一人だけすぐれた人がいること。
 
 id: g2-taigi-01
 kind: taigi
@@ -326,7 +326,7 @@ kind: yomi
 kanji: 蜜
 q: {青|あお}オニはパンに[[蜂蜜]]を{塗|ぬ}りすぎて、パンが{見|み}えなくなった。
 a: はちみつ
-c: はちみつ / ほうみつ / はちびつ / ほうみち
+c: はちみつ / はちびつ / ほうびつ / はつみつ
 en: Ao-Oni spread so much honey on his bread that the bread vanished from sight.
 note: 「蜜」の音読みは「ミツ」（蜜月・糖蜜）。常用漢字表に訓読みはない。
 
@@ -343,12 +343,12 @@ note: 「頂戴」の「戴」は、いただくこと。「載」はのせる�
 id: g2-goji-02
 kind: goji
 kanji: 緻
-q: {兄|あに}の{寝坊|ねぼう}の{言|い}い{訳|わけ}は、いつも{妙|みょう}に{致密|ちみつ}だ。
-wrong: 致
+q: {兄|あに}の{寝坊|ねぼう}の{言|い}い{訳|わけ}は、いつも{妙|みょう}に{稚密|ちみつ}だ。
+wrong: 稚
 a: 緻
 c: 緻 / 知 / 恥 / 置
 en: My brother's excuses for oversleeping are always oddly meticulous.
-note: きめ細かいのは「緻密」。「致」はいたす（一致）。
+note: きめ細かいのは「緻密」。「稚」はおさない（幼稚）。
 
 id: g2-goji-03
 kind: goji
@@ -363,9 +363,9 @@ note: あこがれる気持ちは「憧憬」。「景」はけしき（風景�
 id: g2-goji-04
 kind: goji
 kanji: 拶
-q: {青|あお}オニは{毎朝|まいあさ}、{冷蔵庫|れいぞうこ}に{挨殺|あいさつ}してから{扉|とびら}を{開|あ}ける。
-wrong: 殺
+q: {青|あお}オニは{毎朝|まいあさ}、{冷蔵庫|れいぞうこ}に{挨擦|あいさつ}してから{扉|とびら}を{開|あ}ける。
+wrong: 擦
 a: 拶
 c: 拶 / 察 / 札 / 刷
 en: Every morning, Ao-Oni greets the refrigerator before opening its door.
-note: 「挨拶」の「拶」は、せまる・近づく意味。「殺」とは形も意味もちがう。
+note: 「挨拶」の「拶」は、せまる・近づく意味。形の似た「擦（こする）」とまちがえやすい。

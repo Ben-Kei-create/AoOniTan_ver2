@@ -3,10 +3,10 @@
 id: p2-yomi-01
 kind: yomi
 kanji: 懐
-q: {青|あお}オニは{冷凍|れいとう}ギョーザを{見|み}ると、なぜか[[懐かしい]]{顔|かお}をする。
+q: {青|あお}オニは{冷凍|れいとう}ギョーザを{見|み}ると、なぜか[[懐かしい]]{気持|きも}ちになる。
 a: なつかしい
 c: なつかしい / ふところしい / いとおしい / うらめしい
-en: Whenever Ao-Oni sees frozen gyoza, he gets a strangely nostalgic look.
+en: Whenever Ao-Oni sees frozen gyoza, a strange wave of nostalgia sets in.
 note: 「懐」は「ふところ」とも読む。音読みは「カイ」（懐古・懐中）。
 
 id: p2-yomi-02
@@ -32,9 +32,9 @@ kind: yomi
 kanji: 堪
 q: {校長|こうちょう}は{三分間|さんぷんかん}、{窓|まど}の{外|そと}の{雲|くも}を[[堪能]]した。{会議中|かいぎちゅう}に。
 a: たんのう
-c: たんのう / かんのう / じんのう / たいのう
+c: たんのう / たんどう / じんのう / たいのう
 en: The principal spent three full minutes savoring the clouds outside the window. During a meeting.
-note: 「堪能」は十分に満足すること。「堪」の音読みは「カン」だが、この熟語は「たんのう」と読む。
+note: 「堪能（たんのう）」は十分に満足すること。「堪」の音読みは「カン」で、「堪能」は「カンノウ」とも読むが、満足する意味ではふつう「たんのう」と読む。
 
 id: p2-yomi-05
 kind: yomi
@@ -51,7 +51,7 @@ kanji: 閑
 q: {平日|へいじつ}の{遊園地|ゆうえんち}は[[閑散]]としていて、{観覧車|かんらんしゃ}が{自分|じぶん}のためだけに{回|まわ}っていた。
 a: かんさん
 c: かんさん / かんぜん / げんさん / もんさん
-en: The amusement park on a weekday was deserted; the Ferris wheel was turning just for itself.
+en: The amusement park on a weekday was deserted; the Ferris wheel was turning just for me.
 note: 「閑散」はひっそりしているようす。（閑静・農閑期）
 
 id: p2-yomi-07
@@ -60,7 +60,7 @@ kanji: 偽
 q: {青|あお}オニは{年齢|ねんれい}を[[偽って]]、{子|こ}ども{料金|りょうきん}でプールに{入|はい}ろうとした。
 a: いつわって
 c: いつわって / にせって / きどって / よそおって
-en: Ao-Oni lied about his age to get into the pool at the children's rate.
+en: Ao-Oni lied about Ao-Oni's age to get into the pool at the children's rate.
 note: 「偽る」はうそをつくこと。「にせ」とも読む（偽物）。音読みは「ギ」（偽造）。
 
 id: p2-yomi-08
@@ -114,7 +114,7 @@ kanji: 頑
 q: うちのWi-Fiは[[ガンコ]]で、{雨|あめ}の{日|ひ}は{絶対|ぜったい}につながらない。
 a: 頑固
 c: 頑固 / 岩固 / 頑個 / 眼固
-en: Our Wi-Fi is stubborn. On rainy days, it refuses to connect. On principle.
+en: Our Wi-Fi is stubborn. On rainy days, it refuses to connect.
 note: 「頑」はかたくなな意味（頑強・頑丈）。
 
 id: p2-kaki-06
@@ -168,7 +168,7 @@ kanji: 恭
 q: {執事|しつじ}は[[ウヤウヤシク]]{頭|あたま}を{下|さ}げ、{主人|しゅじん}の{金魚|きんぎょ}にあいさつした。
 a: 恭しく
 c: 恭しく / 恭やしく / 恭うやしく / 恭く
-en: The butler bowed with great reverence and greeted his master's goldfish.
+en: The butler bowed with great reverence and greeted the master's goldfish.
 note: 「恭しい」はていねいで礼儀正しいようす。音読みは「キョウ」（恭順）。
 
 id: p2-doukun-01
@@ -204,7 +204,7 @@ kanji: 謙
 q: {優勝|ゆうしょう}したのに[[ケン]]{遜|そん}しすぎて、{表彰台|ひょうしょうだい}の{下|した}に{立|た}った。
 a: 謙
 c: 献 / 謙 / 顕 / 懸
-en: Despite winning, he was so modest that he stood underneath the podium.
+en: Despite winning, the champion was so modest as to stand underneath the podium.
 note: 「謙遜」はへりくだること。
 
 id: p2-jukugo-01
@@ -285,7 +285,7 @@ kanji: 謹
 q: {執事|しつじ}は[[□厳実直]]だが、{金魚|きんぎょ}の{前|まえ}でだけ{笑|わら}う。
 a: 謹
 c: 謹 / 勤 / 近 / 均
-en: The butler is upright and austere—except in front of the goldfish, where he smiles.
+en: The butler is upright and austere—except in front of the goldfish, where a smile appears.
 note: 「謹厳実直」は、まじめで正直なこと。
 
 id: p2-taigi-01
@@ -344,8 +344,8 @@ kind: onkun
 kanji: 嫌
 q: {青|あお}オニのピーマンへの[[嫌悪]]は{深|ふか}く、{皿|さら}の{上|うえ}のピーマンと{目|め}を{合|あ}わせることさえ[[嫌う]]。
 a: けんお・きらう
-c: けんお・きらう / げんお・きらう / けんあく・きらう / けんお・いとう
-en: Ao-Oni's loathing of green peppers runs deep; he refuses even to make eye contact with one on his plate.
+c: けんお・きらう / げんお・きらう / けんあく・きらう / けんお・いやう
+en: Ao-Oni's loathing of green peppers runs deep; Ao-Oni refuses even to make eye contact with one on the plate.
 note: 「嫌」の音読みは「ケン」（嫌悪）と「ゲン」（機嫌）、訓読みは「きらう」「いや」。
 
 id: p2-goji-01
@@ -365,7 +365,7 @@ q: {校長|こうちょう}は{朝礼|ちょうれい}でのラップが{原因|
 wrong: 真
 a: 慎
 c: 慎 / 心 / 身 / 新
-en: The principal was confined to his home as punishment for his morning-assembly rap.
+en: The principal was ordered to stay home as punishment for that morning-assembly rap.
 note: 行いをつつしむのは「謹慎」。「慎」は「つつしむ」と読む。
 
 id: p2-goji-03

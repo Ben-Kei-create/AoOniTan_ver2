@@ -16,7 +16,7 @@ given: 曖昧
 relation: 反対
 q: {兄|あに}の{返事|へんじ}はいつも{曖昧|あいまい}だが、{夕飯|ゆうはん}のおかわりを{頼|たの}む{時|とき}だけは{発音|はつおん}まで[[□□]]だ。
 a: 明瞭
-c: 明瞭 / 漠然 / 模糊 / 不明
+c: 明瞭 / 漠然 / 微妙 / 不明
 en: My brother's answers are always vague, except when he asks for seconds at dinner; then even his pronunciation is crystal clear.
 note: 「曖昧（はっきりしない）」の反対は「明瞭（はっきりしている）」。「曖」は「アイ」。
 
@@ -53,7 +53,7 @@ kanji: 萎
 q: {青|あお}オニは{金魚|きんぎょ}に{三回|さんかい}{続|つづ}けて{目|め}をそらされ、すっかり{気持|きも}ちが[[ナエタ]]。
 a: 萎えた
 c: 萎えた / 萎た / 萎なえた / 萎えった
-en: After the goldfish looked away from him three times in a row, Ao-Oni lost all his spirit.
+en: After being snubbed by the goldfish three times in a row, Ao-Oni felt utterly deflated.
 note: 「萎える」は気力がなくなること。音読みは「イ」（萎縮）。
 
 id: g2-b01-007
@@ -89,7 +89,7 @@ kanji: 唄
 q: {青|あお}オニの[[子守唄]]は{声量|せいりょう}がありすぎて、{歌|うた}い{終|お}わるころには{近所|きんじょ}{中|じゅう}が{目|め}を{覚|さ}ましている。
 a: こもりうた
 c: こもりうた / こもりばい / こまもりうた / しもりうた
-en: Ao-Oni's lullaby is so powerful that by the time he finishes, the entire neighborhood is wide awake.
+en: Ao-Oni's lullaby is so powerful that by the time the song ends, the entire neighborhood is wide awake.
 note: 「唄」は訓読みの「うた」（小唄・長唄）。
 
 id: g2-b01-011
@@ -125,7 +125,7 @@ kanji: 旺
 q: {青|あお}オニは{今朝|けさ}も{食欲|しょくよく}[[オウセイ]]で、おにぎりを{十二個|じゅうにこ}{一列|いちれつ}に{並|なら}べ、{端|はし}から{順|じゅん}に{食|た}べている。
 a: 旺盛
 c: 旺盛 / 王盛 / 旺成 / 往盛
-en: Ao-Oni's appetite is as hearty as ever this morning: he has lined up twelve rice balls and is eating them in order from one end.
+en: Ao-Oni's appetite is as hearty as ever this morning: twelve rice balls stand in a neat row, and Ao-Oni is eating them in order from one end.
 note: 「旺盛」は活力や意欲がさかんなこと。「旺」は日へん。
 
 id: g2-b01-015
@@ -144,7 +144,7 @@ kind: yomi
 kanji: 俺
 q: カラスは{電柱|でんちゅう}のてっぺんから、「ここは[[俺]]の{席|せき}だ」と{言|い}いたげな{顔|かお}で{町|まち}を{見下|みお}ろしている。
 a: おれ
-c: おれ / われ / えん / おのれ
+c: おれ / われ / わし / おのれ
 en: From the top of the utility pole, the crow surveys the town with a look that says, "This seat is mine."
 note: 「俺」は訓読みの「おれ」だけ。くだけた場面で使う自分の呼び方。
 
@@ -272,7 +272,7 @@ kind: yomi
 kanji: 鎌
 q: {母|はは}が「{冷蔵庫|れいぞうこ}のプリン、おいしかった？」と[[鎌]]をかけると、{父|ちち}は{一秒|いちびょう}で{白状|はくじょう}した。
 a: かま
-c: かま / れん / かね / くわ
+c: かま / かさ / かね / くわ
 en: When Mom fished for the truth with "Was the pudding in the fridge tasty?", Dad confessed within a second.
 note: 「鎌をかける」は、それとなく聞いて本当のことを言わせること。「鎌」は訓読みの「かま」だけ。
 
@@ -301,7 +301,7 @@ kanji: 毀
 q: {青|あお}オニが{描|か}いたカエルの{肖像画|しょうぞうが}は、{町内会|ちょうないかい}で[[□□褒貶]]{相半|あいなか}ばする{問題作|もんだいさく}となった。
 a: 毀誉
 c: 毀誉 / 帰誉 / 棄誉 / 毀予
-en: Ao-Oni's portrait of a frog became the neighborhood association's most divisive work, drawing praise and censure in equal measure.
+en: Ao-Oni's portrait of a frog became a hotly debated work at the neighborhood association, drawing praise and censure in equal measure.
 note: 「毀誉褒貶」は、ほめたりけなしたりすること。世間のさまざまな評価。「毀」は「キ」（毀損）、「毀誉」は、けなすこととほめること。
 
 id: g2-b01-034
@@ -373,7 +373,7 @@ kanji: 詣
 q: {青|あお}オニは{合格|ごうかく}{祈願|きがん}のため、{毎朝|まいあさ}{近所|きんじょ}の{神社|じんじゃ}に[[モウデル]]。{受験|じゅけん}の{予定|よてい}は{特|とく}にない。
 a: 詣でる
 c: 詣でる / 詣る / 詣うでる / 詣ずる
-en: Ao-Oni visits the local shrine every morning to pray for success in his exams. He has no exams scheduled.
+en: Ao-Oni visits the local shrine every morning to pray for exam success. No exams are scheduled.
 note: 「詣でる」は神社や寺にお参りすること。音読みは「ケイ」（参詣）。
 
 id: g2-b01-042
@@ -383,7 +383,7 @@ q: {弟|おとうと}の「{金魚|きんぎょ}が{夜中|よなか}に{宿題|
 a: 無稽
 c: 無稽 / 無計 / 夢稽 / 無径
 en: My brother's excuse, "the goldfish ate my homework in the night," is the very definition of preposterous.
-note: 「荒唐無稽」は、言うことにでたらめで根拠がないこと。「無稽」は、よりどころがないこと。「稽」は「ケイ」（稽古・滑稽）。
+note: 「荒唐無稽」は、言うことや考えがでたらめで、根拠がないこと。「無稽」は、よりどころがないこと。「稽」は「ケイ」（稽古・滑稽）。
 
 id: g2-b01-043
 kind: doukun
@@ -399,7 +399,7 @@ kind: kaki
 kanji: 桁
 q: {金魚|きんぎょ}の{一|いっ}か{月|げつ}のエサ{代|だい}は、なぜか{父|ちち}のお{小遣|こづか}いより{一|ひと}[[ケタ]]{多|おお}い。
 a: 桁
-c: 桁 / 析 / 柄 / 杭
+c: 桁 / 析 / 柄 / 術
 en: For reasons unknown, the goldfish's monthly food budget is a whole digit larger than Dad's allowance.
 note: 「桁」は訓読みの「けた」だけ。形の似た「析（分析）」に注意。
 
@@ -426,7 +426,7 @@ kind: kaki
 kanji: 虎
 q: カラスは{青|あお}オニの{肩|かた}にとまり、[[トラ]]の{威|い}を{借|か}る{狐|きつね}のように{胸|むね}を{張|は}っている。
 a: 虎
-c: 虎 / 虐 / 慮 / 処
+c: 虎 / 虐 / 慮 / 虚
 en: Perched on Ao-Oni's shoulder, the crow puffs out its chest like the fox that borrowed the tiger's might.
 note: 「虎の威を借る狐」は、強い者の力をたのんでいばる者のたとえ。音読みは「コ」（猛虎）。
 
@@ -437,7 +437,7 @@ q: {青|あお}オニは{裁判|さいばん}ドラマの{見|み}すぎで、{�
 a: きんこ
 c: きんこ / きんご / きんこう / きんけい
 en: Having watched too many courtroom dramas, Ao-Oni shouts "Three minutes' confinement!" whenever my little brother sneaks a bite.
-note: 「錮」の音読みは「コ」。常用漢字表に訓読みはない。「禁錮」は閉じこめておく刑罰の名前。
+note: 「錮」の音読みは「コ」。常用漢字表に訓読みはない。「禁錮」は閉じこめておく刑罰の名前（2025年に懲役とともに「拘禁刑」にまとめられた）。
 
 id: g2-b01-049
 kind: yomi

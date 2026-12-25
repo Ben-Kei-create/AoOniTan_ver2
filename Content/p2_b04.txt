@@ -68,8 +68,8 @@ kind: yomi
 kanji: 坪
 q: {青|あお}オニの{部屋|へや}はたった{三|さん}[[坪]]だが、ツノ{専用|せんよう}の{棚|たな}がある。
 a: つぼ
-c: つぼ / へい / ちょう / つか
-en: Ao-Oni's room is a mere three tsubo, yet it has a shelf devoted entirely to his horns.
+c: つぼ / ちょう / つか / たん
+en: Ao-Oni's room is a mere three tsubo, yet it has a shelf devoted entirely to those horns.
 note: 「坪」は土地や建物の広さの単位で、約3.3平方メートル（建坪）。
 
 id: p2-b04-009
@@ -111,11 +111,11 @@ note: 「亭主関白」は、家の中で夫がいばっていること。「�
 id: p2-b04-013
 kind: yomi
 kanji: 貞
-q: {弟|おとうと}は{目玉焼|めだまや}きの{黄身|きみ}が{割|わ}れただけで、{半日|はんにち}[[不貞腐れて]]いた。
-a: ふてくされて
-c: ふてくされて / ふていくされて / ぶていくされて / ふじょうくされて
-en: My brother sulked for half a day simply because the yolk of his fried egg broke.
-note: 「不貞腐れる」は不満で投げやりな態度をとること。「貞」の音読みはふつう「テイ」（貞節・貞淑）。
+q: {弟|おとうと}が「{王妃|おうひ}」と{呼|よ}ぶ{金魚|きんぎょ}は、エサの{時間|じかん}も[[貞淑]]に{列|れつ}の{最後|さいご}で{待|ま}っている。
+a: ていしゅく
+c: ていしゅく / ていじゅく / ていそく / てんしゅく
+en: The goldfish my brother calls "Her Majesty" waits demurely at the back of the line, even at feeding time.
+note: 「貞淑」は女性がしとやかで、みさおがかたいこと。「貞」の音読みは「テイ」（貞節・不貞）。
 
 id: p2-b04-014
 kind: yomi
@@ -159,7 +159,7 @@ kanji: 迭
 q: カエルの{合唱団|がっしょうだん}で、{拍子|ひょうし}をまちがえてばかりの{指揮者|しきしゃ}が[[コウテツ]]された。
 a: 更迭
 c: 更迭 / 更鉄 / 交迭 / 更送
-en: The conductor of the frog choir, who kept getting the beat wrong, was relieved of his post.
+en: The conductor of the frog choir, who kept getting the beat wrong, was removed from the podium.
 note: 「更迭」はある役目の人を別の人に替えること。
 
 id: p2-b04-019
@@ -179,7 +179,7 @@ relation: 反対
 q: {校長先生|こうちょうせんせい}が{校庭|こうてい}に{設置|せっち}した{自分|じぶん}の{銅像|どうぞう}は、{翌朝|よくあさ}には[[□□]]されていた。
 a: 撤去
 c: 撤去 / 撤退 / 建立 / 保存
-en: The statue of himself that the principal installed in the schoolyard had been removed by the next morning.
+en: The principal installed a statue of the principal in the schoolyard; by the next morning, it had been removed.
 note: 「設置（備えつける）」の反対は「撤去（取り去る）」。
 
 id: p2-b04-021
@@ -197,7 +197,7 @@ kanji: 搭
 q: {青|あお}オニが{飛行機|ひこうき}に[[搭乗]]すると、ツノだけ{手荷物|てにもつ}{扱|あつか}いになった。
 a: ア
 c: ア / イ / ウ / エ / オ
-en: When Ao-Oni boarded the plane, his horns alone were classified as carry-on luggage.
+en: When Ao-Oni boarded the plane, Ao-Oni's horns alone were classified as carry-on luggage.
 note: 「搭（のる）」も「乗（のる）」も、同じような意味の字。
 
 id: p2-b04-023
@@ -224,7 +224,7 @@ kanji: 謄
 q: {青|あお}オニが{役所|やくしょ}で{戸籍|こせき}[[謄本]]をたのむと、{窓口|まどぐち}の{人|ひと}が{三秒|さんびょう}{固|かた}まった。
 a: とうほん
 c: とうほん / ようほん / しょうほん / とうぼん
-en: When Ao-Oni requested a copy of his family register at the city office, the clerk froze for three seconds.
+en: When Ao-Oni requested a certified copy of the family register at the city office, the clerk froze for three seconds.
 note: 「謄本」は原本の内容をすべて写した文書。一部だけ写したものは「抄本（しょうほん）」。
 
 id: p2-b04-026
@@ -232,7 +232,7 @@ kind: doukun
 kanji: 騰
 q: {卵|たまご}の{値段|ねだん}が{高|こう}[[トウ]]して、{祖母|そぼ}はニワトリを{飼|か}うかどうか{家族会議|かぞくかいぎ}を{開|ひら}いた。
 a: 騰
-c: 騰 / 謄 / 藤 / 踏
+c: 騰 / 謄 / 藤 / 闘
 en: When egg prices soared, Grandma called a family meeting to discuss getting a chicken.
 note: 「高騰」は値段が大きく上がること。（沸騰・暴騰）
 
@@ -317,7 +317,7 @@ kanji: 寧
 q: {青|あお}オニはカラスに{道|みち}を{聞|き}かれ、{地図|ちず}まで{描|か}いて[[テイネイ]]に{説明|せつめい}した。
 a: 丁寧
 c: 丁寧 / 丁念 / 低寧 / 丁粘
-en: When a crow asked Ao-Oni for directions, he explained the way most courteously, even drawing a map.
+en: Asked for directions by a crow, Ao-Oni explained the way most courteously, even drawing a map.
 note: 「丁寧」は細かいところまで気を配ること。「寧」の音読みは「ネイ」（安寧）。
 
 id: p2-b04-036
@@ -419,17 +419,17 @@ kind: kaki
 kanji: 鉢
 q: {祖父|そふ}は{盆栽|ぼんさい}の[[ハチ]]に、{一|ひと}つずつ{名字|みょうじ}をつけている。
 a: 鉢
-c: 鉢 / 蜂 / 鈴 / 鉄
+c: 鉢 / 鈴 / 鉄 / 銘
 en: Grandpa has given each of his bonsai pots its own family name.
 note: 「鉢」は皿より深い器や、植木を入れる器（植木鉢）。音読みは「ハチ・ハツ」（衣鉢）。
 
 id: p2-b04-047
 kind: kaki
 kanji: 閥
-q: {池|いけ}のカエルたちは、{鳴|な}き{声|ごえ}が「ゲロ」か「ケロ」かで{二|ふた}つの[[ハバツ]]に{分|わ}かれている。
+q: {池|いけ}のカエルたちは、{鳴|な}き{声|ごえ}が「ケロ」か「ゲコ」かで{二|ふた}つの[[ハバツ]]に{分|わ}かれている。
 a: 派閥
 c: 派閥 / 派罰 / 波閥 / 派伐
-en: The frogs of the pond are split into two factions over whether one croaks "gero" or "kero."
+en: The frogs of the pond are split into two factions over whether one croaks "kero" or "geko."
 note: 「派閥」は利害で結びついた仲間の集まり。（財閥・学閥）
 
 id: p2-b04-048
@@ -438,7 +438,7 @@ kanji: 煩
 q: {青|あお}オニは、{毎朝|まいあさ}ツノを{磨|みが}くのが{少|すこ}し[[ワズラワシイ]]らしい。
 a: 煩わしい
 c: 煩わしい / 煩らわしい / 煩しい / 煩ずらわしい
-en: Ao-Oni apparently finds polishing his horns every morning a bit of a bother.
+en: Ao-Oni apparently finds polishing those horns every morning a bit of a bother.
 note: 「煩わしい」はめんどうで気が重いこと。音読みは「ハン・ボン」（煩雑・煩悩）。
 
 id: p2-b04-049
@@ -446,7 +446,7 @@ kind: yomi
 kanji: 頒
 q: {兄|あに}は{寝言|ねごと}を{書|か}き{留|と}めた{冊子|さっし}を、{文化祭|ぶんかさい}で[[頒布]]した。
 a: はんぷ
-c: はんぷ / ぶんぷ / はんふ / ふんぷ
+c: はんぷ / ぶんぷ / はんふ / ばんぷ
 en: At the school festival, my brother distributed a booklet transcribing his own sleep talk.
 note: 「頒布」は広く配ること。「頒」の音読みは「ハン」で、常用漢字表に訓読みはない。
 
@@ -474,7 +474,7 @@ kanji: 扉
 q: {青|あお}オニは{新|あたら}しい{家|いえ}の[[扉]]を、ツノが{通|とお}る{高|たか}さに{作|つく}り{直|なお}した。
 a: とびら
 c: とびら / ふすま / ほこら / かまち
-en: Ao-Oni rebuilt the door of his new house to a height that would admit his horns.
+en: Ao-Oni rebuilt the door of the new house to a height that would admit those horns.
 note: 「扉」の音読みは「ヒ」（門扉・開扉）。
 
 id: p2-b04-053

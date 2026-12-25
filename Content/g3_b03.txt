@@ -15,7 +15,7 @@ kind: yomi
 kanji: 辛
 q: {青|あお}オニは[[辛うじて]]{終電|しゅうでん}に{間|ま}に{合|あ}ったが、{乗|の}ったのは{反対方向|はんたいほうこう}の{電車|でんしゃ}だった。
 a: かろうじて
-c: かろうじて / からうじて / つらうじて / しんうじて
+c: かろうじて / からじて / つらうじて / しんうじて
 en: Ao-Oni barely made the last train. It was, regrettably, going the other way.
 note: 「辛うじて」は、やっとのことで・ぎりぎりで、という意味。「辛」は「からい・つらい」とも読む。音読みは「シン」（辛抱）。
 
@@ -117,7 +117,7 @@ kanji: 牲
 q: {校長先生|こうちょうせんせい}は{自分|じぶん}の{昼寝|ひるね}を[[ギセイ]]にして、カエルの{合唱|がっしょう}の{指揮|しき}を{練習|れんしゅう}している。
 a: 犠牲
 c: 犠牲 / 犠性 / 儀牲 / 義牲
-en: The principal has sacrificed his afternoon nap to practice conducting the frog choir.
+en: The principal has sacrificed the afternoon nap to practice conducting the frog choir.
 note: 「犠牲」は、目的のために大切なものをささげること。「牲」は「性」と形が似ているので注意。
 
 id: g3-b03-014
@@ -181,7 +181,7 @@ q: {青|あお}オニは{一日|いちにち}に{必要|ひつよう}なビタ�
 wrong: 接
 a: 摂
 c: 摂 / 設 / 節 / 説
-en: Ao-Oni is attempting to obtain his entire daily vitamin intake from pickled cucumbers.
+en: Ao-Oni is attempting to obtain an entire day's vitamins from pickled cucumbers alone.
 note: 体にとりいれるのは「摂取」。「接」はふれる・つなぐ（接続）。
 
 id: g3-b03-021
@@ -235,7 +235,7 @@ kind: yomi
 kanji: 礎
 q: {祖父|そふ}は「{平和|へいわ}の[[礎]]は{昼寝|ひるね}だ」と{言|い}って、{今日|きょう}も{二時|にじ}から{寝|ね}ている。
 a: いしずえ
-c: いしずえ / もとい / はしら / いしぶみ
+c: いしずえ / いわお / はしら / いしぶみ
 en: "The cornerstone of peace is the afternoon nap," says Grandpa, asleep again since two.
 note: 「礎」は建物の土台の石、また、ものごとの土台。音読みは「ソ」（基礎・定礎）。
 
@@ -272,7 +272,7 @@ kind: yomi
 kanji: 葬
 q: {兄|あに}は{中学生|ちゅうがくせい}のころに{書|か}いた{自作|じさく}の{詩|し}を、{庭|にわ}の{奥|おく}に{深|ふか}く[[葬った]]。
 a: ほうむった
-c: ほうむった / とむらった / かくまった / うずくまった
+c: ほうむった / うずめた / かくまった / うずくまった
 en: My brother buried the poems he wrote in middle school deep at the back of the garden.
 note: 「葬る」は、うめて人目にふれないようにすること（闇に葬る）。音読みは「ソウ」（葬儀・埋葬）。
 
@@ -291,7 +291,7 @@ kanji: 憎
 q: {青|あお}オニは{毎朝|まいあさ}{遅刻|ちこく}するが、{一人|ひとり}ずつ{丁寧|ていねい}に{頭|あたま}を{下|さ}げるので、どうにも[[憎めない]]。
 a: にくめない
 c: にくめない / うらめない / とがめない / せめられない
-en: Ao-Oni is late every morning, but he bows politely to each of us in turn, so somehow one cannot hold it against him.
+en: Ao-Oni is late every morning, but bows politely to each of us in turn, so somehow one cannot hold it against Ao-Oni.
 note: 「憎めない」は、欠点があってもきらいになれないこと。「憎」の音読みは「ゾウ」（憎悪）。
 
 id: g3-b03-033
@@ -354,7 +354,7 @@ kanji: 滞
 q: {青|あお}オニは{夏休|なつやす}み、{家|いえ}から{歩|ある}いて{一分|いっぷん}の{公園|こうえん}に{三泊|さんぱく}[[滞在]]した。
 a: ア
 c: ア / イ / ウ / エ / オ
-en: Over the summer break, Ao-Oni stayed three nights at the park one minute's walk from his house.
+en: Over the summer break, Ao-Oni stayed three nights at the park one minute's walk from home.
 note: 「滞（とどまる）」と「在（いる）」で、同じような意味の字を重ねた熟語。「滞」の訓読みは「とどこおる」。
 
 id: g3-b03-040
@@ -390,7 +390,7 @@ kanji: 託
 q: {青|あお}オニは{旅行中|りょこうちゅう}、{金魚|きんぎょ}の{世話|せわ}を{近所|きんじょ}のカラスに{委|い}[[タク]]した。
 a: 託
 c: 託 / 宅 / 卓 / 択 / 拓
-en: While traveling, Ao-Oni entrusted the care of his goldfish to a neighborhood crow.
+en: While traveling, Ao-Oni entrusted the care of the goldfish to a neighborhood crow.
 note: 「委託」は、人にまかせてたのむこと。「託」は、あずける・まかせる意味（託す・信託）。
 
 id: g3-b03-044
@@ -435,7 +435,7 @@ kanji: 壇
 q: {校長先生|こうちょうせんせい}は[[壇上]]で{話|はなし}を{始|はじ}める{前|まえ}に、かならずカエルの{鳴|な}きまねを{一回|いっかい}する。
 a: だんじょう
 c: だんじょう / たんじょう / だんうえ / でんじょう
-en: Before beginning his speech at the podium, the principal always does one frog impression.
+en: Before beginning a speech at the podium, the principal always does one frog impression.
 note: 「壇上」は、演壇や教壇などの台の上。「壇」は「ダン」「タン」と読む（花壇・土壇場）。
 
 id: g3-b03-049

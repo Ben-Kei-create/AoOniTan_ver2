@@ -254,7 +254,7 @@ kind: yomi
 kanji: 慈
 q: {祖母|そぼ}は{庭|にわ}の{雑草|ざっそう}まで[[慈しんで]]いて、{勝手|かって}に{抜|ぬ}くと{本気|ほんき}で{怒|おこ}る。
 a: いつくしんで
-c: いつくしんで / なつかしんで / いとおしんで / おしんで
+c: いつくしんで / なつかしんで / たのしんで / おしんで
 en: Grandma cherishes even the weeds in the garden; pull one without asking and she is genuinely upset.
 note: 「慈しむ」は、かわいがって大切にすること。音読みは「ジ」（慈愛・慈悲）。
 
@@ -301,8 +301,8 @@ kind: yomi
 kanji: 邪
 q: {青|あお}オニは[[風邪]]をひくと、ツノにまでマスクをかける。
 a: かぜ
-c: かぜ / ふうじゃ / ふうき / かざ
-en: When Ao-Oni catches a cold, he puts a mask on his horn as well.
+c: かぜ / かじゃ / ふうき / かざ
+en: When Ao-Oni catches a cold, even the horn gets a mask.
 note: 「風邪」は特別な読み方（熟字訓）。「邪」の音読みは「ジャ」（邪魔・無邪気）。
 
 id: g3-b02-034
@@ -317,7 +317,7 @@ note: 「殊」の部首は左の「歹（がつへん・かばねへん）」�
 id: g3-b02-035
 kind: jukugo
 kanji: 寿
-q: {祖父|そふ}は[[長寿]]の{秘訣|ひけつ}を{聞|き}かれると、{毎回|まいかい}ちがう{答|こた}えを{言|い}う。
+q: {祖父|そふ}は[[長寿]]の{秘|ひ}けつを{聞|き}かれると、{毎回|まいかい}ちがう{答|こた}えを{言|い}う。
 a: ウ
 c: ア / イ / ウ / エ / オ
 en: Whenever Grandpa is asked the secret to his long life, he gives a different answer.
@@ -457,7 +457,7 @@ kanji: 譲
 q: {青|あお}オニは{電車|でんしゃ}でカエルに{席|せき}を[[ユズッタ]]。カエルはその{席|せき}の{上|うえ}で{正座|せいざ}した。
 a: 譲った
 c: 譲った / 譲ずった / 譲た / 譲るった
-en: On the train, Ao-Oni gave up his seat to a frog. The frog sat upon it in formal kneeling posture.
+en: On the train, Ao-Oni gave up a seat to a frog. The frog sat upon it in formal kneeling posture.
 note: 「譲る」。音読みは「ジョウ」（譲歩・謙譲）。
 
 id: g3-b02-051
@@ -475,5 +475,5 @@ kanji: 辱
 q: {先週|せんしゅう}ジャンケンで{弟|おとうと}に{負|ま}けた{青|あお}オニは、{今日|きょう}こそ[[雪辱]]を{果|は}たすと{誓|ちか}った。
 a: エ
 c: ア / イ / ウ / エ / オ
-en: Having lost to my little brother at rock-paper-scissors last week, Ao-Oni vowed to avenge himself today.
+en: Having lost to my little brother at rock-paper-scissors last week, Ao-Oni vowed to settle the score today.
 note: 「雪辱」は「辱（はじ）を雪（すす）ぐ」で、下の字が上の字の目的語になっている。

@@ -6,7 +6,7 @@ kanji: 礁
 q: {青|あお}オニの{乗|の}ったアヒルボートは、{池|いけ}の{真|ま}ん{中|なか}で{亀|かめ}の{背中|せなか}に[[ザショウ]]した。
 a: 座礁
 c: 座礁 / 座焦 / 座床 / 座硝
-en: Ao-Oni's swan-shaped pedal boat ran aground on a turtle's back in the middle of the pond.
+en: Ao-Oni's duck-shaped pedal boat ran aground on a turtle's back in the middle of the pond.
 note: 「座礁」は船が岩などに乗り上げること。「礁」は海の中の岩（岩礁・サンゴ礁）。
 
 id: p2-b03-002
@@ -42,7 +42,7 @@ kind: yomi
 kanji: 醸
 q: {校長|こうちょう}は{朝礼|ちょうれい}で、なぜか{南国|なんごく}の{雰囲気|ふんいき}を[[醸し出して]]いた。
 a: かもしだして
-c: かもしだして / じょうしだして / かましだして / ころしだして
+c: かもしだして / じょうしだして / かましだして / かもじだして
 en: At morning assembly, the principal was somehow exuding a tropical-island air.
 note: 「醸し出す」はある気分や感じを自然につくり出すこと。音読みは「ジョウ」（醸造）。
 
@@ -89,7 +89,7 @@ q: {校長|こうちょう}は{青|あお}オニに、{運動会|うんどうか
 a: 打診
 c: 打診 / 打信 / 打審 / 打振
 en: The principal sounded out Ao-Oni about playing the giant ball at Sports Day.
-note: 「打診」は相手の考えをそれとなく確かめること。「診」は「みる」とも読む（診察）。
+note: 「打診」は相手の考えをそれとなく確かめること。「診」の音読みは「シン」（診察）、訓読みは「みる」。
 
 id: p2-b03-011
 kind: yomi
@@ -157,10 +157,10 @@ note: 「崇拝」は心からあがめうやまうこと。「崇」は「ス�
 id: p2-b03-018
 kind: okuri
 kanji: 据
-q: {青|あお}オニは{肝|きも}が[[スワッテ]]いて、{健康診断|けんこうしんだん}の{注射|ちゅうしゃ}でも{鼻歌|はなうた}を{歌|うた}う。
+q: {青|あお}オニは{肝|きも}が[[スワッテ]]いて、{予防接種|よぼうせっしゅ}の{注射|ちゅうしゃ}でも{鼻歌|はなうた}を{歌|うた}う。
 a: 据わって
 c: 据わって / 据って / 据すわって / 据わわって
-en: Ao-Oni has nerves of steel; he hums a tune even during his checkup injection.
+en: Ao-Oni has nerves of steel, humming a tune even while getting a vaccination.
 note: 「肝が据わる」は落ち着いていて物事に動じないこと。「据える」も同じ字。
 
 id: p2-b03-019
@@ -184,10 +184,10 @@ note: 「一斉」はみんながそろって同時にすること。「斉」�
 id: p2-b03-021
 kind: yomi
 kanji: 逝
-q: {町内|ちょうない}の{回覧板|かいらんばん}は、{祖父|そふ}の{金魚|きんぎょ}の[[逝去]]を{格調高|かくちょうたか}く{伝|つた}えた。
+q: {祖父|そふ}は{時代劇|じだいげき}の{殿様|とのさま}が[[逝去]]する{場面|ばめん}で、{毎回|まいかい}{初|はじ}めて{見|み}たように{泣|な}く。
 a: せいきょ
 c: せいきょ / せっきょ / しきょ / せいこ
-en: The neighborhood bulletin announced the passing of Grandpa's goldfish in most dignified terms.
+en: Grandpa weeps at the lord's passing in his favorite period drama every single time, as if seeing it for the first time.
 note: 「逝去」は人が亡くなることをうやまっていう言葉。「逝」は「ゆく」とも読む。
 
 id: p2-b03-022
@@ -287,7 +287,7 @@ kanji: 繊
 q: {青|あお}オニは{見|み}た{目|め}に{反|はん}して[[繊細]]で、{目覚|めざ}まし{時計|どけい}の{音|おと}に{泣|な}く。
 a: せんさい
 c: せんさい / せんざい / ざんさい / けんさい
-en: Despite his looks, Ao-Oni is delicate; the sound of an alarm clock moves him to tears.
+en: Ao-Oni looks fearsome but is delicate, moved to tears by the mere sound of an alarm clock.
 note: 「繊細」は感じ方がこまやかなこと。「繊」は細い意味（繊維）。
 
 id: p2-b03-033
@@ -388,7 +388,7 @@ kanji: 喪
 q: {兄|あに}はゲームのデータが{消|き}えて、{完全|かんぜん}に{自信|じしん}を[[喪失]]した。
 a: ア
 c: ア / イ / ウ / エ / オ
-en: When his game data vanished, my brother lost all confidence completely.
+en: When his game data vanished, my brother lost every last shred of confidence.
 note: 「喪（うしなう）」も「失（うしなう）」も似た意味の字。
 
 id: p2-b03-044
@@ -535,9 +535,9 @@ kind: yoji
 kanji: 衷
 q: {祖母|そぼ}の{正月料理|しょうがつりょうり}は[[和洋折□]]で、おせちの{真|ま}ん{中|なか}にピザがある。
 a: 衷
-c: 衷 / 中 / 忠 / 仲
+c: 衷 / 忠 / 仲 / 宙
 en: Grandma's New Year's feast is a fusion of Japanese and Western cuisine: there is a pizza in the middle of the osechi.
-note: 「和洋折衷」は、日本風と西洋風をほどよく取り合わせること。
+note: 「和洋折衷」は、日本風と西洋風をほどよく取り合わせること。「衷」はまごころ・なかの意味（衷心・苦衷）。
 
 id: p2-b03-060
 kind: okuri

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-24T16:44:09Z",
+ "generatedAt": "2026-12-25T04:19:23Z",
  "questions": [
   {
    "id": "g3-yomi-01",
@@ -31,10 +31,10 @@
    "choices": [
     "よんだ",
     "えいだ",
-    "うたった",
+    "えんだ",
     "ながめた"
    ],
-   "en": "At the morning assembly, the principal composed a tanka about his own socks. It was quite moving.",
+   "en": "At the morning assembly, the principal composed a tanka about their own socks. It was quite moving.",
    "note": "「詠む」は詩や歌をつくること。音読みは「エイ」（詠嘆・朗詠）。",
    "wrong": null,
    "verified": false,
@@ -46,7 +46,7 @@
    "id": "g3-yomi-03",
    "grade": "3",
    "kind": "yomi",
-   "prompt": "{冷蔵庫|れいぞうこ}のプリンは、{自分|じぶん}だけよく{冷|ひ}えていることに[[悦]]に{入|い}っていた。",
+   "prompt": "{冷蔵庫|れいぞうこ}のプリンは、{自分|じぶん}だけがよく{冷|ひ}えていると{気|き}づき、{一人|ひとり}で[[悦]]に{入|い}っていた。",
    "answer": "えつ",
    "choices": [
     "えつ",
@@ -54,7 +54,7 @@
     "だつ",
     "せつ"
    ],
-   "en": "The pudding in the fridge was quietly delighted to be the only thing properly chilled.",
+   "en": "Realizing it alone was properly chilled, the pudding in the fridge sat there, quietly pleased with itself.",
    "note": "「悦に入る」は、思いどおりになって一人で満足すること。（喜悦・満悦）",
    "wrong": null,
    "verified": false,
@@ -74,7 +74,7 @@
     "にこやか",
     "なごやか"
    ],
-   "en": "Even on a stormy night, Ao-Oni's sleeping face remained serene. His horns, however, were glowing.",
+   "en": "Even on a stormy night, Ao-Oni's sleeping face remained serene. Ao-Oni's horns, however, were glowing.",
    "note": "「穏やか」は静かで落ち着いているようす。音読みは「オン」（平穏・穏便）。",
    "wrong": null,
    "verified": false,
@@ -134,7 +134,7 @@
     "おそれて",
     "ふるえて"
    ],
-   "en": "The teacher hurriedly wiped the blackboard. What he wiped, it turned out, was a cloud outside the window.",
+   "en": "The teacher hurriedly wiped the blackboard. What the teacher wiped, it turned out, was a cloud outside the window.",
    "note": "「慌てる」は急なことにうろたえること。音読みは「コウ」（恐慌）。",
    "wrong": null,
    "verified": false,
@@ -174,7 +174,7 @@
     "哀秋",
     "愛愁"
    ],
-   "en": "In the park at dusk, Ao-Oni's back was full of melancholy. The cause: his wallet.",
+   "en": "In the park at dusk, Ao-Oni's back was full of melancholy. The cause: the wallet.",
    "note": "「哀愁」はもの悲しい感じ。「哀」は「あわれ・あわれむ」とも読む。",
    "wrong": null,
    "verified": false,
@@ -190,7 +190,7 @@
    "answer": "宴会",
    "choices": [
     "宴会",
-    "延会",
+    "縁会",
     "演会",
     "宴開"
    ],
@@ -230,12 +230,12 @@
    "answer": "脅威",
    "choices": [
     "脅威",
-    "驚異",
+    "恐威",
     "強威",
     "脅異"
    ],
    "en": "To my little brother, the greatest threat is not homework but our mother's humming.",
-   "note": "「脅威」はおびやかすもの。「驚異」はおどろくべきこと。意味で書き分ける。",
+   "note": "「脅威」はおびやかすもの。同じ読みの「驚異」（おどろくべきこと）とは意味で書き分ける。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -254,7 +254,7 @@
     "近張",
     "謹張"
    ],
-   "en": "At his first matchmaking meeting, Ao-Oni was so nervous he poured tea on his own horn.",
+   "en": "At Ao-Oni's first matchmaking meeting, nerves won: the tea went straight onto Ao-Oni's own horn.",
    "note": "「緊」はきつくしめる意味（緊急・緊密）。",
    "wrong": null,
    "verified": false,
@@ -334,7 +334,7 @@
     "掛かける",
     "掛けける"
    ],
-   "en": "Every morning, Ao-Oni hangs a towel on his horn.",
+   "en": "Every morning, Ao-Oni hangs a towel on one of Ao-Oni's own horns.",
    "note": "「掛ける」「掛かる」。送りがなは活用する部分から。",
    "wrong": null,
    "verified": false,
@@ -354,7 +354,7 @@
     "緩た",
     "緩めめた"
    ],
-   "en": "Having eaten his fill, the principal loosened his belt mid-meeting.",
+   "en": "Having eaten their fill, the principal loosened their belt mid-meeting.",
    "note": "「緩める」「緩む」「緩い」。音読みは「カン」（緩和・緩慢）。",
    "wrong": null,
    "verified": false,
@@ -437,7 +437,7 @@
     "皆",
     "壊"
    ],
-   "en": "Ao-Oni is terrible at telling ghost stories. He's always the one crying at the end.",
+   "en": "Ao-Oni is terrible at telling ghost stories. Ao-Oni is always the one crying at the end.",
    "note": "「怪談」はおばけの話。「怪」は「あやしい」とも読む。",
    "wrong": null,
    "verified": false,
@@ -803,7 +803,7 @@
     "丁",
     "頂"
    ],
-   "en": "Nervous at the recital, Ao-Oni read his entire script upside down—flawlessly.",
+   "en": "Nervous at the recital, Ao-Oni read the entire script upside down—flawlessly.",
    "note": "「緊張」の「張」は、はりつめること。「帳」はノート（手帳）。",
    "wrong": "帳",
    "verified": false,
@@ -883,7 +883,7 @@
     "延天下",
     "煙天下"
    ],
-   "en": "Even under the blazing sun, Ao-Oni dutifully knots his tie before heading to the Bon dance.",
+   "en": "Even under the blazing sun, Ao-Oni dutifully knots a tie before heading to the Bon dance.",
    "note": "「炎天下」は、夏の焼けつくような日ざしの下。「炎」は「ほのお」とも読む。",
    "wrong": null,
    "verified": false,
@@ -923,7 +923,7 @@
     "殴なぐり",
     "殴りり"
    ],
-   "en": "The motto framed in the principal's office is a scrawl so wild that even the principal himself cannot read it.",
+   "en": "The motto framed in the principal's office is a scrawl so wild that not even the principal can read it.",
    "note": "「殴り書き」は、らんぼうに書きなぐること。「殴る」の送りがなは「る」だけ。音読みは「オウ」（殴打）。",
    "wrong": null,
    "verified": false,
@@ -939,9 +939,9 @@
    "answer": "おつ",
    "choices": [
     "おつ",
-    "いつ",
+    "おち",
     "こう",
-    "おと"
+    "えつ"
    ],
    "en": "\"This, too, has a certain charm,\" said Grandpa of the cold miso soup, and had three more bowls.",
    "note": "「乙な」は、ちょっと変わっていて味わいがあるようす。「甲乙つけがたい」の「乙」も同じ字。",
@@ -1043,8 +1043,8 @@
     "戈",
     "人"
    ],
-   "en": "Every day in fourth period, my brother complains of an intense sense of starvation and begins gazing at his eraser.",
-   "note": "「餓」の部首は左の「𩙿（しょくへん）」で、部首としては「食」。飢餓感は、ひどくおなかがすいた感じ。",
+   "en": "Every day in fourth period, my brother complains of feeling utterly famished and begins gazing at his eraser.",
+   "note": "「餓」の部首は左の「しょくへん」で、部首の字としては「食」。飢餓感は、ひどくおなかがすいた感じ。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -1184,7 +1184,7 @@
     "はら",
     "むね"
    ],
-   "en": "Ao-Oni has engraved one rule on his heart: never go outside on the night of Setsubun.",
+   "en": "Ao-Oni has taken one rule firmly to heart: never go outside on the night of Setsubun.",
    "note": "「肝に銘じる」は、心に深くきざんで忘れないようにすること。音読みは「カン」（肝心）。",
    "wrong": null,
    "verified": false,
@@ -1387,7 +1387,7 @@
     "エ",
     "オ"
    ],
-   "en": "Ao-Oni withdrew from the bread-snatching race at sports day. \"The bread deserves better,\" he said.",
+   "en": "Ao-Oni withdrew from the bread-snatching race at sports day, explaining that the bread deserved better.",
    "note": "「権（権利）を棄てる」で、下の字が上の字の目的語になっている。",
    "wrong": null,
    "verified": false,
@@ -1427,7 +1427,7 @@
     "犠生",
     "議性"
    ],
-   "en": "Sacrificing his sleep, Ao-Oni spent the entire night counseling a goldfish on matters of the heart.",
+   "en": "Sacrificing sleep, Ao-Oni spent the entire night counseling a goldfish on matters of the heart.",
    "note": "「犠牲」は、目的のために大切なものをささげること。「儀」は「儀式」の字。",
    "wrong": null,
    "verified": false,
@@ -1668,7 +1668,7 @@
     "掲かげた",
     "掲がけた"
    ],
-   "en": "Ao-Oni hung his resolution for the year in the entryway: \"Do not lose to beans.\"",
+   "en": "Ao-Oni hung the year's resolution in the entryway: \"Do not lose to beans.\"",
    "note": "「掲げる」は、人目につくように高く示すこと。音読みは「ケイ」（掲示・掲載）。",
    "wrong": null,
    "verified": false,
@@ -2453,7 +2453,7 @@
    "choices": [
     "いつくしんで",
     "なつかしんで",
-    "いとおしんで",
+    "たのしんで",
     "おしんで"
    ],
    "en": "Grandma cherishes even the weeds in the garden; pull one without asking and she is genuinely upset.",
@@ -2552,11 +2552,11 @@
    "answer": "かぜ",
    "choices": [
     "かぜ",
-    "ふうじゃ",
+    "かじゃ",
     "ふうき",
     "かざ"
    ],
-   "en": "When Ao-Oni catches a cold, he puts a mask on his horn as well.",
+   "en": "When Ao-Oni catches a cold, even the horn gets a mask.",
    "note": "「風邪」は特別な読み方（熟字訓）。「邪」の音読みは「ジャ」（邪魔・無邪気）。",
    "wrong": null,
    "verified": false,
@@ -2588,7 +2588,7 @@
    "id": "g3-b02-035",
    "grade": "3",
    "kind": "jukugo",
-   "prompt": "{祖父|そふ}は[[長寿]]の{秘訣|ひけつ}を{聞|き}かれると、{毎回|まいかい}ちがう{答|こた}えを{言|い}う。",
+   "prompt": "{祖父|そふ}は[[長寿]]の{秘|ひ}けつを{聞|き}かれると、{毎回|まいかい}ちがう{答|こた}えを{言|い}う。",
    "answer": "ウ",
    "choices": [
     "ア",
@@ -2897,7 +2897,7 @@
     "譲た",
     "譲るった"
    ],
-   "en": "On the train, Ao-Oni gave up his seat to a frog. The frog sat upon it in formal kneeling posture.",
+   "en": "On the train, Ao-Oni gave up a seat to a frog. The frog sat upon it in formal kneeling posture.",
    "note": "「譲る」。音読みは「ジョウ」（譲歩・謙譲）。",
    "wrong": null,
    "verified": false,
@@ -2938,7 +2938,7 @@
     "エ",
     "オ"
    ],
-   "en": "Having lost to my little brother at rock-paper-scissors last week, Ao-Oni vowed to avenge himself today.",
+   "en": "Having lost to my little brother at rock-paper-scissors last week, Ao-Oni vowed to settle the score today.",
    "note": "「雪辱」は「辱（はじ）を雪（すす）ぐ」で、下の字が上の字の目的語になっている。",
    "wrong": null,
    "verified": false,
@@ -2975,7 +2975,7 @@
    "answer": "かろうじて",
    "choices": [
     "かろうじて",
-    "からうじて",
+    "からじて",
     "つらうじて",
     "しんうじて"
    ],
@@ -3200,7 +3200,7 @@
     "儀牲",
     "義牲"
    ],
-   "en": "The principal has sacrificed his afternoon nap to practice conducting the frog choir.",
+   "en": "The principal has sacrificed the afternoon nap to practice conducting the frog choir.",
    "note": "「犠牲」は、目的のために大切なものをささげること。「牲」は「性」と形が似ているので注意。",
    "wrong": null,
    "verified": false,
@@ -3341,7 +3341,7 @@
     "節",
     "説"
    ],
-   "en": "Ao-Oni is attempting to obtain his entire daily vitamin intake from pickled cucumbers.",
+   "en": "Ao-Oni is attempting to obtain an entire day's vitamins from pickled cucumbers alone.",
    "note": "体にとりいれるのは「摂取」。「接」はふれる・つなぐ（接続）。",
    "wrong": "接",
    "verified": false,
@@ -3457,7 +3457,7 @@
    "answer": "いしずえ",
    "choices": [
     "いしずえ",
-    "もとい",
+    "いわお",
     "はしら",
     "いしぶみ"
    ],
@@ -3537,7 +3537,7 @@
    "answer": "ほうむった",
    "choices": [
     "ほうむった",
-    "とむらった",
+    "うずめた",
     "かくまった",
     "うずくまった"
    ],
@@ -3582,7 +3582,7 @@
     "とがめない",
     "せめられない"
    ],
-   "en": "Ao-Oni is late every morning, but he bows politely to each of us in turn, so somehow one cannot hold it against him.",
+   "en": "Ao-Oni is late every morning, but bows politely to each of us in turn, so somehow one cannot hold it against Ao-Oni.",
    "note": "「憎めない」は、欠点があってもきらいになれないこと。「憎」の音読みは「ゾウ」（憎悪）。",
    "wrong": null,
    "verified": false,
@@ -3723,7 +3723,7 @@
     "エ",
     "オ"
    ],
-   "en": "Over the summer break, Ao-Oni stayed three nights at the park one minute's walk from his house.",
+   "en": "Over the summer break, Ao-Oni stayed three nights at the park one minute's walk from home.",
    "note": "「滞（とどまる）」と「在（いる）」で、同じような意味の字を重ねた熟語。「滞」の訓読みは「とどこおる」。",
    "wrong": null,
    "verified": false,
@@ -3804,7 +3804,7 @@
     "択",
     "拓"
    ],
-   "en": "While traveling, Ao-Oni entrusted the care of his goldfish to a neighborhood crow.",
+   "en": "While traveling, Ao-Oni entrusted the care of the goldfish to a neighborhood crow.",
    "note": "「委託」は、人にまかせてたのむこと。「託」は、あずける・まかせる意味（託す・信託）。",
    "wrong": null,
    "verified": false,
@@ -3906,7 +3906,7 @@
     "だんうえ",
     "でんじょう"
    ],
-   "en": "Before beginning his speech at the podium, the principal always does one frog impression.",
+   "en": "Before beginning a speech at the podium, the principal always does one frog impression.",
    "note": "「壇上」は、演壇や教壇などの台の上。「壇」は「ダン」「タン」と読む（花壇・土壇場）。",
    "wrong": null,
    "verified": false,
@@ -4018,7 +4018,7 @@
    "id": "g3-b04-002",
    "grade": "3",
    "kind": "kaki",
-   "prompt": "{祖父|そふ}は{三輪車|さんりんしゃ}で{買|か}い{物|もの}に{来|き}て、スーパーの[[チュウシャジョウ]]に{堂々|どうどう}と{停|と}めた。",
+   "prompt": "{祖父|そふ}は{三輪車|さんりんしゃ}で{買|か}い{物|もの}に{来|き}て、スーパーの[[チュウシャジョウ]]に{堂々|どうどう}と{止|と}めた。",
    "answer": "駐車場",
    "choices": [
     "駐車場",
@@ -4384,7 +4384,7 @@
    "answer": "豚",
    "choices": [
     "豚",
-    "啄",
+    "遂",
     "塚",
     "逐"
    ],
@@ -4607,7 +4607,7 @@
     "藩主",
     "班主",
     "番主",
-    "播主"
+    "判主"
    ],
    "en": "The neighborhood cat appears to consider itself the feudal lord of our block, and inspects the top of the wall every morning.",
    "note": "「藩主」は、江戸時代に藩をおさめた大名。「藩」は大名の領地（廃藩置県）。",
@@ -4666,7 +4666,7 @@
    "choices": [
     "記念碑",
     "記念卑",
-    "記念牌",
+    "記念被",
     "記念披"
    ],
    "en": "The neighborhood association erected a monument on the spot where Grandpa pulled up a giant daikon.",
@@ -4987,7 +4987,7 @@
    "answer": "かんばしく",
    "choices": [
     "かんばしく",
-    "こうばしく",
+    "けわしく",
     "いさましく",
     "うるわしく"
    ],
@@ -5132,7 +5132,7 @@
     "裁逢",
     "栽縫"
    ],
-   "en": "Ao-Oni is a skilled sewer; every year he makes his own tiger-print underpants by hand.",
+   "en": "Ao-Oni is a gifted hand at sewing and makes a fresh pair of tiger-print underpants by hand every year.",
    "note": "「裁縫」は布を切ったりぬったりして衣服をつくること。「縫」は「ぬう」とも読む。",
    "wrong": null,
    "verified": false,
@@ -5194,7 +5194,7 @@
     "忘"
    ],
    "en": "My little brother spent three full hours at the stationery shop, sniffing erasers.",
-   "note": "「文房具」は筆記用具など。「房」は「ふさ」とも読む（ブドウの房）。（冷房・暖房）",
+   "note": "「文房具」は筆記用具など。「房」は音読み「ボウ」（冷房・暖房）、訓読み「ふさ」（ブドウの房）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -5255,7 +5255,7 @@
     "エ",
     "オ"
    ],
-   "en": "Every year, Ao-Oni renews his reckless attempt to catch an eel with his bare hands.",
+   "en": "Every year, Ao-Oni renews the reckless attempt to catch an eel bare-handed.",
    "note": "「無」が「謀（はかりごと・よく考えること）」を打ち消している。「無謀」は先をよく考えないこと。",
    "wrong": null,
    "verified": false,
@@ -5393,7 +5393,7 @@
     "また",
     "まだ",
     "さら",
-    "ゆう"
+    "なお"
    ],
    "en": "Today, once again, Dad's story began with the very same heroic tale.",
    "note": "「又」は「また」と読む（又聞き）。",
@@ -5455,7 +5455,7 @@
     "免挙",
     "綿許"
    ],
-   "en": "At eighty, Grandpa earned his boating license, and now practices in the swan boats on the park pond.",
+   "en": "At eighty, Grandpa earned his boating license, and now practices in the duck-shaped pedal boats on the park pond.",
    "note": "「免許」は、ある資格をみとめて許すこと。「免」は「まぬかれる」とも読む（免除）。",
    "wrong": null,
    "verified": false,
@@ -5495,7 +5495,7 @@
     "誘さう",
     "誘る"
    ],
-   "en": "Every night, the frog invites his pond friends to karaoke. They all sing the same song.",
+   "en": "Every night, the frog invites its pond friends to karaoke. They all sing the same song.",
    "note": "「誘う」は送りがな「う」。音読みは「ユウ」（勧誘・誘導）。",
    "wrong": null,
    "verified": false,
@@ -5515,7 +5515,7 @@
     "ゆうい",
     "うらい"
    ],
-   "en": "When autumn comes, Ao-Oni waits by the window for saury, his eyes tinged with melancholy.",
+   "en": "When autumn comes, Ao-Oni waits by the window for saury, eyes tinged with melancholy.",
    "note": "「憂い」は心配や悲しみ。「憂える」とも使う。音読みは「ユウ」（憂慮）。",
    "wrong": null,
    "verified": false,
@@ -5608,16 +5608,16 @@
    "id": "g3-b05-029",
    "grade": "3",
    "kind": "yomi",
-   "prompt": "{青|あお}オニは{一年中|いちねんじゅう}[[裸足]]だが、{冬|ふゆ}だけは{靴下|くつした}を{耳|みみ}につける。",
-   "answer": "はだし",
+   "prompt": "{祖父|そふ}は、{向|む}かいの{山|やま}にいるカエルの{表情|ひょうじょう}まで[[裸眼]]で{読|よ}み{取|と}れると{自慢|じまん}している。",
+   "answer": "らがん",
    "choices": [
-    "はだし",
-    "はだかあし",
-    "らそく",
-    "はだあし"
+    "らがん",
+    "らげん",
+    "はだかめ",
+    "かがん"
    ],
-   "en": "Ao-Oni goes barefoot all year round, though in winter he wears socks on his ears.",
-   "note": "「裸足」は特別な読み方で「はだし」。「裸」は「はだか」、音読みは「ラ」（裸眼）。",
+   "en": "Grandpa boasts that he can read the facial expressions of frogs on the mountain opposite with the naked eye.",
+   "note": "「裸眼」はめがねなどを使わない、そのままの目。「裸」は音読み「ラ」、訓読み「はだか」（丸裸）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -5676,7 +5676,7 @@
     "流起",
     "隆期"
    ],
-   "en": "Every morning, my little brother's bed hair uplifts into a small mountain range atop his head.",
+   "en": "Every morning, my little brother's bed hair rises up into a small mountain range atop his head.",
    "note": "「隆起」は土地などが高く盛り上がること。「隆」は高く盛んな意味（隆盛）。",
    "wrong": null,
    "verified": false,
@@ -5753,9 +5753,9 @@
    "answer": "かて",
    "choices": [
     "かて",
-    "りょう",
     "えさ",
-    "ろう"
+    "たね",
+    "ささえ"
    ],
    "en": "Grandma draws her daily spiritual sustenance from the goldfish's yawns.",
    "note": "「心の糧」は、心を豊かにしてくれるもの。音読みは「リョウ・ロウ」（食糧・兵糧）。",
@@ -5818,7 +5818,7 @@
     "一",
     "冫"
    ],
-   "en": "Even on mornings below freezing, Ao-Oni makes his rounds handing out ice cream to the frogs in the pond.",
+   "en": "Even on mornings below freezing, Ao-Oni makes the rounds handing out ice cream to the frogs in the pond.",
    "note": "「零」の部首は上の「雨（あめかんむり）」。「零下」は0度より低いこと。",
    "wrong": null,
    "verified": false,
@@ -5918,7 +5918,7 @@
     "なんろ",
     "だんりょ"
    ],
-   "en": "When winter arrives, Ao-Oni sits before the fireplace and neatly folds his tiger-print underpants.",
+   "en": "When winter arrives, Ao-Oni sits before the fireplace and neatly folds a pair of tiger-print underpants.",
    "note": "「暖炉」は部屋をあたためる炉。「炉」は音読み「ロ」（炉辺・原子炉）。",
    "wrong": null,
    "verified": false,
@@ -5998,7 +5998,7 @@
     "漏れれた",
     "漏もれた"
    ],
-   "en": "The laughter Ao-Oni had been holding in finally escaped through his nose.",
+   "en": "The laugh Ao-Oni had been stifling finally leaked out through the nose.",
    "note": "「漏れる」「漏らす」「漏る」。音読みは「ロウ」（漏電）。",
    "wrong": null,
    "verified": false,
@@ -6870,7 +6870,7 @@
    "id": "p2-yomi-01",
    "grade": "p2",
    "kind": "yomi",
-   "prompt": "{青|あお}オニは{冷凍|れいとう}ギョーザを{見|み}ると、なぜか[[懐かしい]]{顔|かお}をする。",
+   "prompt": "{青|あお}オニは{冷凍|れいとう}ギョーザを{見|み}ると、なぜか[[懐かしい]]{気持|きも}ちになる。",
    "answer": "なつかしい",
    "choices": [
     "なつかしい",
@@ -6878,7 +6878,7 @@
     "いとおしい",
     "うらめしい"
    ],
-   "en": "Whenever Ao-Oni sees frozen gyoza, he gets a strangely nostalgic look.",
+   "en": "Whenever Ao-Oni sees frozen gyoza, a strange wave of nostalgia sets in.",
    "note": "「懐」は「ふところ」とも読む。音読みは「カイ」（懐古・懐中）。",
    "wrong": null,
    "verified": false,
@@ -6934,12 +6934,12 @@
    "answer": "たんのう",
    "choices": [
     "たんのう",
-    "かんのう",
+    "たんどう",
     "じんのう",
     "たいのう"
    ],
    "en": "The principal spent three full minutes savoring the clouds outside the window. During a meeting.",
-   "note": "「堪能」は十分に満足すること。「堪」の音読みは「カン」だが、この熟語は「たんのう」と読む。",
+   "note": "「堪能（たんのう）」は十分に満足すること。「堪」の音読みは「カン」で、「堪能」は「カンノウ」とも読むが、満足する意味ではふつう「たんのう」と読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -6978,7 +6978,7 @@
     "げんさん",
     "もんさん"
    ],
-   "en": "The amusement park on a weekday was deserted; the Ferris wheel was turning just for itself.",
+   "en": "The amusement park on a weekday was deserted; the Ferris wheel was turning just for me.",
    "note": "「閑散」はひっそりしているようす。（閑静・農閑期）",
    "wrong": null,
    "verified": false,
@@ -6998,7 +6998,7 @@
     "きどって",
     "よそおって"
    ],
-   "en": "Ao-Oni lied about his age to get into the pool at the children's rate.",
+   "en": "Ao-Oni lied about Ao-Oni's age to get into the pool at the children's rate.",
    "note": "「偽る」はうそをつくこと。「にせ」とも読む（偽物）。音読みは「ギ」（偽造）。",
    "wrong": null,
    "verified": false,
@@ -7118,7 +7118,7 @@
     "頑個",
     "眼固"
    ],
-   "en": "Our Wi-Fi is stubborn. On rainy days, it refuses to connect. On principle.",
+   "en": "Our Wi-Fi is stubborn. On rainy days, it refuses to connect.",
    "note": "「頑」はかたくなな意味（頑強・頑丈）。",
    "wrong": null,
    "verified": false,
@@ -7238,7 +7238,7 @@
     "恭うやしく",
     "恭く"
    ],
-   "en": "The butler bowed with great reverence and greeted his master's goldfish.",
+   "en": "The butler bowed with great reverence and greeted the master's goldfish.",
    "note": "「恭しい」はていねいで礼儀正しいようす。音読みは「キョウ」（恭順）。",
    "wrong": null,
    "verified": false,
@@ -7318,7 +7318,7 @@
     "顕",
     "懸"
    ],
-   "en": "Despite winning, he was so modest that he stood underneath the podium.",
+   "en": "Despite winning, the champion was so modest as to stand underneath the podium.",
    "note": "「謙遜」はへりくだること。",
    "wrong": null,
    "verified": false,
@@ -7503,7 +7503,7 @@
     "近",
     "均"
    ],
-   "en": "The butler is upright and austere—except in front of the goldfish, where he smiles.",
+   "en": "The butler is upright and austere—except in front of the goldfish, where a smile appears.",
    "note": "「謹厳実直」は、まじめで正直なこと。",
    "wrong": null,
    "verified": false,
@@ -7621,9 +7621,9 @@
     "けんお・きらう",
     "げんお・きらう",
     "けんあく・きらう",
-    "けんお・いとう"
+    "けんお・いやう"
    ],
-   "en": "Ao-Oni's loathing of green peppers runs deep; he refuses even to make eye contact with one on his plate.",
+   "en": "Ao-Oni's loathing of green peppers runs deep; Ao-Oni refuses even to make eye contact with one on the plate.",
    "note": "「嫌」の音読みは「ケン」（嫌悪）と「ゲン」（機嫌）、訓読みは「きらう」「いや」。",
    "wrong": null,
    "verified": false,
@@ -7663,7 +7663,7 @@
     "身",
     "新"
    ],
-   "en": "The principal was confined to his home as punishment for his morning-assembly rap.",
+   "en": "The principal was ordered to stay home as punishment for that morning-assembly rap.",
    "note": "行いをつつしむのは「謹慎」。「慎」は「つつしむ」と読む。",
    "wrong": "真",
    "verified": false,
@@ -7763,7 +7763,7 @@
     "壱話",
     "乙話"
    ],
-   "en": "The principal is the subject of a certain anecdote: he set out for the mountains on a school trip and arrived at the sea.",
+   "en": "The principal is the subject of a certain anecdote: a school trip that set out for the mountains and arrived at the sea.",
    "note": "「逸話」はあまり知られていない興味深い話。「逸」は「イツ」（逸品・秀逸）。",
    "wrong": null,
    "verified": false,
@@ -7861,7 +7861,7 @@
    "choices": [
     "るいじんえん・さる",
     "るいにんえん・さる",
-    "るいじんえん・ましら",
+    "るいじんおん・さる",
     "るいじんさる・えん"
    ],
    "en": "The great apes at the zoo fold umbrellas far more neatly than Dad does, and demonstrate the technique for the monkeys next door.",
@@ -7921,12 +7921,12 @@
    "answer": "おそれ",
    "choices": [
     "おそれ",
-    "うれい",
+    "ほまれ",
     "ためらい",
     "わずらい"
    ],
    "en": "According to the forecast, there is a risk of a mass gathering of frogs in the garden tomorrow.",
-   "note": "「虞」はよくないことが起こる心配。ふつうは「恐れ」とも書く。",
+   "note": "「虞」は、よくないことが起こるかもしれないという心配。今は「恐れ」「おそれ」と書くことも多い。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8001,9 +8001,9 @@
    "answer": "誘拐",
    "choices": [
     "誘拐",
-    "融解",
     "誘解",
-    "遊拐"
+    "遊拐",
+    "誘怪"
    ],
    "en": "Claiming that his pudding had been abducted from the fridge, my little brother began questioning every member of the family.",
    "note": "「誘拐」は人をだまして連れ去ること。「拐」は「カイ」。同じ読みの「融解（とけること）」と書き分ける。",
@@ -8143,7 +8143,7 @@
     "括",
     "喝",
     "渇",
-    "割"
+    "褐"
    ],
    "en": "Mom ordered a whole year's supply of natto in one lump sum.",
    "note": "まとめてひとつにするのは「一括」。「括」は「くくる」とも読む。",
@@ -8165,7 +8165,7 @@
     "褐",
     "活"
    ],
-   "en": "When the crows lined up in a neat row on the power line, Grandpa gave them a standing ovation.",
+   "en": "When the crows lined up in a neat row on the power line, Grandpa burst into rapturous applause.",
    "note": "「拍手喝采」は、手をたたいて大いにほめそやすこと。",
    "wrong": null,
    "verified": false,
@@ -8241,9 +8241,9 @@
    "answer": "かつ",
    "choices": [
     "かつ",
-    "また",
     "なお",
-    "さらに"
+    "ただ",
+    "もし"
    ],
    "en": "The principal's address was brief, and moreover, rather incomprehensible.",
    "note": "「且つ」は「その上」「同時に」という意味。",
@@ -8265,7 +8265,7 @@
     "館詰",
     "巻詰"
    ],
-   "en": "Whenever a deadline looms, Ao-Oni shuts himself away in the closet.",
+   "en": "Whenever a deadline looms, Ao-Oni holes up in the closet.",
    "note": "「缶詰になる」は、ある場所にこもって仕事などをすること。「缶」は「カン」。",
    "wrong": null,
    "verified": false,
@@ -8285,7 +8285,7 @@
     "陥ちいった",
     "陥いた"
    ],
-   "en": "Ao-Oni had merely stepped up to the entrance of the maze when he fell into confusion.",
+   "en": "Ao-Oni had merely stepped up to the entrance of the maze and was already lost in confusion.",
    "note": "「陥る」「陥れる」。音読みは「カン」（欠陥・陥落）。",
    "wrong": null,
    "verified": false,
@@ -8322,11 +8322,11 @@
    "choices": [
     "せっかん",
     "いしかん",
-    "せきかん",
+    "いしひつぎ",
     "しゃっかん"
    ],
    "en": "Upon seeing the stone sarcophagus at the museum, my little brother remarked, \"What a big lunch box.\"",
-   "note": "「石棺」は石で作ったひつぎ。「棺」は「カン」、訓読みは「ひつぎ」。",
+   "note": "「石棺」は石で作ったひつぎ。「棺」の音読みは「カン」で、常用漢字表に訓読みはない。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8425,7 +8425,7 @@
     "飢うえて",
     "飢いて"
    ],
-   "en": "Ao-Oni is so hungry for knowledge that he has studied the refrigerator manual cover to cover.",
+   "en": "So hungry for knowledge is Ao-Oni that even the refrigerator manual has been studied cover to cover.",
    "note": "「飢える」は食べ物がなくて苦しむこと。強くほしがる意味にも使う。音読みは「キ」（飢餓）。",
    "wrong": null,
    "verified": false,
@@ -8825,10 +8825,10 @@
     "侯",
     "候",
     "后",
-    "公"
+    "光"
    ],
    "en": "With the air of royalty and nobility, the goldfish deigns to eat only premium food.",
-   "note": "「王侯貴族」は、王や大名、身分の高い人々。形の似た「候」と区別する。",
+   "note": "「王侯貴族」は、王や諸侯など身分の高い人々。形の似た「候」と区別する。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8887,7 +8887,7 @@
     "きんかん",
     "ぎんこう"
    ],
-   "en": "Holding a dorayaki in each hand, Ao-Oni maintains his inner equilibrium.",
+   "en": "Holding a dorayaki in each hand, Ao-Oni maintains a perfect inner equilibrium.",
    "note": "「均衡」はつり合いがとれていること。「衡」は「コウ」（平衡・度量衡）。",
    "wrong": null,
    "verified": false,
@@ -9228,7 +9228,7 @@
     "たまった",
     "さずかった"
    ],
-   "en": "At the school assembly, we were bestowed with the world's longest words of wisdom by the principal.",
+   "en": "At the school assembly, the principal graciously bestowed upon us the world's longest speech.",
    "note": "「賜る」は目上の人からいただくこと。音読みは「シ」（下賜・賜杯）。",
    "wrong": null,
    "verified": false,
@@ -9306,7 +9306,7 @@
    "choices": [
     "蛇",
     "打",
-    "舵",
+    "邪",
     "駄"
    ],
    "en": "Every year, my big brother's summer vacation plans start with a bang and end with oversleeping on day one.",
@@ -9406,7 +9406,7 @@
    "choices": [
     "しゅうじん",
     "しゅじん",
-    "とらわれびと",
+    "じゅうじん",
     "しゅうにん"
    ],
    "en": "The goldfish in the tank has apparently never once thought of itself as a prisoner.",
@@ -9421,16 +9421,16 @@
    "id": "p2-b02-026",
    "grade": "p2",
    "kind": "doukun",
-   "prompt": "{兄|あに}の{靴下|くつした}が[[ニオ]]うので、{金魚|きんぎょ}が{水草|みずくさ}の{陰|かげ}に{隠|かく}れた。",
+   "prompt": "{兄|あに}の{靴下|くつした}の{悪|あく}[[シュウ]]に{驚|おどろ}いて、{金魚|きんぎょ}が{水草|みずくさ}の{陰|かげ}に{隠|かく}れた。",
    "answer": "臭",
    "choices": [
     "臭",
-    "匂",
-    "似",
-    "煮"
+    "愁",
+    "襲",
+    "醜"
    ],
-   "en": "My big brother's socks smelled so bad that the goldfish hid behind the waterweed.",
-   "note": "いやなにおいは「臭う」、よいかおりは「匂う」。「臭」は「くさい」とも読む。",
+   "en": "Startled by the stench of my big brother's socks, the goldfish hid behind the waterweed.",
+   "note": "「悪臭」はいやなにおい。「臭」は訓読みで「くさい・におう」。「愁」はうれえる（哀愁）、「襲」はおそう（襲撃）、「醜」はみにくい（醜態）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -9629,7 +9629,7 @@
     "清粛",
     "静宿"
    ],
-   "en": "The instant the principal called for silence, his own stomach growled.",
+   "en": "The instant the principal called for silence, the principal's own stomach growled.",
    "note": "「静粛」は、しんとしずかにしていること。「粛」はつつしむ意味（自粛・厳粛）。",
    "wrong": null,
    "verified": false,
@@ -9829,7 +9829,7 @@
     "さほん",
     "しょうぼん"
    ],
-   "en": "When Ao-Oni requested an abstract of his family register at city hall, the clerk did a double take at his horns.",
+   "en": "When Ao-Oni requested an extract of the family register at city hall, the clerk did a double take at Ao-Oni's horns.",
    "note": "「抄本」は、もとの書類の一部をぬき書きしたもの。「抄」は「ショウ」と読む（抄録）。",
    "wrong": null,
    "verified": false,
@@ -9909,7 +9909,7 @@
     "症条",
     "傷状"
    ],
-   "en": "Ao-Oni complains of a symptom: his horns get itchy every Monday.",
+   "en": "Ao-Oni complains of a symptom: horns that get itchy every Monday.",
    "note": "「症状」は病気などのときにあらわれるようす。「症」は病気のようすの意味（重症・炎症）。",
    "wrong": null,
    "verified": false,
@@ -10130,7 +10130,7 @@
     "座床",
     "座硝"
    ],
-   "en": "Ao-Oni's swan-shaped pedal boat ran aground on a turtle's back in the middle of the pond.",
+   "en": "Ao-Oni's duck-shaped pedal boat ran aground on a turtle's back in the middle of the pond.",
    "note": "「座礁」は船が岩などに乗り上げること。「礁」は海の中の岩（岩礁・サンゴ礁）。",
    "wrong": null,
    "verified": false,
@@ -10208,7 +10208,7 @@
     "かもしだして",
     "じょうしだして",
     "かましだして",
-    "ころしだして"
+    "かもじだして"
    ],
    "en": "At morning assembly, the principal was somehow exuding a tropical-island air.",
    "note": "「醸し出す」はある気分や感じを自然につくり出すこと。音読みは「ジョウ」（醸造）。",
@@ -10311,7 +10311,7 @@
     "打振"
    ],
    "en": "The principal sounded out Ao-Oni about playing the giant ball at Sports Day.",
-   "note": "「打診」は相手の考えをそれとなく確かめること。「診」は「みる」とも読む（診察）。",
+   "note": "「打診」は相手の考えをそれとなく確かめること。「診」の音読みは「シン」（診察）、訓読みは「みる」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -10462,7 +10462,7 @@
    "id": "p2-b03-018",
    "grade": "p2",
    "kind": "okuri",
-   "prompt": "{青|あお}オニは{肝|きも}が[[スワッテ]]いて、{健康診断|けんこうしんだん}の{注射|ちゅうしゃ}でも{鼻歌|はなうた}を{歌|うた}う。",
+   "prompt": "{青|あお}オニは{肝|きも}が[[スワッテ]]いて、{予防接種|よぼうせっしゅ}の{注射|ちゅうしゃ}でも{鼻歌|はなうた}を{歌|うた}う。",
    "answer": "据わって",
    "choices": [
     "据わって",
@@ -10470,7 +10470,7 @@
     "据すわって",
     "据わわって"
    ],
-   "en": "Ao-Oni has nerves of steel; he hums a tune even during his checkup injection.",
+   "en": "Ao-Oni has nerves of steel, humming a tune even while getting a vaccination.",
    "note": "「肝が据わる」は落ち着いていて物事に動じないこと。「据える」も同じ字。",
    "wrong": null,
    "verified": false,
@@ -10522,7 +10522,7 @@
    "id": "p2-b03-021",
    "grade": "p2",
    "kind": "yomi",
-   "prompt": "{町内|ちょうない}の{回覧板|かいらんばん}は、{祖父|そふ}の{金魚|きんぎょ}の[[逝去]]を{格調高|かくちょうたか}く{伝|つた}えた。",
+   "prompt": "{祖父|そふ}は{時代劇|じだいげき}の{殿様|とのさま}が[[逝去]]する{場面|ばめん}で、{毎回|まいかい}{初|はじ}めて{見|み}たように{泣|な}く。",
    "answer": "せいきょ",
    "choices": [
     "せいきょ",
@@ -10530,7 +10530,7 @@
     "しきょ",
     "せいこ"
    ],
-   "en": "The neighborhood bulletin announced the passing of Grandpa's goldfish in most dignified terms.",
+   "en": "Grandpa weeps at the lord's passing in his favorite period drama every single time, as if seeing it for the first time.",
    "note": "「逝去」は人が亡くなることをうやまっていう言葉。「逝」は「ゆく」とも読む。",
    "wrong": null,
    "verified": false,
@@ -10751,7 +10751,7 @@
     "ざんさい",
     "けんさい"
    ],
-   "en": "Despite his looks, Ao-Oni is delicate; the sound of an alarm clock moves him to tears.",
+   "en": "Ao-Oni looks fearsome but is delicate, moved to tears by the mere sound of an alarm clock.",
    "note": "「繊細」は感じ方がこまやかなこと。「繊」は細い意味（繊維）。",
    "wrong": null,
    "verified": false,
@@ -10972,7 +10972,7 @@
     "エ",
     "オ"
    ],
-   "en": "When his game data vanished, my brother lost all confidence completely.",
+   "en": "When his game data vanished, my brother lost every last shred of confidence.",
    "note": "「喪（うしなう）」も「失（うしなう）」も似た意味の字。",
    "wrong": null,
    "verified": false,
@@ -11289,12 +11289,12 @@
    "answer": "衷",
    "choices": [
     "衷",
-    "中",
     "忠",
-    "仲"
+    "仲",
+    "宙"
    ],
    "en": "Grandma's New Year's feast is a fusion of Japanese and Western cuisine: there is a pizza in the middle of the osechi.",
-   "note": "「和洋折衷」は、日本風と西洋風をほどよく取り合わせること。",
+   "note": "「和洋折衷」は、日本風と西洋風をほどよく取り合わせること。「衷」はまごころ・なかの意味（衷心・苦衷）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -11469,11 +11469,11 @@
    "answer": "つぼ",
    "choices": [
     "つぼ",
-    "へい",
     "ちょう",
-    "つか"
+    "つか",
+    "たん"
    ],
-   "en": "Ao-Oni's room is a mere three tsubo, yet it has a shelf devoted entirely to his horns.",
+   "en": "Ao-Oni's room is a mere three tsubo, yet it has a shelf devoted entirely to those horns.",
    "note": "「坪」は土地や建物の広さの単位で、約3.3平方メートル（建坪）。",
    "wrong": null,
    "verified": false,
@@ -11565,16 +11565,16 @@
    "id": "p2-b04-013",
    "grade": "p2",
    "kind": "yomi",
-   "prompt": "{弟|おとうと}は{目玉焼|めだまや}きの{黄身|きみ}が{割|わ}れただけで、{半日|はんにち}[[不貞腐れて]]いた。",
-   "answer": "ふてくされて",
+   "prompt": "{弟|おとうと}が「{王妃|おうひ}」と{呼|よ}ぶ{金魚|きんぎょ}は、エサの{時間|じかん}も[[貞淑]]に{列|れつ}の{最後|さいご}で{待|ま}っている。",
+   "answer": "ていしゅく",
    "choices": [
-    "ふてくされて",
-    "ふていくされて",
-    "ぶていくされて",
-    "ふじょうくされて"
+    "ていしゅく",
+    "ていじゅく",
+    "ていそく",
+    "てんしゅく"
    ],
-   "en": "My brother sulked for half a day simply because the yolk of his fried egg broke.",
-   "note": "「不貞腐れる」は不満で投げやりな態度をとること。「貞」の音読みはふつう「テイ」（貞節・貞淑）。",
+   "en": "The goldfish my brother calls \"Her Majesty\" waits demurely at the back of the line, even at feeding time.",
+   "note": "「貞淑」は女性がしとやかで、みさおがかたいこと。「貞」の音読みは「テイ」（貞節・不貞）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -11673,7 +11673,7 @@
     "交迭",
     "更送"
    ],
-   "en": "The conductor of the frog choir, who kept getting the beat wrong, was relieved of his post.",
+   "en": "The conductor of the frog choir, who kept getting the beat wrong, was removed from the podium.",
    "note": "「更迭」はある役目の人を別の人に替えること。",
    "wrong": null,
    "verified": false,
@@ -11714,7 +11714,7 @@
     "建立",
     "保存"
    ],
-   "en": "The statue of himself that the principal installed in the schoolyard had been removed by the next morning.",
+   "en": "The principal installed a statue of the principal in the schoolyard; by the next morning, it had been removed.",
    "note": "「設置（備えつける）」の反対は「撤去（取り去る）」。",
    "wrong": null,
    "verified": false,
@@ -11755,7 +11755,7 @@
     "エ",
     "オ"
    ],
-   "en": "When Ao-Oni boarded the plane, his horns alone were classified as carry-on luggage.",
+   "en": "When Ao-Oni boarded the plane, Ao-Oni's horns alone were classified as carry-on luggage.",
    "note": "「搭（のる）」も「乗（のる）」も、同じような意味の字。",
    "wrong": null,
    "verified": false,
@@ -11815,7 +11815,7 @@
     "しょうほん",
     "とうぼん"
    ],
-   "en": "When Ao-Oni requested a copy of his family register at the city office, the clerk froze for three seconds.",
+   "en": "When Ao-Oni requested a certified copy of the family register at the city office, the clerk froze for three seconds.",
    "note": "「謄本」は原本の内容をすべて写した文書。一部だけ写したものは「抄本（しょうほん）」。",
    "wrong": null,
    "verified": false,
@@ -11833,7 +11833,7 @@
     "騰",
     "謄",
     "藤",
-    "踏"
+    "闘"
    ],
    "en": "When egg prices soared, Grandma called a family meeting to discuss getting a chicken.",
    "note": "「高騰」は値段が大きく上がること。（沸騰・暴騰）",
@@ -12016,7 +12016,7 @@
     "低寧",
     "丁粘"
    ],
-   "en": "When a crow asked Ao-Oni for directions, he explained the way most courteously, even drawing a map.",
+   "en": "Asked for directions by a crow, Ao-Oni explained the way most courteously, even drawing a map.",
    "note": "「丁寧」は細かいところまで気を配ること。「寧」の音読みは「ネイ」（安寧）。",
    "wrong": null,
    "verified": false,
@@ -12233,9 +12233,9 @@
    "answer": "鉢",
    "choices": [
     "鉢",
-    "蜂",
     "鈴",
-    "鉄"
+    "鉄",
+    "銘"
    ],
    "en": "Grandpa has given each of his bonsai pots its own family name.",
    "note": "「鉢」は皿より深い器や、植木を入れる器（植木鉢）。音読みは「ハチ・ハツ」（衣鉢）。",
@@ -12249,7 +12249,7 @@
    "id": "p2-b04-047",
    "grade": "p2",
    "kind": "kaki",
-   "prompt": "{池|いけ}のカエルたちは、{鳴|な}き{声|ごえ}が「ゲロ」か「ケロ」かで{二|ふた}つの[[ハバツ]]に{分|わ}かれている。",
+   "prompt": "{池|いけ}のカエルたちは、{鳴|な}き{声|ごえ}が「ケロ」か「ゲコ」かで{二|ふた}つの[[ハバツ]]に{分|わ}かれている。",
    "answer": "派閥",
    "choices": [
     "派閥",
@@ -12257,7 +12257,7 @@
     "波閥",
     "派伐"
    ],
-   "en": "The frogs of the pond are split into two factions over whether one croaks \"gero\" or \"kero.\"",
+   "en": "The frogs of the pond are split into two factions over whether one croaks \"kero\" or \"geko.\"",
    "note": "「派閥」は利害で結びついた仲間の集まり。（財閥・学閥）",
    "wrong": null,
    "verified": false,
@@ -12277,7 +12277,7 @@
     "煩しい",
     "煩ずらわしい"
    ],
-   "en": "Ao-Oni apparently finds polishing his horns every morning a bit of a bother.",
+   "en": "Ao-Oni apparently finds polishing those horns every morning a bit of a bother.",
    "note": "「煩わしい」はめんどうで気が重いこと。音読みは「ハン・ボン」（煩雑・煩悩）。",
    "wrong": null,
    "verified": false,
@@ -12295,7 +12295,7 @@
     "はんぷ",
     "ぶんぷ",
     "はんふ",
-    "ふんぷ"
+    "ばんぷ"
    ],
    "en": "At the school festival, my brother distributed a booklet transcribing his own sleep talk.",
    "note": "「頒布」は広く配ること。「頒」の音読みは「ハン」で、常用漢字表に訓読みはない。",
@@ -12357,7 +12357,7 @@
     "ほこら",
     "かまち"
    ],
-   "en": "Ao-Oni rebuilt the door of his new house to a height that would admit his horns.",
+   "en": "Ao-Oni rebuilt the door of the new house to a height that would admit those horns.",
    "note": "「扉」の音読みは「ヒ」（門扉・開扉）。",
    "wrong": null,
    "verified": false,
@@ -12575,7 +12575,7 @@
     "へい",
     "べい",
     "ほう",
-    "ひょう"
+    "へん"
    ],
    "en": "Ao-Oni grades oden on a three-tier scale, and the chikuwabu receives the lowest mark every single year.",
    "note": "甲・乙・丙は、ものの順番や等級を表す（甲がいちばん上）。「丙」の音読みは「ヘイ」で、常用漢字表に訓読みはない。",
@@ -12597,7 +12597,7 @@
     "がっへい",
     "ごうぺい"
    ],
-   "en": "The neighborhood crow society and pigeon society have finally merged. The new chairman is a sparrow.",
+   "en": "The neighborhood crow society and pigeon society have finally merged. The new chair is a sparrow.",
    "note": "「合併」は二つ以上のものが一つになること。「併」は「あわせる」とも読む（併用・併記）。",
    "wrong": null,
    "verified": false,
@@ -12774,7 +12774,7 @@
    "answer": "かいぼう",
    "choices": [
     "かいぼう",
-    "かいほう",
+    "かいぼく",
     "げぼう",
     "かいばい"
    ],
@@ -12814,7 +12814,7 @@
    "answer": "そぼく",
    "choices": [
     "そぼく",
-    "そはく",
+    "そもく",
     "すぼく",
     "そぼう"
    ],
@@ -12839,7 +12839,7 @@
     "牧"
    ],
    "en": "Our cat is under the impression that Dad is its servant.",
-   "note": "「下僕」は召し使いのこと。「僕」は自分をさす「ぼく」にも使う（公僕）。",
+   "note": "「下僕」は召し使いのこと。「僕」は召し使いの意味（公僕）のほか、自分をさす「ぼく」にも使う。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -12939,7 +12939,7 @@
     "摩察"
    ],
    "en": "Friction has broken out between my older and younger brothers over the last pudding.",
-   "note": "「摩擦」はこすれ合うこと。また、意見がぶつかり合うこと。（摩天楼）",
+   "note": "「摩擦」はこすれ合うこと。また、意見がぶつかり合うこと。「摩」はこする意味（摩耗・摩天楼）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -12978,8 +12978,8 @@
     "ひとまつ",
     "いっさつ"
    ],
-   "en": "His disguise was flawless, yet Ao-Oni felt a faint unease about his horns poking out of his hat.",
-   "note": "「一抹」はほんの少し。「抹」はこすって消す意味もある（抹消・抹茶）。",
+   "en": "The disguise was flawless, yet Ao-Oni felt a faint unease about the horns poking out of the hat.",
+   "note": "「一抹」はほんの少し。「抹」はぬりけす意味（抹消）や、粉にする意味（抹茶）がある。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -12995,7 +12995,7 @@
    "choices": [
     "岬",
     "峠",
-    "崎",
+    "峡",
     "岸"
    ],
    "en": "Every evening, the crow stands at the tip of the cape and composes a haiku to the setting sun.",
@@ -13075,12 +13075,12 @@
    "answer": "しょうもう",
    "choices": [
     "しょうもう",
-    "しょうこう",
+    "しょうろう",
     "しょうぼう",
     "しょうも"
    ],
    "en": "A staring contest with the goldfish used up a whole day's worth of Ao-Oni's stamina.",
-   "note": "「消耗」は使ってへらすこと。「耗」は「モウ」のほか「コウ」とも読む（摩耗）。",
+   "note": "「消耗」は使ってへらすこと。「耗」の音読みは「モウ」（摩耗・損耗）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -13120,7 +13120,7 @@
     "輸快"
    ],
    "en": "At the principal's birthday party, a frog choir sang a jolly tune for three hours straight.",
-   "note": "「愉快」は楽しく気持ちがよいこと。（愉悦）",
+   "note": "「愉快」は楽しく気持ちがよいこと。「愉」は楽しむ意味（愉悦）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -13300,7 +13300,7 @@
     "鎌元",
     "窪元"
    ],
-   "en": "At the pottery workshop, Ao-Oni had a teacup custom-made in the shape of his horn.",
+   "en": "At the pottery workshop, Ao-Oni had a teacup custom-made in the shape of Ao-Oni's own horn.",
    "note": "「窯元」は焼き物を窯で焼いて作るところ。「窯」は「ヨウ」とも読む（窯業）。「釜」はご飯をたく道具。",
    "wrong": null,
    "verified": false,
@@ -13360,7 +13360,7 @@
     "げつ",
     "げいり"
    ],
-   "en": "Ao-Oni can eat ten bowls of shaved ice without the slightest stomach trouble. He has a stomach of iron.",
+   "en": "Ao-Oni can eat ten bowls of shaved ice without the slightest stomach trouble—a stomach of iron, truly.",
    "note": "「下痢」は、おなかをこわして便がゆるくなること。「痢」の音読みは「リ」（赤痢）で、常用漢字表に訓読みはない。",
    "wrong": null,
    "verified": false,
@@ -13440,7 +13440,7 @@
     "ゆおう",
     "いこう"
    ],
-   "en": "After his hot-spring bath, Ao-Oni smelled faintly of sulfur for three days.",
+   "en": "After a soak in the hot spring, Ao-Oni smelled faintly of sulfur for three days.",
    "note": "「硫黄」は特別な読み方。「硫」の音読みは「リュウ」（硫酸）。",
    "wrong": null,
    "verified": false,
@@ -13538,7 +13538,7 @@
    "choices": [
     "倫理",
     "輪理",
-    "論理",
+    "倫利",
     "林理"
    ],
    "en": "Ao-Oni has raised ethical concerns about the bean-throwing ritual of Setsubun.",
@@ -13621,7 +13621,7 @@
     "ふうりん・りん",
     "ふうすず・りん"
    ],
-   "en": "Ao-Oni hangs a wind chime from his horn and a bell from his waist, expressing summer with his entire being.",
+   "en": "With a wind chime dangling from one horn and a bell at the waist, Ao-Oni expresses summer with every fiber of being.",
    "note": "「鈴」の音読みは「リン」（風鈴）と「レイ」（予鈴）、訓読みは「すず」。",
    "wrong": null,
    "verified": false,
@@ -13698,7 +13698,7 @@
    "choices": [
     "つつうらうら",
     "しんしんほうほう",
-    "つづうらうら",
+    "つつほうほう",
     "しんしんうらうら"
    ],
    "en": "Ao-Oni's sneeze echoed to every corner of the land.",
@@ -13721,7 +13721,7 @@
     "猫下",
     "苗舌"
    ],
-   "en": "Ao-Oni has such a sensitive tongue that even ice cream gets cooled a little before eating.",
+   "en": "Ao-Oni is so sensitive to hot food that even ice cream gets cooled a little before eating.",
    "note": "「猫舌」は、熱いものが苦手なこと。",
    "wrong": null,
    "verified": false,
@@ -13898,7 +13898,7 @@
    "choices": [
     "くんぷう・かおる",
     "くんふう・かおる",
-    "くんぷう・におう",
+    "くんぷう・こおる",
     "とうふう・かおる"
    ],
    "en": "In May, when the fragrant early-summer breeze blows, Grandma consults a protractor to find the angle at which an oak-leaf rice cake smells most delightful.",
@@ -14177,12 +14177,12 @@
    "answer": "そうにゅう・さす",
    "choices": [
     "そうにゅう・さす",
-    "そうにゅう・はさむ",
+    "そうにゅう・たす",
     "しょうにゅう・さす",
     "そにゅう・さす"
    ],
    "en": "Mom inserted a single green onion into her flower arrangement, then remarked that it lacked green and added another.",
-   "note": "「挿」は音読み「ソウ」（挿入）、訓読み「さす」（花を挿す）。「はさむ」は「挟む」。",
+   "note": "「挿」は音読み「ソウ」（挿入）、訓読み「さす」（花を挿す）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -14253,7 +14253,7 @@
    "id": "p2-o01-026",
    "grade": "p2",
    "kind": "onkun",
-   "prompt": "{祖父|そふ}はトマトの[[栽培]]で{長年|ながねん}{腕|うで}を[[培う]]うちに、トマトの{悩|なや}み{相談|そうだん}まで{受|う}けるようになった。",
+   "prompt": "{祖父|そふ}はトマトの[[栽培]]で{長年|ながねん}{経験|けいけん}を[[培う]]うちに、トマトの{悩|なや}み{相談|そうだん}まで{受|う}けるようになった。",
    "answer": "さいばい・つちかう",
    "choices": [
     "さいばい・つちかう",
@@ -14261,7 +14261,7 @@
     "さいはい・つちかう",
     "ざいばい・つちかう"
    ],
-   "en": "Over many years of honing his craft at growing tomatoes, Grandpa has become the tomatoes' personal counselor.",
+   "en": "Over many years of building experience growing tomatoes, Grandpa has become the tomatoes' personal counselor.",
    "note": "「培」は音読み「バイ」（栽培）、訓読み「つちかう」。「やしなう」は「養う」。",
    "wrong": null,
    "verified": false,
@@ -14273,7 +14273,7 @@
    "id": "p2-o01-027",
    "grade": "p2",
    "kind": "onkun",
-   "prompt": "{屋敷|やしき}の[[門扉]]はとても{重|おも}いので、{青|あお}オニは{毎朝|まいあさ}{体操|たいそう}のつもりで、それと{玄関|げんかん}の[[扉]]を{三回|さんかい}ずつ{開|あ}け{閉|し}めしている。",
+   "prompt": "{青|あお}オニは{屋敷|やしき}の{重|おも}い[[門扉]]を{体操|たいそう}がわりに{開|あ}け{閉|し}めし、ついでに{玄関|げんかん}の[[扉]]にも{毎朝|まいあさ}あいさつしている。",
    "answer": "もんぴ・とびら",
    "choices": [
     "もんぴ・とびら",
@@ -14281,7 +14281,7 @@
     "もんび・とびら",
     "もんぴ・とばり"
    ],
-   "en": "The mansion's gate is terribly heavy, so every morning Ao-Oni opens and closes it, along with the front door, three times each by way of calisthenics.",
+   "en": "Ao-Oni opens and shuts the mansion's heavy gate by way of calisthenics, and while at it, greets the front door every morning.",
    "note": "「扉」は音読み「ヒ」（門扉＝門のとびら。「ぴ」になる）、訓読み「とびら」。",
    "wrong": null,
    "verified": false,
@@ -14318,11 +14318,11 @@
    "choices": [
     "ほうび・ほめる",
     "ほうみ・ほめる",
-    "ほうび・たたえる",
+    "ほうび・とめる",
     "ぼうび・ほめる"
    ],
    "en": "The teacher rewarded the crow with a cookie for handing in its homework, and praised its tidy handwriting again and again.",
-   "note": "「褒」は音読み「ホウ」（褒美）、訓読み「ほめる」。「たたえる」は「称える」。",
+   "note": "「褒」は音読み「ホウ」（褒美）、訓読み「ほめる」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -14350,6 +14350,406 @@
    "kanji": "紡"
   },
   {
+   "id": "p2-y01-001",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{世間|せけん}のわずらわしさから{離|はな}れ、{思|おも}うままにのんびりと{暮|く}らすこと。",
+   "answer": "悠々自適",
+   "choices": [
+    "悠々自適",
+    "意気消沈",
+    "用意周到",
+    "自業自得"
+   ],
+   "en": "Living at one's own leisurely pace, far removed from the bother of the world.",
+   "note": "「悠々自適（ゆうゆうじてき）」。「悠」は準2級。「意気消沈」は元気をなくすこと、「用意周到」は準備が行き届いていること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "悠"
+  },
+  {
+   "id": "p2-y01-002",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{世|よ}の{中|なか}で{自分|じぶん}だけがすぐれていると{思|おも}いあがること。",
+   "answer": "唯我独尊",
+   "choices": [
+    "唯我独尊",
+    "付和雷同",
+    "大器晩成",
+    "温故知新"
+   ],
+   "en": "Believing oneself to be the only truly superior being under heaven.",
+   "note": "「唯我独尊（ゆいがどくそん）」。もとは仏教のことば「天上天下唯我独尊」から。「唯」は準2級。「付和雷同」は自分の考えがなく他人に同調すること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "唯"
+  },
+  {
+   "id": "p2-y01-003",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "ひどくかたくなで、{自分|じぶん}の{考|かんが}えをどこまでも{押|お}し{通|とお}すこと。",
+   "answer": "頑固一徹",
+   "choices": [
+    "頑固一徹",
+    "優柔不断",
+    "臨機応変",
+    "異口同音"
+   ],
+   "en": "Being thoroughly stubborn and pushing one's own views through to the very end.",
+   "note": "「頑固一徹（がんこいってつ）」。「頑」「徹」は準2級。「優柔不断」は反対に、ぐずぐずして決められないこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "頑"
+  },
+  {
+   "id": "p2-y01-004",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{見|み}た{目|め}はものやわらかだが、{心|こころ}の{中|なか}はしっかりしていて{強|つよ}いこと。",
+   "answer": "外柔内剛",
+   "choices": [
+    "外柔内剛",
+    "傍若無人",
+    "半信半疑",
+    "一石二鳥"
+   ],
+   "en": "Gentle on the outside, yet firm and strong within.",
+   "note": "「外柔内剛（がいじゅうないごう）」。「剛」は準2級。「傍若無人」は人前でも勝手気ままにふるまうこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "剛"
+  },
+  {
+   "id": "p2-y01-005",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{力|ちから}の{限|かぎ}りをつくして、{一生|いっしょう}けんめいに{努力|どりょく}すること。",
+   "answer": "粉骨砕身",
+   "choices": [
+    "粉骨砕身",
+    "油断大敵",
+    "我田引水",
+    "馬耳東風"
+   ],
+   "en": "Striving with every ounce of one's strength, as if grinding one's very bones to powder.",
+   "note": "「粉骨砕身（ふんこつさいしん）」。骨を粉にし、身をくだくほど努力する意。「砕」は準2級。「我田引水」は自分に都合のよいように物事を進めること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "砕"
+  },
+  {
+   "id": "p2-y01-006",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{宇宙|うちゅう}に{存在|そんざい}する、すべてのものや{現象|げんしょう}。",
+   "answer": "森羅万象",
+   "choices": [
+    "森羅万象",
+    "千差万別",
+    "一期一会",
+    "七転八倒"
+   ],
+   "en": "Every thing and every phenomenon that exists in the universe.",
+   "note": "「森羅万象（しんらばんしょう）」。「羅」は準2級。「千差万別」はさまざまな違いがあること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "羅"
+  },
+  {
+   "id": "p2-y01-007",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "どの{主義|しゅぎ}や{党派|とうは}にもかたよらず、{公平|こうへい}で{中立|ちゅうりつ}の{立場|たちば}をとること。",
+   "answer": "不偏不党",
+   "choices": [
+    "不偏不党",
+    "群雄割拠",
+    "右往左往",
+    "針小棒大"
+   ],
+   "en": "Leaning toward no doctrine or party, and holding a fair and neutral position.",
+   "note": "「不偏不党（ふへんふとう）」。「偏」は準2級。「群雄割拠」は多くの実力者が各地で勢力をふるうこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "偏"
+  },
+  {
+   "id": "p2-y01-008",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{苦|くる}しいことにもじっと{耐|た}え、{気持|きも}ちがぐらつかないこと。",
+   "answer": "堅忍不抜",
+   "choices": [
+    "堅忍不抜",
+    "意志薄弱",
+    "朝令暮改",
+    "美辞麗句"
+   ],
+   "en": "Enduring every hardship patiently, with a resolve that never wavers.",
+   "note": "「堅忍不抜（けんにんふばつ）」。「忍」は準2級。「意志薄弱」は反対に、意志が弱くがまんができないこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "忍"
+  },
+  {
+   "id": "p2-y01-009",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{追|お}いつめられて、{苦|くる}しまぎれに{思|おも}いついたひとつの{手段|しゅだん}。",
+   "answer": "窮余一策",
+   "choices": [
+    "窮余一策",
+    "一挙両得",
+    "単刀直入",
+    "言語道断"
+   ],
+   "en": "A single desperate measure dreamed up when one has been backed into a corner.",
+   "note": "「窮余一策（きゅうよのいっさく）」。「窮余」は困りはてたあげく。「窮」は準2級。「一挙両得」は一つのことで二つの利益を得ること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "窮"
+  },
+  {
+   "id": "p2-y01-010",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{日本風|にほんふう}と{西洋風|せいようふう}のものを、ほどよく{取|と}り{合|あ}わせること。",
+   "answer": "和洋折衷",
+   "choices": [
+    "和洋折衷",
+    "古今東西",
+    "才色兼備",
+    "首尾一貫"
+   ],
+   "en": "Blending Japanese and Western styles in just the right measure.",
+   "note": "「和洋折衷（わようせっちゅう）」。「衷」は準2級。「古今東西」はいつでもどこでも、の意。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "衷"
+  },
+  {
+   "id": "p2-y01-011",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "きわめてまじめで、{正直|しょうじき}で{誠実|せいじつ}なこと。",
+   "answer": "謹厳実直",
+   "choices": [
+    "謹厳実直",
+    "厚顔無恥",
+    "大胆不敵",
+    "天真爛漫"
+   ],
+   "en": "Being exceedingly earnest, honest, and sincere.",
+   "note": "「謹厳実直（きんげんじっちょく）」。「謹」は準2級。「厚顔無恥」はあつかましく恥知らずなこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "謹"
+  },
+  {
+   "id": "p2-y01-012",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "よい{行|おこな}いをすすめ、{悪|わる}い{行|おこな}いをこらしめること。",
+   "answer": "勧善懲悪",
+   "choices": [
+    "勧善懲悪",
+    "弱肉強食",
+    "本末転倒",
+    "晴耕雨読"
+   ],
+   "en": "Encouraging good deeds and chastising wicked ones.",
+   "note": "「勧善懲悪（かんぜんちょうあく）」。「懲」は準2級。「弱肉強食」は強い者が弱い者を食い物にすること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "懲"
+  },
+  {
+   "id": "p2-y01-013",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{国内|こくない}の{心配|しんぱい}ごとと、{外国|がいこく}との{間|あいだ}に{起|お}こるやっかいなできごと。",
+   "answer": "内憂外患",
+   "choices": [
+    "内憂外患",
+    "前途洋洋",
+    "日進月歩",
+    "有名無実"
+   ],
+   "en": "Worries at home and vexations from abroad, all arriving at once.",
+   "note": "「内憂外患（ないゆうがいかん）」。「患」は準2級。「前途洋洋」は将来が大きく開けていること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "患"
+  },
+  {
+   "id": "p2-y01-014",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{実力|じつりょく}{以上|いじょう}の{大|おお}きなことを{言|い}うこと。また、そのことば。",
+   "answer": "大言壮語",
+   "choices": [
+    "大言壮語",
+    "不言実行",
+    "温厚篤実",
+    "電光石火"
+   ],
+   "en": "Talking far bigger than one's actual ability; or the boastful words themselves.",
+   "note": "「大言壮語（たいげんそうご）」。「壮」は準2級。「不言実行」はあれこれ言わずに、だまって実行すること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "壮"
+  },
+  {
+   "id": "p2-y01-015",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{深|ふか}く{考|かんが}えずに、{軽|かる}はずみに{行動|こうどう}すること。",
+   "answer": "軽挙妄動",
+   "choices": [
+    "軽挙妄動",
+    "熟慮断行",
+    "沈思黙考",
+    "起承転結"
+   ],
+   "en": "Acting rashly, without so much as a moment's careful thought.",
+   "note": "「軽挙妄動（けいきょもうどう）」。「妄」は準2級。「熟慮断行」は反対に、よく考えたうえで思い切って行うこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "妄"
+  },
+  {
+   "id": "p2-y01-016",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{行動|こうどう}がすばやく、{激|はげ}しいこと。",
+   "answer": "疾風迅雷",
+   "choices": [
+    "疾風迅雷",
+    "泰然自若",
+    "優柔不断",
+    "平穏無事"
+   ],
+   "en": "Swift and fierce in action, like a gale followed by a thunderclap.",
+   "note": "「疾風迅雷（しっぷうじんらい）」。速い風と激しい雷の意から。「迅」は準2級。「泰然自若」は落ち着いていて物事に動じないこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "迅"
+  },
+  {
+   "id": "p2-y01-017",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{仲|なか}の{悪|わる}い{者|もの}どうしが、{同|おな}じ{場所|ばしょ}に{居合|いあ}わせること。",
+   "answer": "呉越同舟",
+   "choices": [
+    "呉越同舟",
+    "以心伝心",
+    "一心同体",
+    "異口同音"
+   ],
+   "en": "Bitter rivals finding themselves aboard the very same vessel.",
+   "note": "「呉越同舟（ごえつどうしゅう）」。仲の悪かった呉と越の人が同じ舟に乗り合わせた故事から。「呉」は準2級。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "呉"
+  },
+  {
+   "id": "p2-y01-018",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{初|はじ}めは{勢|いきお}いがよいが、{終|お}わりは{振|ふ}るわないこと。",
+   "answer": "竜頭蛇尾",
+   "choices": [
+    "竜頭蛇尾",
+    "大器晩成",
+    "首尾一貫",
+    "一日千秋"
+   ],
+   "en": "Beginning with a dragon's head and ending with a snake's tail.",
+   "note": "「竜頭蛇尾（りゅうとうだび）」。「竜」「蛇」は準2級。「首尾一貫」は初めから終わりまで方針が変わらないこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "竜"
+  },
+  {
+   "id": "p2-y01-019",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{持|も}っている{本|ほん}が、{非常|ひじょう}に{多|おお}いこと。",
+   "answer": "汗牛充棟",
+   "choices": [
+    "汗牛充棟",
+    "青天白日",
+    "三寒四温",
+    "十人十色"
+   ],
+   "en": "Owning so many books that oxen would sweat to haul them and they would fill a house to the rafters.",
+   "note": "「汗牛充棟（かんぎゅうじゅうとう）」。車に積めば牛が汗をかき、積み上げれば棟木に届くほど蔵書が多い意。「充」「棟」は準2級。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "充"
+  },
+  {
+   "id": "p2-y01-020",
+   "grade": "p2",
+   "kind": "yojiimi",
+   "prompt": "{目的|もくてき}のために、あちこち{忙|いそが}しくかけ{回|まわ}ること。",
+   "answer": "東奔西走",
+   "choices": [
+    "東奔西走",
+    "無為無策",
+    "意気投合",
+    "半死半生"
+   ],
+   "en": "Dashing busily hither and thither in pursuit of one's goal.",
+   "note": "「東奔西走（とうほんせいそう）」。「奔」は準2級。「無為無策」は何の手も打たずにいること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "奔"
+  },
+  {
    "id": "g2-yomi-01",
    "grade": "2",
    "kind": "yomi",
@@ -14361,7 +14761,7 @@
     "すぐ",
     "なぐ"
    ],
-   "en": "Whenever Ao-Oni buys a new book, he spends the first three minutes sniffing it.",
+   "en": "Whenever Ao-Oni buys a new book, the first three minutes are devoted to sniffing it.",
    "note": "音読みは「キュウ」（嗅覚）。",
    "wrong": null,
    "verified": false,
@@ -14433,16 +14833,16 @@
    "id": "g2-yomi-05",
    "grade": "2",
    "kind": "yomi",
-   "prompt": "{青|あお}オニは{宿題|しゅくだい}がまったく[[捗らない]]ので、{鉛筆|えんぴつ}に{名前|なまえ}をつけた。",
-   "answer": "はかどらない",
+   "prompt": "{青|あお}オニは{宿題|しゅくだい}の[[進捗]]がまったくないので、{鉛筆|えんぴつ}に{名前|なまえ}をつけた。",
+   "answer": "しんちょく",
    "choices": [
-    "はかどらない",
-    "すすまらない",
-    "ちょくらない",
-    "はかばらない"
+    "しんちょく",
+    "しんしょう",
+    "しんとく",
+    "しんちょう"
    ],
-   "en": "Making zero progress on his homework, Ao-Oni decided to name his pencil.",
-   "note": "音読みは「チョク」（進捗）。",
+   "en": "With zero progress on the homework, Ao-Oni decided to give the pencil a name.",
+   "note": "「進捗」は物事がはかどること。「捗」の音読みは「チョク」。常用漢字表に訓読みはない（「はかどる」は表外の読み）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -14493,16 +14893,16 @@
    "id": "g2-yomi-08",
    "grade": "2",
    "kind": "yomi",
-   "prompt": "{青|あお}オニは{鏡|かがみ}の{前|まえ}で、[[妖艶]]なポーズの{研究|けんきゅう}をしている。",
-   "answer": "ようえん",
+   "prompt": "{青|あお}オニは{鏡|かがみ}の{前|まえ}で、[[妖怪]]らしい{怖|こわ}い{顔|かお}の{練習|れんしゅう}をしている。",
+   "answer": "ようかい",
    "choices": [
-    "ようえん",
-    "ようしょく",
-    "ばいえん",
-    "ようえい"
+    "ようかい",
+    "ようけ",
+    "ようがい",
+    "やかい"
    ],
-   "en": "In front of the mirror, Ao-Oni is researching bewitching poses.",
-   "note": "「妖艶」はなまめかしく美しいこと。「妖」は「あやしい」、「艶」は「つや」とも読む。",
+   "en": "In front of the mirror, Ao-Oni is rehearsing a properly spooky yokai face.",
+   "note": "「妖怪」はばけもの。「妖」の音読みは「ヨウ」、訓読みは「あやしい」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -14601,7 +15001,7 @@
     "巻",
     "挙"
    ],
-   "en": "Clenching his fist with resolve, Ao-Oni quietly made a rice ball.",
+   "en": "Clenching a fist with resolve, Ao-Oni quietly made a rice ball.",
    "note": "音読みは「ケン」（拳法）。",
    "wrong": null,
    "verified": false,
@@ -14937,16 +15337,16 @@
    "id": "g2-yoji-03",
    "grade": "2",
    "kind": "yoji",
-   "prompt": "ハトの{群|む}れの{中|なか}に{青|あお}オニが{一人|ひとり}。「これぞ[[群鶏□□]]」と{本人|ほんにん}は{言|い}っている。",
+   "prompt": "ハトの{群|む}れの{中|なか}に{青|あお}オニが{一人|ひとり}。「これぞ[[鶏群□□]]」と{本人|ほんにん}は{言|い}っている。",
    "answer": "一鶴",
    "choices": [
     "一鶴",
-    "一鷹",
     "一羽",
-    "一鴨"
+    "一翼",
+    "一角"
    ],
-   "en": "One Ao-Oni amid a flock of pigeons. \"A crane among chickens,\" he says of himself.",
-   "note": "「群鶏一鶴」は、多くの凡人の中に一人だけすぐれた人がいること。",
+   "en": "One Ao-Oni amid a flock of pigeons. \"A crane among chickens,\" Ao-Oni remarks, without a trace of modesty.",
+   "note": "「鶏群一鶴（けいぐんいっかく）」は、多くの凡人の中に一人だけすぐれた人がいること。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -15061,9 +15461,9 @@
    "answer": "はちみつ",
    "choices": [
     "はちみつ",
-    "ほうみつ",
     "はちびつ",
-    "ほうみち"
+    "ほうびつ",
+    "はつみつ"
    ],
    "en": "Ao-Oni spread so much honey on his bread that the bread vanished from sight.",
    "note": "「蜜」の音読みは「ミツ」（蜜月・糖蜜）。常用漢字表に訓読みはない。",
@@ -15097,7 +15497,7 @@
    "id": "g2-goji-02",
    "grade": "2",
    "kind": "goji",
-   "prompt": "{兄|あに}の{寝坊|ねぼう}の{言|い}い{訳|わけ}は、いつも{妙|みょう}に{致密|ちみつ}だ。",
+   "prompt": "{兄|あに}の{寝坊|ねぼう}の{言|い}い{訳|わけ}は、いつも{妙|みょう}に{稚密|ちみつ}だ。",
    "answer": "緻",
    "choices": [
     "緻",
@@ -15106,8 +15506,8 @@
     "置"
    ],
    "en": "My brother's excuses for oversleeping are always oddly meticulous.",
-   "note": "きめ細かいのは「緻密」。「致」はいたす（一致）。",
-   "wrong": "致",
+   "note": "きめ細かいのは「緻密」。「稚」はおさない（幼稚）。",
+   "wrong": "稚",
    "verified": false,
    "given": null,
    "relation": null,
@@ -15137,7 +15537,7 @@
    "id": "g2-goji-04",
    "grade": "2",
    "kind": "goji",
-   "prompt": "{青|あお}オニは{毎朝|まいあさ}、{冷蔵庫|れいぞうこ}に{挨殺|あいさつ}してから{扉|とびら}を{開|あ}ける。",
+   "prompt": "{青|あお}オニは{毎朝|まいあさ}、{冷蔵庫|れいぞうこ}に{挨擦|あいさつ}してから{扉|とびら}を{開|あ}ける。",
    "answer": "拶",
    "choices": [
     "拶",
@@ -15146,8 +15546,8 @@
     "刷"
    ],
    "en": "Every morning, Ao-Oni greets the refrigerator before opening its door.",
-   "note": "「挨拶」の「拶」は、せまる・近づく意味。「殺」とは形も意味もちがう。",
-   "wrong": "殺",
+   "note": "「挨拶」の「拶」は、せまる・近づく意味。形の似た「擦（こする）」とまちがえやすい。",
+   "wrong": "擦",
    "verified": false,
    "given": null,
    "relation": null,
@@ -15182,7 +15582,7 @@
    "choices": [
     "明瞭",
     "漠然",
-    "模糊",
+    "微妙",
     "不明"
    ],
    "en": "My brother's answers are always vague, except when he asks for seconds at dinner; then even his pronunciation is crystal clear.",
@@ -15266,7 +15666,7 @@
     "萎なえた",
     "萎えった"
    ],
-   "en": "After the goldfish looked away from him three times in a row, Ao-Oni lost all his spirit.",
+   "en": "After being snubbed by the goldfish three times in a row, Ao-Oni felt utterly deflated.",
    "note": "「萎える」は気力がなくなること。音読みは「イ」（萎縮）。",
    "wrong": null,
    "verified": false,
@@ -15347,7 +15747,7 @@
     "こまもりうた",
     "しもりうた"
    ],
-   "en": "Ao-Oni's lullaby is so powerful that by the time he finishes, the entire neighborhood is wide awake.",
+   "en": "Ao-Oni's lullaby is so powerful that by the time the song ends, the entire neighborhood is wide awake.",
    "note": "「唄」は訓読みの「うた」（小唄・長唄）。",
    "wrong": null,
    "verified": false,
@@ -15427,7 +15827,7 @@
     "旺成",
     "往盛"
    ],
-   "en": "Ao-Oni's appetite is as hearty as ever this morning: he has lined up twelve rice balls and is eating them in order from one end.",
+   "en": "Ao-Oni's appetite is as hearty as ever this morning: twelve rice balls stand in a neat row, and Ao-Oni is eating them in order from one end.",
    "note": "「旺盛」は活力や意欲がさかんなこと。「旺」は日へん。",
    "wrong": null,
    "verified": false,
@@ -15464,7 +15864,7 @@
    "choices": [
     "おれ",
     "われ",
-    "えん",
+    "わし",
     "おのれ"
    ],
    "en": "From the top of the utility pole, the crow surveys the town with a look that says, \"This seat is mine.\"",
@@ -15744,7 +16144,7 @@
    "answer": "かま",
    "choices": [
     "かま",
-    "れん",
+    "かさ",
     "かね",
     "くわ"
    ],
@@ -15808,7 +16208,7 @@
     "棄誉",
     "毀予"
    ],
-   "en": "Ao-Oni's portrait of a frog became the neighborhood association's most divisive work, drawing praise and censure in equal measure.",
+   "en": "Ao-Oni's portrait of a frog became a hotly debated work at the neighborhood association, drawing praise and censure in equal measure.",
    "note": "「毀誉褒貶」は、ほめたりけなしたりすること。世間のさまざまな評価。「毀」は「キ」（毀損）、「毀誉」は、けなすこととほめること。",
    "wrong": null,
    "verified": false,
@@ -15968,7 +16368,7 @@
     "詣うでる",
     "詣ずる"
    ],
-   "en": "Ao-Oni visits the local shrine every morning to pray for success in his exams. He has no exams scheduled.",
+   "en": "Ao-Oni visits the local shrine every morning to pray for exam success. No exams are scheduled.",
    "note": "「詣でる」は神社や寺にお参りすること。音読みは「ケイ」（参詣）。",
    "wrong": null,
    "verified": false,
@@ -15989,7 +16389,7 @@
     "無径"
    ],
    "en": "My brother's excuse, \"the goldfish ate my homework in the night,\" is the very definition of preposterous.",
-   "note": "「荒唐無稽」は、言うことにでたらめで根拠がないこと。「無稽」は、よりどころがないこと。「稽」は「ケイ」（稽古・滑稽）。",
+   "note": "「荒唐無稽」は、言うことや考えがでたらめで、根拠がないこと。「無稽」は、よりどころがないこと。「稽」は「ケイ」（稽古・滑稽）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -16026,7 +16426,7 @@
     "桁",
     "析",
     "柄",
-    "杭"
+    "術"
    ],
    "en": "For reasons unknown, the goldfish's monthly food budget is a whole digit larger than Dad's allowance.",
    "note": "「桁」は訓読みの「けた」だけ。形の似た「析（分析）」に注意。",
@@ -16086,7 +16486,7 @@
     "虎",
     "虐",
     "慮",
-    "処"
+    "虚"
    ],
    "en": "Perched on Ao-Oni's shoulder, the crow puffs out its chest like the fox that borrowed the tiger's might.",
    "note": "「虎の威を借る狐」は、強い者の力をたのんでいばる者のたとえ。音読みは「コ」（猛虎）。",
@@ -16109,7 +16509,7 @@
     "きんけい"
    ],
    "en": "Having watched too many courtroom dramas, Ao-Oni shouts \"Three minutes' confinement!\" whenever my little brother sneaks a bite.",
-   "note": "「錮」の音読みは「コ」。常用漢字表に訓読みはない。「禁錮」は閉じこめておく刑罰の名前。",
+   "note": "「錮」の音読みは「コ」。常用漢字表に訓読みはない。「禁錮」は閉じこめておく刑罰の名前（2025年に懲役とともに「拘禁刑」にまとめられた）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -16350,7 +16750,7 @@
     "索",
     "冊"
    ],
-   "en": "The goat on the farm refuses to leave the fence. It apparently does not trust the grass outside.",
+   "en": "The goat on the farm has no wish to go beyond the fence. Apparently, it does not trust the grass out there.",
    "note": "「柵」は「サク」（鉄柵）。",
    "wrong": null,
    "verified": false,
@@ -16366,9 +16766,9 @@
    "answer": "こさつ",
    "choices": [
     "こさつ",
-    "こせつ",
+    "こしゃつ",
     "ふるさつ",
-    "こせち"
+    "こさく"
    ],
    "en": "Grandpa's hobby is touring ancient temples, yet every photo he takes shows only his own finger.",
    "note": "「古刹」は古くて由緒のある寺。「刹」は「セツ」とも読む（刹那）。",
@@ -16447,7 +16847,7 @@
    "choices": [
     "餌",
     "飼",
-    "飴",
+    "飾",
     "餅"
    ],
    "en": "Whenever I feed the goldfish, it gives a small bow before eating.",
@@ -16647,7 +17047,7 @@
    "answer": "ひっす",
    "choices": [
     "ひっす",
-    "ひっしゅ",
+    "ひっそ",
     "ひっすう",
     "ひっしゅう"
    ],
@@ -16827,9 +17227,9 @@
    "answer": "箋",
    "choices": [
     "箋",
+    "銭",
     "線",
-    "先",
-    "船"
+    "選"
    ],
    "en": "Grandma writes her letters to the goldfish on three sheets of stationery every time.",
    "note": "手紙を書く紙は「便箋」。「浅」はあさい（浅瀬）。",
@@ -16852,7 +17252,7 @@
     "エ",
     "オ"
    ],
-   "en": "Appointed to serve school lunch, Ao-Oni placed three puddings on his own plate alone.",
+   "en": "Appointed to serve school lunch, Ao-Oni put three puddings on exactly one plate: Ao-Oni's own.",
    "note": "「膳を配る」で、下の字が上の字の目的語になっている。",
    "wrong": null,
    "verified": false,
@@ -17033,7 +17433,7 @@
     "もとたん"
    ],
    "en": "On New Year's morning, Grandpa announced his goals for the year to his bonsai.",
-   "note": "「元旦」は元日の朝（元日）。「旦」は「ダン」とも読む（旦那）。",
+   "note": "「元旦」は元日の朝のこと（元日の意味でも使う）。「旦」は「ダン」とも読む（旦那）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -17092,7 +17492,7 @@
     "諦きらめ",
     "諦あめ"
    ],
-   "en": "Refusing to give up on the back hip circle, my little brother held a three-hour discussion with the horizontal bar.",
+   "en": "Refusing to give up on the pullover, my little brother held a three-hour discussion with the horizontal bar.",
    "note": "「諦める」の音読みは「テイ」（諦念）。",
    "wrong": null,
    "verified": false,
@@ -17132,7 +17532,7 @@
     "補典",
     "補転"
    ],
-   "en": "To make up for the pudding he ate from the fridge, Ao-Oni replaced it with homemade chawanmushi.",
+   "en": "Having eaten the pudding in the fridge, Ao-Oni made up for it with homemade chawanmushi.",
    "note": "「補塡」は、足りない分をおぎなうこと。「填」と書くこともある。",
    "wrong": null,
    "verified": false,
@@ -17232,7 +17632,7 @@
     "せつだ",
     "さつだ"
    ],
-   "en": "In the very instant he sneezed, Ao-Oni forgot his own name.",
+   "en": "In the very instant of a sneeze, Ao-Oni forgot Ao-Oni's own name.",
    "note": "「刹那」は、きわめて短い時間。「那」は「ナ」（旦那）。",
    "wrong": null,
    "verified": false,
@@ -17372,7 +17772,7 @@
     "緒",
     "署"
    ],
-   "en": "Ao-Oni holds his chopsticks with exquisite grace, though what he eats is invariably soup.",
+   "en": "Ao-Oni holds chopsticks with exquisite grace, though the meal is invariably soup.",
    "note": "「箸」は竹かんむり。形の似た「著（あらわす）」に注意。",
    "wrong": null,
    "verified": false,
@@ -17388,7 +17788,7 @@
    "answer": "氾",
    "choices": [
     "氾",
-    "汎",
+    "犯",
     "範",
     "販"
    ],
@@ -17472,7 +17872,7 @@
     "討",
     "封"
    ],
-   "en": "When his morning-assembly speech runs long, the principal props an elbow on the podium and settles in.",
+   "en": "When the morning-assembly speech runs long, the principal props an elbow on the podium and settles in.",
    "note": "「肘」は月（にくづき）に「寸」。形の似た「肝（きも）」に注意。",
    "wrong": null,
    "verified": false,
@@ -17512,7 +17912,7 @@
     "おんぺい",
     "いんぱい"
    ],
-   "en": "My brother hid his zero-point test under a flowerpot. Three days later, it sprouted.",
+   "en": "My little brother hid his test with a score of zero under a flowerpot. Three days later, it sprouted.",
    "note": "「隠蔽」は、都合の悪いことをおおいかくすこと。「蔽」は「ヘイ」（遮蔽）。",
    "wrong": null,
    "verified": false,
@@ -17593,7 +17993,7 @@
     "エ",
     "オ"
    ],
-   "en": "After reading a field guide, Ao-Oni spent three hours pondering whether he is a mammal.",
+   "en": "After reading a field guide, Ao-Oni spent three hours pondering whether an ogre counts as a mammal.",
    "note": "「乳を哺（ふく）ませる」で、下の字が上の字の目的語になっている。",
    "wrong": null,
    "verified": false,
@@ -17674,7 +18074,7 @@
     "エ",
     "オ"
    ],
-   "en": "Once again this year, the friendship gathering between Ao-Oni and the frogs ended in complete silence.",
+   "en": "Once again this year, the friendship gathering between Ao-Oni and the frog ended in complete silence.",
    "note": "「親（したしい）」も「睦（むつまじい）」も、仲がよい意味の字。",
    "wrong": null,
    "verified": false,
@@ -17734,7 +18134,7 @@
     "みょうに",
     "めいに"
    ],
-   "en": "His former pupil, a frog, cleared a ten-tier vaulting box. \"This is what makes teaching worthwhile,\" said the principal, weeping.",
+   "en": "A frog the principal once taught cleared a ten-tier vaulting box. \"This is what makes teaching worthwhile,\" said the principal, weeping.",
    "note": "「冥利に尽きる」は、その立場にいてこの上なく幸せだということ。「冥」は「メイ」（冥福）とも読む。",
    "wrong": null,
    "verified": false,
@@ -17874,7 +18274,7 @@
     "かいとう",
     "きよう"
    ],
-   "en": "Ao-Oni, a natural worrier, lies awake every night worrying that he might get a stomach ulcer.",
+   "en": "Ao-Oni, a natural worrier, frets every night about getting a stomach ulcer.",
    "note": "「瘍」の音読みは「ヨウ」（腫瘍）。常用漢字表に訓読みはない。「潰瘍」は、胃の内側などがただれてくずれること。",
    "wrong": null,
    "verified": false,
@@ -17894,7 +18294,7 @@
     "肥満",
     "良質"
    ],
-   "en": "Grandpa's field has rich, fertile soil; the neighboring Ao-Oni's field is barren land where, oddly, only cacti thrive.",
+   "en": "Grandpa's field has rich, fertile soil; the field of Ao-Oni next door is barren land where, oddly, only cacti thrive.",
    "note": "「肥沃（土地がこえている）」の反対は「不毛」。",
    "wrong": null,
    "verified": false,
@@ -17954,7 +18354,7 @@
     "でらん・あい",
     "しゅつらん・らん"
    ],
-   "en": "Yearning for the glory of the pupil who outshines the master, Ao-Oni wears a headband dyed in indigo so as to look bluer than his teacher.",
+   "en": "Yearning for the glory of the pupil who outshines the master, Ao-Oni wears a headband dyed in indigo so as to look bluer than the teacher.",
    "note": "「藍」は音読み「ラン」、訓読み「あい」。「出藍の誉れ」は、弟子が先生よりすぐれること（「青は藍より出でて藍より青し」から）。",
    "wrong": null,
    "verified": false,
@@ -18055,7 +18455,7 @@
     "瑠離",
     "留理"
    ],
-   "en": "Ao-Oni, it seems, would prefer that the color of his skin be referred to as \"lapis lazuli.\"",
+   "en": "Ao-Oni, it seems, would prefer that blue skin be referred to as \"lapis lazuli.\"",
    "note": "「瑠璃」は青い宝石、またその色。どちらの字も王（たまへん）。",
    "wrong": null,
    "verified": false,
@@ -18367,7 +18767,7 @@
    "id": "g2-o01-011",
    "grade": "2",
    "kind": "onkun",
-   "prompt": "{動物園|どうぶつえん}の[[猛虎]]は{意外|いがい}にも{猫舌|ねこじた}で、{飼育員|しいくいん}は[[虎]]のスープを{毎回|まいかい}ふうふう{冷|さ}ましている。",
+   "prompt": "{動物園|どうぶつえん}の[[猛虎]]は{意外|いがい}にも{猫舌|ねこじた}で、{飼育員|しいくいん}は[[虎]]が{飲|の}むスープを{毎回|まいかい}ふうふう{冷|さ}ましている。",
    "answer": "もうこ・とら",
    "choices": [
     "もうこ・とら",
@@ -18662,6 +19062,326 @@
    "given": null,
    "relation": null,
    "kanji": "貪"
+  },
+  {
+   "id": "g2-y01-001",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{強|つよ}い{者|もの}が{機会|きかい}をねらって、じっと{様子|ようす}をうかがっているさま。",
+   "answer": "虎視眈々",
+   "choices": [
+    "虎視眈々",
+    "単刀直入",
+    "傍若無人",
+    "意気揚々"
+   ],
+   "en": "Watching intently and biding one's time, like a tiger eyeing its prey.",
+   "note": "「虎視眈々（こしたんたん）」。虎が獲物をねらって鋭い目で見下ろす意から。「虎」は2級。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "虎"
+  },
+  {
+   "id": "g2-y01-002",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{顔|かお}かたちがととのっていて、すぐれて{美|うつく}しいこと。",
+   "answer": "眉目秀麗",
+   "choices": [
+    "眉目秀麗",
+    "厚顔無恥",
+    "品行方正",
+    "大胆不敵"
+   ],
+   "en": "Possessing finely shaped features and a strikingly handsome face.",
+   "note": "「眉目秀麗（びもくしゅうれい）」。「眉目」は顔かたちのこと。「眉」は2級。「品行方正」は行いが正しいこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "眉"
+  },
+  {
+   "id": "g2-y01-003",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{物事|ものごと}の{内容|ないよう}や{実体|じったい}がぼんやりしていて、はっきりしないさま。",
+   "answer": "曖昧模糊",
+   "choices": [
+    "曖昧模糊",
+    "理路整然",
+    "明朗快活",
+    "一騎当千"
+   ],
+   "en": "Hazy and indistinct, with no clear substance to grasp.",
+   "note": "「曖昧模糊（あいまいもこ）」。「曖」「昧」は2級。「理路整然」は反対に、話の筋道がきちんと通っていること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "曖"
+  },
+  {
+   "id": "g2-y01-004",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{人|ひと}の{教|おし}えなどを{心|こころ}にしっかりととどめて、{決|けっ}して{忘|わす}れないこと。",
+   "answer": "拳拳服膺",
+   "choices": [
+    "拳拳服膺",
+    "馬耳東風",
+    "換骨奪胎",
+    "朝三暮四"
+   ],
+   "en": "Holding another's teachings firmly to one's heart and never letting them slip away.",
+   "note": "「拳拳服膺（けんけんふくよう）」。「拳拳」はうやうやしくささげ持つさま、「服膺」は胸にとどめて忘れない意。「拳」は2級。「馬耳東風」は反対に、人の意見を聞き流すこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "拳"
+  },
+  {
+   "id": "g2-y01-005",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "おごりたかぶって、{人|ひと}を{見下|みくだ}すさま。",
+   "answer": "傲岸不遜",
+   "choices": [
+    "傲岸不遜",
+    "温厚篤実",
+    "謹厳実直",
+    "平身低頭"
+   ],
+   "en": "Haughty and overbearing, looking down upon everyone else.",
+   "note": "「傲岸不遜（ごうがんふそん）」。「傲」「遜」は2級。「平身低頭」はひたすらへりくだってあやまること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "傲"
+  },
+  {
+   "id": "g2-y01-006",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "めずらしいものなどに{心|こころ}をうばわれて、{大切|たいせつ}な{志|こころざし}を{失|うしな}うこと。",
+   "answer": "玩物喪志",
+   "choices": [
+    "玩物喪志",
+    "初志貫徹",
+    "臥薪嘗胆",
+    "一挙両得"
+   ],
+   "en": "Losing one's noble aims by becoming infatuated with curious trinkets.",
+   "note": "「玩物喪志（がんぶつそうし）」。「玩」は2級。「初志貫徹」は反対に、はじめの志をつらぬき通すこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "玩"
+  },
+  {
+   "id": "g2-y01-007",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{言|い}うことに{根拠|こんきょ}がなく、でたらめなこと。",
+   "answer": "荒唐無稽",
+   "choices": [
+    "荒唐無稽",
+    "理路整然",
+    "用意周到",
+    "三寒四温"
+   ],
+   "en": "Wild and groundless, with no basis in reality whatsoever.",
+   "note": "「荒唐無稽（こうとうむけい）」。「稽」は2級。「用意周到」は準備が行き届いていること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "稽"
+  },
+  {
+   "id": "g2-y01-008",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{口|くち}ぎたなく{相手|あいて}をののしること。また、そのことば。",
+   "answer": "罵詈雑言",
+   "choices": [
+    "罵詈雑言",
+    "美辞麗句",
+    "金科玉条",
+    "異口同音"
+   ],
+   "en": "Hurling foul abuse at someone; or the vile words themselves.",
+   "note": "「罵詈雑言（ばりぞうごん）」。「罵」は2級。「美辞麗句」は美しく飾ったことば。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "罵"
+  },
+  {
+   "id": "g2-y01-009",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "ともに{生|い}きてはいられないと{思|おも}うほど、{恨|うら}みや{憎|にく}しみが{深|ふか}いこと。",
+   "answer": "不倶戴天",
+   "choices": [
+    "不倶戴天",
+    "意気投合",
+    "一蓮托生",
+    "和気藹々"
+   ],
+   "en": "Harboring a hatred so deep that the two of you could never share the same sky.",
+   "note": "「不倶戴天（ふぐたいてん）」。「倶（とも）に天を戴（いただ）かず」と読む。「戴」は2級。「一蓮托生」は最後まで行動や運命をともにすること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "戴"
+  },
+  {
+   "id": "g2-y01-010",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "ほめることと、けなすこと。{世間|せけん}のさまざまな{評判|ひょうばん}。",
+   "answer": "毀誉褒貶",
+   "choices": [
+    "毀誉褒貶",
+    "栄枯盛衰",
+    "千載一遇",
+    "公平無私"
+   ],
+   "en": "Praise and censure alike; the world's ever-shifting verdicts.",
+   "note": "「毀誉褒貶（きよほうへん）」。「毀」は2級、「褒」は準2級。「栄枯盛衰」は栄えたりおとろえたりすること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "毀"
+  },
+  {
+   "id": "g2-y01-011",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{何|なに}もしないで、ただかたわらで{見|み}ていること。",
+   "answer": "袖手傍観",
+   "choices": [
+    "袖手傍観",
+    "率先垂範",
+    "東奔西走",
+    "一意専心"
+   ],
+   "en": "Standing idly by with one's hands tucked in one's sleeves, merely watching.",
+   "note": "「袖手傍観（しゅうしゅぼうかん）」。袖に手を入れたまま、そばで見ている意。「袖」は2級。「率先垂範」は人の先に立って手本を示すこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "袖"
+  },
+  {
+   "id": "g2-y01-012",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{思|おも}いつきがきわだって{目|め}あたらしく、{人|ひと}の{意表|いひょう}をつくさま。",
+   "answer": "斬新奇抜",
+   "choices": [
+    "斬新奇抜",
+    "旧態依然",
+    "千篇一律",
+    "平穏無事"
+   ],
+   "en": "Strikingly novel and delightfully unconventional, catching everyone off guard.",
+   "note": "「斬新奇抜（ざんしんきばつ）」。「斬」は2級。「旧態依然」「千篇一律」はどちらも反対に、変わりばえがしないこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "斬"
+  },
+  {
+   "id": "g2-y01-013",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{手|て}をたたき、{声|こえ}をあげてさかんにほめたたえること。",
+   "answer": "拍手喝采",
+   "choices": [
+    "拍手喝采",
+    "冷汗三斗",
+    "意気消沈",
+    "自問自答"
+   ],
+   "en": "Clapping and cheering, showering someone with enthusiastic praise.",
+   "note": "「拍手喝采（はくしゅかっさい）」。「采」は2級、「喝」は準2級。「冷汗三斗」はひどく恥ずかしい思いやおそろしい思いをすること。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "采"
+  },
+  {
+   "id": "g2-y01-014",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "ちょっと{見|み}ただけで、すぐにはっきりとわかるさま。",
+   "answer": "一目瞭然",
+   "choices": [
+    "一目瞭然",
+    "曖昧模糊",
+    "五里霧中",
+    "暗中模索"
+   ],
+   "en": "So plain that a single glance makes everything perfectly clear.",
+   "note": "「一目瞭然（いちもくりょうぜん）」。「瞭」は2級。「五里霧中」「暗中模索」はどちらも、手がかりがなくどうしてよいかわからないこと。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "瞭"
+  },
+  {
+   "id": "g2-y01-015",
+   "grade": "2",
+   "kind": "yojiimi",
+   "prompt": "{上等|じょうとう}な{着物|きもの}を{着|き}て、おいしいものを{食|た}べる、ぜいたくな{暮|く}らし。",
+   "answer": "錦衣玉食",
+   "choices": [
+    "錦衣玉食",
+    "粗衣粗食",
+    "質実剛健",
+    "晴耕雨読"
+   ],
+   "en": "Dressing in fine brocade and dining on exquisite fare; a life of lavish comfort.",
+   "note": "「錦衣玉食（きんいぎょくしょく）」。錦の衣服と玉のようにりっぱな食事の意。「錦」は2級。「粗衣粗食」は反対に、質素な暮らし。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "錦"
+  },
+  {
+   "id": "g2-y01-016",
+   "grade": "2",
+   "kind": "yomi",
+   "prompt": "[[淫雨]]が{十日|とおか}も{降|ふ}り{続|つづ}き、{水槽|すいそう}の{金魚|きんぎょ}は{窓|まど}の{外|そと}を{見|み}て「{外|そと}のほうが{広|ひろ}い{水槽|すいそう}みたいだ」とつぶやいた。",
+   "answer": "いんう",
+   "choices": [
+    "いんう",
+    "えんう",
+    "いんあめ",
+    "ようう"
+   ],
+   "en": "After ten days of ceaseless rain, the goldfish gazed out the window and murmured that the outdoors now resembled a rather spacious aquarium.",
+   "note": "「淫雨（いんう）」は、長く降り続く雨。「淫」には「度をこす」という意味がある。「淫」は2級。",
+   "wrong": null,
+   "verified": false,
+   "given": null,
+   "relation": null,
+   "kanji": "淫"
   }
  ]
 }

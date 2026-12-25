@@ -12,7 +12,7 @@ kind: yomi
 kanji: 浦
 q: {青|あお}オニのくしゃみは、{全国|ぜんこく}[[津々浦々]]にまで{響|ひび}きわたった。
 a: つつうらうら
-c: つつうらうら / しんしんほうほう / つづうらうら / しんしんうらうら
+c: つつうらうら / しんしんほうほう / つつほうほう / しんしんうらうら
 en: Ao-Oni's sneeze echoed to every corner of the land.
 note: 「津々浦々」は、全国のすみずみまで、という意味。
 
@@ -22,7 +22,7 @@ kanji: 猫
 q: {青|あお}オニはかなりの[[ネコジタ]]なので、アイスも{少|すこ}し{冷|さ}ましてから{食|た}べる。
 a: 猫舌
 c: 猫舌 / 描舌 / 猫下 / 苗舌
-en: Ao-Oni has such a sensitive tongue that even ice cream gets cooled a little before eating.
+en: Ao-Oni is so sensitive to hot food that even ice cream gets cooled a little before eating.
 note: 「猫舌」は、熱いものが苦手なこと。
 
 id: p2-b06-004

@@ -325,7 +325,7 @@ private struct QuestionScreen: View {
                     .foregroundStyle(Ao.sky)
             }
             Text(question.label(for: choice))
-                .font(.system(size: question.kind == .jukugo ? 15 : (question.kind == .onkun ? 19 : 22),
+                .font(.system(size: question.kind == .jukugo ? 15 : (question.kind == .onkun || question.kind == .yojiimi ? 19 : 22),
                               weight: .bold, design: question.kind == .yomi ? .rounded : .default))
                 .multilineTextAlignment(.leading)
             if isAnswer {

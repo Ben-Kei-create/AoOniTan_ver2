@@ -13,6 +13,7 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
     case goji      // 誤字訂正
     case shikibetsu // 漢字識別（3級）
     case onkun     // 音読みと訓読み（準2級・2級）
+    case yojiimi   // 四字熟語の意味（準2級・2級）
 
     var id: String { rawValue }
 
@@ -30,6 +31,7 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .goji: return "誤字訂正"
         case .shikibetsu: return "漢字識別"
         case .onkun: return "音読みと訓読み"
+        case .yojiimi: return "四字熟語の意味"
         }
     }
 
@@ -47,6 +49,7 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .goji: return "ツッコミの間"
         case .shikibetsu: return "見破りの間"
         case .onkun: return "音と訓の間"
+        case .yojiimi: return "意味の間"
         }
     }
 
@@ -63,6 +66,7 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .goji: return "まちがって使われている漢字をタップ"
         case .shikibetsu: return "3つの□に共通して入る漢字は？"
         case .onkun: return "青い2つの語の読みは？（音読み・訓読み）"
+        case .yojiimi: return "この意味にあてはまる四字熟語は？"
         }
     }
 
@@ -79,6 +83,7 @@ enum QuestionKind: String, Codable, CaseIterable, Identifiable, Hashable {
         case .goji: return "hand.point.up.left"
         case .shikibetsu: return "square.on.square"
         case .onkun: return "character.book.closed"
+        case .yojiimi: return "text.magnifyingglass"
         }
     }
 

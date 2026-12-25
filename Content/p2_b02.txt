@@ -141,7 +141,7 @@ kanji: 賜
 q: {全校集会|ぜんこうしゅうかい}で、{校長先生|こうちょうせんせい}から{世界一|せかいいち}{長|なが}いお{言葉|ことば}を[[賜った]]。
 a: たまわった
 c: たまわった / うけたまわった / たまった / さずかった
-en: At the school assembly, we were bestowed with the world's longest words of wisdom by the principal.
+en: At the school assembly, the principal graciously bestowed upon us the world's longest speech.
 note: 「賜る」は目上の人からいただくこと。音読みは「シ」（下賜・賜杯）。
 
 id: p2-b02-017
@@ -176,7 +176,7 @@ kind: yoji
 kanji: 蛇
 q: {兄|あに}の{夏休|なつやす}みの{計画|けいかく}は{毎年|まいとし}[[竜頭□尾]]で、{初日|しょにち}の{寝坊|ねぼう}で{終|お}わる。
 a: 蛇
-c: 蛇 / 打 / 舵 / 駄
+c: 蛇 / 打 / 邪 / 駄
 en: Every year, my big brother's summer vacation plans start with a bang and end with oversleeping on day one.
 note: 「竜頭蛇尾」は、始めはいきおいがよいが終わりはふるわないこと。「蛇」は「へび」、音読みは「ジャ・ダ」。
 
@@ -221,18 +221,18 @@ kind: yomi
 kanji: 囚
 q: {水槽|すいそう}の{金魚|きんぎょ}は、{自分|じぶん}のことを[[囚人]]だと{思|おも}ったことが{一度|いちど}もないらしい。
 a: しゅうじん
-c: しゅうじん / しゅじん / とらわれびと / しゅうにん
+c: しゅうじん / しゅじん / じゅうじん / しゅうにん
 en: The goldfish in the tank has apparently never once thought of itself as a prisoner.
 note: 「囚人」はとらえられて牢に入れられている人。「囚」は「シュウ」と読む。
 
 id: p2-b02-026
 kind: doukun
 kanji: 臭
-q: {兄|あに}の{靴下|くつした}が[[ニオ]]うので、{金魚|きんぎょ}が{水草|みずくさ}の{陰|かげ}に{隠|かく}れた。
+q: {兄|あに}の{靴下|くつした}の{悪|あく}[[シュウ]]に{驚|おどろ}いて、{金魚|きんぎょ}が{水草|みずくさ}の{陰|かげ}に{隠|かく}れた。
 a: 臭
-c: 臭 / 匂 / 似 / 煮
-en: My big brother's socks smelled so bad that the goldfish hid behind the waterweed.
-note: いやなにおいは「臭う」、よいかおりは「匂う」。「臭」は「くさい」とも読む。
+c: 臭 / 愁 / 襲 / 醜
+en: Startled by the stench of my big brother's socks, the goldfish hid behind the waterweed.
+note: 「悪臭」はいやなにおい。「臭」は訓読みで「くさい・におう」。「愁」はうれえる（哀愁）、「襲」はおそう（襲撃）、「醜」はみにくい（醜態）。
 
 id: p2-b02-027
 kind: kaki
@@ -321,7 +321,7 @@ kanji: 粛
 q: {校長先生|こうちょうせんせい}が「ご[[セイシュク]]に」と{言|い}った{瞬間|しゅんかん}、{本人|ほんにん}のおなかが{鳴|な}った。
 a: 静粛
 c: 静粛 / 静縮 / 清粛 / 静宿
-en: The instant the principal called for silence, his own stomach growled.
+en: The instant the principal called for silence, the principal's own stomach growled.
 note: 「静粛」は、しんとしずかにしていること。「粛」はつつしむ意味（自粛・厳粛）。
 
 id: p2-b02-037
@@ -412,7 +412,7 @@ kanji: 抄
 q: {役所|やくしょ}で{戸籍|こせき}の[[抄本]]を{頼|たの}んだら、{窓口|まどぐち}の{人|ひと}が{青|あお}オニのツノを{二度見|にどみ}した。
 a: しょうほん
 c: しょうほん / しょほん / さほん / しょうぼん
-en: When Ao-Oni requested an abstract of his family register at city hall, the clerk did a double take at his horns.
+en: When Ao-Oni requested an extract of the family register at city hall, the clerk did a double take at Ao-Oni's horns.
 note: 「抄本」は、もとの書類の一部をぬき書きしたもの。「抄」は「ショウ」と読む（抄録）。
 
 id: p2-b02-047
@@ -450,7 +450,7 @@ kanji: 症
 q: {青|あお}オニは「{月曜日|げつようび}になるとツノがかゆくなる」という[[ショウジョウ]]を{訴|うった}えている。
 a: 症状
 c: 症状 / 賞状 / 症条 / 傷状
-en: Ao-Oni complains of a symptom: his horns get itchy every Monday.
+en: Ao-Oni complains of a symptom: horns that get itchy every Monday.
 note: 「症状」は病気などのときにあらわれるようす。「症」は病気のようすの意味（重症・炎症）。
 
 id: p2-b02-051

@@ -68,7 +68,7 @@ kind: onkun
 kanji: 薫
 q: [[薫風]]の{吹|ふ}く{五月|ごがつ}、{祖母|そぼ}は{柏餅|かしわもち}がいちばんよく[[薫る]]{角度|かくど}を{分度器|ぶんどき}で{測|はか}っている。
 a: くんぷう・かおる
-c: くんぷう・かおる / くんふう・かおる / くんぷう・におう / とうふう・かおる
+c: くんぷう・かおる / くんふう・かおる / くんぷう・こおる / とうふう・かおる
 en: In May, when the fragrant early-summer breeze blows, Grandma consults a protractor to find the angle at which an oak-leaf rice cake smells most delightful.
 note: 「薫」は音読み「クン」（薫風＝初夏の若葉の香りを運ぶ風）、訓読み「かおる」。
 
@@ -194,9 +194,9 @@ kind: onkun
 kanji: 挿
 q: {母|はは}は{生|い}け{花|ばな}の{作品|さくひん}にネギを{一本|いっぽん}[[挿入]]し、「{緑|みどり}が{足|た}りない」と{言|い}ってさらにもう{一本|いっぽん}[[挿す]]。
 a: そうにゅう・さす
-c: そうにゅう・さす / そうにゅう・はさむ / しょうにゅう・さす / そにゅう・さす
+c: そうにゅう・さす / そうにゅう・たす / しょうにゅう・さす / そにゅう・さす
 en: Mom inserted a single green onion into her flower arrangement, then remarked that it lacked green and added another.
-note: 「挿」は音読み「ソウ」（挿入）、訓読み「さす」（花を挿す）。「はさむ」は「挟む」。
+note: 「挿」は音読み「ソウ」（挿入）、訓読み「さす」（花を挿す）。
 
 id: p2-o01-023
 kind: onkun
@@ -228,19 +228,19 @@ note: 「釣」は音読み「チョウ」（釣果＝つりの成果）、訓�
 id: p2-o01-026
 kind: onkun
 kanji: 培
-q: {祖父|そふ}はトマトの[[栽培]]で{長年|ながねん}{腕|うで}を[[培う]]うちに、トマトの{悩|なや}み{相談|そうだん}まで{受|う}けるようになった。
+q: {祖父|そふ}はトマトの[[栽培]]で{長年|ながねん}{経験|けいけん}を[[培う]]うちに、トマトの{悩|なや}み{相談|そうだん}まで{受|う}けるようになった。
 a: さいばい・つちかう
 c: さいばい・つちかう / さいばい・やしなう / さいはい・つちかう / ざいばい・つちかう
-en: Over many years of honing his craft at growing tomatoes, Grandpa has become the tomatoes' personal counselor.
+en: Over many years of building experience growing tomatoes, Grandpa has become the tomatoes' personal counselor.
 note: 「培」は音読み「バイ」（栽培）、訓読み「つちかう」。「やしなう」は「養う」。
 
 id: p2-o01-027
 kind: onkun
 kanji: 扉
-q: {屋敷|やしき}の[[門扉]]はとても{重|おも}いので、{青|あお}オニは{毎朝|まいあさ}{体操|たいそう}のつもりで、それと{玄関|げんかん}の[[扉]]を{三回|さんかい}ずつ{開|あ}け{閉|し}めしている。
+q: {青|あお}オニは{屋敷|やしき}の{重|おも}い[[門扉]]を{体操|たいそう}がわりに{開|あ}け{閉|し}めし、ついでに{玄関|げんかん}の[[扉]]にも{毎朝|まいあさ}あいさつしている。
 a: もんぴ・とびら
 c: もんぴ・とびら / もんひ・とびら / もんび・とびら / もんぴ・とばり
-en: The mansion's gate is terribly heavy, so every morning Ao-Oni opens and closes it, along with the front door, three times each by way of calisthenics.
+en: Ao-Oni opens and shuts the mansion's heavy gate by way of calisthenics, and while at it, greets the front door every morning.
 note: 「扉」は音読み「ヒ」（門扉＝門のとびら。「ぴ」になる）、訓読み「とびら」。
 
 id: p2-o01-028
@@ -257,9 +257,9 @@ kind: onkun
 kanji: 褒
 q: {先生|せんせい}は{宿題|しゅくだい}を{出|だ}したカラスにご[[褒美]]のクッキーをあげ、{字|じ}がきれいだと{何度|なんど}も[[褒める]]。
 a: ほうび・ほめる
-c: ほうび・ほめる / ほうみ・ほめる / ほうび・たたえる / ぼうび・ほめる
+c: ほうび・ほめる / ほうみ・ほめる / ほうび・とめる / ぼうび・ほめる
 en: The teacher rewarded the crow with a cookie for handing in its homework, and praised its tidy handwriting again and again.
-note: 「褒」は音読み「ホウ」（褒美）、訓読み「ほめる」。「たたえる」は「称える」。
+note: 「褒」は音読み「ホウ」（褒美）、訓読み「ほめる」。
 
 id: p2-o01-030
 kind: onkun

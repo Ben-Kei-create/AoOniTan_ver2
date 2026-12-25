@@ -15,17 +15,17 @@ kind: yomi
 kanji: 詠
 q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{自分|じぶん}の{靴下|くつした}について{和歌|わか}を[[詠んだ]]。
 a: よんだ
-c: よんだ / えいだ / うたった / ながめた
-en: At the morning assembly, the principal composed a tanka about his own socks. It was quite moving.
+c: よんだ / えいだ / えんだ / ながめた
+en: At the morning assembly, the principal composed a tanka about their own socks. It was quite moving.
 note: 「詠む」は詩や歌をつくること。音読みは「エイ」（詠嘆・朗詠）。
 
 id: g3-yomi-03
 kind: yomi
 kanji: 悦
-q: {冷蔵庫|れいぞうこ}のプリンは、{自分|じぶん}だけよく{冷|ひ}えていることに[[悦]]に{入|い}っていた。
+q: {冷蔵庫|れいぞうこ}のプリンは、{自分|じぶん}だけがよく{冷|ひ}えていると{気|き}づき、{一人|ひとり}で[[悦]]に{入|い}っていた。
 a: えつ
 c: えつ / えい / だつ / せつ
-en: The pudding in the fridge was quietly delighted to be the only thing properly chilled.
+en: Realizing it alone was properly chilled, the pudding in the fridge sat there, quietly pleased with itself.
 note: 「悦に入る」は、思いどおりになって一人で満足すること。（喜悦・満悦）
 
 id: g3-yomi-04
@@ -34,7 +34,7 @@ kanji: 穏
 q: {嵐|あらし}の{夜|よる}でも、{青|あお}オニの{寝顔|ねがお}だけは[[穏やか]]だった。{角|つの}は{光|ひか}っていたが。
 a: おだやか
 c: おだやか / すこやか / にこやか / なごやか
-en: Even on a stormy night, Ao-Oni's sleeping face remained serene. His horns, however, were glowing.
+en: Even on a stormy night, Ao-Oni's sleeping face remained serene. Ao-Oni's horns, however, were glowing.
 note: 「穏やか」は静かで落ち着いているようす。音読みは「オン」（平穏・穏便）。
 
 id: g3-yomi-05
@@ -61,7 +61,7 @@ kanji: 慌
 q: {先生|せんせい}は[[慌てて]]{黒板|こくばん}を{消|け}したが、{消|け}したのは{窓|まど}の{外|そと}の{雲|くも}だった。
 a: あわてて
 c: あわてて / あせって / おそれて / ふるえて
-en: The teacher hurriedly wiped the blackboard. What he wiped, it turned out, was a cloud outside the window.
+en: The teacher hurriedly wiped the blackboard. What the teacher wiped, it turned out, was a cloud outside the window.
 note: 「慌てる」は急なことにうろたえること。音読みは「コウ」（恐慌）。
 
 id: g3-yomi-08
@@ -79,7 +79,7 @@ kanji: 哀
 q: {夕暮|ゆうぐ}れの{公園|こうえん}で、{青|あお}オニの{背中|せなか}は[[アイシュウ]]に{満|み}ちていた。{原因|げんいん}は{財布|さいふ}だ。
 a: 哀愁
 c: 哀愁 / 愛集 / 哀秋 / 愛愁
-en: In the park at dusk, Ao-Oni's back was full of melancholy. The cause: his wallet.
+en: In the park at dusk, Ao-Oni's back was full of melancholy. The cause: the wallet.
 note: 「哀愁」はもの悲しい感じ。「哀」は「あわれ・あわれむ」とも読む。
 
 id: g3-kaki-02
@@ -87,7 +87,7 @@ kind: kaki
 kanji: 宴
 q: {冷蔵庫|れいぞうこ}の{奥|おく}では、{賞味期限切|しょうみきげんぎ}れの{調味料|ちょうみりょう}たちが{毎晩|まいばん}[[エンカイ]]を{開|ひら}いている。
 a: 宴会
-c: 宴会 / 延会 / 演会 / 宴開
+c: 宴会 / 縁会 / 演会 / 宴開
 en: Deep in the fridge, the expired condiments throw a banquet every night.
 note: 「宴」は「うたげ」とも読む。
 
@@ -105,9 +105,9 @@ kind: kaki
 kanji: 脅
 q: {弟|おとうと}にとって{最大|さいだい}の[[キョウイ]]は、{宿題|しゅくだい}ではなく{母|はは}の{鼻歌|はなうた}だ。
 a: 脅威
-c: 脅威 / 驚異 / 強威 / 脅異
+c: 脅威 / 恐威 / 強威 / 脅異
 en: To my little brother, the greatest threat is not homework but our mother's humming.
-note: 「脅威」はおびやかすもの。「驚異」はおどろくべきこと。意味で書き分ける。
+note: 「脅威」はおびやかすもの。同じ読みの「驚異」（おどろくべきこと）とは意味で書き分ける。
 
 id: g3-kaki-05
 kind: kaki
@@ -115,7 +115,7 @@ kanji: 緊
 q: {初|はじ}めてのお{見合|みあ}いで、{青|あお}オニは[[キンチョウ]]のあまり{自分|じぶん}のツノにお{茶|ちゃ}をかけた。
 a: 緊張
 c: 緊張 / 緊帳 / 近張 / 謹張
-en: At his first matchmaking meeting, Ao-Oni was so nervous he poured tea on his own horn.
+en: At Ao-Oni's first matchmaking meeting, nerves won: the tea went straight onto Ao-Oni's own horn.
 note: 「緊」はきつくしめる意味（緊急・緊密）。
 
 id: g3-kaki-06
@@ -151,7 +151,7 @@ kanji: 掛
 q: {青|あお}オニは{毎朝|まいあさ}、{自分|じぶん}のツノにタオルを[[カケル]]。
 a: 掛ける
 c: 掛ける / 掛る / 掛かける / 掛けける
-en: Every morning, Ao-Oni hangs a towel on his horn.
+en: Every morning, Ao-Oni hangs a towel on one of Ao-Oni's own horns.
 note: 「掛ける」「掛かる」。送りがなは活用する部分から。
 
 id: g3-okuri-02
@@ -160,7 +160,7 @@ kanji: 緩
 q: {満腹|まんぷく}になった{校長|こうちょう}は、{会議中|かいぎちゅう}にベルトを[[ユルメタ]]。
 a: 緩めた
 c: 緩めた / 緩るめた / 緩た / 緩めめた
-en: Having eaten his fill, the principal loosened his belt mid-meeting.
+en: Having eaten their fill, the principal loosened their belt mid-meeting.
 note: 「緩める」「緩む」「緩い」。音読みは「カン」（緩和・緩慢）。
 
 id: g3-okuri-03
@@ -196,7 +196,7 @@ kanji: 怪
 q: {青|あお}オニは[[カイ]]{談|だん}を{話|はな}すのが{下手|へた}で、{最後|さいご}はいつも{自分|じぶん}が{泣|な}く。
 a: 怪
 c: 怪 / 悔 / 塊 / 皆 / 壊
-en: Ao-Oni is terrible at telling ghost stories. He's always the one crying at the end.
+en: Ao-Oni is terrible at telling ghost stories. Ao-Oni is always the one crying at the end.
 note: 「怪談」はおばけの話。「怪」は「あやしい」とも読む。
 
 id: g3-doukun-04
@@ -366,7 +366,7 @@ q: {発表会|はっぴょうかい}で{緊帳|きんちょう}した{青|あお
 wrong: 帳
 a: 張
 c: 張 / 長 / 丁 / 頂
-en: Nervous at the recital, Ao-Oni read his entire script upside down—flawlessly.
+en: Nervous at the recital, Ao-Oni read the entire script upside down—flawlessly.
 note: 「緊張」の「張」は、はりつめること。「帳」はノート（手帳）。
 
 id: g3-goji-03

@@ -93,7 +93,7 @@ note: 「鍵」は音読み「ケン」（鍵盤＝ピアノなどのキーの�
 id: g2-o01-011
 kind: onkun
 kanji: 虎
-q: {動物園|どうぶつえん}の[[猛虎]]は{意外|いがい}にも{猫舌|ねこじた}で、{飼育員|しいくいん}は[[虎]]のスープを{毎回|まいかい}ふうふう{冷|さ}ましている。
+q: {動物園|どうぶつえん}の[[猛虎]]は{意外|いがい}にも{猫舌|ねこじた}で、{飼育員|しいくいん}は[[虎]]が{飲|の}むスープを{毎回|まいかい}ふうふう{冷|さ}ましている。
 a: もうこ・とら
 c: もうこ・とら / もうご・とら / みょうこ・とら / もうふ・とら
 en: The zoo's ferocious tiger, surprisingly, cannot handle hot food, so the keeper patiently blows on every bowl of its soup.
