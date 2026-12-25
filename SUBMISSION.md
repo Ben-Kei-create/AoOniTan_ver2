@@ -17,7 +17,7 @@
 5. App Store Connect で新規 App を作る（Bundle ID com.fumiakiMogi777.AoOniTan、名前「AoOniTan 青オニの漢字」）
 6. 課金アイテム「広告を消す」を作り、値段を決める
 7. AdMob の管理画面で、アプリを App Store のアプリとつなぐ（公開後）。app-ads.txt は GiveTeX に既にある
-8. GiveTeX に /apps/aoonitan/ のページ（紹介・サポート・プライバシー）を公開する（頼まれれば文面から作る）
+8. ~~GiveTeX に /apps/aoonitan/ のページ（紹介・サポート・プライバシー）を公開する~~ 済み（2026-12-25、本番公開）
 9. スクショ（6.9インチ 1320x2868）を5枚と、課金の審査用スクショを用意する
 10. App のプライバシーを AdMob の申告ガイドで確かめて入力する
 11. アーカイブしてアップロードし、審査に出す（asc-submit を使う場合は docs/store/aoonitan.yaml を apps/ へ）
