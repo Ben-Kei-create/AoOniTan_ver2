@@ -6,16 +6,16 @@ kind: kaki
 kanji: 敗
 q: {弟|おとうと}は{目玉焼|めだまや}きを{作|つく}るのに{十回|じゅっかい}[[シッパイ]]して、{最後|さいご}はゆで{卵|たまご}にした。
 a: 失敗
-c: 失敗 / 失配 / 矢敗 / 失販
+c: 失敗 / 失配 / 矢敗 / 失貝
 en: My little brother failed ten times at frying an egg, and in the end settled for a boiled one.
-note: 「失敗」は、うまくいかないこと。「敗」は「やぶれる」とも読む（勝敗）。
+note: 「失敗」は、うまくいかないこと。「敗」の音読みは「ハイ」（勝敗）、訓読みは「やぶれる」。
 
 id: g7-b04-002
 kind: kaki
 kanji: 梅
 q: カエルは[[ウメ]]の{花|はな}が{咲|さ}くたびに、{池|いけ}のほとりで{一句|いっく}よむ。
 a: 梅
-c: 梅 / 海 / 毎 / 枚
+c: 梅 / 海 / 毎 / 母
 en: Each time the plum blossoms open, the frog composes a haiku by the pond.
 note: 「梅」は、春のはじめに白や赤の花がさく木。音読みは「バイ」（紅梅）。
 
@@ -24,7 +24,7 @@ kind: yomi
 kanji: 博
 q: {祖父|そふ}は[[博物館]]の{恐竜|きょうりゅう}に、{毎週|まいしゅう}あいさつをしに{行|い}く。
 a: はくぶつかん
-c: はくぶつかん / ばくぶつかん / はかぶつかん / ひろぶつかん
+c: はくぶつかん / はくぶっかん / はかぶつかん / ひろぶつかん
 en: Every week, Grandpa goes to the museum to say hello to the dinosaur.
 note: 「博物館」は、むかしの物や自然の物を集めて見せるところ。「博」は「ハク」と読む。
 
@@ -33,7 +33,7 @@ kind: yomi
 kanji: 阪
 q: {青|あお}オニは[[大阪]]までの{道|みち}を、{金魚|きんぎょ}に{聞|き}きながら{進|すす}んだ。
 a: おおさか
-c: おおさか / おおざか / だいはん / おおはん
+c: おおさか / おおはん / だいはん / だいさか
 en: Ao-Oni made the journey to Osaka by asking a goldfish for directions along the way.
 note: 「大阪」は近畿地方の府。「阪」は「さか」と読む。
 
@@ -51,7 +51,7 @@ kind: kaki
 kanji: 飛
 q: {校長先生|こうちょうせんせい}は[[ヒコウキ]]の{窓|まど}から、{雲|くも}にていねいに{一礼|いちれい}した。
 a: 飛行機
-c: 飛行機 / 非行機 / 飛向機 / 比行機
+c: 飛行機 / 飛向機 / 飛考機 / 飛行気
 en: From the airplane window, the principal bowed politely to a cloud.
 note: 「飛行機」は空をとぶ乗り物。「飛」は「とぶ」とも読む。
 
@@ -89,7 +89,7 @@ given: 安心
 relation: 反対
 q: {安心|あんしん}していたカエルも、{雨|あめ}が{一週間|いっしゅうかん}{降|ふ}らないと[[□安]]になって{空|そら}を{見上|みあ}げる。
 a: 不
-c: 不 / 無 / 未 / 非
+c: 不 / 無 / 未 / 反
 en: Even a frog at ease grows anxious and gazes at the sky when a week goes by without rain.
 note: 「安心」の反対は「不安」。「不」は「…でない」という意味（不便・不足）。
 
@@ -98,16 +98,16 @@ kind: yomi
 kanji: 夫
 q: {祖母|そぼ}は[[工夫]]をこらして、{麦茶|むぎちゃ}の{氷|こおり}をすべて{星|ほし}の{形|かたち}にした。
 a: くふう
-c: くふう / こうふ / こうふう / くぶう
+c: くふう / くうふ / こうふう / くぶう
 en: Grandma put her ingenuity to work and made every ice cube in the barley tea star-shaped.
-note: 「工夫」は、よいやり方を考え出すこと。「夫」は「おっと」とも読む。
+note: 「工夫」は、よいやり方を考え出すこと。ここでは「夫」を「フウ」と読む。「夫」は「おっと」とも読む。
 
 id: g7-b04-012
 kind: doukun
 kanji: 付
 q: {弟|おとうと}は{金魚|きんぎょ}の{水|すい}そうに、「{社長室|しゃちょうしつ}」と{書|か}いた{札|ふだ}を[[ツ]]けた。
 a: 付
-c: 付 / 着 / 就 / 突
+c: 付 / 着 / 次 / 作
 en: My little brother attached a sign reading "President's Office" to the goldfish tank.
 note: 物をくっつけるのは「付ける」。服を身につけるのは「着る」「着ける」。
 
@@ -132,11 +132,11 @@ note: 「岐阜」は中部地方の県。「阜」は「フ」と読む。
 id: g7-b04-015
 kind: yomi
 kanji: 富
-q: {祖父|そふ}の{冷蔵庫|れいぞうこ}は{変化|へんか}に[[富む]]。{昨日|きのう}は{全部|ぜんぶ}の{段|だん}が{大根|だいこん}だった。
+q: {祖父|そふ}の{冷蔵庫|れいぞうこ}は{変化|へんか}に[[富む]]。{昨日|きのう}は{大根|だいこん}だらけ、{今日|きょう}はカボチャだらけだ。
 a: とむ
 c: とむ / ふむ / とみる / ふうむ
-en: Grandpa's fridge is rich in variety. Yesterday, every shelf held daikon.
-note: 「富む」は、たくさんもっていること。音読みは「フ」「フウ」（豊富・富士山）。
+en: Grandpa's fridge is rich in variety: yesterday it was full of daikon, today it is full of pumpkins.
+note: 「富む」は、たくさんもっていること。音読みは「フ」（豊富・富士山）。
 
 id: g7-b04-016
 kind: taigi
@@ -154,7 +154,7 @@ kind: kaki
 kanji: 兵
 q: {弟|おとうと}のおもちゃの[[ヘイタイ]]は、{夜|よる}になると{一列|いちれつ}に{並|なら}んで{歯|は}をみがく。
 a: 兵隊
-c: 兵隊 / 兵体 / 平隊 / 丘隊
+c: 兵隊 / 兵体 / 平隊 / 兵帯
 en: At night, my little brother's toy soldiers line up in a row and brush their teeth.
 note: 「兵隊」は、軍隊の一人一人の人。「兵」は「ヒョウ」とも読む（兵庫県）。
 
@@ -172,7 +172,7 @@ kind: doukun
 kanji: 辺
 q: {祖母|そぼ}は「この[[ヘン]]に{宇宙人|うちゅうじん}がいたはずだ」と{言|い}って、{庭|にわ}の{石|いし}をめくった。
 a: 辺
-c: 辺 / 変 / 返 / 片
+c: 辺 / 変 / 返 / 編
 en: "There ought to be an alien somewhere around here," said Grandma, turning over a garden stone.
 note: 「この辺」は、このあたり。「変」は「かわる」、「返」は「かえす」。
 
@@ -206,11 +206,11 @@ note: 「包」の部首は「勹（つつみがまえ）」。中のものを�
 id: g7-b04-023
 kind: shikibetsu
 kanji: 法
-q: 方□・□律・文□
+q: 方□・文□・作□
 a: 法
-c: 法 / 向 / 規 / 章 / 化
-en: The frog studied the method, the law, and the grammar of croaking with the utmost seriousness.
-note: 方法（ほうほう）・法律（ほうりつ）・文法（ぶんぽう）。「法」は、きまりややり方。
+c: 法 / 向 / 化 / 学 / 品
+en: The frog studied the method, the grammar, and the etiquette of croaking with the utmost seriousness.
+note: 方法（ほうほう）・文法（ぶんぽう）・作法（さほう）。「法」は、きまりややり方。
 
 id: g7-b04-024
 kind: yomi
@@ -226,7 +226,7 @@ kind: kaki
 kanji: 牧
 q: {青|あお}オニは[[ボクジョウ]]の{牛|うし}たちに、{一頭|いっとう}ずつ{手紙|てがみ}を{書|か}いた。
 a: 牧場
-c: 牧場 / 木場 / 牧上 / 枚場
+c: 牧場 / 牧上 / 牧城 / 木上
 en: Ao-Oni wrote a letter to each and every cow on the ranch.
 note: 「牧場」は牛や馬を放し飼いにするところ。「ぼくじょう」とも「まきば」とも読む。
 
@@ -244,7 +244,7 @@ kind: kaki
 kanji: 満
 q: [[マンゲツ]]の{夜|よる}、{祖父|そふ}はたぬきとならんで{月見|つきみ}だんごを{数|かぞ}えた。
 a: 満月
-c: 満月 / 万月 / 漫月 / 慢月
+c: 満月 / 万月 / 両月 / 満日
 en: On the night of the full moon, Grandpa sat beside a raccoon dog and counted moon-viewing dumplings.
 note: 「満月」は、まんまるの月。「満」は「みちる」「みたす」とも読む（満員）。
 
@@ -273,7 +273,7 @@ given: 有名
 relation: 反対
 q: {有名|ゆうめい}な{画家|がか}のカエルも、{池|いけ}を{一歩|いっぽ}{出|で}ると[[□名]]のカエルになる。
 a: 無
-c: 無 / 不 / 未 / 非
+c: 無 / 不 / 未 / 反
 en: Even a famous painter frog becomes an unknown frog the moment it steps out of the pond.
 note: 「有名」の反対は「無名」。「無」は「ない」という意味（無事・無理）。
 
@@ -354,7 +354,7 @@ kind: shikibetsu
 kanji: 料
 q: 給□・□金・材□
 a: 料
-c: 料 / 食 / 代 / 資 / 木
+c: 料 / 食 / 代 / 年 / 木
 en: With its wages, the crow paid the fee and bought materials for a rather luxurious nest.
 note: 給料（きゅうりょう）・料金（りょうきん）・材料（ざいりょう）。
 
@@ -372,7 +372,7 @@ kind: kaki
 kanji: 輪
 q: カラスは{拾|ひろ}った[[ユビワ]]を、{毎晩|まいばん}{月|つき}にかざして{自慢|じまん}している。
 a: 指輪
-c: 指輪 / 指話 / 指和 / 指論
+c: 指輪 / 指話 / 指和 / 指車
 en: Every night, the crow holds the ring it found up to the moon and shows it off.
 note: 「指輪」は指にはめるわ。「輪」は「リン」とも読む（車輪・一輪車）。
 

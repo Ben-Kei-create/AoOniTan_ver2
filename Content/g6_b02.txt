@@ -13,11 +13,11 @@ note: 「運河」は、船を通すために人がほった水路。「河」�
 id: g6-b02-002
 kind: yomi
 kanji: 故
-q: {祖父|そふ}の{時計|とけい}は[[故障]]しているのに、{昼|ひる}ごはんの{時間|じかん}だけは{正|ただ}しく{知|し}らせる。
-a: こしょう
-c: こしょう / こしょ / ごしょう / こじょう
-en: Grandpa's clock is broken, yet it never fails to announce lunchtime correctly.
-note: 「故障」は、機械などがこわれて動かなくなること。（事故・故郷）
+q: {祖父|そふ}は{自転車|じてんしゃ}で{一度|いちど}も[[事故]]をおこしたことがない。{一度|いちど}もこいだことがないからだ。
+a: じこ
+c: じこ / じご / ちこ / じこう
+en: Grandpa has never once had a bicycle accident, for he has never once pedaled one.
+note: 「事故」は、思いがけず起こる悪いできごと。「故」は「コ」と読む（故人・故国）。
 
 id: g6-b02-003
 kind: yomi
@@ -42,7 +42,7 @@ kind: yomi
 kanji: 修
 q: {父|ちち}にラジオの[[修理]]をたのんだら、{演歌|えんか}しか{流|なが}れなくなった。
 a: しゅうり
-c: しゅうり / しゅり / しゅうりょう / しょうり
+c: しゅうり / しょうり / しゅうりょう / すうり
 en: I asked Dad to repair the radio, and now it plays nothing but enka.
 note: 「修理」は、こわれたところを直すこと。「修」は「おさめる」とも読む（学問を修める）。
 
@@ -168,7 +168,7 @@ kind: kaki
 kanji: 粉
 q: {母|はは}が[[コムギコ]]をこぼしたら、{台所|だいどころ}の{金魚|きんぎょ}が{雪|ゆき}だと{思|おも}ってはしゃいだ。
 a: 小麦粉
-c: 小麦粉 / 小麦子 / 小麦古 / 小麦紛
+c: 小麦粉 / 小麦子 / 小麦古 / 小麦料
 en: When Mom spilled some flour, the goldfish in the kitchen mistook it for snow and grew quite excited.
 note: 「小麦粉」は、小麦をひいて粉にしたもの。「粉」は「こ・こな」と読む（粉雪）。
 
@@ -177,7 +177,7 @@ kind: kaki
 kanji: 能
 q: {弟|おとうと}には、{目|め}をつぶったまま{靴下|くつした}の{左右|さゆう}を{言|い}い{当|あ}てる[[サイノウ]]がある。
 a: 才能
-c: 才能 / 才脳 / 材能 / 才納
+c: 才能 / 才態 / 材能 / 再能
 en: My little brother has a gift for telling left socks from right ones with his eyes closed.
 note: 「才能」は、生まれつきの、ものごとをうまくやる力。（能力・機能）
 
@@ -204,7 +204,7 @@ kind: kaki
 kanji: 務
 q: {青|あお}オニの{今日|きょう}の[[ニンム]]は、{公園|こうえん}のハトの{数|かず}をかぞえることだ。
 a: 任務
-c: 任務 / 任無 / 任霧 / 認務
+c: 任務 / 任無 / 任夢 / 人務
 en: Ao-Oni's mission for today is to count the pigeons in the park.
 note: 「任務」は、まかされた仕事。「務」は「つとめる」とも読む（義務・事務）。
 
@@ -307,7 +307,7 @@ given: 困難
 relation: 反対
 q: {青|あお}オニには{困難|こんなん}な{逆立|さかだ}ちも、カエルにはいとも[[容□]]なことらしい。
 a: 易
-c: 易 / 意 / 異 / 位
+c: 易 / 意 / 移 / 位
 en: The handstand that is such a struggle for Ao-Oni is, it seems, child's play for the frog.
 note: 「困難（とてもむずかしい）」の反対は「容易（たやすい）」。
 
@@ -318,7 +318,7 @@ given: 順風
 relation: 反対
 q: {順風|じゅんぷう}の{日|ひ}はのんびり{飛|と}ぶカラスも、[[□風]]の{日|ひ}は{歩|ある}いて{帰|かえ}ってくる。
 a: 逆
-c: 逆 / 客 / 脚 / 却
+c: 逆 / 客 / 格 / 積
 en: The crow that glides along leisurely on tailwind days walks home on headwind days.
 note: 「順風（追い風）」の反対は「逆風（向かい風）」。
 
@@ -354,11 +354,11 @@ note: 「素（ス）」は音読み、「顔（かお）」は訓読み。音�
 id: g6-b02-039
 kind: onkuntype
 kanji: 価
-q: カラスは{毎朝|まいあさ}{新聞|しんぶん}で[[株価]]を{調|しら}べるが、{持|も}っているのはビー{玉|だま}だけだ。
-a: エ
+q: カラスはビー{玉|だま}に[[定価]]をつけて{店|みせ}を{開|ひら}いたが、{買|か}いに{来|く}るのは{自分|じぶん}だけだ。
+a: ア
 c: ア / イ / ウ / エ
-en: The crow checks the stock prices in the paper every morning, though all it owns are marbles.
-note: 「株（かぶ）」は訓読み、「価（カ）」は音読み。訓と音の組み合わせ。
+en: The crow opened a shop with a fixed price on every marble, but its only customer is itself.
+note: 「定（テイ）」も「価（カ）」も音読み。音と音の組み合わせ。定価は、決められたねだん。
 
 id: g6-b02-040
 kind: onkuntype
@@ -383,7 +383,7 @@ kind: doukun
 kanji: 査
 q: カラスは{公園|こうえん}のベンチを{全部|ぜんぶ}{調|ちょう}[[サ]]して、{一番|いちばん}すわり{心地|ごこち}のいい{一台|いちだい}を{決|き}めた。
 a: 査
-c: 査 / 差 / 左 / 砂
+c: 査 / 差 / 左 / 茶
 en: The crow surveyed every bench in the park and determined the single most comfortable one.
 note: 「調査」は、くわしく調べること。（検査・審査）
 
@@ -448,4 +448,4 @@ q: {音楽会|おんがくかい}で{校長先生|こうちょうせんせい}�
 a: ウ
 c: ア / イ / ウ / エ / オ
 en: When the principal began a solo at the school concert, the frogs took it upon themselves to provide accompaniment.
-note: 「独りで唱う（うたう）」で、上の字が下の字を説明（修飾）している。
+note: 「独りで唱える（歌う）」で、上の字が下の字を説明（修飾）している。独唱は、一人で歌うこと。

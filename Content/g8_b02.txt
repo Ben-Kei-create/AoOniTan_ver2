@@ -51,18 +51,18 @@ kind: kaki
 kanji: 港
 q: {父|ちち}は[[クウコウ]]まで{行|い}って、{飛行機|ひこうき}ではなく{一羽|いちわ}のハトを{見送|みおく}った。
 a: 空港
-c: 空港 / 空航 / 空校 / 空工
+c: 空港 / 空湖 / 空校 / 空工
 en: Dad went all the way to the airport to see off not an airplane, but a single pigeon.
 note: 「空港」は飛行機が発着するところ。「港」は「みなと」とも読む（港町）。
 
 id: g8-b02-007
 kind: yomi
 kanji: 号
-q: カエルの{親子|おやこ}は{横断歩道|おうだんほどう}で、[[信号]]が{青|あお}になってから{一礼|いちれい}して{渡|わた}る。
-a: しんごう
-c: しんごう / しんこう / ちんごう / しんごお
-en: At the crosswalk, the frog family waits for the signal to turn green, bows once, and then crosses.
-note: 「信号」は、色や光などで「進め」「止まれ」を知らせるもの。「号」の音読みは「ゴウ」（番号・記号）。
+q: カエルは{背中|せなか}に[[番号]]を{書|か}いてもらい、{池|いけ}のマラソン{大会|たいかい}に{出|で}た。
+a: ばんごう
+c: ばんごう / ばんこう / はんごう / ばごう
+en: With a number written on its back, the frog entered the pond marathon.
+note: 「番号」は、順番などをあらわす数。「号」の音読みは「ゴウ」（記号・信号）。
 
 id: g8-b02-008
 kind: yomi
@@ -96,18 +96,18 @@ kind: kaki
 kanji: 仕
 q: {父|ちち}の[[シゴト]]は、{夜|よる}になると{金魚|きんぎょ}に{絵本|えほん}を{読|よ}み{聞|き}かせることだと、{弟|おとうと}は{信|しん}じている。
 a: 仕事
-c: 仕事 / 使事 / 仕言 / 士事
+c: 仕事 / 使事 / 仕言 / 化事
 en: My little brother is convinced that Dad's job is reading picture books aloud to the goldfish at night.
 note: 「仕事」は、はたらいてすること。「仕」は「つかえる」の意味（仕える）。
 
 id: g8-b02-012
 kind: yomi
 kanji: 死
-q: {兄|あに}は{坂道|さかみち}を{転|ころ}がっていくおにぎりを、[[必死]]で{追|お}いかけて{隣町|となりまち}まで{行|い}った。
-a: ひっし
-c: ひっし / ひつし / ひし / ひっじ
-en: My big brother chased a rice ball rolling down the hill with all his might, all the way to the next town.
-note: 「必死」は、ありったけの力を出してがんばるようす。
+q: かくれんぼで{弟|おとうと}は、{鬼|おに}から{見|み}えない[[死角]]を{見|み}つけたが、だれにも{見|み}つけてもらえないまま{夕方|ゆうがた}になった。
+a: しかく
+c: しかく / しがく / じかく / しっかく
+en: Playing hide-and-seek, my little brother found a blind spot the seeker could not see, and stayed undiscovered until evening.
+note: 「死角」は、ある場所からはかくれて見えないところ。「死」の音読みは「シ」、訓読みは「しぬ」。
 
 id: g8-b02-013
 kind: okuri
@@ -150,7 +150,7 @@ kind: kaki
 kanji: 詩
 q: {金魚|きんぎょ}がずっと{口|くち}をぱくぱくさせているので、{弟|おとうと}はあの{金魚|きんぎょ}を[[シジン]]だと{思|おも}っている。
 a: 詩人
-c: 詩人 / 誌人 / 時人 / 試人
+c: 詩人 / 持人 / 記人 / 話人
 en: Because the goldfish keeps opening and closing its mouth, my little brother believes it is a poet.
 note: 「詩人」は詩をつくる人。「詩」は、ことばのひびきや思いを短くあらわした文。
 
@@ -175,18 +175,18 @@ note: 「返事」は、呼ばれたりたずねられたりしてこたえる�
 id: g8-b02-020
 kind: yomi
 kanji: 持
-q: {遠足|えんそく}の{日|ひ}、{弟|おとうと}はおやつではなく{自分|じぶん}の{枕|まくら}を[[持参]]した。
-a: じさん
-c: じさん / じざん / もちさん / ちさん
-en: On the day of the school outing, my little brother brought along not snacks but his own pillow.
-note: 「持参」は、品物を持って行くこと。「持」は「もつ」とも読む。
+q: {弟|おとうと}は{遠足|えんそく}の{前|まえ}の{晩|ばん}、うれしい[[気持ち]]をおさえるために、{枕|まくら}に{一時間|いちじかん}{話|はな}しかけた。
+a: きもち
+c: きもち / きもつ / けもち / きじ
+en: The night before the school outing, my little brother spent an hour talking to his pillow to keep his excitement in check.
+note: 「気持ち」は、心に思うこと・感じること。「持」は「もつ」と読み、音読みは「ジ」（所持・持参）。
 
 id: g8-b02-021
 kind: doukun
 kanji: 式
 q: {入学|にゅうがく}[[シキ]]で、{新入生|しんにゅうせい}よりもずっと{緊張|きんちょう}していたのは{校長先生|こうちょうせんせい}だった。
 a: 式
-c: 式 / 色 / 識 / 織
+c: 式 / 色 / 四 / 始
 en: At the entrance ceremony, the one far more nervous than any new student was the principal.
 note: 「入学式」は、入学をいわう会。「式」は、決まったやり方でおこなう行事（卒業式・結婚式）。
 
@@ -229,11 +229,11 @@ note: 「主人公」は、物語の中心になる人物。「主」は「ぬ�
 id: g8-b02-026
 kind: kaki
 kanji: 守
-q: {青|あお}オニが[[ルス]]の{間|あいだ}、{家|いえ}の{番|ばん}をしていたのは{庭|にわ}のカエルだった。
-a: 留守
-c: 留守 / 留主 / 留首 / 流守
-en: While Ao-Oni was away, it was the frog from the garden that kept watch over the house.
-note: 「留守」は、家をあけて出かけていること。「守」は「まもる」とも読む。
+q: {青|あお}オニが[[コモリウタ]]を{歌|うた}うと、{庭|にわ}のカエルのほうが{先|さき}にねむってしまう。
+a: 子守歌
+c: 子守歌 / 子主歌 / 子取歌 / 小守歌
+en: Whenever Ao-Oni sings a lullaby, it is the frog in the garden that falls asleep first.
+note: 「子守歌」は、子どもをねかしつけるときに歌う歌。「守」は「まもる・もり」と読み、音読みは「シュ・ス」（守備・留守）。
 
 id: g8-b02-027
 kind: yomi
@@ -251,18 +251,16 @@ q: {祖父|そふ}は{甘酒|あまざけ}を{飲|の}むと、なぜか{金魚|
 a: 酉
 c: 酉 / 氵 / 西 / 一
 en: Whenever Grandpa drinks amazake, for some reason he addresses the goldfish in honorific language.
-note: 「酒」の部首は右の「酉（とりへん）」。左の「氵」ではないので注意。甘酒は、米からつくるあまい飲み物。
+note: 「酒」の部首は右の「酉（ひよみのとり・とりへん）」。左の「氵」ではないので注意。甘酒は、米からつくるあまい飲み物。
 
 id: g8-b02-029
-kind: taigi
+kind: okuri
 kanji: 受
-given: 送信
-relation: 反対
-q: {祖父|そふ}が{夜空|よぞら}に{送信|そうしん}した「おやすみ」を、なぜか{隣|となり}の{家|いえ}のカラスが[[□信]]したらしい。
-a: 受
-c: 受 / 手 / 主 / 守
-en: The "good night" that Grandpa transmitted to the night sky was apparently received by the crow next door.
-note: 「送信（おくる）」の反対は「受信（うける）」。「受」は「うける」とも読む。
+q: カエルは{毎朝|まいあさ}、{庭|にわ}で{朝日|あさひ}を{体|からだ}いっぱいに[[ウケル]]{体操|たいそう}をしている。
+a: 受ける
+c: 受ける / 受る / 受うける / 受けける
+en: Every morning, the frog does exercises in the garden, soaking up the morning sun with its whole body.
+note: 「受ける」の送りがなは「ける」。音読みは「ジュ」（受信・受験）。
 
 id: g8-b02-030
 kind: yomi
@@ -298,7 +296,7 @@ kind: kaki
 kanji: 習
 q: {祖母|そぼ}は[[シュウジ]]の{時間|じかん}に、{半紙|はんし}いっぱいに「どんぐり」とだけ{書|か}いた。
 a: 習字
-c: 習字 / 集字 / 週字 / 拾字
+c: 習字 / 終字 / 週字 / 拾字
 en: During calligraphy class, Grandma filled an entire sheet with the single word "acorn."
 note: 「習字」は、筆で字を書く練習。「習」は「ならう」とも読む。
 
@@ -321,15 +319,13 @@ en: When asked for its address, the snail said nothing and simply showed the she
 note: 「住」の部首は左の「亻（にんべん）」。「仕」「使」も同じ部首。
 
 id: g8-b02-036
-kind: taigi
+kind: kaki
 kanji: 重
-given: 軽量
-relation: 反対
-q: {父|ちち}は{軽量|けいりょう}の{傘|かさ}を{注文|ちゅうもん}したのに、とどいたのは[[□量]]が{十|じゅっ}キロもある{傘|かさ}だった。
-a: 重
-c: 重 / 住 / 十 / 中
-en: Dad ordered a lightweight umbrella, but the one that arrived weighed a full ten kilograms.
-note: 「軽量（かるい）」の反対は「重量（おもい）」。「重」は「おもい」とも読む。
+q: カエルは{毎朝|まいあさ}[[タイジュウ]]をはかって、{一|いち}グラムふえるたびに{池|いけ}を{一周|いっしゅう}{走|はし}る。
+a: 体重
+c: 体重 / 体住 / 休重 / 本重
+en: Every morning the frog weighs itself, and for every gram gained it runs one lap of the pond.
+note: 「体重」は、体の重さ。「重」は「おもい・かさねる」とも読み、音読みは「ジュウ・チョウ」（重大・貴重）。
 
 id: g8-b02-037
 kind: bushu
@@ -345,18 +341,18 @@ kind: kaki
 kanji: 所
 q: {夜中|よなか}に[[ダイドコロ]]で{物音|ものおと}がしたので{見|み}に{行|い}くと、{祖母|そぼ}がカエルとお{茶|ちゃ}を{飲|の}んでいた。
 a: 台所
-c: 台所 / 代所 / 大所 / 台処
+c: 台所 / 代所 / 台書 / 台暑
 en: Hearing a noise in the kitchen at midnight, I went to look and found Grandma having tea with a frog.
 note: 「台所」は、料理をするところ。「所」は「ところ」と読み、音読みは「ショ」（住所・近所）。
 
 id: g8-b02-039
 kind: doukun
 kanji: 暑
-q: {真夏|まなつ}の[[アツ]]い{日|ひ}、{青|あお}オニは{冷蔵庫|れいぞうこ}に{頭|あたま}だけ{入|い}れて{本|ほん}を{読|よ}んでいた。
+q: {青|あお}オニは[[ショ]]{中|ちゅう}{見舞|みま}いのはがきを、{冷蔵庫|れいぞうこ}でよく{冷|ひ}やしてから{出|だ}した。
 a: 暑
-c: 暑 / 熱 / 厚 / 圧
-en: On a sweltering midsummer day, Ao-Oni sat reading a book with only its head inside the refrigerator.
-note: 気温が高いときは「暑い」。さわってあついものは「熱い」、はばがあるものは「厚い」。
+c: 暑 / 所 / 助 / 書
+en: Ao-Oni chilled the midsummer greeting cards thoroughly in the refrigerator before mailing them.
+note: 「暑中見舞い」は、夏のいちばん暑いころに、相手のようすをたずねて送るはがきや手紙。「暑」は「あつい」とも読む。
 
 id: g8-b02-040
 kind: okuri
@@ -388,11 +384,11 @@ note: 「消す」の送りがなは「す」。「消える」は「える」�
 id: g8-b02-043
 kind: kaki
 kanji: 商
-q: {近所|きんじょ}の[[ショウテンガイ]]では、{毎週|まいしゅう}{日曜日|にちようび}にカラスが{一羽|いちわ}だけで{見回|みまわ}りをしている。
-a: 商店街
-c: 商店街 / 商店外 / 章店街 / 勝店街
-en: In the neighborhood shopping street, a lone crow makes its patrol every Sunday.
-note: 「商店街」は、お店がたくさんならんでいる通り。「商」は、品物を売り買いすること（商売・商品）。
+q: {近所|きんじょ}の{店|みせ}では、カラスが{毎朝|まいあさ}[[ショウヒン]]の{数|かず}をかぞえている。
+a: 商品
+c: 商品 / 章品 / 勝品 / 消品
+en: At the shop down the street, a crow counts the merchandise every morning.
+note: 「商品」は、売るための品物。「商」は、品物を売り買いすること（商売・商店）。
 
 id: g8-b02-044
 kind: doukun
@@ -404,15 +400,13 @@ en: My brother's composition is exceedingly long, yet all it has to say is "slee
 note: 「文章」は、文をいくつもつなげて、考えなどをあらわしたもの。「章」は、まとまりのある文（第一章）。
 
 id: g8-b02-045
-kind: taigi
+kind: kaki
 kanji: 勝
-given: 連敗
-relation: 反対
-q: {兄|あに}はじゃんけんで{連敗|れんぱい}{中|ちゅう}だが、{庭|にわ}のカエルが{相手|あいて}のときだけは[[連□]]している。
-a: 勝
-c: 勝 / 小 / 商 / 章
-en: My brother is on a long losing streak at rock-paper-scissors, except against the frog in the garden, whom he beats every time.
-note: 「連敗（つづけてまける）」の反対は「連勝（つづけてかつ）」。「勝」は「かつ」とも読む。
+q: {兄|あに}は{毎朝|まいあさ}、{庭|にわ}のカエルとにらめっこで[[ショウブ]]をしているが、まだ{一度|いちど}も{笑|わら}わせたことがない。
+a: 勝負
+c: 勝負 / 商負 / 勝貝 / 章負
+en: Every morning my brother challenges the frog in the garden to a staring contest, yet he has never once made it laugh.
+note: 「勝負」は、勝ち負けをきそうこと。「勝」は「かつ」と読み、音読みは「ショウ」（勝利・決勝）。
 
 id: g8-b02-046
 kind: taigi
@@ -421,7 +415,7 @@ given: 下車
 relation: 反対
 q: カエルは{駅|えき}で[[□車]]するときより、{下車|げしゃ}するときのほうがうれしそうに{跳|は}ねる。
 a: 乗
-c: 乗 / 上 / 場 / 城
+c: 乗 / 上 / 場 / 定
 en: At the station, the frog hops far more joyfully when getting off the train than when getting on.
 note: 「下車（おりる）」の反対は「乗車（のる）」。「乗」は「のる」とも読む。
 

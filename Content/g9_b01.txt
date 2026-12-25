@@ -8,7 +8,7 @@ q: {祖父|そふ}が{修学旅行|しゅうがくりょこう}で{買|か}っ�
 a: ぼくとう
 c: ぼくとう / もくとう / ぼくと / ほくとう
 en: The wooden sword Grandpa bought on a school trip now serves, with quiet dignity, as a back scratcher.
-note: 「木刀」は木でつくった刀。「刀」は「かたな」とも読む（竹刀・日本刀）。
+note: 「木刀」は木でつくった刀。「刀」は訓読みで「かたな」、音読みで「トウ」と読む（日本刀）。
 
 id: g9-b01-002
 kind: kaki
@@ -78,7 +78,7 @@ kind: kaki
 kanji: 切
 q: {弟|おとうと}は、{道|みち}で{拾|ひろ}った{石|いし}に{名前|なまえ}をつけて[[タイセツ]]に{育|そだ}てている。
 a: 大切
-c: 大切 / 太切 / 大刀 / 犬切
+c: 大切 / 太切 / 大初 / 犬切
 en: My little brother has named a stone he picked up on the road and is raising it with great care.
 note: 「大切」は、とても大事にするようす。「切」は「きる」とも読む。
 
@@ -87,7 +87,7 @@ kind: yomi
 kanji: 牛
 q: {祖父|そふ}の{牧場|ぼくじょう}の[[子牛]]は、{祖父|そふ}より{先|さき}に{朝|あさ}のニュースを{見|み}ている。
 a: こうし
-c: こうし / こうじ / こぎゅう / しぎゅう
+c: こうし / こうじ / ごうし / こおし
 en: The calf on Grandpa's farm watches the morning news before Grandpa does.
 note: 「子牛」は牛の子ども。「牛」は「うし・ギュウ」と読む（牛乳）。
 
@@ -105,7 +105,7 @@ kind: yomi
 kanji: 今
 q: [[今朝]]、{庭|にわ}のカエルが{玄関|げんかん}の{前|まえ}で{新聞|しんぶん}を{待|ま}っていた。
 a: けさ
-c: けさ / いまあさ / こんあさ / けいさ
+c: けさ / けいさ / きさ / けっさ
 en: This morning, the frog from the garden was waiting by the front door for the newspaper.
 note: 「今朝」は、きょうの朝。2字まとめて「けさ」と読むとくべつな読み方。
 
@@ -116,24 +116,24 @@ q: {祖父|そふ}の{柱時計|はしらどけい}は、{祖父|そふ}がく�
 a: 止まる
 c: 止まる / 止とまる / 止まるる / 止ま
 en: Grandpa's wall clock stops without fail whenever Grandpa sneezes.
-note: 「止まる」は「まる」まで送る。「止める」「止む」も同じ字。
+note: 「止まる」は「まる」まで送る。「止める」も同じ字で、「める」を送る。
 
 id: g9-b01-014
 kind: yomi
 kanji: 元
 q: {弟|おとうと}が{育|そだ}てているサボテンは、{話|はな}しかけると{少|すこ}しだけ[[元気]]になる{気|き}がする。
 a: げんき
-c: げんき / がんき / もとき / けんき
+c: げんき / けんき / げんぎ / ぎんき
 en: The cactus my little brother is raising seems to perk up slightly whenever it is spoken to.
 note: 「元気」は、体や心が生き生きしているようす。「元」は「もと・ガン」とも読む（元日）。
 
 id: g9-b01-015
 kind: yomi
 kanji: 戸
-q: {台風|たいふう}の{夜|よる}、{祖母|そぼ}は[[雨戸]]を{閉|し}めながら{演歌|えんか}を{熱唱|ねっしょう}していた。
+q: {台風|たいふう}の{夜|よる}、{祖母|そぼ}は[[雨戸]]を{閉|し}めながら、{大|おお}きな{声|こえ}で{歌|うた}を{歌|うた}っていた。
 a: あまど
-c: あまど / あめど / うこ / あまと
-en: On the night of the typhoon, Grandma belted out ballads while closing the storm shutters.
+c: あまど / あめど / あまぞ / あまどう
+en: On the night of the typhoon, Grandma sang at the top of her voice while closing the storm shutters.
 note: 「雨戸」は、雨や風をふせぐために窓の外にたてる戸。「戸」は「と・コ」と読む（戸外）。
 
 id: g9-b01-016
@@ -161,7 +161,7 @@ q: {兄|あに}は、{一|ひと}つのドーナツを{家族|かぞく}{六人|
 a: 分ける
 c: 分ける / 分る / 分かける / 分けるる
 en: My older brother is devising a way to divide a single doughnut among six family members and a frog.
-note: 「分ける」は「ける」まで送る。音読みは「ブン・フン・ブ」（半分・十分）。
+note: 「分ける」は「ける」まで送る。音読みは「ブン・フン・ブ」（半分・五分（ごふん）・五分五分（ごぶごぶ））。
 
 id: g9-b01-019
 kind: kaki
@@ -186,7 +186,7 @@ kind: yomi
 kanji: 方
 q: [[夕方]]になると、{青|あお}オニは{電柱|でんちゅう}に{向|む}かって「おつかれさま」と{言|い}う。
 a: ゆうがた
-c: ゆうがた / ゆうほう / ゆうかた / ゆがた
+c: ゆうがた / ゆがた / ゆうがら / よいがた
 en: Each evening, Ao-Oni turns to the utility pole and says, "Thank you for your hard work today."
 note: 「夕方」は、日がしずむころ。「方」は「ホウ・かた」と読む（方角・読み方）。
 
@@ -204,7 +204,7 @@ kind: yomi
 kanji: 毛
 q: {祖母|そぼ}は、{金魚|きんぎょ}のために[[毛糸]]で{小|ちい}さなマフラーを{編|あ}んでいる。
 a: けいと
-c: けいと / もうし / けいし / けいど
+c: けいと / けいし / けいど / きいと
 en: Grandma is knitting a tiny scarf out of yarn for the goldfish.
 note: 「毛糸」は、羊などの毛をよった糸。「毛」は「モウ」とも読む（羊毛）。
 
@@ -222,7 +222,7 @@ kind: yomi
 kanji: 北
 q: [[北風]]がふく{日|ひ}は、{校長先生|こうちょうせんせい}の{話|はなし}が{少|すこ}しだけ{短|みじか}くなる。
 a: きたかぜ
-c: きたかぜ / きたかせ / ほっかぜ / きたふう
+c: きたかぜ / きたかせ / きだかぜ / きたふう
 en: On days when the north wind blows, the principal's speech becomes slightly shorter.
 note: 「北風」は北からふく冷たい風。「北」は「ホク」とも読む（南北）。
 
@@ -249,7 +249,7 @@ kind: yomi
 kanji: 用
 q: {祖父|そふ}は[[用心]]のため、よく{晴|は}れた{日|ひ}にも{傘|かさ}を{三本|さんぼん}{持|も}って{出|で}かける。
 a: ようじん
-c: ようじん / ようしん / もちいじん / ようこころ
+c: ようじん / ようしん / よじん / ようぎん
 en: As a precaution, Grandpa heads out with three umbrellas even on perfectly clear days.
 note: 「用心」は、悪いことが起きないように気をつけること。「用」は「もちいる」とも読む。
 
@@ -258,7 +258,7 @@ kind: kaki
 kanji: 兄
 q: {金魚|きんぎょ}の[[キョウダイ]]は、えさの{時間|じかん}だけ{仲|なか}が{悪|わる}くなる。
 a: 兄弟
-c: 兄弟 / 兄第 / 元弟 / 兄台
+c: 兄弟 / 兄第 / 元弟 / 見弟
 en: The goldfish siblings fall out with each other only at feeding time.
 note: 「兄弟」は、兄と弟のこと。「兄」は「あに」とも読む。
 
@@ -274,11 +274,11 @@ note: 「矢」は弓でとばすもの。「矢じるし」は「矢印」と�
 id: g9-b01-031
 kind: doukun
 kanji: 台
-q: {弟|おとうと}は、{踏|ふ}み[[ダイ]]に{乗|の}って{金魚|きんぎょ}と{目|め}の{高|たか}さをそろえて{話|はな}している。
+q: {弟|おとうと}は{天文|てんもん}[[ダイ]]の{大|おお}きな{望遠鏡|ぼうえんきょう}で、{金魚|きんぎょ}の{水槽|すいそう}ばかり{見|み}ている。
 a: 台
 c: 台 / 大 / 代 / 題
-en: Standing on a step stool, my little brother converses with the goldfish at eye level.
-note: 「踏み台」は、高いところに手をとどかせるための台。「大」は「大小」、「代」は「時代」、「題」は「題名」に使う。
+en: At the observatory, my little brother uses the giant telescope to look at nothing but the goldfish tank.
+note: 「天文台」は、星や月などを見て調べるところ。「大」は「大小」、「代」は「時代」、「題」は「題名」に使う。
 
 id: g9-b01-032
 kind: okuri
@@ -294,7 +294,7 @@ kind: kaki
 kanji: 半
 q: {弟|おとうと}はケーキを[[ハンブン]]に{切|き}って、{大|おお}きいほうをカエルにあげた。
 a: 半分
-c: 半分 / 半文 / 羊分 / 平分
+c: 半分 / 半文 / 羊分 / 半公
 en: My little brother cut the cake in half and gave the larger piece to the frog.
 note: 「半分」は、二つに分けた一つ。「半」は「ハン」と読む（半日）。
 
@@ -303,7 +303,7 @@ kind: yomi
 kanji: 冬
 q: [[冬空]]の{下|した}、{青|あお}オニは{雪|ゆき}だるまに{自分|じぶん}のマフラーを{貸|か}してあげた。
 a: ふゆぞら
-c: ふゆぞら / ふゆそら / とうくう / ふゆから
+c: ふゆぞら / ふゆそら / ふよぞら / ふゆから
 en: Beneath the winter sky, Ao-Oni lent the snowman a scarf.
 note: 「冬空」は冬の空。「冬」は「トウ」とも読む（冬季）。
 
@@ -312,7 +312,7 @@ kind: yomi
 kanji: 外
 q: {近所|きんじょ}の{金魚|きんぎょ}は、[[外国]]{語|ご}で{話|はな}しかけるとよく{泳|およ}ぐ。
 a: がいこく
-c: がいこく / そとこく / がいごく / げこく
+c: がいこく / がいごく / かいこく / がいきょく
 en: The neighbor's goldfish swims more briskly when addressed in a foreign language.
 note: 「外国」は自分の国でないよその国。「外」は「そと・ほか」とも読む。
 
@@ -332,7 +332,7 @@ q: {父|ちち}のネクタイは、なぜか{毎日|まいにち}{金魚|きん
 a: 合って
 c: 合って / 合て / 合あって / 合っって
 en: For some reason, Dad's necktie perfectly matches the color of the goldfish every single day.
-note: 「合う」は「う」を送る。「合って」の「っ」も送りがな。音読みは「ゴウ・ガッ」（試合・合同）。
+note: 「合う」は「う」を送る。「合って」の「っ」も送りがな。音読みは「ゴウ・ガッ」（合同・合体）。
 
 id: g9-b01-038
 kind: okuri
@@ -366,7 +366,7 @@ kind: kaki
 kanji: 池
 q: {弟|おとうと}は、{動|うご}かなくなったカエルのおもちゃに{新|あたら}しい[[デンチ]]を{入|い}れて{拍手|はくしゅ}した。
 a: 電池
-c: 電池 / 電地 / 雷池 / 電他
+c: 電池 / 電地 / 雪池 / 電他
 en: My little brother put a fresh battery in his motionless toy frog and gave it a round of applause.
 note: 「電池」は電気をためて出すもの。「池」は「いけ・チ」と読む。
 
@@ -375,7 +375,7 @@ kind: yomi
 kanji: 米
 q: {祖父|そふ}は[[新米]]を{炊|た}くと、{最初|さいしょ}の{一口|ひとくち}を{金魚|きんぎょ}に{見|み}せてから{食|た}べる。
 a: しんまい
-c: しんまい / しんべい / しんごめ / あらまい
+c: しんまい / しんめい / じんまい / あらまい
 en: Whenever Grandpa cooks the new season's rice, he shows the first bite to the goldfish before eating it.
 note: 「新米」は、その年にとれた米。「米」は「こめ・ベイ・マイ」と読む。
 
@@ -427,20 +427,20 @@ note: 「黄色」は、たまごの黄身のような色。「色」は「い�
 id: g9-b01-048
 kind: doukun
 kanji: 西
-q: {祖父|そふ}は[[セイ]]{洋|よう}{風|ふう}のおじぎを{覚|おぼ}えて、{毎朝|まいあさ}カラスにだけ{見|み}せている。
+q: {祖父|そふ}は{毎朝|まいあさ}、{北|ほく}[[セイ]]の{空|そら}に{向|む}かって、カラスにだけ{見|み}せるおじぎをする。
 a: 西
 c: 西 / 星 / 晴 / 声
-en: Grandpa has learned a Western-style bow, and performs it each morning exclusively for the crows.
-note: 「西洋」は、ヨーロッパやアメリカのこと。「星」は「星座」、「晴」は「晴天」、「声」は「音声」に使う。
+en: Each morning, Grandpa faces the northwestern sky and performs a bow meant for the crows alone.
+note: 「北西」は、北と西のあいだの方角。「星」は「星座」、「晴」は「晴天」、「声」は「音声」に使う。
 
 id: g9-b01-049
 kind: doukun
 kanji: 地
-q: {青|あお}オニは、{近所|きんじょ}のコンビニまで{行|い}くのにも[[チ]]{図|ず}を{三枚|さんまい}{持|も}っていく。
+q: {青|あお}オニは[[ジ]]{面|めん}にしゃがんで、アリの{行列|ぎょうれつ}に{道|みち}をゆずっている。
 a: 地
-c: 地 / 池 / 知 / 治
-en: Ao-Oni brings three maps even for a trip to the convenience store around the corner.
-note: 「地図」は、土地のようすを図にあらわしたもの。「池」は「電池」、「知」は「知人」、「治」は「政治」に使う。
+c: 地 / 時 / 自 / 寺
+en: Crouching on the ground, Ao-Oni politely gives way to a procession of ants.
+note: 「地面」は、土の表面。「地」は「チ・ジ」と読む（地図・地面）。「時」は「時間」、「自」は「自分」、「寺」は「寺院」に使う。
 
 id: g9-b01-050
 kind: doukun
@@ -474,9 +474,9 @@ kind: doukun
 kanji: 会
 q: {祖母|そぼ}とカラスの[[カイ]]{話|わ}は、だいたい{天気|てんき}の{話|はなし}で{終|お}わる。
 a: 会
-c: 会 / 回 / 海 / 界
+c: 会 / 回 / 海 / 絵
 en: Conversations between Grandma and the crow usually end up being about the weather.
-note: 「会話」は、話をしあうこと。「回」は「回数」、「海」は「海岸」、「界」は「世界」に使う。
+note: 「会話」は、話をしあうこと。「回」は「回数」、「海」は「海岸」、「絵」は「絵画（かいが）」に使う。
 
 id: g9-b01-054
 kind: doukun

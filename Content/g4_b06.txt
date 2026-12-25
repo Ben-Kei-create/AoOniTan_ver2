@@ -49,11 +49,11 @@ note: 「平凡」は、ありふれていて特に変わったところがな�
 id: g4-b06-006
 kind: shikibetsu
 kanji: 盆
-q: □地・□栽・旧□
+q: □地・初□・旧□
 a: 盆
 c: 盆 / 益 / 盛 / 盤 / 皿
-en: In a quiet basin town, Grandpa trims his bonsai with great ceremony every year at the old-calendar Obon.
-note: 盆地（ぼんち）・盆栽（ぼんさい）・旧盆（きゅうぼん）。「盆」は、ふちの浅いおぼん。お盆の行事にも使う。
+en: A town in a basin, a family's first Obon, and Obon by the old calendar: summer in this valley keeps its own schedule.
+note: 盆地（ぼんち）・初盆（はつぼん）・旧盆（きゅうぼん）。「盆」は、ふちの浅いおぼん。お盆の行事にも使う。初盆は、亡くなった人をむかえる初めてのお盆。
 
 id: g4-b06-007
 kind: goji
@@ -129,13 +129,13 @@ en: Grandpa's garden is so overgrown that a lost frog came to the police box for
 note: 「茂る」は草木がたくさん生えること。送りがなは「る」だけで、「茂り」になる。音読みは「モ」（繁茂）。
 
 id: g4-b06-015
-kind: yoji
+kind: kaki
 kanji: 猛
-q: カエルは[[ユウモウ果敢]]にも、{庭|にわ}のホースの{水|みず}に{向|む}かって{一直線|いっちょくせん}に{跳|と}びこんでいった。
-a: 勇猛
-c: 勇猛 / 勇盲 / 優猛 / 勇網
-en: With dauntless courage, the frog leapt straight into the spray of the garden hose.
-note: 「勇猛果敢」は、勇ましく強く、思いきってものごとをするようす。「猛」は強くあらあらしいの意味（猛烈・猛暑）。
+q: カエルは[[モウレツ]]な{勢|いきお}いで、{庭|にわ}のホースの{水|みず}に{向|む}かって{一直線|いっちょくせん}に{跳|と}びこんでいった。
+a: 猛烈
+c: 猛烈 / 猛列 / 猛裂 / 網烈
+en: With tremendous force, the frog leapt straight into the spray of the garden hose.
+note: 「猛烈」は、勢いがとてもはげしいようす。「猛」は強くあらあらしいの意味（猛暑・勇猛）。
 
 id: g4-b06-016
 kind: kaki
@@ -277,7 +277,7 @@ kind: kaki
 kanji: 欄
 q: {弟|おとうと}はテストの[[クウラン]]に、{答|こた}えのかわりにカエルの{絵|え}をていねいにかいた。
 a: 空欄
-c: 空欄 / 空蘭 / 空覧 / 空乱
+c: 空欄 / 空練 / 空覧 / 空乱
 en: In the blank spaces on his test, my little brother carefully drew frogs instead of answers.
 note: 「空欄」は、何も書かれていない欄。「欄」は、文字を書くためにしきった所（欄外・投書欄）。
 
@@ -359,20 +359,20 @@ note: 「年齢」は、生まれてからの年数。「齢」は「レイ」�
 id: g4-b06-040
 kind: kaki
 kanji: 麗
-q: {金魚|きんぎょ}は{毎朝|まいあさ}、[[カレイ]]なターンを{三回|さんかい}{決|き}めてから{朝|あさ}ごはんを{食|た}べる。
-a: 華麗
-c: 華麗 / 華礼 / 花麗 / 華齢
-en: Every morning, the goldfish executes three elegant turns before eating breakfast.
-note: 「華麗」は、はなやかで美しいこと。「麗」は「うるわしい」とも読む（美麗・端麗）。
+q: {金魚|きんぎょ}は{毎朝|まいあさ}、[[ビレイ]]なひれを{三回|さんかい}{広|ひろ}げて{見|み}せてから{朝|あさ}ごはんを{食|た}べる。
+a: 美麗
+c: 美麗 / 美礼 / 美齢 / 備麗
+en: Every morning, the goldfish fans out its exquisite fins three times before eating breakfast.
+note: 「美麗」は、あでやかで美しいこと。「麗」は「うるわしい」とも読む（端麗）。
 
 id: g4-b06-041
 kind: yomi
 kanji: 暦
-q: {祖父|そふ}は[[還暦]]のお{祝|いわ}いに、{赤|あか}いちゃんちゃんこではなく{赤|あか}いスキー{板|いた}をほしがった。
-a: かんれき
-c: かんれき / かんれい / かんりゃく / げんれき
-en: For his sixtieth-birthday celebration, Grandpa asked not for a red sleeveless jacket but for a pair of red skis.
-note: 「還暦」は、数え年で六十一歳（満六十歳）のこと。暦がひとまわりして元にもどることから。「暦」は「こよみ」とも読む。
+q: {祖父|そふ}は{日記|にっき}の{日付|ひづけ}を、[[西暦]]ではなく「カエルが{鳴|な}きはじめてから{何日目|なんにちめ}」で{書|か}いている。
+a: せいれき
+c: せいれき / さいれき / せいりゃく / にしこよみ
+en: Grandpa dates his diary entries not by the Western calendar but by "days since the frogs began croaking."
+note: 「西暦」は、キリストが生まれたとされる年を元年とする年の数え方。「暦」は「こよみ」とも読む（旧暦）。
 
 id: g4-b06-042
 kind: taigi
@@ -406,11 +406,11 @@ note: 「恋（こいする）」と「愛（あいする）」で、似た意�
 id: g4-b06-045
 kind: yomi
 kanji: 露
-q: {弟|おとうと}は{親|しん}せきの{前|まえ}で、{三|さん}か{月|げつ}{練習|れんしゅう}した「カエルのものまね」を[[披露]]した。
-a: ひろう
-c: ひろう / ひろ / ひろく / はろう
-en: In front of our relatives, my little brother performed the frog impression he had rehearsed for three months.
-note: 「披露」は、多くの人に広く見せること。「露」は「つゆ」とも読む（夜露・露天）。
+q: カエルは{葉|は}っぱの{上|うえ}の[[夜露]]を{一滴|いってき}ずつ{集|あつ}めて、{自分|じぶん}{専用|せんよう}のプールを{作|つく}ろうとしている。
+a: よつゆ
+c: よつゆ / やろ / よろ / やつゆ
+en: Drop by drop, the frog is gathering the night dew from the leaves, intent on building a swimming pool all its own.
+note: 「夜露」は、夜のあいだに草や木の葉などにつく露。「露」は「ロ」とも読む（露天・露出）。
 
 id: g4-b06-046
 kind: bushu
@@ -426,7 +426,7 @@ kind: kaki
 kanji: 惑
 q: カラスは「ご[[メイワク]]をおかけします」と{書|か}いた{紙|かみ}をくわえて、{屋根|やね}の{上|うえ}で{巣作|すづく}りを{始|はじ}めた。
 a: 迷惑
-c: 迷惑 / 迷感 / 迷或 / 迷戒
+c: 迷惑 / 迷感 / 迷域 / 迷戒
 en: Holding in its beak a sign reading "We apologize for the inconvenience," the crow began building a nest on the roof.
 note: 「迷惑」は、人がいやな思いをしたり困ったりすること。「惑」は「まどう」とも読む（当惑・誘惑）。
 
@@ -435,6 +435,6 @@ kind: kaki
 kanji: 腕
 q: {祖母|そぼ}の{折|お}り{紙|がみ}の[[ウデマエ]]はすごく、ツルを{折|お}ると{今|いま}にも{飛|と}び{立|た}ちそうに{見|み}える。
 a: 腕前
-c: 腕前 / 碗前 / 椀前 / 脱前
+c: 腕前 / 脱前 / 腸前 / 院前
 en: Grandma's skill at origami is remarkable; the cranes she folds look ready to take flight at any moment.
 note: 「腕前」は、身につけた技のたしかさ。「腕」の音読みは「ワン」（腕力・手腕）。

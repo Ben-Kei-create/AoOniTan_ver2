@@ -480,7 +480,7 @@ kanji: 紹
 q: {転校初日|てんこうしょにち}、{青|あお}オニは{自己|じこ}[[ショウカイ]]で「{好|す}きな{食|た}べ{物|もの}は{豆|まめ}です」と{言|い}って{教室|きょうしつ}をざわつかせた。
 a: 紹介
 c: 紹介 / 招介 / 照介 / 紹会
-en: On his first day at the new school, Ao-Oni stirred the classroom by saying, "My favorite food is beans."
+en: On the first day at the new school, Ao-Oni stirred the classroom by saying, "My favorite food is beans."
 note: 「紹介」は人や物を知らせ、引き合わせること。
 
 id: p2-b02-054

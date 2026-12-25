@@ -58,27 +58,27 @@ note: 「音」は「おと」「ね」「オン」と読む（音色・音楽�
 id: g10-b01-007
 kind: yomi
 kanji: 下
-q: {弟|おとうと}は[[地下]]の{駐車場|ちゅうしゃじょう}で、カエルと{声|こえ}をそろえて{歌|うた}の{練習|れんしゅう}をする。
-a: ちか
-c: ちか / ちげ / じか / ちした
-en: In the underground parking lot, my little brother practices singing in unison with a frog.
-note: 「地下」は「ちか」。地面の下のこと。「下」は「した」「カ」「ゲ」とも読む。
+q: {弟|おとうと}は[[下山]]のとちゅうで、カエルと{声|こえ}をそろえて{歌|うた}の{練習|れんしゅう}をする。
+a: げざん
+c: げざん / かやま / したやま / げやま
+en: On the way down the mountain, my little brother practices singing in unison with a frog.
+note: 「下山」は「げざん」。山をおりること。「下」は「した」「カ」「ゲ」と読む（上下・下校）。
 
 id: g10-b01-008
 kind: kaki
 kanji: 火
-q: {青|あお}オニは[[カヨウビ]]になると、なぜか{靴下|くつした}を{左右|さゆう}{逆|ぎゃく}にはく。
-a: 火曜日
-c: 火曜日 / 化曜日 / 花曜日 / 下曜日
-en: Come Tuesday, Ao-Oni, for reasons unknown, wears the socks on the wrong feet.
-note: 「火曜日」は「かようび」。「火」は「ひ」「カ」と読む。
+q: {青|あお}オニは[[カザン]]の{形|かたち}のプリンを{作|つく}って、てっぺんにいちごをのせる。
+a: 火山
+c: 火山 / 化山 / 可山 / 灰山
+en: Ao-Oni makes a pudding shaped like a volcano and places a strawberry on the summit.
+note: 「火山」は「かざん」。「火」は「ひ」「カ」と読む。「化」「可」も「カ」と読むので気をつける。
 
 id: g10-b01-009
 kind: yomi
 kanji: 花
 q: {校長先生|こうちょうせんせい}は{毎朝|まいあさ}、[[花]]に「おはようございます」と{敬語|けいご}であいさつする。
 a: はな
-c: はな / か / け / ばな
+c: はな / はね / くさ / はこ
 en: Every morning, the principal greets the flowers with a polite "Good morning."
 note: 「花」は「はな」。「カ」とも読む（花びん・花火は「はなび」）。
 
@@ -103,11 +103,11 @@ note: 「学校」は「がっこう」。「学」は「ガク」「まなぶ�
 id: g10-b01-012
 kind: kaki
 kanji: 気
-q: {祖母|そぼ}は{毎朝|まいあさ}、{庭|にわ}のだいこんに「[[ゲンキ]]？」と{声|こえ}をかけてから{水|みず}をやる。
-a: 元気
-c: 元気 / 元汽 / 元記 / 原気
-en: Every morning, Grandma asks the radishes in the garden "How are you?" before watering them.
-note: 「元気」は「げんき」。「気」は「キ」「ケ」と読む（天気・気配）。
+q: {祖母|そぼ}は{毎朝|まいあさ}、{庭|にわ}のだいこんに「{今日|きょう}も[[クウキ]]がおいしいね」と{声|こえ}をかけてから{水|みず}をやる。
+a: 空気
+c: 空気 / 空汽 / 空記 / 空帰
+en: Every morning, Grandma tells the radishes in the garden, "The air tastes lovely again today," before watering them.
+note: 「空気」は「くうき」。「気」は「キ」「ケ」と読む（天気・気配）。「汽」「記」も「キ」と読むので気をつける。
 
 id: g10-b01-013
 kind: yomi
@@ -132,25 +132,25 @@ kind: yomi
 kanji: 玉
 q: {運動会|うんどうかい}の[[玉入れ]]で、カラスだけが{空|そら}からこっそり{入|い}れていた。
 a: たまいれ
-c: たまいれ / ぎょくいれ / だまいれ / おういれ
+c: たまいれ / ぎょくいれ / たまにゅう / おういれ
 en: In the ball-toss event at sports day, only the crow was quietly dropping them in from the sky.
 note: 「玉入れ」は「たまいれ」。「玉」は「たま」「ギョク」と読む。
 
 id: g10-b01-016
 kind: kaki
 kanji: 金
-q: [[キンギョ]]は{毎朝|まいあさ}、{水槽|すいそう}の{中|なか}で{同|おな}じ{方角|ほうがく}を{向|む}いて{体操|たいそう}をする。
-a: 金魚
-c: 金魚 / 全魚 / 金漁 / 近魚
-en: Every morning, the goldfish do their exercises in the tank, all facing the same direction.
-note: 「金魚」は「きんぎょ」。「金」は「キン」「かね」と読む。「全」と形がにている。
+q: カエルは{水泳大会|すいえいたいかい}で[[キン]]メダルをとってから、{毎朝|まいあさ}それをみがいて{池|いけ}にとびこむ。
+a: 金
+c: 金 / 全 / 余 / 合
+en: Ever since winning a gold medal at the swimming meet, the frog polishes it every morning before diving into the pond.
+note: 「金メダル」の「金」は「キン」。「かね」とも読む（お金）。「全」と形がにている。
 
 id: g10-b01-017
 kind: yomi
 kanji: 空
 q: {弟|おとうと}は[[空]]に{向|む}かって、{毎朝|まいあさ}{今日|きょう}のおかずを{報告|ほうこく}している。
 a: そら
-c: そら / くう / そと / たか
+c: そら / そと / うみ / そり
 en: Every morning, my little brother reports the day's side dishes to the sky.
 note: 「空」は「そら」。「クウ」とも読む（空気）。
 
@@ -195,18 +195,18 @@ kind: kaki
 kanji: 口
 q: {水族館|すいぞくかん}の[[イリグチ]]では、タコがひとりずつ{切符|きっぷ}を{確|たし}かめている。
 a: 入口
-c: 入口 / 人口 / 入日 / 八口
+c: 入口 / 入右 / 入中 / 八口
 en: At the aquarium entrance, an octopus checks everyone's tickets one by one.
 note: 「入口」は「いりぐち」。「人口（じんこう）」とまちがえない。「口」は「くち」「コウ」と読む。
 
 id: g10-b01-023
 kind: yomi
 kanji: 校
-q: [[校長]]{先生|せんせい}は{朝礼|ちょうれい}の{話|はなし}を、{毎回|まいかい}カエルに{先|さき}に{聞|き}かせて{練習|れんしゅう}する。
-a: こうちょう
-c: こうちょう / こちょう / こうなが / がっちょう
-en: Before every morning assembly, the principal rehearses the speech by delivering it to a frog first.
-note: 「校長」は「こうちょう」。学校でいちばん上の先生。「校」は「コウ」と読む。
+q: カラスは{毎日|まいにち}、[[下校]]の{時間|じかん}になると{門|もん}の{上|うえ}から{子|こ}どもたちに「さようなら」と{鳴|な}く。
+a: げこう
+c: げこう / げっこう / したこう / げきょう
+en: Every day when school lets out, the crow caws "goodbye" to the children from atop the gate.
+note: 「下校」は「げこう」。学校から家に帰ること。「校」は「コウ」と読む（学校・校長）。
 
 id: g10-b01-024
 kind: kaki
@@ -240,7 +240,7 @@ kind: yomi
 kanji: 子
 q: カラスの[[子]]どもたちは、{電線|でんせん}に{背|せ}の{順|じゅん}で{並|なら}ぶ。
 a: こ
-c: こ / ご / こう / ね
+c: こ / ね / き / こう
 en: The young crows line up on the power line in order of height.
 note: 「子ども」の「子」は「こ」。「シ」とも読む（男子・女子）。
 
@@ -256,18 +256,18 @@ note: 「四つ」は「よっつ」。「四」は「シ」「よん」とも�
 id: g10-b01-029
 kind: yomi
 kanji: 糸
-q: {祖母|そぼ}は[[毛糸]]で、{金魚|きんぎょ}のための{小|ちい}さなマフラーを{編|あ}んでいる。
-a: けいと
-c: けいと / もうし / けし / けいし
-en: Grandma is knitting a tiny scarf out of yarn for the goldfish.
-note: 「毛糸」は「けいと」。「糸」は「いと」「シ」と読む。
+q: {弟|おとうと}は[[糸]]{電話|でんわ}で、となりの{家|いえ}のねこと{毎晩|まいばん}ないしょ{話|ばなし}をしている。
+a: いと
+c: いと / いど / ひも / しと
+en: Every night, my little brother trades secrets with the cat next door over a string telephone.
+note: 「糸電話」の「糸」は「いと」。音読みは「シ」。（毛糸は「けいと」）
 
 id: g10-b01-030
 kind: kaki
 kanji: 字
 q: {青|あお}オニは{雲|くも}の{形|かたち}を、すべて[[モジ]]として{読|よ}もうとする。
 a: 文字
-c: 文字 / 文子 / 文学 / 交字
+c: 文字 / 文宇 / 交字 / 父字
 en: Ao-Oni tries to read every cloud shape as a letter.
 note: 「文字」は「もじ」。「字」は「ジ」と読む（漢字・数字）。
 
@@ -276,7 +276,7 @@ kind: yomi
 kanji: 耳
 q: ウサギは{校長先生|こうちょうせんせい}の{長|なが}い{話|はなし}のあいだ、[[耳]]をきちんとたたんで{聞|き}いている。
 a: みみ
-c: みみ / じ / め / はな
+c: みみ / みず / はな / ひじ
 en: Throughout the principal's long speech, the rabbit listens with its ears neatly folded.
 note: 「耳」は「みみ」。「ジ」とも読む（耳鼻科）。
 
@@ -292,20 +292,20 @@ note: 「七夕」は「たなばた」と読む特別な読み方。「七」�
 id: g10-b01-033
 kind: kaki
 kanji: 車
-q: {金魚|きんぎょ}は{水槽|すいそう}ごと[[デンシャ]]に{乗|の}って、{海|うみ}を{見|み}に{行|い}った。
-a: 電車
-c: 電車 / 雷車 / 電東 / 電単
-en: The goldfish boarded the train, tank and all, and went to see the sea.
-note: 「電車」は「でんしゃ」。「車」は「くるま」「シャ」と読む。「東」と形がにている。
+q: {金魚|きんぎょ}は{小|ちい}さな[[スイシャ]]を{見|み}ると、いつまでもいっしょに{回|まわ}ろうとする。
+a: 水車
+c: 水車 / 水東 / 氷車 / 水単
+en: Whenever the goldfish spots a little waterwheel, it tries to spin right along with it for ages.
+note: 「水車」は「すいしゃ」。水の力で回る車。「車」は「くるま」「シャ」と読む。「東」と形がにている。
 
 id: g10-b01-034
 kind: yomi
 kanji: 手
-q: {祖父|そふ}は{毎年|まいとし}、{庭|にわ}のカエルに[[手紙]]を{出|だ}している。
-a: てがみ
-c: てがみ / しゅし / てかみ / しゅがみ
-en: Every year, Grandpa sends a letter to the frog in the garden.
-note: 「手紙」は「てがみ」。「手」は「て」「シュ」と読む（手話）。
+q: {祖父|そふ}は{毎朝|まいあさ}、[[右手]]の{小|こ}ゆびでカエルとゆびきりをしてから{畑|はたけ}に{行|い}く。
+a: みぎて
+c: みぎて / みぎしゅ / ゆうしゅ / うて
+en: Every morning, Grandpa makes a pinky promise with a frog using his right hand before heading out to the field.
+note: 「右手」は「みぎて」。「手」は「て」「シュ」と読む（手話）。
 
 id: g10-b01-035
 kind: kaki
@@ -330,7 +330,7 @@ kind: kaki
 kanji: 女
 q: [[オンナ]]の{子|こ}は{雪|ゆき}だるまに、{毎朝|まいあさ}{新|あたら}しい{名前|なまえ}をつけなおす。
 a: 女
-c: 女 / 安 / 好 / 如
+c: 女 / 安 / 好 / 文
 en: Each morning, the girl gives the snowman a brand-new name.
 note: 「女」は「おんな」「ジョ」と読む（女子）。
 
@@ -357,6 +357,6 @@ kind: yomi
 kanji: 森
 q: {青|あお}オニは[[森]]のおくで、きのこたちに{算数|さんすう}を{教|おし}えている。
 a: もり
-c: もり / しん / はやし / きん
+c: もり / もく / はやし / まり
 en: Deep in the forest, Ao-Oni teaches arithmetic to the mushrooms.
 note: 「森」は「もり」。「シン」とも読む（森林）。「林（はやし）」より木が多い。

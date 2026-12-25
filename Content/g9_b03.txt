@@ -33,7 +33,7 @@ kind: kaki
 kanji: 紙
 q: カラスから[[テガミ]]が{届|とど}いた。{中|なか}には{黒|くろ}い{羽|はね}が{一枚|いちまい}だけ{入|はい}っていた。
 a: 手紙
-c: 手紙 / 手神 / 手髪 / 手氏
+c: 手紙 / 手細 / 手市 / 手止
 en: A letter arrived from the crow. Inside was a single black feather, and nothing else.
 note: 「手紙」は、用事や気持ちを書いて送る文。「紙」は「かみ」、音読みは「シ」（画用紙）。
 
@@ -43,7 +43,7 @@ kanji: 弱
 q: {青|あお}オニは{自分|じぶん}のことを[[ヨワムシ]]だと{言|い}うが、おばけやしきに{一人|ひとり}で{住|す}んでいる。
 a: 弱虫
 c: 弱虫 / 弓虫 / 弱中 / 強虫
-en: Ao-Oni insists on being a scaredy-cat, yet lives all alone in a haunted house.
+en: Ao-Oni claims to be a scaredy-cat, yet lives all alone in a haunted house.
 note: 「弱虫」は、こわがりで意気地のない人。「弱」は「よわい」、音読みは「ジャク」（強弱）。
 
 id: g9-b03-006
@@ -51,7 +51,7 @@ kind: yomi
 kanji: 夏
 q: {雪|ゆき}だるまは、[[夏]]{休|やす}みの{宿題|しゅくだい}を{冷凍庫|れいとうこ}の{中|なか}でやっている。
 a: なつ
-c: なつ / か / あき / ふゆ
+c: なつ / あつ / あき / ふゆ
 en: The snowman does its summer-vacation homework inside the freezer.
 note: 「夏」は「なつ」。音読みは「カ」（夏季）。
 
@@ -60,7 +60,7 @@ kind: yomi
 kanji: 原
 q: おじいちゃんは[[原]]っぱのまん{中|なか}で、カエルたちに{正|ただ}しいおじぎのしかたを{教|おし}えている。
 a: はら
-c: はら / げん / のら / はま
+c: はら / はな / のら / はま
 en: In the middle of the field, Grandpa teaches the frogs how to bow properly.
 note: 「原っぱ」は、草の生えた広い空き地。「原」は「はら」、音読みは「ゲン」（草原）。
 
@@ -78,7 +78,7 @@ kind: kaki
 kanji: 書
 q: [[トショシツ]]の{本|ほん}を、{金魚|きんぎょ}が{夜|よる}こっそり{読|よ}んでいるらしい。
 a: 図書室
-c: 図書室 / 図書質 / 図暑室 / 頭書室
+c: 図書室 / 図所室 / 図暑室 / 頭書室
 en: Rumor has it that the goldfish secretly reads the books in the school library at night.
 note: 「図書室」は、本をおいて読んだり借りたりする部屋。「書」は「かく」とも読む。
 
@@ -112,11 +112,11 @@ note: 「風船」は、空気などを入れてふくらませるもの。「�
 id: g9-b03-013
 kind: kaki
 kanji: 黒
-q: {校長先生|こうちょうせんせい}は[[コクバン]]に{大|おお}きく「{本日|ほんじつ}はおひるね」とだけ{書|か}いた。
-a: 黒板
-c: 黒板 / 黒版 / 黒反 / 里板
-en: On the blackboard, the principal wrote in large letters only: "Today: naptime."
-note: 「黒板」は、チョークで字を書く黒い板。「黒」は「くろ」とも読む（黒い）。
+q: {校長先生|こうちょうせんせい}は、[[シロクロ]]のしまもようのくつ{下|した}しかはかない。
+a: 白黒
+c: 白黒 / 百黒 / 白里 / 自黒
+en: The principal wears nothing but black-and-white striped socks.
+note: 「白黒」は、白と黒。「黒」は「くろ」、音読みは「コク」。
 
 id: g9-b03-014
 kind: okuri
@@ -132,7 +132,7 @@ kind: yomi
 kanji: 雪
 q: {弟|おとうと}の{作|つく}った[[雪]]だるまは、なぜか{毎朝|まいあさ}{少|すこ}しずつ{北|きた}へ{動|うご}いている。
 a: ゆき
-c: ゆき / せつ / ゆう / しも
+c: ゆき / ゆみ / ゆう / しも
 en: The snowman my little brother built has, for some reason, been moving a little farther north each morning.
 note: 「雪」は「ゆき」。音読みは「セツ」（新雪・積雪）。
 
@@ -141,7 +141,7 @@ kind: kaki
 kanji: 魚
 q: {夏祭|なつまつ}りですくった[[キンギョ]]が、{今|いま}ではお{父|とう}さんより{大|おお}きい。
 a: 金魚
-c: 金魚 / 金漁 / 全魚 / 金角
+c: 金魚 / 今魚 / 全魚 / 金角
 en: The goldfish we scooped up at the summer festival is now bigger than Dad.
 note: 「金魚」は、赤や金色の小さな魚。「魚」は「さかな」「うお」とも読む。
 
@@ -186,18 +186,18 @@ kind: yomi
 kanji: 雲
 q: {青|あお}オニは[[雲]]の{形|かたち}を{見|み}て、{明日|あした}の{給食|きゅうしょく}のメニューを{当|あ}てる。
 a: くも
-c: くも / うん / ぐも / きり
+c: くも / くま / くち / きり
 en: Ao-Oni can predict tomorrow's school lunch menu just by looking at the shapes of the clouds.
 note: 「雲」は「くも」。音読みは「ウン」。「雨雲」は「あまぐも」と読む。
 
 id: g9-b03-022
 kind: kaki
 kanji: 買
-q: カエルは{晴|は}れた{日|ひ}には{一歩|いっぽ}も{外|そと}に{出|で}ず、{大雨|おおあめ}の{日|ひ}にだけ[[カイモノ]]に{出|で}かける。
-a: 買い物
-c: 買い物 / 売い物 / 貝い物 / 買い者
-en: The frog never steps outside on sunny days and goes shopping only when it pours.
-note: 「買い物」は、品物を買うこと。「買」は「かう」、音読みは「バイ」（売買）。
+q: カエルは{晴|は}れた{日|ひ}には{寄|よ}り{道|みち}をしないが、{大雨|おおあめ}の{日|ひ}にだけ{帰|かえ}り{道|みち}で[[カイグイ]]をする。
+a: 買い食い
+c: 買い食い / 売い食い / 貝い食い / 見い食い
+en: On sunny days the frog heads straight home, but on pouring rainy days it buys snacks to eat on the way.
+note: 「買い食い」は、おかしなどを買って、その場や帰り道で食べること。「買」は「かう」、音読みは「バイ」（売買）。
 
 id: g9-b03-023
 kind: yomi
@@ -231,7 +231,7 @@ kind: kaki
 kanji: 絵
 q: {弟|おとうと}の[[エニッキ]]には、{毎日|まいにち}ちがうカエルの{顔|かお}が{描|か}いてあるが、{文|ぶん}はいつも「たのしかった」だけだ。
 a: 絵日記
-c: 絵日記 / 会日記 / 絵日紀 / 給日記
+c: 絵日記 / 会日記 / 絵目記 / 組日記
 en: Every page of my little brother's picture diary shows a different frog's face, but the text always says just "It was fun."
 note: 「絵日記」は、絵と文で書く日記。「絵」は音読みで「エ」「カイ」（絵画）。
 
@@ -285,7 +285,7 @@ kind: kaki
 kanji: 話
 q: {夜中|よなか}に[[デンワ]]が{鳴|な}ったので{出|で}てみると、{庭|にわ}のカエルが「ケロ」とだけ{言|い}って{切|き}れた。
 a: 電話
-c: 電話 / 電語 / 雷話 / 電活
+c: 電話 / 電語 / 雪話 / 電活
 en: The phone rang in the middle of the night; when I answered, the frog in the garden said only "Ribbit" and hung up.
 note: 「電話」は、はなれた人と話せる道具。「話」は「はなす」「はなし」とも読む。
 
@@ -312,7 +312,7 @@ kind: kaki
 kanji: 聞
 q: おじいちゃんは[[シンブン]]を{読|よ}むふりをして、じつは{毎朝|まいあさ}カラスと{目|め}で{会話|かいわ}している。
 a: 新聞
-c: 新聞 / 新間 / 親聞 / 新関
+c: 新聞 / 新間 / 親聞 / 新門
 en: Grandpa pretends to read the newspaper, but in truth he holds a silent conversation with the crow every morning, using only his eyes.
 note: 「新聞」は、ニュースをのせて毎日くばられる紙。「聞」は「きく」とも読む（話を聞く）。
 
@@ -346,11 +346,11 @@ note: 「親しい」の送りがなは「しい」（親しく・親しげ）�
 id: g9-b03-039
 kind: yomi
 kanji: 顔
-q: {写真|しゃしん}をとるとき、カエルはいつもとびきりの[[笑顔]]を{見|み}せるが、{目|め}は{笑|わら}っていない。
-a: えがお
-c: えがお / しょうがん / えかお / わらかお
-en: Whenever a photo is taken, the frog flashes its brightest smile, though its eyes are not smiling.
-note: 「笑顔」は、にこにこした顔。「顔」は「かお」、音読みは「ガン」（洗顔）。
+q: {青|あお}オニは{毎朝|まいあさ}{鏡|かがみ}を{見|み}て、[[顔色]]がちゃんと{青|あお}いことをたしかめてから{学校|がっこう}へ{行|い}く。
+a: かおいろ
+c: かおいろ / かおしょく / がおいろ / かおいる
+en: Every morning, Ao-Oni checks the mirror to make sure that the complexion is properly blue before setting off for school.
+note: 「顔色」は、顔の色。体のちょうしや気持ちが顔にあらわれたようす。「顔」は「かお」、音読みは「ガン」（洗顔）。
 
 id: g9-b03-040
 kind: doukun
@@ -375,7 +375,7 @@ kind: doukun
 kanji: 黄
 q: おばあちゃんは、{信号|しんごう}が[[キ]]{色|いろ}になるたびに{立|た}ち{止|ど}まって、{信号|しんごう}に{一回|いっかい}おじぎをする。
 a: 黄
-c: 黄 / 木 / 記 / 期
+c: 黄 / 木 / 記 / 汽
 en: Every time the traffic light turns yellow, Grandma stops and gives it a single bow.
 note: 「黄色」はレモンのような色。「黄」は音読みで「コウ」「オウ」（黄金）。
 
@@ -393,7 +393,7 @@ kind: doukun
 kanji: 道
 q: {青|あお}オニは{雨|あめ}の{日|ひ}になると、[[ドウ]]{路|ろ}の{水|みず}たまりを{一|ひと}つずつ{数|かぞ}えながら{歩|ある}く。
 a: 道
-c: 道 / 同 / 動 / 堂
+c: 道 / 同 / 動 / 童
 en: On rainy days, Ao-Oni walks along counting the puddles in the road, one by one.
 note: 「道路」は、人や車が通る道。「道」は「みち」とも読む。
 
@@ -402,7 +402,7 @@ kind: doukun
 kanji: 電
 q: おじいちゃんは[[デン]]{車|しゃ}に{乗|の}ると、{必|かなら}ず{一番前|いちばんまえ}で{運転士|うんてんし}さんのまねをする。
 a: 電
-c: 電 / 田 / 伝 / 殿
+c: 電 / 田 / 伝 / 雲
 en: Whenever Grandpa rides the train, he stands at the very front and imitates the driver.
 note: 「電車」は電気で走る乗り物。「田（た）」も「デン」と読む（水田）。
 
@@ -411,7 +411,7 @@ kind: doukun
 kanji: 園
 q: {動物|どうぶつ}[[エン]]のペンギンは、{毎朝|まいあさ}{入口|いりぐち}に{一列|いちれつ}で{並|なら}んでお{客|きゃく}さんを{待|ま}っている。
 a: 園
-c: 園 / 円 / 遠 / 演
+c: 園 / 円 / 遠 / 国
 en: Every morning, the penguins at the zoo line up in single file at the entrance to await the visitors.
 note: 「動物園」は、いろいろな動物を見せるところ。「円」「遠（とおい）」も「エン」と読む。
 
@@ -447,7 +447,7 @@ kind: doukun
 kanji: 理
 q: [[リ]]{科|か}の{時間|じかん}、{青|あお}オニはアサガオの{観察日記|かんさつにっき}に「{今日|きょう}も{青|あお}い」とだけ{書|か}いた。
 a: 理
-c: 理 / 里 / 利 / 裏
+c: 理 / 里 / 利 / 野
 en: During science class, Ao-Oni wrote only "Blue again today" in the morning-glory observation diary.
 note: 「理科」は、自然や生き物などを調べる教科。「里（さと）」も「リ」と読む。
 

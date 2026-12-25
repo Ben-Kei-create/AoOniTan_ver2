@@ -42,9 +42,9 @@ kind: kaki
 kanji: 刺
 q: カラスが{電線|でんせん}の{上|うえ}で、となりのカラスと[[メイシ]]を{交換|こうかん}している。
 a: 名刺
-c: 名刺 / 名詞 / 名指 / 名師
+c: 名刺 / 名束 / 名枝 / 名姉
 en: On the power line, a crow is exchanging business cards with the crow next to it.
-note: 「名刺」は名前や連絡先を書いた小さなカード。「名詞」は物の名前を表す言葉。「刺」は「さす」とも読む。
+note: 「名刺」は名前や連絡先を書いた小さなカード。「刺」は「さす」とも読む（刺す）。「束」と形が似ているので注意。
 
 id: g4-b03-006
 kind: yomi
@@ -103,11 +103,11 @@ note: 傾斜（けいしゃ）・斜面（しゃめん）・斜線（しゃせ�
 id: g4-b03-012
 kind: yomi
 kanji: 煮
-q: {祖母|そぼ}はふきんを[[煮沸]]するたびに、なぜか{一句|いっく}{詠|よ}む。
-a: しゃふつ
-c: しゃふつ / にふつ / しょふつ / じゃふつ
-en: Every time Grandma sterilizes the dish towels in boiling water, she composes a haiku, for reasons unknown.
-note: 「煮沸」は、にたたせて消毒などをすること。「煮」は「にる」とも読む（煮物）。
+q: {祖母|そぼ}はお[[雑煮]]の{餅|もち}を{焼|や}くたびに、なぜか{一句|いっく}{詠|よ}む。
+a: ぞうに
+c: ぞうに / ざつに / ぞうしゃ / ざっしゃ
+en: Every time Grandma toasts the rice cakes for the New Year's zoni soup, she composes a haiku, for reasons unknown.
+note: 「雑煮」は、もちを入れた正月の汁物。「煮」は「にる」「にえる」とも読む（煮物）。
 
 id: g4-b03-013
 kind: goji
@@ -115,7 +115,7 @@ kanji: 釈
 q: {先生|せんせい}の「{静|しず}かに」を、{弟|おとうと}は「{小声|こごえ}で{歌|うた}え」と{解借|かいしゃく}したらしい。
 wrong: 借
 a: 釈
-c: 釈 / 尺 / 酌 / 石
+c: 釈 / 尺 / 赤 / 石
 en: My little brother apparently interpreted the teacher's "Quiet, please" as "Sing, but softly."
 note: 言葉や物事の意味を考えて理解するのは「解釈」。「借」は「かりる」（借用）。
 
@@ -171,7 +171,7 @@ kind: yomi
 kanji: 舟
 q: カエルは{笹|ささ}の{葉|は}の[[小舟]]で、{水|みず}たまりの{向|む}こう{岸|ぎし}まで{三日|みっか}かけて{渡|わた}った。
 a: こぶね
-c: こぶね / こふね / しょうしゅう / おぶね
+c: こぶね / こふね / しょうしゅう / しょうふね
 en: Aboard a small boat made from a bamboo leaf, the frog spent three days crossing to the far side of the puddle.
 note: 「小舟」は小さなふね。「舟」の音読みは「シュウ」。
 
@@ -205,11 +205,11 @@ note: 「優柔不断」は、ぐずぐずしてなかなか決められない�
 id: g4-b03-023
 kind: kaki
 kanji: 獣
-q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{好|す}きな[[カイジュウ]]の{鳴|な}き{声|ごえ}を{三種類|さんしゅるい}{披露|ひろう}した。
-a: 怪獣
-c: 怪獣 / 快獣 / 怪銃 / 会獣
-en: At the morning assembly, the principal performed the cries of three favorite monsters.
-note: 「怪獣」は、ふしぎな力をもつ大きなけもの。「獣」は「けもの」とも読む。
+q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{好|す}きな[[モウジュウ]]の{鳴|な}き{声|ごえ}を{三種類|さんしゅるい}{披露|ひろう}した。
+a: 猛獣
+c: 猛獣 / 盛獣 / 猛従 / 毛獣
+en: At the morning assembly, the principal performed the roars of three favorite wild beasts.
+note: 「猛獣」は、ライオンやトラのような、性質のあらいけもの。「獣」は「けもの」とも読む。
 
 id: g4-b03-024
 kind: kaki
@@ -261,7 +261,7 @@ kind: kaki
 kanji: 床
 q: {祖父|そふ}の[[キショウ]]{時間|じかん}は{午前三時|ごぜんさんじ}で、{庭|にわ}のニワトリより{早|はや}い。
 a: 起床
-c: 起床 / 起症 / 記床 / 起障
+c: 起床 / 起庫 / 記床 / 起障
 en: Grandpa rises at three in the morning, earlier than the chickens in the yard.
 note: 「起床」は、ねどこから起き出すこと。「床」は「とこ」「ゆか」とも読む。
 
@@ -295,12 +295,12 @@ note: 「紹介」は、知らない人どうしを引き合わせたり、物�
 id: g4-b03-033
 kind: goji
 kanji: 詳
-q: {弟|おとうと}は{遠足|えんそく}の{感想文|かんそうぶん}に、おやつの{祥細|しょうさい}だけを{五枚|ごまい}{書|か}いた。
-wrong: 祥
+q: {弟|おとうと}は{遠足|えんそく}の{感想文|かんそうぶん}に、おやつの{証細|しょうさい}だけを{五枚|ごまい}{書|か}いた。
+wrong: 証
 a: 詳
-c: 詳 / 照 / 称 / 晶
+c: 詳 / 照 / 称 / 招
 en: In his essay on the school trip, my little brother wrote five pages detailing nothing but the snacks.
-note: くわしいことがらは「詳細」。「詳」は「くわしい」とも読む。「祥」はめでたいしるし（発祥）。
+note: くわしいことがらは「詳細」。「詳」は「くわしい」とも読む。「証」は、あかし（証明）。
 
 id: g4-b03-034
 kind: yomi
@@ -482,6 +482,6 @@ kind: doukun
 kanji: 跡
 q: {公園|こうえん}の{砂場|すなば}から{発見|はっけん}された{遺|い}[[セキ]]は、{去年|きょねん}{弟|おとうと}が{作|つく}った{城|しろ}だった。
 a: 跡
-c: 跡 / 積 / 績 / 籍 / 席
+c: 跡 / 積 / 責 / 石 / 席
 en: The ruins unearthed from the park sandbox turned out to be a castle my little brother built last year.
 note: 「遺跡」は、昔の建物などがあったあと。「跡」は「あと」とも読む（足跡）。

@@ -46,7 +46,7 @@ q: {青|あお}オニは{毎朝|まいあさ}、{庭|にわ}の{石|いし}の[[
 a: 位置
 c: 位置 / 位地 / 委置 / 位値
 en: Every morning, Ao-Oni shifts the position of the garden stones by exactly one centimeter.
-note: 「位置」は、ものがある場所。「位」は「くらい」とも読む（順位）。
+note: 「位置」は、ものがある場所。「位」は「くらい」とも読み、音読みは「イ」（順位）。
 
 id: g7-b01-006
 kind: yomi
@@ -91,14 +91,14 @@ q: {父|ちち}は[[愛媛]]{産|さん}のみかんにだけ、{毎朝|まい�
 a: えひめ
 c: えひめ / あいひめ / えんひめ / あいえん
 en: Every morning, Dad says "good morning," but only to the mandarins from Ehime.
-note: 「愛媛（えひめ）」は県の名前。「媛」は「ひめ」と読む。
+note: 「愛媛（えひめ）」は県の名前で、特別な読み方。「媛」の音読みは「エン」。
 
 id: g7-b01-011
 kind: kaki
 kanji: 塩
 q: {祖父|そふ}はスイカに[[シオ]]ではなく{砂糖|さとう}をかけて、{首|くび}をかしげている。
 a: 塩
-c: 塩 / 潮 / 温 / 坂
+c: 塩 / 温 / 坂 / 地
 en: Grandpa sprinkles sugar instead of salt on his watermelon, then tilts his head in puzzlement.
 note: 「塩」の音読みは「エン」（食塩）。海の「潮（しお）」とは別の字。
 
@@ -116,20 +116,18 @@ kind: kaki
 kanji: 億
 q: {校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、[[イチオク]]{年後|ねんご}の{天気|てんき}について{語|かた}った。
 a: 一億
-c: 一億 / 一臆 / 一憶 / 一意
+c: 一億 / 一憶 / 一信 / 一健
 en: At the morning assembly, the principal spoke at length about the weather one hundred million years from now.
 note: 「億」は一万の一万倍。にんべんの「億」で、「憶（記憶）」とは別の字。
 
 id: g7-b01-014
-kind: taigi
+kind: okuri
 kanji: 加
-given: 減少
-relation: 反対
-q: {池|いけ}の{金魚|きんぎょ}は{減少|げんしょう}したのに、なぜか{金魚|きんぎょ}すくいのおじさんは[[増□]]した。
-a: 加
-c: 加 / 化 / 可 / 科
-en: The goldfish in the pond decreased in number, yet somehow the goldfish-scooping vendors increased.
-note: 「減少」の反対は「増加」。「加」は「くわえる」と読む。
+q: {祖父|そふ}はみそしるに、なぜか{毎朝|まいあさ}いちごを{一|ひと}つ[[クワエル]]。
+a: 加える
+c: 加える / 加る / 加わえる / 加くえる
+en: Every morning, for reasons unknown, Grandpa adds a single strawberry to his miso soup.
+note: 「加える」は「える」を送る。音読みは「カ」（参加・追加）。
 
 id: g7-b01-015
 kind: yomi
@@ -145,7 +143,7 @@ kind: kaki
 kanji: 貨
 q: [[カモツ]]{列車|れっしゃ}に{乗|の}って、ペンギンが{一羽|いちわ}だけ{遊|あそ}びに{来|き}た。
 a: 貨物
-c: 貨物 / 化物 / 貸物 / 過物
+c: 貨物 / 貸物 / 過物 / 課物
 en: A single penguin came to visit, riding a freight train.
 note: 「貨物」は、運ぶ荷物。「貨」は、お金や品物のこと（通貨・百貨店）。
 
@@ -170,11 +168,11 @@ note: 「芽」の部首は「艹（くさかんむり）」。草や植物に�
 id: g7-b01-019
 kind: yomi
 kanji: 賀
-q: カエルの[[年賀状]]は、{毎年|まいとし}おたまじゃくしのころの{写真|しゃしん}だ。
-a: ねんがじょう
-c: ねんがじょう / ねんかじょう / ねんがしょう / としがじょう
-en: Every year, the frog's New Year's card features a photo from its tadpole days.
-note: 「年賀状」は、お正月に出すあいさつのはがき。「賀」は、いわうこと（祝賀）。
+q: カエルの[[年賀]]はがきは、{毎年|まいとし}おたまじゃくしのころの{写真|しゃしん}だ。
+a: ねんが
+c: ねんが / ねんか / としが / ねんがく
+en: Every year, the frog's New Year's postcard features a photo from its tadpole days.
+note: 「年賀」は新年のおいわい。「年賀はがき」はお正月に出すあいさつのはがき。「賀」は、いわうこと（祝賀）。
 
 id: g7-b01-020
 kind: okuri
@@ -190,20 +188,18 @@ kind: kaki
 kanji: 械
 q: {祖父|そふ}は、カエルの{鳴|な}き{声|ごえ}を{日本語|にほんご}に{直|なお}す[[キカイ]]を{作|つく}ったと{言|い}いはっている。
 a: 機械
-c: 機械 / 機会 / 機戒 / 気械
+c: 機械 / 機界 / 気械 / 期械
 en: Grandpa insists he has built a machine that translates frog croaks into Japanese.
 note: 「機械」は、動力で動いて仕事をする仕かけ。「機会（チャンス）」とは別のことば。
 
 id: g7-b01-022
-kind: taigi
+kind: kaki
 kanji: 害
-given: 有益
-relation: 反対
-q: このキノコを、カエルは{有益|ゆうえき}だと{言|い}い、カラスは[[有□]]だと{言|い}って、{朝|あさ}まで{話|はな}し{合|あ}った。
-a: 害
-c: 害 / 外 / 会 / 貝
-en: The frog called this mushroom beneficial, the crow called it harmful, and the two debated until dawn.
-note: 「有益」の反対は「有害」。「害」は、そこなうこと（害虫・水害）。
+q: この{畑|はたけ}では、カエルが[[ガイチュウ]]を{一匹|いっぴき}{食|た}べるたびに、{祖父|そふ}が{拍手|はくしゅ}をする。
+a: 害虫
+c: 害虫 / 書虫 / 宮虫 / 外虫
+en: In this field, Grandpa applauds every time the frog eats a single pest.
+note: 「害虫」は、作物などに害をあたえる虫。「害」は、そこなうこと（水害）。「書」「宮」とまちがえない。
 
 id: g7-b01-023
 kind: yomi
@@ -264,7 +260,7 @@ kind: kaki
 kanji: 管
 q: {池|いけ}の[[カンリ]]{人|にん}はカエルで、{毎晩|まいばん}{星|ほし}の{数|かず}も{記録|きろく}している。
 a: 管理
-c: 管理 / 館理 / 官理 / 菅理
+c: 管理 / 館理 / 官理 / 管里
 en: The pond's caretaker is a frog, who also records the number of stars every night.
 note: 「管理」は、とりしまって世話をすること。「管」は「くだ」とも読む（水道管）。
 
@@ -282,7 +278,7 @@ kind: kaki
 kanji: 観
 q: カエルの{家族|かぞく}が[[カンコウ]]バスに{乗|の}って、となりの{田|た}んぼまで{出|で}かけた。
 a: 観光
-c: 観光 / 勧光 / 観行 / 館光
+c: 観光 / 館光 / 観行 / 親光
 en: The frog family boarded a sightseeing bus and set off for the rice paddy next door.
 note: 「観光」は、名所などを見物すること。「観」は、よく見ること（観察・観客）。
 
@@ -373,7 +369,7 @@ kanji: 泣
 q: {弟|おとうと}は、たまねぎを{切|き}ると[[ナイテ]]しまうので、{水中|すいちゅう}めがねをかけて{料理|りょうり}する。
 a: 泣いて
 c: 泣いて / 泣て / 泣いいて / 泣くて
-en: Onions make my little brother cry, so my brother cooks wearing swimming goggles.
+en: Onions make my little brother cry, so he cooks wearing swimming goggles.
 note: 「泣く」の送りがなは「く」で、「泣いて」となる。音読みは「キュウ」（号泣）。
 
 id: g7-b01-042
@@ -397,18 +393,18 @@ note: 「挙げる」の送りがなは「げる」。音読みは「キョ」�
 id: g7-b01-044
 kind: yomi
 kanji: 漁
-q: {祖父|そふ}の{友|とも}だちの[[漁師]]は、{魚|さかな}より{長|なが}ぐつをよくつり{上|あ}げる。
-a: りょうし
-c: りょうし / りょうじ / ろうし / りゅうし
-en: Grandpa's fisherman friend reels in boots more often than fish.
-note: 「漁師」は、魚をとる仕事の人。「漁」は「ギョ」とも読む（漁業）。
+q: {祖父|そふ}の{友|とも}だちが{乗|の}る[[漁船]]は、{魚|さかな}より{長|なが}ぐつをたくさんつり{上|あ}げる。
+a: ぎょせん
+c: ぎょせん / りょうせん / ぎょぶね / ぎょうせん
+en: The fishing boat Grandpa's friend sails on hauls up more boots than fish.
+note: 「漁船」は、魚をとるための船。「漁」は「ギョ」と読む（漁業）。「大漁（たいりょう）」では「リョウ」と読む。
 
 id: g7-b01-045
 kind: shikibetsu
 kanji: 共
 q: □通・公□・□同
 a: 共
-c: 共 / 交 / 合 / 普 / 開
+c: 共 / 交 / 合 / 平 / 開
 en: Running the public bath as a joint venture, the frog and the crow discovered they had much in common.
 note: 共通（きょうつう）・公共（こうきょう）・共同（きょうどう）。「共」は、いっしょに・ともに。
 
@@ -426,18 +422,18 @@ kind: kaki
 kanji: 鏡
 q: {青|あお}オニは{毎朝|まいあさ}[[カガミ]]とじゃんけんをしているが、まだ{一度|いちど}も{勝|か}てない。
 a: 鏡
-c: 鏡 / 境 / 競 / 鐘
+c: 鏡 / 境 / 競 / 銀
 en: Ao-Oni plays rock-paper-scissors with the mirror every morning and has yet to win a single round.
 note: 「鏡」の音読みは「キョウ」（望遠鏡）。土へんの「境」とは別の字。
 
 id: g7-b01-048
 kind: shikibetsu
 kanji: 競
-q: □争・□技・□泳
+q: □争・□走・□泳
 a: 競
 c: 競 / 戦 / 球 / 乗 / 特
-en: The frog and the goldfish treat every competitive event as a fierce rivalry, competitive swimming most of all.
-note: 競争（きょうそう）・競技（きょうぎ）・競泳（きょうえい）。「競」は、きそう・せる。
+en: The frog and the goldfish turn everything into a competition: a footrace on Mondays, competitive swimming on every other day.
+note: 競争（きょうそう）・競走（きょうそう）・競泳（きょうえい）。「競」は、きそう・せる。
 
 id: g7-b01-049
 kind: yomi
@@ -453,7 +449,7 @@ kind: kaki
 kanji: 熊
 q: {山|やま}の[[クマ]]は、{冬|ふゆ}ごもりの{前|まえ}に{必|かなら}ず{部屋|へや}のそうじをする。
 a: 熊
-c: 熊 / 態 / 能 / 罷
+c: 熊 / 態 / 能 / 熱
 en: Before hibernating, the mountain bear always tidies up its den.
 note: 「熊」は「くま」と読む。「能」の下に点が四つついた形。
 

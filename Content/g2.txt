@@ -318,7 +318,7 @@ kanji: 韓
 q: {青|あお}オニは[[韓国]]{語|ご}の{教室|きょうしつ}で、なぜか{毎回|まいかい}{太鼓|たいこ}の{係|かかり}をしている。
 a: かんこく
 c: かんこく / ちょうこく / がんこく / かんごく
-en: In his Korean class, Ao-Oni somehow always ends up in charge of the drum.
+en: In Korean class, Ao-Oni somehow always ends up in charge of the drum.
 note: 「韓」の音読みは「カン」（日韓・来韓）。常用漢字表に訓読みはない。
 
 id: g2-bushu-03
@@ -327,7 +327,7 @@ kanji: 蜜
 q: {青|あお}オニはパンに[[蜂蜜]]を{塗|ぬ}りすぎて、パンが{見|み}えなくなった。
 a: はちみつ
 c: はちみつ / はちびつ / ほうびつ / はつみつ
-en: Ao-Oni spread so much honey on his bread that the bread vanished from sight.
+en: Ao-Oni spread so much honey on the bread that the bread vanished from sight.
 note: 「蜜」の音読みは「ミツ」（蜜月・糖蜜）。常用漢字表に訓読みはない。
 
 id: g2-goji-01

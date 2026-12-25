@@ -4,11 +4,11 @@
 id: g3-s01-001
 kind: shikibetsu
 kanji: 哀
-q: 悲□・□愁・□願
+q: 悲□・□切・□願
 a: 哀
 c: 哀 / 憂 / 慰 / 悔 / 慨
-en: The scarecrow pleaded with deep sorrow and an air of melancholy, which the crows found rather overdone.
-note: 悲哀（ひあい）・哀愁（あいしゅう）・哀願（あいがん）。「哀」は、かなしい・あわれむ。
+en: In tones of poignant sorrow, the scarecrow pleaded with the crows, who found it all rather overdone.
+note: 悲哀（ひあい）・哀切（あいせつ）・哀願（あいがん）。「哀」は、かなしい・あわれむ。
 
 id: g3-s01-002
 kind: shikibetsu
@@ -229,11 +229,11 @@ note: 慈悲（じひ）・慈善（じぜん）・慈愛（じあい）。「�
 id: g3-s01-026
 kind: shikibetsu
 kanji: 疾
-q: □走・□患・□病
+q: □走・□風・□病
 a: 疾
-c: 疾 / 逃 / 疫 / 看 / 族
-en: The doctor sprinted down the hall at full speed, merely to say the hamster had no illness of any kind.
-note: 疾走（しっそう）・疾患（しっかん）・疾病（しっぺい）。「疾」は、はやい・病気。
+c: 疾 / 逃 / 強 / 看 / 族
+en: The doctor tore down the hall like a gale, merely to announce that the hamster had no illness of any kind.
+note: 疾走（しっそう）・疾風（しっぷう）・疾病（しっぺい）。「疾」は、はやい・病気。
 
 id: g3-s01-027
 kind: shikibetsu

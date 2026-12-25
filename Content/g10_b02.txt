@@ -4,11 +4,11 @@
 id: g10-b02-001
 kind: yomi
 kanji: 人
-q: カエルは{池|いけ}のほとりで、{毎晩|まいばん}[[人形]]に{子守歌|こもりうた}を{歌|うた}ってあげている。
-a: にんぎょう
-c: にんぎょう / じんぎょう / ひとぎょう / にんけい
-en: Every night by the pond, the frog sings lullabies to a doll.
-note: 「人形」は「にんぎょう」と読む。「人」は「ひと」「ジン」「ニン」とも読む（人間・名人）。
+q: カエルは{池|いけ}のほとりで、{毎晩|まいばん}[[村人]]たちに{子守歌|こもりうた}を{歌|うた}ってあげている。
+a: むらびと
+c: むらびと / そんじん / むらにん / そんびと
+en: Every night by the pond, the frog sings lullabies to the villagers.
+note: 「村人」は「むらびと」と読む。村にすんでいる人のこと。「人」は「ひと」「ジン」「ニン」とも読む（人口・名人）。
 
 id: g10-b02-002
 kind: kaki
@@ -33,7 +33,7 @@ kind: yomi
 kanji: 生
 q: {金魚|きんぎょ}は[[生]]まれて{初|はじ}めて{見|み}た{空|そら}に、{三回|さんかい}おじぎをした。
 a: う
-c: う / い / は / なま
+c: う / ふ / く / す
 en: The goldfish bowed three times to the very first sky it had seen since being born.
 note: 「生まれる」は「うまれる」。「生」は「いきる」「はえる」「なま」「セイ」など、読み方が多い字。
 
@@ -51,7 +51,7 @@ kind: yomi
 kanji: 夕
 q: カラスは[[夕日]]に{向|む}かって、{今日|きょう}あったことを{三分|さんぷん}だけ{報告|ほうこく}する。
 a: ゆうひ
-c: ゆうひ / ゆうび / ゆうか / ゆうにち
+c: ゆうひ / ゆうにち / ゆうか / ゆうめ
 en: The crow faces the setting sun and reports on the day for exactly three minutes.
 note: 「夕日」は「ゆうひ」と読む。夕方にしずんでいく太陽のこと。（夕方・夕立）
 
@@ -78,7 +78,7 @@ kind: yomi
 kanji: 千
 q: {祖母|そぼ}は{折|お}り{紙|がみ}で[[千]]{羽|ば}づるを{折|お}り、{一羽|いちわ}ずつに{名前|なまえ}をつけた。
 a: せん
-c: せん / ぜん / さん / てん
+c: せん / けん / さん / てん
 en: Grandma folded a thousand paper cranes and gave each one of them a name.
 note: 「千羽づる」の「千」は「せん」。数の「千」は「せん」と読む（千円）。
 
@@ -96,7 +96,7 @@ kind: yomi
 kanji: 先
 q: カラスは{弟|おとうと}より[[先]]に{起|お}きて、{目覚|めざ}まし{時計|どけい}を{起|お}こしてあげる。
 a: さき
-c: さき / せん / まえ / さく
+c: さき / さけ / まえ / さく
 en: The crow gets up before my little brother and kindly wakes the alarm clock.
 note: 「先に」は「さきに」と読む。音読みは「セン」（先生・先月）。
 
@@ -105,7 +105,7 @@ kind: yomi
 kanji: 早
 q: {父|ちち}は[[早口]]ことばを{言|い}いながら、{池|いけ}の{金魚|きんぎょ}を{数|かぞ}えている。
 a: はやくち
-c: はやくち / そうこう / はやぐち / さっこう
+c: はやくち / そうくち / そうこう / さっこう
 en: Dad counts the goldfish in the pond while reciting tongue twisters.
 note: 「早口」は「はやくち」と読む。「早口ことば」は、言いにくいことばを早く言う遊び。「早」の音読みは「ソウ」（早朝）。
 
@@ -123,7 +123,7 @@ kind: kaki
 kanji: 足
 q: {金魚|きんぎょ}には[[アシ]]がないのに、なぜか{毎朝|まいあさ}くつ{下|した}をほしがる。
 a: 足
-c: 足 / 走 / 是 / 定
+c: 足 / 走 / 兄 / 定
 en: Goldfish have no feet, and yet every morning ours asks for socks.
 note: 「足」は「あし」。音読みは「ソク」（遠足）。
 
@@ -132,25 +132,25 @@ kind: yomi
 kanji: 村
 q: {祖父|そふ}は[[村]]でいちばん{大|おお}きなかぶを、{毎晩|まいばん}{寝|ね}かしつけている。
 a: むら
-c: むら / そん / まち / もり
+c: むら / まち / もり / むれ
 en: Every night, Grandpa tucks in the biggest turnip in the village.
 note: 「村」は「むら」と読む。音読みは「ソン」（村長）。
 
 id: g10-b02-016
 kind: yomi
 kanji: 大
-q: カエルは{雨|あめ}の{日|ひ}になると、[[大声]]で{天気予報|てんきよほう}のまねをする。
-a: おおごえ
-c: おおごえ / だいせい / だいごえ / おおこえ
-en: On rainy days, the frog does impressions of the weather forecast in a loud voice.
-note: 「大声」は「おおごえ」と読む。「大」は「おおきい」「ダイ」「タイ」とも読む（大工・大会）。
+q: カエルは{雨|あめ}の{日|ひ}になると、[[大木]]の{下|した}で{天気予報|てんきよほう}のまねをする。
+a: たいぼく
+c: たいぼく / だいぼく / たいもく / おおもく
+en: On rainy days, the frog does impressions of the weather forecast beneath a great old tree.
+note: 「大木」は「たいぼく」と読む。大きな木のこと。「大」は「おおきい」「ダイ」「タイ」と読む（大会・大切）。
 
 id: g10-b02-017
 kind: kaki
 kanji: 男
 q: {近所|きんじょ}の[[オトコ]]の{子|こ}は、カラスと{毎日|まいにち}じゃんけんをしては{負|ま}けている。
 a: 男
-c: 男 / 町 / 勇 / 甲
+c: 男 / 町 / 勇 / 田
 en: The boy next door plays rock-paper-scissors with a crow every day, and loses every time.
 note: 「男の子」の「男」は「おとこ」。音読みは「ダン」「ナン」（男子・長男）。
 
@@ -168,7 +168,7 @@ kind: yomi
 kanji: 中
 q: {弟|おとうと}は{池|いけ}の[[中]]にいる{金魚|きんぎょ}に、{算数|さんすう}の{宿題|しゅくだい}を{見|み}せている。
 a: なか
-c: なか / ちゅう / じゅう / なが
+c: なか / なが / そと / うち
 en: My little brother is showing his math homework to the goldfish in the pond.
 note: 「中」は「なか」と読む。音読みは「チュウ」「ジュウ」（中学・一日中）。
 
@@ -186,7 +186,7 @@ kind: yomi
 kanji: 町
 q: {青|あお}オニは[[町]]じゅうの{電柱|でんちゅう}に、{一本|いっぽん}ずつ「おはよう」と{声|こえ}をかけた。
 a: まち
-c: まち / ちょう / むら / たち
+c: まち / むら / はま / たち
 en: Ao-Oni said "good morning" to every utility pole in town, one by one.
 note: 「町」は「まち」と読む。音読みは「チョウ」（町内・町長）。
 
@@ -195,7 +195,7 @@ kind: kaki
 kanji: 天
 q: カエルは[[テンキ]]がいい{日|ひ}ほど、なぜかかさを{持|も}って{出|で}かける。
 a: 天気
-c: 天気 / 天汽 / 夫気 / 大気
+c: 天気 / 天汽 / 夫気 / 天記
 en: The finer the weather, the more likely the frog is to head out with an umbrella.
 note: 「天気」は「てんき」。「天」は空のこと（天体・天の川）。
 
@@ -204,7 +204,7 @@ kind: kaki
 kanji: 田
 q: {祖父|そふ}は[[タ]]んぼのかかしに、{毎朝|まいあさ}{新聞|しんぶん}を{読|よ}んであげている。
 a: 田
-c: 田 / 由 / 甲 / 申
+c: 田 / 由 / 申 / 日
 en: Every morning, Grandpa reads the newspaper aloud to the scarecrow in the rice paddy.
 note: 「田んぼ」の「田」は「た」。音読みは「デン」（水田）。
 
@@ -213,7 +213,7 @@ kind: yomi
 kanji: 土
 q: {弟|おとうと}は[[土]]{曜日|ようび}になると、ダンゴムシといっしょに{昼寝|ひるね}をする。
 a: ど
-c: ど / と / つち / ぞ
+c: ど / ご / ぞ / ろ
 en: Every Saturday, my little brother takes a nap together with the pill bugs.
 note: 「土曜日」の「土」は「ど」。「土」は「つち」「ト」とも読む（土地）。
 
@@ -231,18 +231,18 @@ kind: yomi
 kanji: 日
 q: {祖母|そぼ}は[[日]]の{出|で}とともに{起|お}きて、トマトにおはようのあいさつをする。
 a: ひ
-c: ひ / にち / か / じつ
+c: ひ / め / き / み
 en: Grandma rises with the sun and bids the tomatoes good morning.
 note: 「日の出」の「日」は「ひ」。「日」は「ニチ」「か」とも読む（日曜日・三日）。
 
 id: g10-b02-027
 kind: kaki
 kanji: 入
-q: {動物園|どうぶつえん}の[[イリグチ]]で、カエルが{切符|きっぷ}を{売|う}っていた。
-a: 入口
-c: 入口 / 人口 / 八口 / 入古
-en: At the entrance to the zoo, a frog was selling tickets.
-note: 「入口」は「いりぐち」。「入」は「はいる」「いれる」「ニュウ」とも読む（入学）。「人口」は「じんこう」。
+q: カエルは[[ニュウガク]]{式|しき}の{日|ひ}、ランドセルのかわりにはすの{葉|は}をせおってきた。
+a: 入学
+c: 入学 / 人学 / 八学 / 入字
+en: On the day of the school entrance ceremony, the frog showed up carrying a lotus leaf instead of a school backpack.
+note: 「入学」は「にゅうがく」。学校に入ること。「入」は「はいる」「いれる」とも読む。「人」や「八」と形がにている。
 
 id: g10-b02-028
 kind: yomi
@@ -267,7 +267,7 @@ kind: yomi
 kanji: 八
 q: {金魚|きんぎょ}は{毎朝|まいあさ}[[八]]{時|じ}ちょうどに、{水面|すいめん}で{大|おお}きなあくびをする。
 a: はち
-c: はち / や / よう / はっ
+c: はち / はく / ろく / はし
 en: Every morning at precisely eight o'clock, the goldfish gives a big yawn at the surface.
 note: 「八時」の「八」は「はち」。「八」は「やっつ」「よう（八日）」とも読む。
 
@@ -305,7 +305,7 @@ q: {校長先生|こうちょうせんせい}は[[ホン]]を{逆|さか}さま�
 a: 本
 c: 本 / 木 / 休 / 体
 en: The principal held a book upside down and spoke at the morning assembly for thirty minutes.
-note: 「本」は「ホン」。「木」の下に横の線を足した形。（本屋・日本）
+note: 「本」は「ホン」。「木」の下のほうに、短い横の線を足した形。（本屋・日本）
 
 id: g10-b02-035
 kind: yomi
@@ -330,7 +330,7 @@ kind: yomi
 kanji: 立
 q: {祖父|そふ}は[[立]]ったまま{眠|ねむ}る{練習|れんしゅう}を、もう{三年|さんねん}も{続|つづ}けている。
 a: た
-c: た / りつ / たて / りっ
+c: た / か / ま / は
 en: Grandpa has been practicing sleeping on his feet for three years now.
 note: 「立つ」は「たつ」と読む。音読みは「リツ」（起立）。
 
@@ -339,7 +339,7 @@ kind: yomi
 kanji: 力
 q: {弟|おとうと}は[[力]]いっぱい{走|はし}って、{自分|じぶん}のかげを{追|お}いこそうとした。
 a: ちから
-c: ちから / りょく / りき / ちかり
+c: ちから / ちかり / からだ / ちかい
 en: My little brother ran with all his might, trying to overtake his own shadow.
 note: 「力いっぱい」の「力」は「ちから」。音読みは「リョク」「リキ」（体力・力作）。
 
@@ -357,6 +357,6 @@ kind: yomi
 kanji: 六
 q: {祖母|そぼ}は[[六]]{月|がつ}になると、カタツムリに{傘|かさ}を{貸|か}してあげる。
 a: ろく
-c: ろく / む / むい / りく
+c: ろく / りく / ろう / らく
 en: Every June, Grandma lends her umbrella to the snails.
 note: 「六月」の「六」は「ろく」。「六」は「むっつ」「むい（六日）」とも読む。

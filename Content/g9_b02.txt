@@ -38,13 +38,13 @@ en: At the sports day, the frog somehow ran backward and still took first place.
 note: 「走る」は「る」から送る（走って・走らない）。音読みは「ソウ」（競走）。
 
 id: g9-b02-005
-kind: doukun
+kind: kaki
 kanji: 作
-q: {弟|おとうと}は{夏休|なつやす}みの[[サク]]{文|ぶん}に、{自分|じぶん}の{影|かげ}と{話|はな}した{日|ひ}のことを{書|か}いた。
-a: 作
-c: 作 / 昨 / 策 / 冊
+q: {弟|おとうと}は{夏休|なつやす}みの[[サクブン]]に、{自分|じぶん}の{影|かげ}と{話|はな}した{日|ひ}のことを{書|か}いた。
+a: 作文
+c: 作文 / 作父 / 昨文 / 作交
 en: For his summer vacation essay, my little brother wrote about the day he had a chat with his own shadow.
-note: 「作文」の「作」は、つくること（作品・工作）。「昨」は「昨日」、「冊」は本を数える字、「策」は「対策」。
+note: 「作文」は、思ったことやできごとを文章に書くこと。「作」は「つくる・サク」と読む（工作）。
 
 id: g9-b02-006
 kind: kaki
@@ -71,14 +71,14 @@ q: {算数|さんすう}の{時間|じかん}、{金魚|きんぎょ}は{水槽|
 a: 形
 c: 形 / 計 / 係 / 京
 en: During math class, the goldfish drew a triangle on the glass of its tank for everyone to see.
-note: 「図形」の「形」は、かたちのこと（人形・形）。「計」は「計算」、「係」は「関係」の「ケイ」。
+note: 「図形」の「形」は、かたちのこと（円形・人形）。「計」は「計算」、「係」は「関係」、「京」は「京浜（けいひん）」の「ケイ」。
 
 id: g9-b02-009
 kind: kaki
 kanji: 社
 q: {父|ちち}の[[カイシャ]]には、{毎朝|まいあさ}の{体操|たいそう}を{教|おし}えるカエルの{係|かかり}がいる。
 a: 会社
-c: 会社 / 会杜 / 回社 / 絵社
+c: 会社 / 回社 / 絵社 / 会礼
 en: At Dad's company, there is a frog whose job is to lead the morning calisthenics.
 note: 「会社」の「社」は、人の集まりや、やしろのこと（社会・神社）。
 
@@ -121,11 +121,11 @@ note: 「谷」は山と山の間の低くくぼんだところ。音読みは�
 id: g9-b02-014
 kind: kaki
 kanji: 麦
-q: カラスは{母|はは}にたのまれて、パン{屋|や}へ[[コムギコ]]を{買|か}いに{行|い}った。
-a: 小麦粉
-c: 小麦粉 / 小表粉 / 少麦粉 / 小麦紛
-en: At Mother's request, the crow went to the bakery to buy some wheat flour.
-note: 「小麦」はパンやうどんの材料になる麦。「麦」は「むぎ・バク」と読む（麦茶・麦芽）。
+q: カラスは{母|はは}にたのまれて、パン{屋|や}さんに[[コムギ]]を{一|ひと}ふくろ{分|わ}けてもらいに{行|い}った。
+a: 小麦
+c: 小麦 / 少麦 / 小表 / 少表
+en: At Mother's request, the crow went to the bakery to ask if they could spare a bag of wheat.
+note: 「小麦」は、パンやうどんの材料になる麦。「麦」は「むぎ」と読む（麦茶）。
 
 id: g9-b02-015
 kind: okuri
@@ -141,7 +141,7 @@ kind: kaki
 kanji: 図
 q: {青|あお}オニは[[チズ]]を{逆|さか}さに{持|も}ったまま{三日|みっか}{歩|ある}いて、ちゃんと{家|いえ}に{着|つ}いた。
 a: 地図
-c: 地図 / 池図 / 地凶 / 他図
+c: 地図 / 池図 / 他図 / 知図
 en: Holding the map upside down the entire time, Ao-Oni walked for three days and still arrived home safely.
 note: 「地図」の「図」は、絵やかたちでしめしたもの（図工・図書）。
 
@@ -157,18 +157,18 @@ note: 「汽車」は、湯気（蒸気）の力で走る列車。「汽」は�
 id: g9-b02-018
 kind: doukun
 kanji: 体
-q: カエルは{雨|あめ}の{日|ひ}にだけ、{校庭|こうてい}で[[タイ]]{育|いく}の{授業|じゅぎょう}を{受|う}ける。
+q: カエルは{雨|あめ}の{日|ひ}にだけ、{校庭|こうてい}で[[タイ]]{力|りょく}づくりのマラソンをする。
 a: 体
 c: 体 / 太 / 台 / 待
-en: The frog attends P.E. class in the schoolyard only on rainy days.
-note: 「体育」の「体」は、からだのこと（体力・体重）。「太」は「太い」、「台」は「台所」、「待」は「待つ」。
+en: The frog runs laps in the schoolyard to build up stamina, but only on rainy days.
+note: 「体力」の「体」は、からだのこと（体育・体重）。「太」は「太い」、「台」は「台所」、「待」は「待つ」。
 
 id: g9-b02-019
 kind: yomi
 kanji: 来
 q: {青|あお}オニは[[来年]]こそ、{雲|くも}の{上|うえ}でスキップをすると{決|き}めている。
 a: らいねん
-c: らいねん / くるねん / きねん / れいねん
+c: らいねん / らいとし / ないねん / れいねん
 en: Ao-Oni is determined that next year, at last, Ao-Oni will skip along the tops of the clouds.
 note: 「来年」は今年の次の年。「来」は「くる・ライ」と読む（来週）。
 
@@ -177,7 +177,7 @@ kind: kaki
 kanji: 何
 q: {金魚|きんぎょ}は{水|みず}の{中|なか}で、[[ナニ]]かをずっと{数|かぞ}えている。
 a: 何
-c: 何 / 河 / 可 / 伺
+c: 何 / 休 / 体 / 河
 en: Down in the water, the goldfish keeps counting something.
 note: 「何」は、わからないものをさすことば。「なに・なん」と読む（何人（なんにん））。
 
@@ -231,7 +231,7 @@ kind: yomi
 kanji: 夜
 q: {祖母|そぼ}は[[今夜]]、{庭|にわ}のカエルたちを{集|あつ}めて{合唱|がっしょう}の{指揮|しき}をする。
 a: こんや
-c: こんや / いまよ / こんよ / きんや
+c: こんや / ごんや / きんや / こうや
 en: Tonight, Grandma will gather the frogs in the garden and conduct their choir.
 note: 「今夜」は今日の夜。「夜」は「よる・よ・ヤ」と読む（夜中・夜空）。
 
@@ -294,7 +294,7 @@ kind: kaki
 kanji: 国
 q: {祖父|そふ}は[[ガイコク]]の{言葉|ことば}で{寝言|ねごと}を{言|い}うが、{起|お}きると{何|なに}も{覚|おぼ}えていない。
 a: 外国
-c: 外国 / 外困 / 外固 / 外図
+c: 外国 / 外図 / 外固 / 夕国
 en: Grandpa talks in his sleep in a foreign language, but remembers nothing once he wakes up.
 note: 「外国」はよその国。「国」は「くに・コク」と読む（国語・国王）。
 
@@ -303,7 +303,7 @@ kind: yomi
 kanji: 京
 q: カエルは「{歌手|かしゅ}になる」と{言|い}って[[上京]]したが、{一週間|いっしゅうかん}で{田|た}んぼに{帰|かえ}ってきた。
 a: じょうきょう
-c: じょうきょう / じょうけい / うえきょう / しょうきょう
+c: じょうきょう / じょうきょ / うえきょう / しょうきょう
 en: Declaring that it would become a singer, the frog moved to the capital, only to return to the rice paddy within a week.
 note: 「上京」は地方から東京へ出ること。「京」は「キョウ・ケイ」と読む（京都）。
 
@@ -321,9 +321,9 @@ kind: doukun
 kanji: 点
 q: {兄|あに}は{答|こた}えをすべて{絵|え}でかいたのに、{先生|せんせい}は{百|ひゃく}[[テン]]をくれた。
 a: 点
-c: 点 / 店 / 天 / 展
+c: 点 / 店 / 天 / 転
 en: My big brother drew every one of his answers as pictures, yet the teacher gave him a perfect score.
-note: 「百点」の「点」は、点数のこと（点数・点線）。「店」は「みせ」、「天」は「天気」、「展」は「展覧会」。
+note: 「百点」の「点」は、点数のこと（点数・点線）。「店」は「みせ」、「天」は「天気」、「転」は「回転」。
 
 id: g9-b02-037
 kind: okuri
@@ -339,25 +339,25 @@ kind: yomi
 kanji: 茶
 q: {祖母|そぼ}の{家|いえ}の[[茶色]]い{犬|いぬ}は、{毎朝|まいあさ}{新聞|しんぶん}を{読|よ}むふりをする。
 a: ちゃいろ
-c: ちゃいろ / さいろ / ちゃしょく / だいろ
+c: ちゃいろ / ちゃしょく / じゃいろ / ちゃいる
 en: Grandma's brown dog pretends to read the newspaper every morning.
 note: 「茶色」は、こげたような黒みのある赤黄色。「茶」は「チャ・サ」と読む（お茶・茶道（さどう））。
 
 id: g9-b02-039
 kind: kaki
 kanji: 海
-q: {夏|なつ}になると、{金魚|きんぎょ}は「たまには{広|ひろ}いところへ」と[[カイスイヨク]]に{出|で}かける。
-a: 海水浴
-c: 海水浴 / 毎水浴 / 海氷浴 / 海水谷
-en: When summer comes, the goldfish says, "Somewhere roomy, for a change," and heads off for a swim in the sea.
-note: 「海水浴」は海で泳いだり遊んだりすること。「海」は「うみ・カイ」と読む（海岸）。
+q: {夏|なつ}になると、{金魚|きんぎょ}は「たまには{広|ひろ}いところへ」と[[カイガイ]]{旅行|りょこう}に{出|で}かける。
+a: 海外
+c: 海外 / 毎外 / 海夕 / 梅外
+en: When summer comes, the goldfish says, "Somewhere roomy, for a change," and heads off on a trip abroad.
+note: 「海外」は、海の向こうの外国。「海」は「うみ・カイ」と読む（海水）。
 
 id: g9-b02-040
 kind: kaki
 kanji: 南
 q: {寒|さむ}がりのペンギンは、{冬|ふゆ}になると[[ナンゴク]]の{島|しま}へ{旅行|りょこう}に{行|い}く。
 a: 南国
-c: 南国 / 南困 / 商国 / 南固
+c: 南国 / 南図 / 商国 / 南固
 en: The penguin, who cannot stand the cold, travels to a southern island every winter.
 note: 「南国」は南のほうの、あたたかい国や地方。「南」は「みなみ・ナン」と読む。
 
@@ -398,22 +398,22 @@ en: When autumn turns the leaves red, the crow makes itself a futon out of falle
 note: 「秋」は夏の次の季節。音読みは「シュウ」（秋分）。
 
 id: g9-b02-045
-kind: doukun
+kind: kaki
 kanji: 室
-q: {放課後|ほうかご}の{教|きょう}[[シツ]]では、{机|つくえ}たちがこっそり{席|せき}がえをしている。
-a: 室
-c: 室 / 質 / 失 / 湿
+q: {放課後|ほうかご}の[[キョウシツ]]では、{机|つくえ}たちがこっそり{席|せき}がえをしている。
+a: 教室
+c: 教室 / 教空 / 数室 / 救室
 en: In the classroom after school, the desks quietly swap seats among themselves.
-note: 「教室」の「室」は、へやのこと（室内・図書室）。「質」は「質問」、「失」は「失う」、「湿」は「湿気」。
+note: 「教室」は、勉強をするへや。「室」は「シツ」と読む（室内・図書室）。
 
 id: g9-b02-046
 kind: doukun
 kanji: 計
 q: {金魚|きんぎょ}は{尾|お}びれを{使|つか}って、{兄|あに}より{速|はや}く[[ケイ]]{算|さん}ドリルを{解|と}く。
 a: 計
-c: 計 / 形 / 係 / 経
+c: 計 / 形 / 係 / 京
 en: Using its tail fin, the goldfish finishes arithmetic drills faster than my big brother.
-note: 「計算」の「計」は、数をかぞえること（時計・合計）。「形」は「図形」、「係」は「関係」、「経」は「経験」。
+note: 「計算」の「計」は、数をかぞえること（時計・合計）。「形」は「図形」、「係」は「関係」、「京」は「京浜（けいひん）」の「ケイ」。
 
 id: g9-b02-047
 kind: okuri
@@ -456,18 +456,18 @@ kind: yomi
 kanji: 風
 q: {青|あお}オニは[[風船]]に{自分|じぶん}の{名前|なまえ}を{書|か}いて、{毎日|まいにち}{散歩|さんぽ}に{連|つ}れていく。
 a: ふうせん
-c: ふうせん / かぜふね / ふせん / ほうせん
+c: ふうせん / ふうぜん / ほうせん / ふうしん
 en: Ao-Oni wrote Ao-Oni's own name on a balloon and takes it out for a walk every day.
 note: 「風船」は、ゴムや紙のふくろに空気などを入れてふくらませたもの。「風」は「かぜ・フウ」と読む。
 
 id: g9-b02-052
-kind: doukun
+kind: kaki
 kanji: 前
-q: {兄|あに}の{自転車|じてんしゃ}は、{後|うし}ろに{進|すす}むことはできるが、[[ゼン]]{進|しん}はまだできない。
-a: 前
-c: 前 / 全 / 善 / 然
-en: My big brother's bicycle can go backward, but it cannot yet move forward.
-note: 「前進」は前へ進むこと。「前」は「まえ・ゼン」と読む（午前）。「全」は「全部」、「善」は「親善」、「然」は「自然」。
+q: {兄|あに}の{自転車|じてんしゃ}は、[[ゴゼン]]{中|ちゅう}だけ{後|うし}ろ{向|む}きにしか{進|すす}まない。
+a: 午前
+c: 午前 / 牛前 / 午全 / 牛全
+en: In the morning, my big brother's bicycle will go nowhere but backward.
+note: 「午前」は、夜中の十二時から昼の十二時まで。「前」は「まえ・ゼン」と読む（前進）。
 
 id: g9-b02-053
 kind: okuri
@@ -483,6 +483,6 @@ kind: kaki
 kanji: 記
 q: {祖父|そふ}の[[ニッキ]]には、{毎日|まいにち}「{今日|きょう}もタヌキにすもうで{勝|か}った」と{書|か}いてある。
 a: 日記
-c: 日記 / 日紀 / 日起 / 日己
+c: 日記 / 日紀 / 日起 / 目記
 en: Every entry in Grandpa's diary reads, "Beat the raccoon dog at sumo again today."
 note: 「日記」は毎日のできごとを書きとめたもの。「記」は「キ」と読み、「記す（しるす）」とも読む。

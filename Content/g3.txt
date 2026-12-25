@@ -76,11 +76,11 @@ note: 「憩」は「いこい・いこう」とも読む（憩いの場）。
 id: g3-kaki-01
 kind: kaki
 kanji: 哀
-q: {夕暮|ゆうぐ}れの{公園|こうえん}で、{青|あお}オニの{背中|せなか}は[[アイシュウ]]に{満|み}ちていた。{原因|げんいん}は{財布|さいふ}だ。
-a: 哀愁
-c: 哀愁 / 愛集 / 哀秋 / 愛愁
-en: In the park at dusk, Ao-Oni's back was full of melancholy. The cause: the wallet.
-note: 「哀愁」はもの悲しい感じ。「哀」は「あわれ・あわれむ」とも読む。
+q: {夕暮|ゆうぐ}れの{公園|こうえん}で、{青|あお}オニの{背中|せなか}は[[ヒアイ]]に{満|み}ちていた。{原因|げんいん}は{財布|さいふ}だ。
+a: 悲哀
+c: 悲哀 / 非哀 / 悲合 / 比愛
+en: In the park at dusk, Ao-Oni's back was steeped in pathos. The cause: the wallet.
+note: 「悲哀」は悲しくあわれなこと。「哀」は「あわれ・あわれむ」とも読む。
 
 id: g3-kaki-02
 kind: kaki

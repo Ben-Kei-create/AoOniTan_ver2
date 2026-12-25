@@ -188,18 +188,18 @@ kind: kaki
 kanji: 補
 q: {金魚|きんぎょ}の{運動会|うんどうかい}で、{弟|おとうと}はなぜか[[ホケツ]]の{選手|せんしゅ}に{選|えら}ばれた。
 a: 補欠
-c: 補欠 / 保欠 / 捕欠 / 歩欠
+c: 補欠 / 保欠 / 宝欠 / 歩欠
 en: At the goldfish sports day, my little brother was somehow named a substitute player.
 note: 「補欠」は、欠けた人のかわりに入るための人。「補」は「おぎなう」とも読む。
 
 id: g5-b04-022
 kind: yomi
 kanji: 暮
-q: {祖母|そぼ}は、となりの{家|いえ}のネコにまでお[[歳暮]]を{贈|おく}った。
-a: せいぼ
-c: せいぼ / さいぼ / せいまく / さいまく
-en: Grandma sent a year-end gift even to the neighbor's cat.
-note: 「歳暮」は年の暮れ、またはそのころに贈る品物。「暮」は「くれる」「くらす」とも読む。
+q: {祖母|そぼ}は[[夕暮]]れになると、となりの{家|いえ}のネコと{並|なら}んで{山|やま}をながめている。
+a: ゆうぐ
+c: ゆうぐ / ゆうく / ゆうぼ / せきぐ
+en: Come dusk, Grandma sits side by side with the neighbor's cat, gazing at the mountains.
+note: 「夕暮れ（ゆうぐれ）」は、日がしずむころ。「暮」は「くれる」「くらす」と読み、音読みは「ボ」（暮色）。「夕」のあとでは「くれ」が「ぐれ」とにごる。
 
 id: g5-b04-023
 kind: kaki
@@ -233,7 +233,7 @@ kind: kaki
 kanji: 忘
 q: {校長先生|こうちょうせんせい}の[[ワスレモノ]]は、{毎回|まいかい}なぜか{大|おお}きなかぶだ。
 a: 忘れ物
-c: 忘れ物 / 忙れ物 / 亡れ物 / 志れ物
+c: 忘れ物 / 念れ物 / 亡れ物 / 志れ物
 en: Whatever the principal leaves behind, it is somehow always a giant turnip.
 note: 「忘れ物」は、置きわすれた物。「忘」は「ボウ」とも読む（忘年会）。
 
@@ -242,7 +242,7 @@ kind: kaki
 kanji: 棒
 q: {祖父|そふ}は[[テツボウ]]にぶら{下|さ}がったまま、{新聞|しんぶん}を{読|よ}み{終|お}えた。
 a: 鉄棒
-c: 鉄棒 / 鉄捧 / 鉄奉 / 鉄防
+c: 鉄棒 / 鉄防 / 鉄望 / 鉄暴
 en: Grandpa finished reading the newspaper while dangling from the horizontal bar.
 note: 「鉄棒」は、鉄でできた棒、またその棒を使う運動。「棒」は「ボウ」（相棒）。
 
@@ -278,7 +278,7 @@ kind: kaki
 kanji: 盟
 q: {庭|にわ}のカエルとカタツムリが、{雨|あめ}ごいのための[[ドウメイ]]を{結|むす}んだらしい。
 a: 同盟
-c: 同盟 / 同名 / 同明 / 同命
+c: 同盟 / 同鳴 / 同明 / 同命
 en: Word has it that the frogs and snails in the garden have formed an alliance to pray for rain.
 note: 「同盟」は、同じ目的のために約束して手を結ぶこと。「盟」は「メイ」（加盟・連盟）。
 
@@ -296,7 +296,7 @@ kind: kaki
 kanji: 訳
 q: {父|ちち}はハトの{言葉|ことば}が{分|わ}かると{言|い}いはり、{公園|こうえん}で[[ツウヤク]]を{始|はじ}めた。
 a: 通訳
-c: 通訳 / 通約 / 通役 / 通薬
+c: 通訳 / 通駅 / 通役 / 通薬
 en: Insisting he understands pigeon, Dad has started working as an interpreter in the park.
 note: 「通訳」は、ちがう言葉を話す人の間で、言葉をうつしかえて伝えること。「訳」は「わけ」とも読む（言い訳）。
 
@@ -310,15 +310,13 @@ en: Ao-Oni goes to peek into the mailbox forty times a day.
 note: 「郵便」は、手紙や荷物を届けるしくみ。「郵」は「ユウ」（郵送）。
 
 id: g5-b04-035
-kind: taigi
+kind: kaki
 kanji: 優
-given: 劣勢
-relation: 反対
-q: {綱引|つなひ}きで{劣勢|れっせい}だった{青組|あおぐみ}は、{青|あお}オニが{加|くわ}わったとたん[[□勢]]になった。
-a: 優
-c: 優 / 有 / 遊 / 郵
+q: {綱引|つなひ}きで{負|ま}けていた{青組|あおぐみ}は、{青|あお}オニが{加|くわ}わったとたん[[ユウセイ]]になった。
+a: 優勢
+c: 優勢 / 有勢 / 遊勢 / 郵勢
 en: The blue team, losing at tug-of-war, gained the upper hand the instant Ao-Oni joined in.
-note: 「劣勢（おとっていること）」の反対は「優勢（まさっていること）」。「優」は「やさしい」「すぐれる」とも読む。
+note: 「優勢」は、相手より勢いがまさっていること（反対は劣勢）。「優」は「やさしい」「すぐれる」とも読む。
 
 id: g5-b04-036
 kind: okuri
@@ -345,7 +343,7 @@ kind: yoji
 kanji: 欲
 q: カラスは[[私利私□]]のために、{公園|こうえん}のすべり{台|だい}を{一日中|いちにちじゅう}ひとりじめした。
 a: 欲
-c: 欲 / 浴 / 翌 / 翼
+c: 欲 / 浴 / 翌 / 谷
 en: Driven purely by self-interest, the crow hogged the park slide all day long.
 note: 「私利私欲」は、自分だけの得と、自分だけのよくばりな気持ち。
 
@@ -363,7 +361,7 @@ kind: yoji
 kanji: 乱
 q: {弟|おとうと}は[[一心不□]]に、ダンゴムシの{行列|ぎょうれつ}を{三時間|さんじかん}{見守|みまも}った。
 a: 乱
-c: 乱 / 覧 / 卵 / 欄
+c: 乱 / 覧 / 卵 / 舌
 en: With single-minded devotion, my little brother watched over a procession of pill bugs for three hours.
 note: 「一心不乱」は、ひとつのことに心を集中して、ほかのことに気をとられないこと。
 
@@ -408,7 +406,7 @@ kind: yoji
 kanji: 臨
 q: {校長先生|こうちょうせんせい}は、{運動会|うんどうかい}が{雨|あめ}になると[[□機応変]]に{体育館|たいいくかん}でかくれんぼを{始|はじ}める。
 a: 臨
-c: 臨 / 林 / 輪 / 隣
+c: 臨 / 林 / 輪 / 品
 en: When rain strikes on sports day, the principal adapts on the spot and starts a game of hide-and-seek in the gym.
 note: 「臨機応変」は、その場の変化に合わせて、うまくやり方を変えること。
 
@@ -426,6 +424,6 @@ kind: kaki
 kanji: 論
 q: {兄|あに}と{弟|おとうと}は、プリンの{上|うえ}と{下|した}のどちらが{顔|かお}かで{三時間|さんじかん}[[ギロン]]した。
 a: 議論
-c: 議論 / 議輪 / 義論 / 議倫
+c: 議論 / 議輪 / 義論 / 技論
 en: My two brothers debated for three hours over which end of a pudding is its face.
 note: 「議論」は、たがいに意見を出し合って話し合うこと。「論」は「ロン」（結論・討論）。

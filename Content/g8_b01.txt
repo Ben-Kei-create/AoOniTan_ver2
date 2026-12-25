@@ -58,11 +58,11 @@ note: 「屋上」は、建物のいちばん上の平らなところ。「屋�
 id: g8-b01-007
 kind: yomi
 kanji: 化
-q: {青|あお}オニのツノは、{寒|さむ}い{日|ひ}にほんの{少|すこ}しだけ{色|いろ}が[[変化]]する。
-a: へんか
-c: へんか / へんが / へんこ / べんか
-en: On cold days, the color of Ao-Oni's horns changes, ever so slightly.
-note: 「変化」は、ようすや形がかわること。「化」は「カ」「ケ」と読む（化学・お化け）。
+q: {青|あお}オニは{川原|かわら}で{見|み}つけた[[化石]]に、{毎朝|まいあさ}「おはよう」と{声|こえ}をかけている。
+a: かせき
+c: かせき / けせき / かいし / ばけいし
+en: Every morning, Ao-Oni says "Good morning" to the fossil found on the riverbank.
+note: 「化石」は、大昔の生き物のからだやあとが、石のようになって残ったもの。「化」は音読みで「カ」（化学）、訓読みで「ばける」（お化け）。
 
 id: g8-b01-008
 kind: yomi
@@ -85,11 +85,11 @@ note: 「世界」は、地球上のすべての国々や、ある仲間の集�
 id: g8-b01-010
 kind: yomi
 kanji: 階
-q: {祖母|そぼ}は{毎朝|まいあさ}、[[階段]]を{一段|いちだん}のぼるごとに「おはよう」と{言|い}う。
-a: かいだん
-c: かいだん / かいたん / けいだん / かいどう
-en: Every morning, Grandma says "good morning" to each step as she climbs the stairs.
-note: 「階段」は、上り下りするための段。「階」の読みは「カイ」（二階・階下）。
+q: {祖母|そぼ}は{毎朝|まいあさ}、[[一階]]の{台所|だいどころ}で、{冷蔵庫|れいぞうこ}に「おはよう」と{言|い}う。
+a: いっかい
+c: いっかい / いちかい / いっがい / ひとかい
+en: Every morning, in the first-floor kitchen, Grandma says "good morning" to the refrigerator.
+note: 「一階」は、建物のいちばん下の階。「階」の読みは「カイ」（二階）。「一階」は「いっかい」と読む。
 
 id: g8-b01-011
 kind: yomi
@@ -103,11 +103,11 @@ note: 「岸」は、川や池・海などの水ぎわの陸地。音読みは�
 id: g8-b01-012
 kind: yomi
 kanji: 宮
-q: {弟|おとうと}は{砂場|すなば}に、アリのための[[宮殿]]を{三日|みっか}かけて{作|つく}った。
-a: きゅうでん
-c: きゅうでん / ぐうでん / みやでん / きょうでん
+q: {弟|おとうと}は{砂場|すなば}に、アリのための[[王宮]]を{三日|みっか}かけて{作|つく}った。
+a: おうきゅう
+c: おうきゅう / おうぐう / おうみや / おおきゅう
 en: My little brother spent three days building a palace for the ants in the sandbox.
-note: 「宮殿」は、王様などが住む大きくりっぱな建物。「宮」は「キュウ」「みや」と読む。
+note: 「王宮」は、王様が住むりっぱな建物。「宮」は音読みで「キュウ」「グウ」、訓読みで「みや」。
 
 id: g8-b01-013
 kind: yomi
@@ -141,7 +141,7 @@ kind: kaki
 kanji: 泳
 q: カエルは{近所|きんじょ}の[[スイエイ]]{教室|きょうしつ}で、{先生|せんせい}をしている。
 a: 水泳
-c: 水泳 / 水永 / 水詠 / 水栄
+c: 水泳 / 水永 / 水氷 / 水英
 en: The frog works as an instructor at the neighborhood swimming school.
 note: 「水泳」は、水の中をおよぐこと。「泳」は訓読みで「およぐ」。
 
@@ -150,7 +150,7 @@ kind: kaki
 kanji: 横
 q: {祖父|そふ}は{写真|しゃしん}をとるとき、いつも[[ヨコ]]{顔|がお}しか{見|み}せない。
 a: 横
-c: 横 / 構 / 黄 / 模
+c: 横 / 黄 / 根 / 植
 en: Whenever a photo is taken, Grandpa shows only his profile.
 note: 「横顔」は、横から見た顔。「横」の音読みは「オウ」（横断歩道）。
 
@@ -177,7 +177,7 @@ kind: kaki
 kanji: 客
 q: {青|あお}オニのパン{屋|や}の{最初|さいしょ}のお[[キャク]]さんは、{傘|かさ}をさしたカラスだった。
 a: 客
-c: 客 / 各 / 容 / 格
+c: 客 / 各 / 室 / 宮
 en: The very first customer at Ao-Oni's bakery was a crow holding an umbrella.
 note: 「客」は、店に来て物を買う人や、たずねて来た人。「キャク」と読む（客席・お客さん）。
 
@@ -186,7 +186,7 @@ kind: kaki
 kanji: 球
 q: {祖母|そぼ}は[[チキュウ]]{儀|ぎ}をくるくる{回|まわ}して、{止|と}まった{国|くに}の{料理|りょうり}を{晩|ばん}ごはんに{作|つく}る。
 a: 地球
-c: 地球 / 地救 / 地求 / 池球
+c: 地球 / 地急 / 地求 / 池球
 en: Grandma spins the globe, and whatever country it stops on, she cooks that country's food for dinner.
 note: 「地球」は、わたしたちが住んでいる星。「球」は「たま」とも読む（電球・野球）。
 
@@ -195,7 +195,7 @@ kind: kaki
 kanji: 橋
 q: {青|あお}オニは{電車|でんしゃ}が[[テッキョウ]]をわたるたびに、{小|ちい}さく{手|て}をふる。
 a: 鉄橋
-c: 鉄橋 / 鉄矯 / 鉄教 / 鉄強
+c: 鉄橋 / 鉄京 / 鉄教 / 鉄強
 en: Each time a train crosses the iron bridge, Ao-Oni gives a small wave.
 note: 「鉄橋」は、鉄でできた橋。「橋」は訓読みで「はし」。
 
@@ -231,8 +231,8 @@ kind: kaki
 kanji: 君
 q: {青|あお}オニは{鏡|かがみ}の{前|まえ}で「[[キミ]]、きょうもいいツノだね」と{自分|じぶん}をほめた。
 a: 君
-c: 君 / 群 / 郡 / 若
-en: In front of the mirror, Ao-Oni offered a compliment: "You've got fine horns again today."
+c: 君 / 群 / 郡 / 右
+en: In front of the mirror, Ao-Oni paid a compliment to the reflection: "You've got fine horns again today."
 note: 「君」は、同じくらいの相手や年下の人をよぶことば。音読みは「クン」。
 
 id: g8-b01-027
@@ -249,7 +249,7 @@ kind: kaki
 kanji: 員
 q: {朝礼|ちょうれい}では、なぜか[[ゼンイン]]が{両手|りょうて}で{頭|あたま}にツノを{作|つく}っていた。
 a: 全員
-c: 全員 / 全印 / 全因 / 然員
+c: 全員 / 全印 / 全引 / 然員
 en: At the morning assembly, everyone, for some reason, was making horns on their heads with both hands.
 note: 「全員」は、そこにいる人みんな。「員」は「会員」「店員」の「イン」。
 
@@ -349,7 +349,7 @@ kanji: 去
 q: {去年|きょねん}の{運動会|うんどうかい}で、{青|あお}オニは{玉入|たまい}れの{玉|たま}を{全部|ぜんぶ}ツノに{引|ひ}っかけてしまった。
 a: 厶
 c: 厶 / 土 / 士 / 大
-en: At last year's sports day, Ao-Oni ended up snagging every ball from the ball-toss game on Ao-Oni's own horns.
+en: At last year's sports day, every single ball from the ball toss ended up snagged on Ao-Oni's horns.
 note: 「去」の部首は「厶（む）」。「去年」は、今年の前の年。
 
 id: g8-b01-040
@@ -422,7 +422,7 @@ given: 重い
 relation: 反対
 q: {兄|あに}の{重|おも}いランドセルにくらべて、{弟|おとうと}のランドセルは[[□い]]。{中身|なかみ}はおにぎり{一|ひと}つだ。
 a: 軽
-c: 軽 / 細 / 浅 / 弱
+c: 軽 / 細 / 短 / 弱
 en: Compared with my older brother's heavy school backpack, my little brother's is light. It holds a single rice ball.
 note: 「重い」の反対は「軽い」。
 

@@ -62,7 +62,7 @@ given: 部分
 relation: 反対
 q: {校長先生|こうちょうせんせい}は{絵|え}の{部分|ぶぶん}をほめるのが{苦手|にがて}で、いつも[[□体]]をながめて「{丸|まる}い」とだけ{言|い}う。
 a: 全
-c: 全 / 前 / 善 / 然
+c: 全 / 前 / 金 / 王
 en: The principal is hopeless at praising the details of a painting, and merely surveys the whole and says, "Round."
 note: 「部分」の反対は「全体」。「全」は「まったく」とも読む（全く）。
 
@@ -80,7 +80,7 @@ kind: kaki
 kanji: 送
 q: {学校|がっこう}の{昼|ひる}の[[ホウソウ]]で、{校長先生|こうちょうせんせい}が{十分間|じっぷんかん}カエルの{鳴|な}きまねをした。
 a: 放送
-c: 放送 / 方送 / 放争 / 包送
+c: 放送 / 方送 / 放早 / 放想
 en: During the school's lunchtime broadcast, the principal imitated a croaking frog for ten minutes.
 note: 「放送」は、テレビやラジオ、校内のスピーカーなどで流すこと。「送」は「おくる」とも読む。
 
@@ -116,7 +116,7 @@ kind: kaki
 kanji: 族
 q: {日曜日|にちようび}は[[カゾク]]{全員|ぜんいん}で、{庭|にわ}のアリの{行列|ぎょうれつ}を{見守|みまも}る。
 a: 家族
-c: 家族 / 家旅 / 家続 / 家俗
+c: 家族 / 家旅 / 家放 / 家方
 en: On Sundays, the entire family keeps a solemn watch over the ants marching across the garden.
 note: 「家族」は、いっしょにくらす親子・兄弟など。「族」は同じなかまの集まり（民族）。
 
@@ -139,15 +139,13 @@ en: At the plate, my brother merely pretends to swing, then bows deeply every si
 note: 「打」の部首は「扌（てへん）」。手の動きに関係する字につく（投・指）。
 
 id: g8-b03-016
-kind: taigi
+kind: kaki
 kanji: 対
-given: 賛成
-relation: 反対
-q: {学級会|がっきゅうかい}で「{給食|きゅうしょく}をぜんぶプリンにする」{案|あん}に{賛成|さんせい}したのは{一人|ひとり}、[[反□]]したのはカエル{一匹|いっぴき}だった。
-a: 対
-c: 対 / 体 / 待 / 代
-en: At the class meeting, one person supported the plan to make every school lunch pudding; the sole opponent was a frog.
-note: 「賛成」の反対は「反対」。「対」は向かい合うこと（対話・一対一）。
+q: {学級会|がっきゅうかい}で「{給食|きゅうしょく}をぜんぶプリンにする」{案|あん}に[[ハンタイ]]したのは、カエル{一匹|いっぴき}だけだった。
+a: 反対
+c: 反対 / 反体 / 反待 / 反代
+en: At the class meeting, the sole objector to the plan to make every school lunch pudding was a frog.
+note: 「反対」は、ある考えにさんせいしないこと。「対」は向かい合うこと（対話・一対一）。
 
 id: g8-b03-017
 kind: doukun
@@ -201,7 +199,7 @@ given: 長所
 relation: 反対
 q: {青|あお}オニの{長所|ちょうしょ}は{声|こえ}が{大|おお}きいこと、[[□所]]はひそひそ{話|ばなし}ができないことだ。
 a: 短
-c: 短 / 単 / 炭 / 担
+c: 短 / 炭 / 談 / 反
 en: Ao-Oni's strength is a booming voice; the weakness is a complete inability to whisper.
 note: 「長所」の反対は「短所」（よくないところ）。「短」は「みじかい」とも読む。
 
@@ -210,7 +208,7 @@ kind: kaki
 kanji: 談
 q: {弟|おとうと}は{将来|しょうらい}の{夢|ゆめ}のことを、{毎晩|まいばん}{庭|にわ}のカエルに[[ソウダン]]している。
 a: 相談
-c: 相談 / 相段 / 相断 / 相弾
+c: 相談 / 相炭 / 相短 / 相話
 en: Every night, my little brother consults the frog in the garden about his dreams for the future.
 note: 「相談」は、どうしたらよいか話し合うこと。「談」は話すこと（談話）。
 
@@ -237,7 +235,7 @@ kind: kaki
 kanji: 柱
 q: {町|まち}の[[デンチュウ]]には、{毎朝|まいあさ}{同|おな}じハトが{来|き}て{朝礼|ちょうれい}をしている。
 a: 電柱
-c: 電柱 / 電注 / 電住 / 電駐
+c: 電柱 / 電注 / 電住 / 電主
 en: Every morning, the same pigeon comes to the utility pole in town to hold a morning assembly.
 note: 「電柱」は電線をささえる柱。「柱」は「はしら」とも読む。
 
@@ -255,7 +253,7 @@ kind: kaki
 kanji: 帳
 q: {母|はは}の[[テチョウ]]には、{来年|らいねん}までの{予定|よてい}がすべて「ひるね」と{書|か}いてある。
 a: 手帳
-c: 手帳 / 手張 / 手長 / 手調
+c: 手帳 / 手調 / 手丁 / 手町
 en: Every entry in Mom's planner, all the way through next year, simply reads "nap."
 note: 「手帳」は予定などを書きこむ小さなノート。「帳」はノートのこと（通帳・帳面）。
 
@@ -282,7 +280,7 @@ kind: doukun
 kanji: 定
 q: {日曜日|にちようび}の{予|よ}[[テイ]]をたずねると、{祖母|そぼ}は「{雲|くも}を{数|かぞ}える」と{答|こた}えた。
 a: 定
-c: 定 / 丁 / 庭 / 低
+c: 定 / 丁 / 庭 / 弟
 en: Asked about her plans for Sunday, Grandma replied, "Counting clouds."
 note: 「予定」は、前もって決めておくこと。「定」は「決定・定食」の「テイ」。
 
@@ -300,18 +298,18 @@ kind: kaki
 kanji: 笛
 q: {弟|おとうと}が[[クチブエ]]をふくと、なぜか{近所|きんじょ}のニワトリだけが{集|あつ}まってくる。
 a: 口笛
-c: 口笛 / 口苗 / 口筆 / 口由
+c: 口笛 / 口由 / 口第 / 口箱
 en: Whenever my little brother whistles, for some reason only the neighborhood chickens come running.
 note: 「口笛」は、口をすぼめて音を出すこと。「笛」は「テキ」とも読む（汽笛）。
 
 id: g8-b03-034
 kind: yomi
 kanji: 鉄
-q: {青|あお}オニは{逆上|さかあ}がりをする{前|まえ}に、[[鉄棒]]へていねいにおじぎをする。
-a: てつぼう
-c: てつぼう / てっぽう / てつほう / かねぼう
-en: Before attempting a pullover, Ao-Oni bows courteously to the horizontal bar.
-note: 「鉄棒」は、体操に使う鉄の棒。「鉄」の音読みは「テツ」（鉄道・地下鉄）。
+q: {青|あお}オニは[[鉄道]]の{模型|もけい}を{作|つく}るたびに、なぜか{線路|せんろ}を{冷蔵庫|れいぞうこ}の{中|なか}まで{通|とお}す。
+a: てつどう
+c: てつどう / てっどう / てつとう / かねどう
+en: Every time Ao-Oni builds a model railway, for some reason the tracks run right into the refrigerator.
+note: 「鉄道」は、レールの上を電車などが走るしくみ。「鉄」の音読みは「テツ」（地下鉄・鉄橋）。
 
 id: g8-b03-035
 kind: okuri
@@ -336,7 +334,7 @@ kind: kaki
 kanji: 度
 q: {祖父|そふ}は{毎朝|まいあさ}、おふろの[[オンド]]をカエルに{相談|そうだん}してから{決|き}める。
 a: 温度
-c: 温度 / 温土 / 温努 / 温途
+c: 温度 / 温土 / 温図 / 温庫
 en: Every morning, Grandpa consults the frog before settling on the bath temperature.
 note: 「温度」は、あたたかさ・つめたさの度合い。「度」は回数もあらわす（今度・何度）。
 
@@ -401,7 +399,7 @@ given: 植物
 relation: 反対
 q: {理科|りか}の{時間|じかん}、{弟|おとうと}は{植物|しょくぶつ}と[[□物]]の{両方|りょうほう}に、ていねいに{自己紹介|じこしょうかい}をした。
 a: 動
-c: 動 / 働 / 同 / 童
+c: 動 / 同 / 童 / 道
 en: In science class, my little brother courteously introduced himself to both the plants and the animals.
 note: 「植物」の反対は「動物」。「動」は「うごく」とも読む。
 
@@ -419,7 +417,7 @@ kind: kaki
 kanji: 農
 q: となりの[[ノウカ]]のおじさんは、{畑|はたけ}のかかしに{毎朝|まいあさ}{天気|てんき}を{教|おし}えている。
 a: 農家
-c: 農家 / 脳家 / 濃家 / 能家
+c: 農家 / 能家 / 曲家 / 豆家
 en: Every morning, the farmer next door informs the scarecrow in the field of the day's weather.
 note: 「農家」は、田畑で作物を育てる仕事の家。「農」は「農業・農作物」の「ノウ」。
 
@@ -435,18 +433,18 @@ note: 「波」の部首は「氵（さんずい）」。水に関係する字�
 id: g8-b03-048
 kind: kaki
 kanji: 配
-q: {郵便|ゆうびん}の[[ハイタツ]]に{来|き}たのは、なぜか{首|くび}にかばんをかけたヤギだった。
-a: 配達
-c: 配達 / 背達 / 配建 / 杯達
-en: For some reason, the one who came to deliver the mail was a goat with a bag slung around its neck.
-note: 「配達」は、品物や手紙を届けること。「配」は「くばる」とも読む。
+q: {首|くび}にかばんをかけたヤギの{郵便|ゆうびん}やさんがなかなか{来|こ}ないので、{母|はは}は[[シンパイ]]して{門|もん}の{前|まえ}をうろうろしている。
+a: 心配
+c: 心配 / 心倍 / 心売 / 心記
+en: The mail-carrier goat with a bag around its neck is so late that Mom is pacing anxiously in front of the gate.
+note: 「心配」は、どうなるか気になって不安に思うこと。「配」は「くばる」とも読み、音読みは「ハイ」（配達・配置）。
 
 id: g8-b03-049
 kind: doukun
 kanji: 倍
 q: {青|あお}オニがほめると、{庭|にわ}のトマトはいつもの{二|に}[[バイ]]の{速|はや}さで{赤|あか}くなる。
 a: 倍
-c: 倍 / 売 / 買 / 梅
+c: 倍 / 売 / 買 / 配
 en: Whenever Ao-Oni praises them, the tomatoes in the garden ripen twice as fast as usual.
 note: 「倍」は、同じ数をくり返し足すこと。「二倍」は二つ分。
 
@@ -457,4 +455,5 @@ q: {弟|おとうと}は{空|あ}き{箱|ばこ}で{作|つく}ったロボッ�
 a: 竹
 c: 竹 / 木 / 目 / 艹
 en: Every night, my little brother reads picture books to the robot he built from an empty box.
-note: 「箱」の部首は「⺮（たけかんむり）」。竹に関係する字につく（笛・筆）。
+note: 「箱」の部首は「竹（たけかんむり）」。竹に関係する字につく（笛・筆）。
+: 

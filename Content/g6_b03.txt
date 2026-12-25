@@ -105,7 +105,7 @@ kind: kaki
 kanji: 険
 q: {祖父|そふ}は、{自分|じぶん}の{入|い}れ{歯|ば}にまで[[ホケン]]をかけている。
 a: 保険
-c: 保険 / 保検 / 保験 / 補険
+c: 保険 / 保検 / 保験 / 歩険
 en: Grandpa has even taken out insurance on his dentures.
 note: 「保険」は、もしものときにお金を受け取れるしくみ。「険」は「けわしい」とも読む（危険）。「検（しらべる）」「験（ためす）」と区別。
 
@@ -132,7 +132,7 @@ kind: kaki
 kanji: 許
 q: カラスは{校長先生|こうちょうせんせい}の[[キョカ]]をもらって、{朝礼|ちょうれい}で{五分間|ごふんかん}カーカー{鳴|な}いた。
 a: 許可
-c: 許可 / 許化 / 虚可 / 許加
+c: 許可 / 許化 / 去可 / 許加
 en: With the principal's permission, the crow cawed for five minutes at the morning assembly.
 note: 「許可」は、してよいとゆるすこと。「許」は「ゆるす」とも読む（許す・特許）。
 
@@ -186,7 +186,7 @@ kind: kaki
 kanji: 過
 q: {急行|きゅうこう}{電車|でんしゃ}は、ホームで{手|て}をふる{青|あお}オニの{前|まえ}を{三秒|さんびょう}で[[ツウカ]]した。
 a: 通過
-c: 通過 / 通化 / 通科 / 痛過
+c: 通過 / 通化 / 通科 / 都過
 en: The express train swept past the platform, and the waving Ao-Oni, in three seconds flat.
 note: 「通過」は、止まらずに通りすぎること。「過」は「すぎる」「すごす」とも読む（過去）。
 
@@ -222,7 +222,7 @@ kind: kaki
 kanji: 絶
 q: {青|あお}オニは「{明日|あした}は[[ゼッタイ]]に{早起|はやお}きする」と{言|い}って、{目覚|めざ}まし{時計|どけい}を{十二個|じゅうにこ}ならべた。
 a: 絶対
-c: 絶対 / 絶体 / 舌対 / 絶待
+c: 絶対 / 絶体 / 色対 / 絶待
 en: "Tomorrow I will absolutely get up early," declared Ao-Oni, lining up twelve alarm clocks.
 note: 「絶対」は、かならず・ほかとくらべようがないこと。「絶体絶命」の「体」と区別。「絶」は「たえる」とも読む。
 
@@ -258,9 +258,9 @@ kind: kaki
 kanji: 税
 q: {金魚|きんぎょ}たちの{国|くに}では、ひれの{大|おお}きさに{合|あ}わせて[[ゼイキン]]が{決|き}まるらしい。
 a: 税金
-c: 税金 / 説金 / 脱金 / 悦金
+c: 税金 / 説金 / 程金 / 移金
 en: In the land of goldfish, taxes are apparently set according to the size of one's fins.
-note: 「税金」は、国や町に納めるお金。「税」は「のぎへん」の字。形のにた「説」「脱」と区別。
+note: 「税金」は、国や町に納めるお金。「税」は「のぎへん」の字。形のにた「説」や、同じのぎへんの「程」「移」と区別。
 
 id: g6-b03-030
 kind: yomi
@@ -296,7 +296,7 @@ q: {校長先生|こうちょうせんせい}の{第一|だいいち}[[印象]]�
 a: いんしょう
 c: いんしょう / いんぞう / いんしょ / いんじょう
 en: My first impression of the principal: "eyebrows that move a lot."
-note: 「印象」は、見たり聞いたりして心に残る感じ。「象」は「ゾウ」とも読む（対象・気象）。
+note: 「印象」は、見たり聞いたりして心に残る感じ。「象」は「ショウ」（対象・気象）のほか、動物の「ゾウ」とも読む。
 
 id: g6-b03-034
 kind: bushu
@@ -323,7 +323,7 @@ given: 往路
 relation: 反対
 q: {祖父|そふ}は{散歩|さんぽ}の{往路|おうろ}では{前|まえ}を{向|む}いて{歩|ある}き、[[□路]]ではなぜか{後|うし}ろ{向|む}きで{歩|ある}く。
 a: 復
-c: 復 / 副 / 福 / 腹
+c: 復 / 副 / 福 / 服
 en: On the outbound leg of his walk Grandpa faces forward; on the way back, for some reason, he walks backward.
 note: 「往路（行き）」の反対は「復路（帰り）」。「復」は、もとにもどる意味（往復・回復）。
 
@@ -372,7 +372,7 @@ kind: kaki
 kanji: 貯
 q: {祖父|そふ}は{毎朝|まいあさ}{一円玉|いちえんだま}を{一枚|いちまい}ずつ[[チョキン]]し、{四十年|よんじゅうねん}かけてついに{自転車|じてんしゃ}を{買|か}った。
 a: 貯金
-c: 貯金 / 著金 / 貯今 / 庁金
+c: 貯金 / 財金 / 貯今 / 丁金
 en: Grandpa saved one one-yen coin every morning, and after forty years he finally bought a bicycle.
 note: 「貯金」は、お金をためること。「貯」は、ためる・たくわえる意味（貯水）。
 
@@ -437,7 +437,7 @@ given: 許可
 relation: 反対
 q: {校長先生|こうちょうせんせい}は{図書室|としょしつ}での{昼寝|ひるね}を{許可|きょか}するつもりだったが、{会議|かいぎ}の{結果|けっか}[[□止]]になった。
 a: 禁
-c: 禁 / 金 / 近 / 勤
+c: 禁 / 金 / 近 / 均
 en: The principal had intended to permit napping in the library, but after the meeting it was prohibited instead.
 note: 「許可」の反対は「禁止」。「禁」は、してはいけないと止めること。
 

@@ -72,7 +72,7 @@ kanji: 美
 q: {青|あお}オニは、{夕焼|ゆうや}けに{光|ひか}る{自分|じぶん}のツノを{鏡|かがみ}で{見|み}て、「[[ウツクシイ]]」とつぶやいた。
 a: 美しい
 c: 美しい / 美い / 美くしい / 美つくしい
-en: Gazing into the mirror at Ao-Oni's own horns glowing in the sunset, Ao-Oni murmured, "Beautiful."
+en: Ao-Oni gazed into the mirror at the horns glowing in the sunset and murmured, "Beautiful."
 note: 「美しい」は「しい」を送る。音読みは「ビ」（美人・美化）。
 
 id: g8-b04-009
@@ -116,16 +116,16 @@ kind: doukun
 kanji: 秒
 q: {金魚|きんぎょ}は{三|さん}[[ビョウ]]ごとに{水槽|すいそう}の{同|おな}じ{場所|ばしょ}を{見|み}て、{毎回|まいかい}おどろいている。
 a: 秒
-c: 秒 / 病 / 平 / 描
+c: 秒 / 病 / 平 / 氷
 en: Every three seconds, the goldfish glances at the same spot in the tank and is astonished every single time.
-note: 「秒」は時間の単位。「病（病気）」「平（平等）」も「ビョウ」と読む。
+note: 「秒」は時間の単位。「病（病気）」「平（平等）」も「ビョウ」と読む。「氷」は「ヒョウ」。
 
 id: g8-b04-014
 kind: bushu
 kanji: 病
 q: {校長先生|こうちょうせんせい}は{病院|びょういん}の{待合室|まちあいしつ}で、{見知|みし}らぬカエルと{将棋|しょうぎ}を{三局|さんきょく}さした。
 a: 疒
-c: 疒 / 广 / 冫 / 丙
+c: 疒 / 广 / 冫 / 厂
 en: In the hospital waiting room, the principal played three games of shogi with a frog they had never met.
 note: 「病」の部首は「疒（やまいだれ）」。「广（まだれ）」とまちがえない。
 
@@ -145,20 +145,18 @@ given: 勝ち
 relation: 反対
 q: カエルのすもう{大会|たいかい}では、{勝|か}ちよりも、きれいな[[□け]]{方|かた}をした{者|もの}がほめられる。
 a: 負
-c: 負 / 員 / 受 / 追
+c: 負 / 員 / 貝 / 追
 en: At the frog sumo tournament, those who lose gracefully earn more praise than those who win.
 note: 「勝ち」の反対は「負け」。音読みは「フ」（勝負）。
 
 id: g8-b04-017
-kind: taigi
+kind: kaki
 kanji: 表
-given: 裏面
-relation: 反対
-q: {祖母|そぼ}のせんべいは{裏面|りめん}にだけしょうゆがぬってあり、[[□面]]はまっさらだ。
+q: {祖母|そぼ}のせんべいは、うらにだけしょうゆがぬってあり、[[オモテ]]はまっさらだ。
 a: 表
-c: 表 / 衣 / 長 / 毛
+c: 表 / 衣 / 毛 / 長
 en: Grandma's rice crackers are brushed with soy sauce only on the back; the front is perfectly bare.
-note: 「裏面（うらがわ）」の反対は「表面（おもてがわ）」。「表」は「おもて」とも読む。
+note: 「表（おもて）」は、ものの外がわや前の面。反対は「うら」。音読みは「ヒョウ」（表面・発表）。
 
 id: g8-b04-018
 kind: kaki
@@ -210,9 +208,9 @@ kind: kaki
 kanji: 勉
 q: カエルは[[ベンキョウ]]を{始|はじ}める{前|まえ}に、{必|かなら}ず{池|いけ}を{三周|さんしゅう}{泳|およ}ぐ。
 a: 勉強
-c: 勉強 / 便強 / 勉境 / 免強
+c: 勉強 / 便強 / 勉境 / 勉教
 en: Before beginning to study, the frog always swims three laps of the pond.
-note: 「勉強」は学ぶこと。「勉」を「便」「免」とまちがえない。
+note: 「勉強」は学ぶこと。「勉」を「便」とまちがえない。
 
 id: g8-b04-024
 kind: bushu
@@ -228,9 +226,9 @@ kind: kaki
 kanji: 味
 q: {母|はは}はカレーの[[アジミ]]を{十回|じゅっかい}して、そのたびに「まだわからない」と{言|い}う。
 a: 味見
-c: 味見 / 未見 / 味身 / 妹見
+c: 味見 / 末見 / 味身 / 妹見
 en: Mother tastes the curry ten times, declaring each time, "I still can't tell."
-note: 「味見」は少し食べて味をたしかめること。「味」は「ミ」とも読む（意味）。
+note: 「味見」は少し食べて味をたしかめること。「味」を「末」「妹」とまちがえない。「味」は「ミ」とも読む（意味）。
 
 id: g8-b04-026
 kind: yomi
@@ -284,14 +282,14 @@ q: {夏休|なつやす}みの[[自由]]{研究|けんきゅう}で、{弟|お�
 a: じゆう
 c: じゆう / じよう / じゆん / しゆう
 en: For his summer independent-research project, my little brother spent a whole month naming clouds.
-note: 「自由」は自分の思うとおりにできること。「理由（りゆう）」も同じ読み。
+note: 「自由」は自分の思うとおりにできること。「由」は「理由（りゆう）」でも「ユウ」と読む。
 
 id: g8-b04-032
 kind: kaki
 kanji: 油
 q: {父|ちち}は{自転車|じてんしゃ}のチェーンに[[アブラ]]をさしながら、「{君|きみ}もがんばっているね」と{話|はな}しかけている。
 a: 油
-c: 油 / 由 / 笛 / 抽
+c: 油 / 由 / 笛 / 注
 en: Oiling his bicycle chain, Father tells it, "You're working hard too, aren't you?"
 note: 「油」は「さんずい」に「由」。音読みは「ユ」（石油）。
 
@@ -318,9 +316,9 @@ kind: kaki
 kanji: 予
 q: {青|あお}オニの{手帳|てちょう}には、{今週|こんしゅう}の[[ヨテイ]]として「くしゃみ」とだけ{書|か}いてある。
 a: 予定
-c: 予定 / 矛定 / 予庭 / 余定
+c: 予定 / 子定 / 予庭 / 余定
 en: Ao-Oni's planner lists only one item on this week's schedule: "Sneeze."
-note: 「予定」は前もって決めておくこと。「予」を「矛」とまちがえない。
+note: 「予定」は前もって決めておくこと。「予」を形のにた「子」とまちがえない。
 
 id: g8-b04-036
 kind: yomi
@@ -393,7 +391,7 @@ kanji: 旅
 q: {青|あお}オニは{旅行|りょこう}のおみやげに、いつも{自分|じぶん}の{写真|しゃしん}を{一枚|いちまい}だけ{買|か}ってくる。
 a: 方
 c: 方 / 亠 / 人 / 衣
-en: As a souvenir from every trip, Ao-Oni always buys just one photograph of Ao-Oni.
+en: As a souvenir from every trip, Ao-Oni always buys just one thing: a photograph of Ao-Oni.
 note: 「旅」の部首は「方（ほうへん・かたへん）」。
 
 id: g8-b04-044
@@ -410,9 +408,9 @@ kind: kaki
 kanji: 緑
 q: カエルは[[ミドリ]]{色|いろ}のネクタイをしめて、{池|いけ}の{会議|かいぎ}に{出|で}かけた。
 a: 緑
-c: 緑 / 録 / 縁 / 線
+c: 緑 / 録 / 線 / 練
 en: The frog knotted a green necktie and set off for the pond meeting.
-note: 「緑」は「いとへん」の字。「録」「縁」とまちがえない。音読みは「リョク」（新緑）。
+note: 「緑」は「いとへん」の字。「録」「線」とまちがえない。音読みは「リョク」（新緑）。
 
 id: g8-b04-046
 kind: yomi
@@ -428,7 +426,7 @@ kind: kaki
 kanji: 列
 q: {近所|きんじょ}のパン{屋|や}の[[ギョウレツ]]は、よく{見|み}ると{全員|ぜんいん}ハトだった。
 a: 行列
-c: 行列 / 行例 / 行別 / 行烈
+c: 行列 / 行例 / 行別 / 行利
 en: On closer inspection, the queue outside the neighborhood bakery consisted entirely of pigeons.
 note: 「行列」は順にならんだ列。「列」を「例」「別」とまちがえない。
 
@@ -437,9 +435,9 @@ kind: kaki
 kanji: 練
 q: {青|あお}オニは{毎晩|まいばん}、{鏡|かがみ}の{前|まえ}で「おはよう」の[[レンシュウ]]を{百回|ひゃっかい}してからねむる。
 a: 練習
-c: 練習 / 連習 / 錬習 / 練週
+c: 練習 / 連習 / 線習 / 練週
 en: Every night before bed, Ao-Oni practices saying "Good morning" a hundred times in front of the mirror.
-note: 「練習」はくり返して身につけること。「練」は「いとへん」。「連」とまちがえない。
+note: 「練習」はくり返して身につけること。「練」は「いとへん」。「連」「線」とまちがえない。
 
 id: g8-b04-049
 kind: yomi

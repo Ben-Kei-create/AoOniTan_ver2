@@ -384,13 +384,13 @@ en: Dressed in an expensive suit, Dad lined up three inexpensive cup noodles and
 note: 「高価（ねだんが高い）」の反対は「廉価（ねだんが安い）」。□には「廉」が入る。「廉」は音読み「レン」（清廉）。
 
 id: g3-b05-043
-kind: yoji
+kind: kaki
 kanji: 錬
-q: {祖母|そぼ}は{商店街|しょうてんがい}の{福引|ふくびき}では[[百戦レンマ]]で、{回|まわ}し{方|かた}だけで{一等|いっとう}を{当|あ}ててしまう。
-a: 錬磨
-c: 錬磨 / 連磨 / 廉磨 / 錬魔
-en: At the shopping-street lottery, Grandma is a seasoned veteran; her cranking technique alone wins her first prize.
-note: 「百戦錬磨」は、多くの戦いや経験をつんで鍛えられていること。「錬」は金属をきたえる意味（鍛錬）。
+q: {祖母|そぼ}は{商店街|しょうてんがい}の{福引|ふくびき}にそなえて、{毎朝|まいあさ}{手首|てくび}の[[タンレン]]を{欠|か}かさない。
+a: 鍛錬
+c: 鍛錬 / 段錬 / 鍛連 / 担錬
+en: In preparation for the shopping-street lottery, Grandma never skips her morning wrist training.
+note: 「鍛錬」は、きびしい練習をくりかえして心や体をきたえること。「錬」は金属をきたえる意味。「鍛練」とも書く。
 
 id: g3-b05-044
 kind: yomi

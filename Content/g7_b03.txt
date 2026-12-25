@@ -24,7 +24,7 @@ kind: kaki
 kanji: 縄
 q: {祖父|そふ}は{毎朝|まいあさ}、{庭|にわ}で[[ナワ]]とびを{百回|ひゃっかい}とんでから、{何事|なにごと}もなかったように{新聞|しんぶん}を{読|よ}む。
 a: 縄
-c: 縄 / 綱 / 編 / 線
+c: 縄 / 組 / 線 / 細
 en: Every morning Grandpa skips rope a hundred times in the garden, then reads the paper as if nothing had happened.
 note: 「縄」は、わらなどをより合わせたひも。「縄とび」。音読みは「ジョウ」（縄文）。
 
@@ -62,7 +62,7 @@ given: 失敗
 relation: 反対
 q: {青|あお}オニは、こげて{真|ま}っ{黒|くろ}になったホットケーキも、{皿|さら}にのせれば{失敗|しっぱい}ではなく[[□功]]だと{言|い}いはる。
 a: 成
-c: 成 / 正 / 生 / 精
+c: 成 / 正 / 生 / 星
 en: Even a pancake charred jet-black, Ao-Oni insists, becomes a success rather than a failure once it is on a plate.
 note: 「失敗」の反対は「成功」。「成」は「なる」とも読む（成長・完成）。
 
@@ -100,7 +100,7 @@ given: 起立
 relation: 反対
 q: {校長先生|こうちょうせんせい}の「{起立|きりつ}」で{全員|ぜんいん}が{立|た}ち、「[[着□]]」で{全員|ぜんいん}がすわったが、{校長先生|こうちょうせんせい}だけは{立|た}ったまま{居眠|いねむ}りしていた。
 a: 席
-c: 席 / 石 / 積 / 責
+c: 席 / 石 / 積 / 赤
 en: At the principal's "Stand," everyone rose; at "Be seated," everyone sat—except the principal, who had dozed off standing up.
 note: 「起立（立ち上がる）」の反対は「着席（席につく）」。
 
@@ -118,7 +118,7 @@ kind: doukun
 kanji: 折
 q: {祖母|そぼ}は{新聞紙|しんぶんし}でカブトを[[オ]]り、{金魚|きんぎょ}にかぶせようとしたが、ていねいに{断|ことわ}られた。
 a: 折
-c: 折 / 織 / 押 / 居
+c: 折 / 織 / 下 / 追
 en: Grandma folded a newspaper helmet and tried to place it on the goldfish, but was politely declined.
 note: 紙を曲げて形を作るのは「折る」。糸で布を作るのは「織る」。
 
@@ -235,7 +235,7 @@ kind: kaki
 kanji: 卒
 q: {弟|おとうと}は{幼稚園|ようちえん}を[[ソツギョウ]]する{日|ひ}に、{園長先生|えんちょうせんせい}へ{自作|じさく}の{俳句|はいく}を{十二句|じゅうにく}おくった。
 a: 卒業
-c: 卒業 / 率業 / 平業 / 辛業
+c: 卒業 / 率業 / 平業 / 半業
 en: On the day he graduated from kindergarten, my little brother presented the director with twelve haiku of his own composition.
 note: 「卒業」は、学校などで決められた学習を終えること。
 
@@ -298,9 +298,9 @@ kind: kaki
 kanji: 仲
 q: カラスは{公園|こうえん}のハトを[[ナカマ]]に{入|い}れてあげるかわりに、{毎朝|まいあさ}あいさつの{練習|れんしゅう}をさせている。
 a: 仲間
-c: 仲間 / 中間 / 伸間 / 件間
+c: 仲間 / 沖間 / 伝間 / 休間
 en: In exchange for welcoming the park pigeons into its circle, the crow has them practice greetings every morning.
-note: 「仲間」は、いっしょに何かをする人たち。「中間」は「ちゅうかん」と読む別の言葉。
+note: 「仲間」は、いっしょに何かをする人たち。「仲」は「なか」（仲よし）。
 
 id: g7-b03-034
 kind: yomi
@@ -327,7 +327,7 @@ given: 高温
 relation: 反対
 q: うちの{金魚|きんぎょ}は{夏|なつ}は{高温|こうおん}をきらい、{冬|ふゆ}は[[□温]]をきらう、とても{気|き}むずかしい{金魚|きんぎょ}だ。
 a: 低
-c: 低 / 底 / 抵 / 停
+c: 低 / 底 / 弟 / 庭
 en: Our goldfish dislikes high temperatures in summer and low temperatures in winter; it is a most particular goldfish.
 note: 「高温」の反対は「低温」。「低」は「ひくい」とも読む。
 
@@ -381,7 +381,7 @@ kind: kaki
 kanji: 努
 q: カタツムリは{毎日|まいにち}[[ドリョク]]して、ついに{一日|いちにち}で{庭|にわ}を{半周|はんしゅう}できるようになった。
 a: 努力
-c: 努力 / 怒力 / 奴力 / 努刀
+c: 努力 / 度力 / 土力 / 努刀
 en: Through daily effort, the snail can at last travel halfway round the garden in a single day.
 note: 「努力」は、目標に向かってがんばること。「努」は「つとめる」とも読む。
 
@@ -390,7 +390,7 @@ kind: bushumei
 kanji: 灯
 q: {夜|よる}の{公園|こうえん}で、カエルたちが{電灯|でんとう}の{下|した}に{集|あつ}まって{合唱|がっしょう}の{練習|れんしゅう}をしている。
 a: ひへん
-c: ひへん / れんが / にちへん / きへん
+c: ひへん / つちへん / にちへん / きへん
 en: In the park at night, the frogs gather beneath a street lamp to rehearse their chorus.
 note: 「灯」の部首は「火（ひへん）」。電灯・灯台。
 
@@ -399,7 +399,7 @@ kind: bushumei
 kanji: 働
 q: {父|ちち}の{会社|かいしゃ}では、{招|まね}き{猫|ねこ}も{社員|しゃいん}として{働|はたら}いていることになっている。
 a: にんべん
-c: にんべん / ぎょうにんべん / ちから / ひとやね
+c: にんべん / ぎょうにんべん / ちから / てへん
 en: At Father's company, the beckoning-cat figurine is officially counted as a working employee.
 note: 「働」の部首は「亻（にんべん）」。音読みは「ドウ」（労働）。
 
@@ -444,18 +444,18 @@ kind: yomi
 kanji: 梨
 q: {祖母|そぼ}は[[梨]]をむくたびに、その{皮|かわ}で{金魚|きんぎょ}のぼうしを{作|つく}ろうとする。
 a: なし
-c: なし / り / かき / もも
+c: なし / なす / かき / もも
 en: Every time Grandma peels a pear, she attempts to fashion a hat for the goldfish from the skin.
-note: 「梨」は果物のなし。音読みは「リ」。山梨県にも使う。
+note: 「梨」は果物のなし。都道府県の名前「山梨県」にも使う。
 
 id: g7-b03-050
 kind: doukun
 kanji: 熱
 q: {真冬|まふゆ}でも{祖父|そふ}は「このお{茶|ちゃ}は[[アツ]]すぎる」と{言|い}って、{一時間|いちじかん}ふうふう{吹|ふ}いている。
 a: 熱
-c: 熱 / 暑 / 厚 / 圧
+c: 熱 / 暑 / 厚 / 集
 en: Even in the dead of winter, Grandpa declares, "This tea is too hot," and spends an hour blowing on it.
-note: 温度が高い物は「熱い」（熱いお茶）。気温が高いのは「暑い」、はばがあるのは「厚い」。
+note: 温度が高い物は「熱い」（熱いお茶）。気温が高いのは「暑い」、はばがあるのは「厚い」。「集」は「あつめる」。
 
 id: g7-b03-051
 kind: yomi

@@ -87,18 +87,18 @@ note: 「建物」は、家やビルなど建てたもの。「建」は「た�
 id: g7-b02-010
 kind: shikibetsu
 kanji: 健
-q: □康・□全・保□
+q: □康・□全・強□
 a: 健
 c: 健 / 完 / 温 / 録 / 械
-en: The goldfish takes its health and soundness seriously, and visits the school health room every Friday.
-note: 健康（けんこう）・健全（けんぜん）・保健（ほけん）。「健」は、すこやか・じょうぶ。
+en: The goldfish takes its health, its soundness and its robustness seriously, and swims ten laps of the tank every Friday.
+note: 健康（けんこう）・健全（けんぜん）・強健（きょうけん）。「健」は、すこやか・じょうぶ。
 
 id: g7-b02-011
 kind: kaki
 kanji: 験
 q: {兄|あに}の{自由研究|じゆうけんきゅう}は、カエルが{何曲|なんきょく}{歌|うた}えるかを{数|かぞ}える[[ジッケン]]だった。
 a: 実験
-c: 実験 / 実検 / 実険 / 実剣
+c: 実験 / 実健 / 実建 / 実県
 en: My brother's summer project was an experiment counting how many songs a frog could sing.
 note: 「実験」は、ためしにやって確かめること。「験」は馬へん（試験・体験）。
 
@@ -109,7 +109,7 @@ given: 液体
 relation: 反対
 q: {理科|りか}の{時間|じかん}、{青|あお}オニは{液体|えきたい}のプリンと[[□体]]のプリンを{食|た}べくらべた。
 a: 固
-c: 固 / 個 / 古 / 庫
+c: 固 / 湖 / 庫 / 戸
 en: In science class, Ao-Oni held a taste test between liquid pudding and solid pudding.
 note: 「液体」の反対は「固体」（かたまりになっているもの）。「固」は「かたい」とも読む。
 
@@ -145,9 +145,9 @@ kind: kaki
 kanji: 候
 q: {天気予報|てんきよほう}のカエルは、{明日|あした}の[[テンコウ]]を{必|かなら}ず「たぶん」と{言|い}う。
 a: 天候
-c: 天候 / 天侯 / 天好 / 天功
+c: 天候 / 天校 / 天好 / 天功
 en: The weather-forecasting frog always describes tomorrow's weather as "probably."
-note: 「天候」は、天気のようす。「候」は「侯」とまちがえやすい（気候・候補）。
+note: 「天候」は、天気のようす。「候」は「気候」「候補」にも使う。
 
 id: g7-b02-017
 kind: bushumei
@@ -161,11 +161,11 @@ note: 「康」の部首は「广（まだれ）」。健康は、体がじょ�
 id: g7-b02-018
 kind: yomi
 kanji: 佐
-q: カラスは{校長先生|こうちょうせんせい}の[[補佐]]として、{朝礼|ちょうれい}のあいだずっと{肩|かた}にとまっている。
-a: ほさ
-c: ほさ / ほざ / ほうさ / ほせ
-en: As the principal's assistant, the crow stays perched on the principal's shoulder throughout morning assembly.
-note: 「補佐」は、そばで仕事を助けること。「佐」は、たすけるという意味。
+q: {父|ちち}は[[佐賀県]]の{有明海|ありあけかい}で、ムツゴロウとにらめっこをして{負|ま}けたらしい。
+a: さがけん
+c: さがけん / さかけん / ざがけん / さいがけん
+en: Dad apparently held a staring contest with a mudskipper at the Ariake Sea in Saga Prefecture, and lost.
+note: 「佐」は「さ」。都道府県の名前「佐賀県」で覚えよう。
 
 id: g7-b02-019
 kind: bushu
@@ -181,7 +181,7 @@ kind: kaki
 kanji: 菜
 q: {青|あお}オニは[[ヤサイ]]{畑|ばたけ}のかかしに、{毎日|まいにち}その{日|ひ}のニュースを{読|よ}み{聞|き}かせている。
 a: 野菜
-c: 野菜 / 野才 / 野採 / 野彩
+c: 野菜 / 野才 / 野茶 / 野細
 en: Every day, Ao-Oni reads the day's news aloud to the scarecrow in the vegetable patch.
 note: 「野菜」は、畑でつくって食べる草や根など。「菜」は「な」とも読む（菜の花）。
 
@@ -190,7 +190,7 @@ kind: shikibetsu
 kanji: 最
 q: □初・□後・□高
 a: 最
-c: 最 / 当 / 前 / 以 / 至
+c: 最 / 当 / 前 / 以 / 毎
 en: From the very first word to the very last, the frog's speech was simply the best.
 note: 最初（さいしょ）・最後（さいご）・最高（さいこう）。「最」は、もっとも。
 
@@ -244,7 +244,7 @@ kind: kaki
 kanji: 刷
 q: {兄|あに}は{自分|じぶん}の{顔|かお}を[[インサツ]]したうちわを{百枚|ひゃくまい}{作|つく}り、{一枚|いちまい}も{配|くば}れなかった。
 a: 印刷
-c: 印刷 / 印札 / 印察 / 印擦
+c: 印刷 / 印札 / 印察 / 印別
 en: My brother had a hundred hand fans printed with his own face, and did not manage to hand out a single one.
 note: 「印刷」は、文字や絵を紙などにすりうつすこと。「刷」は「する」とも読む。
 
@@ -278,13 +278,13 @@ note: 「生産」は、物をつくり出すこと。「産」は「うむ・�
 id: g7-b02-031
 kind: taigi
 kanji: 散
-given: 集合
+given: 集中
 relation: 反対
-q: {朝|あさ}{七時|しちじ}に{集合|しゅうごう}したカラスたちは、{点呼|てんこ}だけして{七時一分|しちじいっぷん}に[[解□]]した。
+q: {校長先生|こうちょうせんせい}の{話|はなし}に{集中|しゅうちゅう}していたカラスたちの{注意|ちゅうい}は、パンくずが{一|ひと}つ{落|お}ちたとたんに[[分□]]した。
 a: 散
 c: 散 / 算 / 参 / 産
-en: Having assembled at seven in the morning, the crows took roll call and dispersed at one minute past seven.
-note: 「集合」の反対は「解散」。「散」は「ちる・ちらす」とも読む。
+en: The crows had been concentrating on the principal's talk, but the instant a single breadcrumb fell, their attention scattered.
+note: 「集中」の反対は「分散」（ばらばらに分かれること）。「散」は「ちる・ちらす」とも読む。
 
 id: g7-b02-032
 kind: okuri
@@ -334,11 +334,11 @@ note: 「児童」は、子ども。とくに小学生のこと。
 id: g7-b02-037
 kind: yomi
 kanji: 治
-q: {青|あお}オニは{夏休|なつやす}みに{家|いえ}じゅうの{蚊|か}を[[退治]]すると{宣言|せんげん}して、{初日|しょにち}に{昼寝|ひるね}をした。
-a: たいじ
-c: たいじ / たいち / だいじ / たいし
-en: Ao-Oni declared that every mosquito in the house would be vanquished over summer break, then napped on day one.
-note: 「退治」は、悪いものや害になるものをほろぼすこと。「治」は「ジ・チ・おさめる・なおる」。
+q: {祖母|そぼ}の{家|いえ}には[[明治]]{時代|じだい}から{続|つづ}くぬか{床|どこ}があり、{毎朝|まいあさ}あいさつをしないとすねる。
+a: めいじ
+c: めいじ / めいち / みょうじ / あけじ
+en: Grandma's house keeps a rice-bran pickling bed that has been going since the Meiji era, and it sulks unless greeted every morning.
+note: 「明治」は、日本の時代の名前（1868〜1912年）。「治」は「ジ・チ・おさめる・なおる」。
 
 id: g7-b02-038
 kind: yomi
@@ -383,7 +383,7 @@ kind: kaki
 kanji: 借
 q: カエルは{図書館|としょかん}で{本|ほん}を[[カリル]]とき、いつもびしょぬれのカードを{出|だ}す。
 a: 借りる
-c: 借りる / 貸りる / 仮りる / 刈りる
+c: 借りる / 貸りる / 昔りる / 代りる
 en: Whenever the frog borrows books from the library, it hands over a soaking-wet card.
 note: 「借りる」は、人の物を使わせてもらうこと。反対は「貸す」。音読みは「シャク」（借用）。
 
@@ -392,7 +392,7 @@ kind: kaki
 kanji: 種
 q: {祖父|そふ}は{庭|にわ}の{石|いし}を{十|じゅっ}[[シュルイ]]に{分|わ}けて、それぞれに{名字|みょうじ}をつけた。
 a: 種類
-c: 種類 / 主類 / 種塁 / 手類
+c: 種類 / 主類 / 首類 / 手類
 en: Grandpa sorted the stones in the garden into ten types and gave each a family name.
 note: 「種類」は、同じなかまのまとまり。「種」は「たね」とも読む。
 
@@ -415,11 +415,11 @@ en: On national holidays, Dad puts out the flag at the front door first thing in
 note: 「祝」の部首は「礻（しめすへん）」。「衤（ころもへん）」とまちがえないように。
 
 id: g7-b02-046
-kind: doukun
+kind: kaki
 kanji: 順
-q: {給食|きゅうしょく}のおかわりの[[ジュン]]{番|ばん}は、なぜかいつも{校長先生|こうちょうせんせい}がいちばんだ。
-a: 順
-c: 順 / 純 / 準 / 巡
+q: {給食|きゅうしょく}のおかわりの[[ジュンバン]]は、なぜかいつも{校長先生|こうちょうせんせい}がいちばんだ。
+a: 順番
+c: 順番 / 川番 / 頭番 / 類番
 en: For some reason, the principal is always first in line for second helpings at school lunch.
 note: 「順番」は、決まったならびの番。「順」は「ジュン」（順位・手順）。
 
@@ -437,7 +437,7 @@ kind: kaki
 kanji: 松
 q: {海辺|うみべ}の[[マツバヤシ]]では、カラスたちが{毎朝|まいあさ}{会議|かいぎ}を{開|ひら}いている。
 a: 松林
-c: 松林 / 待林 / 末林 / 抹林
+c: 松林 / 待林 / 末林 / 祭林
 en: In the pine grove by the sea, the crows convene a meeting every morning.
 note: 「松林」は、松がたくさん生えている林。「松」の音読みは「ショウ」（松竹梅）。
 
@@ -455,7 +455,7 @@ kind: kaki
 kanji: 唱
 q: {音楽|おんがく}の{時間|じかん}、カエルたちの[[ガッショウ]]は{三時間|さんじかん}{終|お}わらなかった。
 a: 合唱
-c: 合唱 / 合昌 / 合晶 / 合章
+c: 合唱 / 合章 / 合昭 / 合消
 en: During music class, the frogs' chorus went on for three hours without end.
 note: 「合唱」は、大勢でいっしょに歌うこと。「唱」は「となえる」とも読む。
 

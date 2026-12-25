@@ -15,7 +15,7 @@ kind: kaki
 kanji: 扇
 q: {夏|なつ}になると、{祖父|そふ}は[[センプウキ]]に{向|む}かって{一日|いちにち}{三回|さんかい}あいさつをする。
 a: 扇風機
-c: 扇風機 / 線風機 / 扇封機 / 旋風機
+c: 扇風機 / 線風機 / 船風機 / 扇風期
 en: Every summer, Grandpa greets the electric fan three times a day.
 note: 「扇風機」は、羽根を回して風を起こす機械。「扇」は「おうぎ」とも読む（扇子・扇形）。
 
@@ -67,18 +67,18 @@ note: 「騒」の部首は左の「馬（うまへん）」。音読みは「�
 id: g4-b04-008
 kind: yomi
 kanji: 贈
-q: {町内会|ちょうないかい}は、{百歳|ひゃくさい}になった{亀|かめ}に{感謝状|かんしゃじょう}を[[贈呈]]した。{亀|かめ}は{首|くび}を{引|ひ}っこめた。
-a: ぞうてい
-c: ぞうてい / そうてい / ぞうせい / ぞうけい
-en: The neighborhood association presented a certificate of gratitude to the tortoise on its hundredth birthday. The tortoise withdrew its head.
-note: 「贈呈」は、人に物をさしあげること。訓読みは「おくる」（花を贈る）。
+q: {祖母|そぼ}は、[[贈答]]{用|よう}の{箱|はこ}に{入|はい}った{高級|こうきゅう}なせっけんを、もったいなくて{十年|じゅうねん}も{飾|かざ}っている。
+a: ぞうとう
+c: ぞうとう / ぞうどう / ぞくとう / ぞうたい
+en: Grandma has kept a fancy gift-boxed bar of soap on display for ten years, far too precious to use.
+note: 「贈答」は、品物をおくったり、そのお返しをしたりすること。「贈」の訓読みは「おくる」（花を贈る）。
 
 id: g4-b04-009
 kind: yoji
 kanji: 即
 q: {校長先生|こうちょうせんせい}は{給食|きゅうしょく}のおかわりだけは[[即断ソッケツ]]で、{誰|だれ}よりも{早|はや}く{手|て}を{挙|あ}げる。
 a: 即決
-c: 即決 / 即結 / 速決 / 足決
+c: 即決 / 即結 / 則決 / 足決
 en: When it comes to second helpings at lunch, the principal decides on the spot and raises a hand before anyone else.
 note: 「即断即決」は、その場ですぐに決めること。「即」は「すぐに」の意味（即席・即答）。
 
@@ -89,7 +89,7 @@ q: [[俗]]に{言|い}う「{猫|ねこ}の{手|て}も{借|か}りたい」{日
 a: ぞく
 c: ぞく / しょく / そく / よく
 en: On what people commonly call a day when you would borrow even a cat's paws, our cat slept all day long.
-note: 「俗に言う」は、世間でふつうに言われている、の意味。（風俗・民俗）
+note: 「俗に言う」は、世間でふつうに言われている、の意味。「俗」の音読みは「ゾク」（俗語・民俗）。
 
 id: g4-b04-011
 kind: jukugo
@@ -115,7 +115,7 @@ kanji: 沢
 q: {青|あお}オニは{毎朝|まいあさ}{自分|じぶん}の{角|つの}をみがき、その[[光沢]]を{鏡|かがみ}で{十分|じゅっぷん}ながめる。
 a: こうたく
 c: こうたく / こうざわ / こうさわ / こうだく
-en: Every morning, Ao-Oni polishes Ao-Oni's horn and admires its luster in the mirror for ten minutes.
+en: Every morning, Ao-Oni gives the horn a good polish and admires its luster in the mirror for ten minutes.
 note: 「光沢」は、表面のつや。「沢」は「さわ」とも読む（沢登り）。
 
 id: g4-b04-014
@@ -123,7 +123,7 @@ kind: kaki
 kanji: 拓
 q: {祖父|そふ}は{定年後|ていねんご}、{庭|にわ}のすみを[[カイタク]]して、{三年|さんねん}かけてネギを{一本|いっぽん}{育|そだ}てた。
 a: 開拓
-c: 開拓 / 開択 / 開沢 / 解拓
+c: 開拓 / 開宅 / 開沢 / 解拓
 en: After retiring, Grandpa cleared a corner of the garden and spent three years growing a single green onion.
 note: 「開拓」は、あれ地を切りひらいて田畑などにすること。「拓」は「ひらく」意味（干拓・拓本）。
 
@@ -215,7 +215,7 @@ kind: kaki
 kanji: 遅
 q: {弟|おとうと}は{一度|いちど}も[[チコク]]したことがない。{毎朝|まいあさ}、{家|いえ}のニワトリを{起|お}こしてあげているからだ。
 a: 遅刻
-c: 遅刻 / 遅告 / 致刻 / 遅克
+c: 遅刻 / 遅告 / 致刻 / 遅黒
 en: My little brother has never once been late. Every morning, he is the one who wakes up our chicken.
 note: 「遅刻」は、決まった時刻におくれること。「遅」は「おくれる・おそい」とも読む。
 
@@ -263,7 +263,7 @@ given: 浮上
 relation: 反対
 q: {祖父|そふ}は、{庭石|にわいし}が{雨|あめ}の{日|ひ}に{少|すこ}し{浮上|ふじょう}して、{晴|は}れの{日|ひ}に[[□下]]するのだと{言|い}いはっている。
 a: 沈
-c: 沈 / 珍 / 賃 / 陳
+c: 沈 / 珍 / 賃 / 深
 en: Grandpa insists that the stone in his garden rises slightly on rainy days and sinks on sunny ones.
 note: 「浮上（うかびあがる）」の反対は「沈下（しずみさがる）」。「沈」は「しずむ・しずめる」とも読む。
 
@@ -291,7 +291,7 @@ kanji: 堤
 q: カエルたちは{毎晩|まいばん}、{川|かわ}の{提防|ていぼう}に{一列|いちれつ}に{並|なら}んで{月|つき}を{見上|みあ}げている。
 wrong: 提
 a: 堤
-c: 堤 / 低 / 底 / 貞
+c: 堤 / 低 / 底 / 定
 en: Every night, the frogs line up in a row on the river levee and gaze up at the moon.
 note: 川の水があふれないように築いた土手は「堤防」。土でできているので「土」へんの「堤」。「提（さげる）」は「提出」などに使う。
 
@@ -422,9 +422,9 @@ kind: kaki
 kanji: 桃
 q: {川|かわ}を{流|なが}れてきた[[モモ]]を{拾|ひろ}った{祖母|そぼ}は、{中身|なかみ}を{確|たし}かめずに{交番|こうばん}へ{届|とど}けた。
 a: 桃
-c: 桃 / 挑 / 眺 / 兆
+c: 桃 / 逃 / 跳 / 兆
 en: Having picked up a peach floating down the river, Grandma took it straight to the police box without checking what was inside.
-note: 「桃」は「もも」、音読みは「トウ」（白桃）。形の似た「挑（いどむ）」「眺（ながめる）」と区別する。
+note: 「桃」は「もも」、音読みは「トウ」（白桃）。形の似た「逃（にげる）」「跳（はねる）」「兆（きざし）」と区別する。
 
 id: g4-b04-047
 kind: kaki
@@ -449,9 +449,9 @@ kind: kaki
 kanji: 塔
 q: {町|まち}の[[テットウ]]のてっぺんでは、{毎朝|まいあさ}カラスが{集|あつ}まって{朝礼|ちょうれい}を{開|ひら}いている。
 a: 鉄塔
-c: 鉄塔 / 鉄搭 / 鉄答 / 鉄島
+c: 鉄塔 / 鉄堂 / 鉄答 / 鉄島
 en: Every morning, the crows gather at the top of the town's steel tower to hold their morning assembly.
-note: 「鉄塔」は、鉄でできた高い塔。「塔」は「土」へん。形の似た「搭（搭乗）」と区別する。
+note: 「鉄塔」は、鉄でできた高い塔。「塔」は「土」へん。同じ音の「答」「島」とまちがえない。
 
 id: g4-b04-050
 kind: yomi
@@ -485,6 +485,6 @@ kind: kaki
 kanji: 胴
 q: {運動会|うんどうかい}で{優勝|ゆうしょう}したのは{弟|おとうと}のクラスなのに、なぜか[[ドウ]]{上|あ}げされたのは{校長先生|こうちょうせんせい}だった。
 a: 胴
-c: 胴 / 銅 / 動 / 洞
+c: 胴 / 銅 / 動 / 道
 en: My little brother's class won sports day, yet for some reason it was the principal who got tossed into the air.
 note: 「胴上げ」は、大勢で人の体を何度も投げ上げること。「胴」は体の真ん中の部分（胴体）。「月（にくづき）」がつくので体に関係がある。

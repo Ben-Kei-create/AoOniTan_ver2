@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-12-25T04:34:33Z",
+ "generatedAt": "2026-12-25T09:15:22Z",
  "questions": [
   {
    "id": "g10-b01-001",
@@ -126,16 +126,16 @@
    "id": "g10-b01-007",
    "grade": "10",
    "kind": "yomi",
-   "prompt": "{弟|おとうと}は[[地下]]の{駐車場|ちゅうしゃじょう}で、カエルと{声|こえ}をそろえて{歌|うた}の{練習|れんしゅう}をする。",
-   "answer": "ちか",
+   "prompt": "{弟|おとうと}は[[下山]]のとちゅうで、カエルと{声|こえ}をそろえて{歌|うた}の{練習|れんしゅう}をする。",
+   "answer": "げざん",
    "choices": [
-    "ちか",
-    "ちげ",
-    "じか",
-    "ちした"
+    "げざん",
+    "かやま",
+    "したやま",
+    "げやま"
    ],
-   "en": "In the underground parking lot, my little brother practices singing in unison with a frog.",
-   "note": "「地下」は「ちか」。地面の下のこと。「下」は「した」「カ」「ゲ」とも読む。",
+   "en": "On the way down the mountain, my little brother practices singing in unison with a frog.",
+   "note": "「下山」は「げざん」。山をおりること。「下」は「した」「カ」「ゲ」と読む（上下・下校）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -146,16 +146,16 @@
    "id": "g10-b01-008",
    "grade": "10",
    "kind": "kaki",
-   "prompt": "{青|あお}オニは[[カヨウビ]]になると、なぜか{靴下|くつした}を{左右|さゆう}{逆|ぎゃく}にはく。",
-   "answer": "火曜日",
+   "prompt": "{青|あお}オニは[[カザン]]の{形|かたち}のプリンを{作|つく}って、てっぺんにいちごをのせる。",
+   "answer": "火山",
    "choices": [
-    "火曜日",
-    "化曜日",
-    "花曜日",
-    "下曜日"
+    "火山",
+    "化山",
+    "可山",
+    "灰山"
    ],
-   "en": "Come Tuesday, Ao-Oni, for reasons unknown, wears the socks on the wrong feet.",
-   "note": "「火曜日」は「かようび」。「火」は「ひ」「カ」と読む。",
+   "en": "Ao-Oni makes a pudding shaped like a volcano and places a strawberry on the summit.",
+   "note": "「火山」は「かざん」。「火」は「ひ」「カ」と読む。「化」「可」も「カ」と読むので気をつける。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -170,9 +170,9 @@
    "answer": "はな",
    "choices": [
     "はな",
-    "か",
-    "け",
-    "ばな"
+    "はね",
+    "くさ",
+    "はこ"
    ],
    "en": "Every morning, the principal greets the flowers with a polite \"Good morning.\"",
    "note": "「花」は「はな」。「カ」とも読む（花びん・花火は「はなび」）。",
@@ -226,16 +226,16 @@
    "id": "g10-b01-012",
    "grade": "10",
    "kind": "kaki",
-   "prompt": "{祖母|そぼ}は{毎朝|まいあさ}、{庭|にわ}のだいこんに「[[ゲンキ]]？」と{声|こえ}をかけてから{水|みず}をやる。",
-   "answer": "元気",
+   "prompt": "{祖母|そぼ}は{毎朝|まいあさ}、{庭|にわ}のだいこんに「{今日|きょう}も[[クウキ]]がおいしいね」と{声|こえ}をかけてから{水|みず}をやる。",
+   "answer": "空気",
    "choices": [
-    "元気",
-    "元汽",
-    "元記",
-    "原気"
+    "空気",
+    "空汽",
+    "空記",
+    "空帰"
    ],
-   "en": "Every morning, Grandma asks the radishes in the garden \"How are you?\" before watering them.",
-   "note": "「元気」は「げんき」。「気」は「キ」「ケ」と読む（天気・気配）。",
+   "en": "Every morning, Grandma tells the radishes in the garden, \"The air tastes lovely again today,\" before watering them.",
+   "note": "「空気」は「くうき」。「気」は「キ」「ケ」と読む（天気・気配）。「汽」「記」も「キ」と読むので気をつける。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -291,7 +291,7 @@
    "choices": [
     "たまいれ",
     "ぎょくいれ",
-    "だまいれ",
+    "たまにゅう",
     "おういれ"
    ],
    "en": "In the ball-toss event at sports day, only the crow was quietly dropping them in from the sky.",
@@ -306,16 +306,16 @@
    "id": "g10-b01-016",
    "grade": "10",
    "kind": "kaki",
-   "prompt": "[[キンギョ]]は{毎朝|まいあさ}、{水槽|すいそう}の{中|なか}で{同|おな}じ{方角|ほうがく}を{向|む}いて{体操|たいそう}をする。",
-   "answer": "金魚",
+   "prompt": "カエルは{水泳大会|すいえいたいかい}で[[キン]]メダルをとってから、{毎朝|まいあさ}それをみがいて{池|いけ}にとびこむ。",
+   "answer": "金",
    "choices": [
-    "金魚",
-    "全魚",
-    "金漁",
-    "近魚"
+    "金",
+    "全",
+    "余",
+    "合"
    ],
-   "en": "Every morning, the goldfish do their exercises in the tank, all facing the same direction.",
-   "note": "「金魚」は「きんぎょ」。「金」は「キン」「かね」と読む。「全」と形がにている。",
+   "en": "Ever since winning a gold medal at the swimming meet, the frog polishes it every morning before diving into the pond.",
+   "note": "「金メダル」の「金」は「キン」。「かね」とも読む（お金）。「全」と形がにている。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -330,9 +330,9 @@
    "answer": "そら",
    "choices": [
     "そら",
-    "くう",
     "そと",
-    "たか"
+    "うみ",
+    "そり"
    ],
    "en": "Every morning, my little brother reports the day's side dishes to the sky.",
    "note": "「空」は「そら」。「クウ」とも読む（空気）。",
@@ -430,8 +430,8 @@
    "answer": "入口",
    "choices": [
     "入口",
-    "人口",
-    "入日",
+    "入右",
+    "入中",
     "八口"
    ],
    "en": "At the aquarium entrance, an octopus checks everyone's tickets one by one.",
@@ -446,16 +446,16 @@
    "id": "g10-b01-023",
    "grade": "10",
    "kind": "yomi",
-   "prompt": "[[校長]]{先生|せんせい}は{朝礼|ちょうれい}の{話|はなし}を、{毎回|まいかい}カエルに{先|さき}に{聞|き}かせて{練習|れんしゅう}する。",
-   "answer": "こうちょう",
+   "prompt": "カラスは{毎日|まいにち}、[[下校]]の{時間|じかん}になると{門|もん}の{上|うえ}から{子|こ}どもたちに「さようなら」と{鳴|な}く。",
+   "answer": "げこう",
    "choices": [
-    "こうちょう",
-    "こちょう",
-    "こうなが",
-    "がっちょう"
+    "げこう",
+    "げっこう",
+    "したこう",
+    "げきょう"
    ],
-   "en": "Before every morning assembly, the principal rehearses the speech by delivering it to a frog first.",
-   "note": "「校長」は「こうちょう」。学校でいちばん上の先生。「校」は「コウ」と読む。",
+   "en": "Every day when school lets out, the crow caws \"goodbye\" to the children from atop the gate.",
+   "note": "「下校」は「げこう」。学校から家に帰ること。「校」は「コウ」と読む（学校・校長）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -530,9 +530,9 @@
    "answer": "こ",
    "choices": [
     "こ",
-    "ご",
-    "こう",
-    "ね"
+    "ね",
+    "き",
+    "こう"
    ],
    "en": "The young crows line up on the power line in order of height.",
    "note": "「子ども」の「子」は「こ」。「シ」とも読む（男子・女子）。",
@@ -566,16 +566,16 @@
    "id": "g10-b01-029",
    "grade": "10",
    "kind": "yomi",
-   "prompt": "{祖母|そぼ}は[[毛糸]]で、{金魚|きんぎょ}のための{小|ちい}さなマフラーを{編|あ}んでいる。",
-   "answer": "けいと",
+   "prompt": "{弟|おとうと}は[[糸]]{電話|でんわ}で、となりの{家|いえ}のねこと{毎晩|まいばん}ないしょ{話|ばなし}をしている。",
+   "answer": "いと",
    "choices": [
-    "けいと",
-    "もうし",
-    "けし",
-    "けいし"
+    "いと",
+    "いど",
+    "ひも",
+    "しと"
    ],
-   "en": "Grandma is knitting a tiny scarf out of yarn for the goldfish.",
-   "note": "「毛糸」は「けいと」。「糸」は「いと」「シ」と読む。",
+   "en": "Every night, my little brother trades secrets with the cat next door over a string telephone.",
+   "note": "「糸電話」の「糸」は「いと」。音読みは「シ」。（毛糸は「けいと」）",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -590,9 +590,9 @@
    "answer": "文字",
    "choices": [
     "文字",
-    "文子",
-    "文学",
-    "交字"
+    "文宇",
+    "交字",
+    "父字"
    ],
    "en": "Ao-Oni tries to read every cloud shape as a letter.",
    "note": "「文字」は「もじ」。「字」は「ジ」と読む（漢字・数字）。",
@@ -610,9 +610,9 @@
    "answer": "みみ",
    "choices": [
     "みみ",
-    "じ",
-    "め",
-    "はな"
+    "みず",
+    "はな",
+    "ひじ"
    ],
    "en": "Throughout the principal's long speech, the rabbit listens with its ears neatly folded.",
    "note": "「耳」は「みみ」。「ジ」とも読む（耳鼻科）。",
@@ -646,16 +646,16 @@
    "id": "g10-b01-033",
    "grade": "10",
    "kind": "kaki",
-   "prompt": "{金魚|きんぎょ}は{水槽|すいそう}ごと[[デンシャ]]に{乗|の}って、{海|うみ}を{見|み}に{行|い}った。",
-   "answer": "電車",
+   "prompt": "{金魚|きんぎょ}は{小|ちい}さな[[スイシャ]]を{見|み}ると、いつまでもいっしょに{回|まわ}ろうとする。",
+   "answer": "水車",
    "choices": [
-    "電車",
-    "雷車",
-    "電東",
-    "電単"
+    "水車",
+    "水東",
+    "氷車",
+    "水単"
    ],
-   "en": "The goldfish boarded the train, tank and all, and went to see the sea.",
-   "note": "「電車」は「でんしゃ」。「車」は「くるま」「シャ」と読む。「東」と形がにている。",
+   "en": "Whenever the goldfish spots a little waterwheel, it tries to spin right along with it for ages.",
+   "note": "「水車」は「すいしゃ」。水の力で回る車。「車」は「くるま」「シャ」と読む。「東」と形がにている。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -666,16 +666,16 @@
    "id": "g10-b01-034",
    "grade": "10",
    "kind": "yomi",
-   "prompt": "{祖父|そふ}は{毎年|まいとし}、{庭|にわ}のカエルに[[手紙]]を{出|だ}している。",
-   "answer": "てがみ",
+   "prompt": "{祖父|そふ}は{毎朝|まいあさ}、[[右手]]の{小|こ}ゆびでカエルとゆびきりをしてから{畑|はたけ}に{行|い}く。",
+   "answer": "みぎて",
    "choices": [
-    "てがみ",
-    "しゅし",
-    "てかみ",
-    "しゅがみ"
+    "みぎて",
+    "みぎしゅ",
+    "ゆうしゅ",
+    "うて"
    ],
-   "en": "Every year, Grandpa sends a letter to the frog in the garden.",
-   "note": "「手紙」は「てがみ」。「手」は「て」「シュ」と読む（手話）。",
+   "en": "Every morning, Grandpa makes a pinky promise with a frog using his right hand before heading out to the field.",
+   "note": "「右手」は「みぎて」。「手」は「て」「シュ」と読む（手話）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -732,7 +732,7 @@
     "女",
     "安",
     "好",
-    "如"
+    "文"
    ],
    "en": "Each morning, the girl gives the snowman a brand-new name.",
    "note": "「女」は「おんな」「ジョ」と読む（女子）。",
@@ -790,9 +790,9 @@
    "answer": "もり",
    "choices": [
     "もり",
-    "しん",
+    "もく",
     "はやし",
-    "きん"
+    "まり"
    ],
    "en": "Deep in the forest, Ao-Oni teaches arithmetic to the mushrooms.",
    "note": "「森」は「もり」。「シン」とも読む（森林）。「林（はやし）」より木が多い。",
@@ -806,16 +806,16 @@
    "id": "g10-b02-001",
    "grade": "10",
    "kind": "yomi",
-   "prompt": "カエルは{池|いけ}のほとりで、{毎晩|まいばん}[[人形]]に{子守歌|こもりうた}を{歌|うた}ってあげている。",
-   "answer": "にんぎょう",
+   "prompt": "カエルは{池|いけ}のほとりで、{毎晩|まいばん}[[村人]]たちに{子守歌|こもりうた}を{歌|うた}ってあげている。",
+   "answer": "むらびと",
    "choices": [
-    "にんぎょう",
-    "じんぎょう",
-    "ひとぎょう",
-    "にんけい"
+    "むらびと",
+    "そんじん",
+    "むらにん",
+    "そんびと"
    ],
-   "en": "Every night by the pond, the frog sings lullabies to a doll.",
-   "note": "「人形」は「にんぎょう」と読む。「人」は「ひと」「ジン」「ニン」とも読む（人間・名人）。",
+   "en": "Every night by the pond, the frog sings lullabies to the villagers.",
+   "note": "「村人」は「むらびと」と読む。村にすんでいる人のこと。「人」は「ひと」「ジン」「ニン」とも読む（人口・名人）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -870,9 +870,9 @@
    "answer": "う",
    "choices": [
     "う",
-    "い",
-    "は",
-    "なま"
+    "ふ",
+    "く",
+    "す"
    ],
    "en": "The goldfish bowed three times to the very first sky it had seen since being born.",
    "note": "「生まれる」は「うまれる」。「生」は「いきる」「はえる」「なま」「セイ」など、読み方が多い字。",
@@ -910,9 +910,9 @@
    "answer": "ゆうひ",
    "choices": [
     "ゆうひ",
-    "ゆうび",
+    "ゆうにち",
     "ゆうか",
-    "ゆうにち"
+    "ゆうめ"
    ],
    "en": "The crow faces the setting sun and reports on the day for exactly three minutes.",
    "note": "「夕日」は「ゆうひ」と読む。夕方にしずんでいく太陽のこと。（夕方・夕立）",
@@ -970,7 +970,7 @@
    "answer": "せん",
    "choices": [
     "せん",
-    "ぜん",
+    "けん",
     "さん",
     "てん"
    ],
@@ -1010,7 +1010,7 @@
    "answer": "さき",
    "choices": [
     "さき",
-    "せん",
+    "さけ",
     "まえ",
     "さく"
    ],
@@ -1030,8 +1030,8 @@
    "answer": "はやくち",
    "choices": [
     "はやくち",
+    "そうくち",
     "そうこう",
-    "はやぐち",
     "さっこう"
    ],
    "en": "Dad counts the goldfish in the pond while reciting tongue twisters.",
@@ -1071,7 +1071,7 @@
    "choices": [
     "足",
     "走",
-    "是",
+    "兄",
     "定"
    ],
    "en": "Goldfish have no feet, and yet every morning ours asks for socks.",
@@ -1090,9 +1090,9 @@
    "answer": "むら",
    "choices": [
     "むら",
-    "そん",
     "まち",
-    "もり"
+    "もり",
+    "むれ"
    ],
    "en": "Every night, Grandpa tucks in the biggest turnip in the village.",
    "note": "「村」は「むら」と読む。音読みは「ソン」（村長）。",
@@ -1106,16 +1106,16 @@
    "id": "g10-b02-016",
    "grade": "10",
    "kind": "yomi",
-   "prompt": "カエルは{雨|あめ}の{日|ひ}になると、[[大声]]で{天気予報|てんきよほう}のまねをする。",
-   "answer": "おおごえ",
+   "prompt": "カエルは{雨|あめ}の{日|ひ}になると、[[大木]]の{下|した}で{天気予報|てんきよほう}のまねをする。",
+   "answer": "たいぼく",
    "choices": [
-    "おおごえ",
-    "だいせい",
-    "だいごえ",
-    "おおこえ"
+    "たいぼく",
+    "だいぼく",
+    "たいもく",
+    "おおもく"
    ],
-   "en": "On rainy days, the frog does impressions of the weather forecast in a loud voice.",
-   "note": "「大声」は「おおごえ」と読む。「大」は「おおきい」「ダイ」「タイ」とも読む（大工・大会）。",
+   "en": "On rainy days, the frog does impressions of the weather forecast beneath a great old tree.",
+   "note": "「大木」は「たいぼく」と読む。大きな木のこと。「大」は「おおきい」「ダイ」「タイ」と読む（大会・大切）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -1132,7 +1132,7 @@
     "男",
     "町",
     "勇",
-    "甲"
+    "田"
    ],
    "en": "The boy next door plays rock-paper-scissors with a crow every day, and loses every time.",
    "note": "「男の子」の「男」は「おとこ」。音読みは「ダン」「ナン」（男子・長男）。",
@@ -1170,9 +1170,9 @@
    "answer": "なか",
    "choices": [
     "なか",
-    "ちゅう",
-    "じゅう",
-    "なが"
+    "なが",
+    "そと",
+    "うち"
    ],
    "en": "My little brother is showing his math homework to the goldfish in the pond.",
    "note": "「中」は「なか」と読む。音読みは「チュウ」「ジュウ」（中学・一日中）。",
@@ -1210,8 +1210,8 @@
    "answer": "まち",
    "choices": [
     "まち",
-    "ちょう",
     "むら",
+    "はま",
     "たち"
    ],
    "en": "Ao-Oni said \"good morning\" to every utility pole in town, one by one.",
@@ -1232,7 +1232,7 @@
     "天気",
     "天汽",
     "夫気",
-    "大気"
+    "天記"
    ],
    "en": "The finer the weather, the more likely the frog is to head out with an umbrella.",
    "note": "「天気」は「てんき」。「天」は空のこと（天体・天の川）。",
@@ -1251,8 +1251,8 @@
    "choices": [
     "田",
     "由",
-    "甲",
-    "申"
+    "申",
+    "日"
    ],
    "en": "Every morning, Grandpa reads the newspaper aloud to the scarecrow in the rice paddy.",
    "note": "「田んぼ」の「田」は「た」。音読みは「デン」（水田）。",
@@ -1270,9 +1270,9 @@
    "answer": "ど",
    "choices": [
     "ど",
-    "と",
-    "つち",
-    "ぞ"
+    "ご",
+    "ぞ",
+    "ろ"
    ],
    "en": "Every Saturday, my little brother takes a nap together with the pill bugs.",
    "note": "「土曜日」の「土」は「ど」。「土」は「つち」「ト」とも読む（土地）。",
@@ -1310,9 +1310,9 @@
    "answer": "ひ",
    "choices": [
     "ひ",
-    "にち",
-    "か",
-    "じつ"
+    "め",
+    "き",
+    "み"
    ],
    "en": "Grandma rises with the sun and bids the tomatoes good morning.",
    "note": "「日の出」の「日」は「ひ」。「日」は「ニチ」「か」とも読む（日曜日・三日）。",
@@ -1326,16 +1326,16 @@
    "id": "g10-b02-027",
    "grade": "10",
    "kind": "kaki",
-   "prompt": "{動物園|どうぶつえん}の[[イリグチ]]で、カエルが{切符|きっぷ}を{売|う}っていた。",
-   "answer": "入口",
+   "prompt": "カエルは[[ニュウガク]]{式|しき}の{日|ひ}、ランドセルのかわりにはすの{葉|は}をせおってきた。",
+   "answer": "入学",
    "choices": [
-    "入口",
-    "人口",
-    "八口",
-    "入古"
+    "入学",
+    "人学",
+    "八学",
+    "入字"
    ],
-   "en": "At the entrance to the zoo, a frog was selling tickets.",
-   "note": "「入口」は「いりぐち」。「入」は「はいる」「いれる」「ニュウ」とも読む（入学）。「人口」は「じんこう」。",
+   "en": "On the day of the school entrance ceremony, the frog showed up carrying a lotus leaf instead of a school backpack.",
+   "note": "「入学」は「にゅうがく」。学校に入ること。「入」は「はいる」「いれる」とも読む。「人」や「八」と形がにている。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -1390,9 +1390,9 @@
    "answer": "はち",
    "choices": [
     "はち",
-    "や",
-    "よう",
-    "はっ"
+    "はく",
+    "ろく",
+    "はし"
    ],
    "en": "Every morning at precisely eight o'clock, the goldfish gives a big yawn at the surface.",
    "note": "「八時」の「八」は「はち」。「八」は「やっつ」「よう（八日）」とも読む。",
@@ -1475,7 +1475,7 @@
     "体"
    ],
    "en": "The principal held a book upside down and spoke at the morning assembly for thirty minutes.",
-   "note": "「本」は「ホン」。「木」の下に横の線を足した形。（本屋・日本）",
+   "note": "「本」は「ホン」。「木」の下のほうに、短い横の線を足した形。（本屋・日本）",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -1530,9 +1530,9 @@
    "answer": "た",
    "choices": [
     "た",
-    "りつ",
-    "たて",
-    "りっ"
+    "か",
+    "ま",
+    "は"
    ],
    "en": "Grandpa has been practicing sleeping on his feet for three years now.",
    "note": "「立つ」は「たつ」と読む。音読みは「リツ」（起立）。",
@@ -1550,9 +1550,9 @@
    "answer": "ちから",
    "choices": [
     "ちから",
-    "りょく",
-    "りき",
-    "ちかり"
+    "ちかり",
+    "からだ",
+    "ちかい"
    ],
    "en": "My little brother ran with all his might, trying to overtake his own shadow.",
    "note": "「力いっぱい」の「力」は「ちから」。音読みは「リョク」「リキ」（体力・力作）。",
@@ -1590,9 +1590,9 @@
    "answer": "ろく",
    "choices": [
     "ろく",
-    "む",
-    "むい",
-    "りく"
+    "りく",
+    "ろう",
+    "らく"
    ],
    "en": "Every June, Grandma lends her umbrella to the snails.",
    "note": "「六月」の「六」は「ろく」。「六」は「むっつ」「むい（六日）」とも読む。",
@@ -1615,7 +1615,7 @@
     "ほくとう"
    ],
    "en": "The wooden sword Grandpa bought on a school trip now serves, with quiet dignity, as a back scratcher.",
-   "note": "「木刀」は木でつくった刀。「刀」は「かたな」とも読む（竹刀・日本刀）。",
+   "note": "「木刀」は木でつくった刀。「刀」は訓読みで「かたな」、音読みで「トウ」と読む（日本刀）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -1771,7 +1771,7 @@
    "choices": [
     "大切",
     "太切",
-    "大刀",
+    "大初",
     "犬切"
    ],
    "en": "My little brother has named a stone he picked up on the road and is raising it with great care.",
@@ -1791,8 +1791,8 @@
    "choices": [
     "こうし",
     "こうじ",
-    "こぎゅう",
-    "しぎゅう"
+    "ごうし",
+    "こおし"
    ],
    "en": "The calf on Grandpa's farm watches the morning news before Grandpa does.",
    "note": "「子牛」は牛の子ども。「牛」は「うし・ギュウ」と読む（牛乳）。",
@@ -1830,9 +1830,9 @@
    "answer": "けさ",
    "choices": [
     "けさ",
-    "いまあさ",
-    "こんあさ",
-    "けいさ"
+    "けいさ",
+    "きさ",
+    "けっさ"
    ],
    "en": "This morning, the frog from the garden was waiting by the front door for the newspaper.",
    "note": "「今朝」は、きょうの朝。2字まとめて「けさ」と読むとくべつな読み方。",
@@ -1855,7 +1855,7 @@
     "止ま"
    ],
    "en": "Grandpa's wall clock stops without fail whenever Grandpa sneezes.",
-   "note": "「止まる」は「まる」まで送る。「止める」「止む」も同じ字。",
+   "note": "「止まる」は「まる」まで送る。「止める」も同じ字で、「める」を送る。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -1870,9 +1870,9 @@
    "answer": "げんき",
    "choices": [
     "げんき",
-    "がんき",
-    "もとき",
-    "けんき"
+    "けんき",
+    "げんぎ",
+    "ぎんき"
    ],
    "en": "The cactus my little brother is raising seems to perk up slightly whenever it is spoken to.",
    "note": "「元気」は、体や心が生き生きしているようす。「元」は「もと・ガン」とも読む（元日）。",
@@ -1886,15 +1886,15 @@
    "id": "g9-b01-015",
    "grade": "9",
    "kind": "yomi",
-   "prompt": "{台風|たいふう}の{夜|よる}、{祖母|そぼ}は[[雨戸]]を{閉|し}めながら{演歌|えんか}を{熱唱|ねっしょう}していた。",
+   "prompt": "{台風|たいふう}の{夜|よる}、{祖母|そぼ}は[[雨戸]]を{閉|し}めながら、{大|おお}きな{声|こえ}で{歌|うた}を{歌|うた}っていた。",
    "answer": "あまど",
    "choices": [
     "あまど",
     "あめど",
-    "うこ",
-    "あまと"
+    "あまぞ",
+    "あまどう"
    ],
-   "en": "On the night of the typhoon, Grandma belted out ballads while closing the storm shutters.",
+   "en": "On the night of the typhoon, Grandma sang at the top of her voice while closing the storm shutters.",
    "note": "「雨戸」は、雨や風をふせぐために窓の外にたてる戸。「戸」は「と・コ」と読む（戸外）。",
    "wrong": null,
    "verified": false,
@@ -1955,7 +1955,7 @@
     "分けるる"
    ],
    "en": "My older brother is devising a way to divide a single doughnut among six family members and a frog.",
-   "note": "「分ける」は「ける」まで送る。音読みは「ブン・フン・ブ」（半分・十分）。",
+   "note": "「分ける」は「ける」まで送る。音読みは「ブン・フン・ブ」（半分・五分（ごふん）・五分五分（ごぶごぶ））。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2010,9 +2010,9 @@
    "answer": "ゆうがた",
    "choices": [
     "ゆうがた",
-    "ゆうほう",
-    "ゆうかた",
-    "ゆがた"
+    "ゆがた",
+    "ゆうがら",
+    "よいがた"
    ],
    "en": "Each evening, Ao-Oni turns to the utility pole and says, \"Thank you for your hard work today.\"",
    "note": "「夕方」は、日がしずむころ。「方」は「ホウ・かた」と読む（方角・読み方）。",
@@ -2050,9 +2050,9 @@
    "answer": "けいと",
    "choices": [
     "けいと",
-    "もうし",
     "けいし",
-    "けいど"
+    "けいど",
+    "きいと"
    ],
    "en": "Grandma is knitting a tiny scarf out of yarn for the goldfish.",
    "note": "「毛糸」は、羊などの毛をよった糸。「毛」は「モウ」とも読む（羊毛）。",
@@ -2091,7 +2091,7 @@
    "choices": [
     "きたかぜ",
     "きたかせ",
-    "ほっかぜ",
+    "きだかぜ",
     "きたふう"
    ],
    "en": "On days when the north wind blows, the principal's speech becomes slightly shorter.",
@@ -2151,8 +2151,8 @@
    "choices": [
     "ようじん",
     "ようしん",
-    "もちいじん",
-    "ようこころ"
+    "よじん",
+    "ようぎん"
    ],
    "en": "As a precaution, Grandpa heads out with three umbrellas even on perfectly clear days.",
    "note": "「用心」は、悪いことが起きないように気をつけること。「用」は「もちいる」とも読む。",
@@ -2172,7 +2172,7 @@
     "兄弟",
     "兄第",
     "元弟",
-    "兄台"
+    "見弟"
    ],
    "en": "The goldfish siblings fall out with each other only at feeding time.",
    "note": "「兄弟」は、兄と弟のこと。「兄」は「あに」とも読む。",
@@ -2206,7 +2206,7 @@
    "id": "g9-b01-031",
    "grade": "9",
    "kind": "doukun",
-   "prompt": "{弟|おとうと}は、{踏|ふ}み[[ダイ]]に{乗|の}って{金魚|きんぎょ}と{目|め}の{高|たか}さをそろえて{話|はな}している。",
+   "prompt": "{弟|おとうと}は{天文|てんもん}[[ダイ]]の{大|おお}きな{望遠鏡|ぼうえんきょう}で、{金魚|きんぎょ}の{水槽|すいそう}ばかり{見|み}ている。",
    "answer": "台",
    "choices": [
     "台",
@@ -2214,8 +2214,8 @@
     "代",
     "題"
    ],
-   "en": "Standing on a step stool, my little brother converses with the goldfish at eye level.",
-   "note": "「踏み台」は、高いところに手をとどかせるための台。「大」は「大小」、「代」は「時代」、「題」は「題名」に使う。",
+   "en": "At the observatory, my little brother uses the giant telescope to look at nothing but the goldfish tank.",
+   "note": "「天文台」は、星や月などを見て調べるところ。「大」は「大小」、「代」は「時代」、「題」は「題名」に使う。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2252,7 +2252,7 @@
     "半分",
     "半文",
     "羊分",
-    "平分"
+    "半公"
    ],
    "en": "My little brother cut the cake in half and gave the larger piece to the frog.",
    "note": "「半分」は、二つに分けた一つ。「半」は「ハン」と読む（半日）。",
@@ -2271,7 +2271,7 @@
    "choices": [
     "ふゆぞら",
     "ふゆそら",
-    "とうくう",
+    "ふよぞら",
     "ふゆから"
    ],
    "en": "Beneath the winter sky, Ao-Oni lent the snowman a scarf.",
@@ -2290,9 +2290,9 @@
    "answer": "がいこく",
    "choices": [
     "がいこく",
-    "そとこく",
     "がいごく",
-    "げこく"
+    "かいこく",
+    "がいきょく"
    ],
    "en": "The neighbor's goldfish swims more briskly when addressed in a foreign language.",
    "note": "「外国」は自分の国でないよその国。「外」は「そと・ほか」とも読む。",
@@ -2335,7 +2335,7 @@
     "合っって"
    ],
    "en": "For some reason, Dad's necktie perfectly matches the color of the goldfish every single day.",
-   "note": "「合う」は「う」を送る。「合って」の「っ」も送りがな。音読みは「ゴウ・ガッ」（試合・合同）。",
+   "note": "「合う」は「う」を送る。「合って」の「っ」も送りがな。音読みは「ゴウ・ガッ」（合同・合体）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2411,7 +2411,7 @@
    "choices": [
     "電池",
     "電地",
-    "雷池",
+    "雪池",
     "電他"
    ],
    "en": "My little brother put a fresh battery in his motionless toy frog and gave it a round of applause.",
@@ -2430,8 +2430,8 @@
    "answer": "しんまい",
    "choices": [
     "しんまい",
-    "しんべい",
-    "しんごめ",
+    "しんめい",
+    "じんまい",
     "あらまい"
    ],
    "en": "Whenever Grandpa cooks the new season's rice, he shows the first bite to the goldfish before eating it.",
@@ -2546,7 +2546,7 @@
    "id": "g9-b01-048",
    "grade": "9",
    "kind": "doukun",
-   "prompt": "{祖父|そふ}は[[セイ]]{洋|よう}{風|ふう}のおじぎを{覚|おぼ}えて、{毎朝|まいあさ}カラスにだけ{見|み}せている。",
+   "prompt": "{祖父|そふ}は{毎朝|まいあさ}、{北|ほく}[[セイ]]の{空|そら}に{向|む}かって、カラスにだけ{見|み}せるおじぎをする。",
    "answer": "西",
    "choices": [
     "西",
@@ -2554,8 +2554,8 @@
     "晴",
     "声"
    ],
-   "en": "Grandpa has learned a Western-style bow, and performs it each morning exclusively for the crows.",
-   "note": "「西洋」は、ヨーロッパやアメリカのこと。「星」は「星座」、「晴」は「晴天」、「声」は「音声」に使う。",
+   "en": "Each morning, Grandpa faces the northwestern sky and performs a bow meant for the crows alone.",
+   "note": "「北西」は、北と西のあいだの方角。「星」は「星座」、「晴」は「晴天」、「声」は「音声」に使う。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2566,16 +2566,16 @@
    "id": "g9-b01-049",
    "grade": "9",
    "kind": "doukun",
-   "prompt": "{青|あお}オニは、{近所|きんじょ}のコンビニまで{行|い}くのにも[[チ]]{図|ず}を{三枚|さんまい}{持|も}っていく。",
+   "prompt": "{青|あお}オニは[[ジ]]{面|めん}にしゃがんで、アリの{行列|ぎょうれつ}に{道|みち}をゆずっている。",
    "answer": "地",
    "choices": [
     "地",
-    "池",
-    "知",
-    "治"
+    "時",
+    "自",
+    "寺"
    ],
-   "en": "Ao-Oni brings three maps even for a trip to the convenience store around the corner.",
-   "note": "「地図」は、土地のようすを図にあらわしたもの。「池」は「電池」、「知」は「知人」、「治」は「政治」に使う。",
+   "en": "Crouching on the ground, Ao-Oni politely gives way to a procession of ants.",
+   "note": "「地面」は、土の表面。「地」は「チ・ジ」と読む（地図・地面）。「時」は「時間」、「自」は「自分」、「寺」は「寺院」に使う。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2652,10 +2652,10 @@
     "会",
     "回",
     "海",
-    "界"
+    "絵"
    ],
    "en": "Conversations between Grandma and the crow usually end up being about the weather.",
-   "note": "「会話」は、話をしあうこと。「回」は「回数」、「海」は「海岸」、「界」は「世界」に使う。",
+   "note": "「会話」は、話をしあうこと。「回」は「回数」、「海」は「海岸」、「絵」は「絵画（かいが）」に使う。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2765,17 +2765,17 @@
   {
    "id": "g9-b02-005",
    "grade": "9",
-   "kind": "doukun",
-   "prompt": "{弟|おとうと}は{夏休|なつやす}みの[[サク]]{文|ぶん}に、{自分|じぶん}の{影|かげ}と{話|はな}した{日|ひ}のことを{書|か}いた。",
-   "answer": "作",
+   "kind": "kaki",
+   "prompt": "{弟|おとうと}は{夏休|なつやす}みの[[サクブン]]に、{自分|じぶん}の{影|かげ}と{話|はな}した{日|ひ}のことを{書|か}いた。",
+   "answer": "作文",
    "choices": [
-    "作",
-    "昨",
-    "策",
-    "冊"
+    "作文",
+    "作父",
+    "昨文",
+    "作交"
    ],
    "en": "For his summer vacation essay, my little brother wrote about the day he had a chat with his own shadow.",
-   "note": "「作文」の「作」は、つくること（作品・工作）。「昨」は「昨日」、「冊」は本を数える字、「策」は「対策」。",
+   "note": "「作文」は、思ったことやできごとを文章に書くこと。「作」は「つくる・サク」と読む（工作）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2835,7 +2835,7 @@
     "京"
    ],
    "en": "During math class, the goldfish drew a triangle on the glass of its tank for everyone to see.",
-   "note": "「図形」の「形」は、かたちのこと（人形・形）。「計」は「計算」、「係」は「関係」の「ケイ」。",
+   "note": "「図形」の「形」は、かたちのこと（円形・人形）。「計」は「計算」、「係」は「関係」、「京」は「京浜（けいひん）」の「ケイ」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2850,9 +2850,9 @@
    "answer": "会社",
    "choices": [
     "会社",
-    "会杜",
     "回社",
-    "絵社"
+    "絵社",
+    "会礼"
    ],
    "en": "At Dad's company, there is a frog whose job is to lead the morning calisthenics.",
    "note": "「会社」の「社」は、人の集まりや、やしろのこと（社会・神社）。",
@@ -2946,16 +2946,16 @@
    "id": "g9-b02-014",
    "grade": "9",
    "kind": "kaki",
-   "prompt": "カラスは{母|はは}にたのまれて、パン{屋|や}へ[[コムギコ]]を{買|か}いに{行|い}った。",
-   "answer": "小麦粉",
+   "prompt": "カラスは{母|はは}にたのまれて、パン{屋|や}さんに[[コムギ]]を{一|ひと}ふくろ{分|わ}けてもらいに{行|い}った。",
+   "answer": "小麦",
    "choices": [
-    "小麦粉",
-    "小表粉",
-    "少麦粉",
-    "小麦紛"
+    "小麦",
+    "少麦",
+    "小表",
+    "少表"
    ],
-   "en": "At Mother's request, the crow went to the bakery to buy some wheat flour.",
-   "note": "「小麦」はパンやうどんの材料になる麦。「麦」は「むぎ・バク」と読む（麦茶・麦芽）。",
+   "en": "At Mother's request, the crow went to the bakery to ask if they could spare a bag of wheat.",
+   "note": "「小麦」は、パンやうどんの材料になる麦。「麦」は「むぎ」と読む（麦茶）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -2991,8 +2991,8 @@
    "choices": [
     "地図",
     "池図",
-    "地凶",
-    "他図"
+    "他図",
+    "知図"
    ],
    "en": "Holding the map upside down the entire time, Ao-Oni walked for three days and still arrived home safely.",
    "note": "「地図」の「図」は、絵やかたちでしめしたもの（図工・図書）。",
@@ -3026,7 +3026,7 @@
    "id": "g9-b02-018",
    "grade": "9",
    "kind": "doukun",
-   "prompt": "カエルは{雨|あめ}の{日|ひ}にだけ、{校庭|こうてい}で[[タイ]]{育|いく}の{授業|じゅぎょう}を{受|う}ける。",
+   "prompt": "カエルは{雨|あめ}の{日|ひ}にだけ、{校庭|こうてい}で[[タイ]]{力|りょく}づくりのマラソンをする。",
    "answer": "体",
    "choices": [
     "体",
@@ -3034,8 +3034,8 @@
     "台",
     "待"
    ],
-   "en": "The frog attends P.E. class in the schoolyard only on rainy days.",
-   "note": "「体育」の「体」は、からだのこと（体力・体重）。「太」は「太い」、「台」は「台所」、「待」は「待つ」。",
+   "en": "The frog runs laps in the schoolyard to build up stamina, but only on rainy days.",
+   "note": "「体力」の「体」は、からだのこと（体育・体重）。「太」は「太い」、「台」は「台所」、「待」は「待つ」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -3050,8 +3050,8 @@
    "answer": "らいねん",
    "choices": [
     "らいねん",
-    "くるねん",
-    "きねん",
+    "らいとし",
+    "ないねん",
     "れいねん"
    ],
    "en": "Ao-Oni is determined that next year, at last, Ao-Oni will skip along the tops of the clouds.",
@@ -3070,9 +3070,9 @@
    "answer": "何",
    "choices": [
     "何",
-    "河",
-    "可",
-    "伺"
+    "休",
+    "体",
+    "河"
    ],
    "en": "Down in the water, the goldfish keeps counting something.",
    "note": "「何」は、わからないものをさすことば。「なに・なん」と読む（何人（なんにん））。",
@@ -3190,9 +3190,9 @@
    "answer": "こんや",
    "choices": [
     "こんや",
-    "いまよ",
-    "こんよ",
-    "きんや"
+    "ごんや",
+    "きんや",
+    "こうや"
    ],
    "en": "Tonight, Grandma will gather the frogs in the garden and conduct their choir.",
    "note": "「今夜」は今日の夜。「夜」は「よる・よ・ヤ」と読む（夜中・夜空）。",
@@ -3330,9 +3330,9 @@
    "answer": "外国",
    "choices": [
     "外国",
-    "外困",
+    "外図",
     "外固",
-    "外図"
+    "夕国"
    ],
    "en": "Grandpa talks in his sleep in a foreign language, but remembers nothing once he wakes up.",
    "note": "「外国」はよその国。「国」は「くに・コク」と読む（国語・国王）。",
@@ -3350,7 +3350,7 @@
    "answer": "じょうきょう",
    "choices": [
     "じょうきょう",
-    "じょうけい",
+    "じょうきょ",
     "うえきょう",
     "しょうきょう"
    ],
@@ -3392,10 +3392,10 @@
     "点",
     "店",
     "天",
-    "展"
+    "転"
    ],
    "en": "My big brother drew every one of his answers as pictures, yet the teacher gave him a perfect score.",
-   "note": "「百点」の「点」は、点数のこと（点数・点線）。「店」は「みせ」、「天」は「天気」、「展」は「展覧会」。",
+   "note": "「百点」の「点」は、点数のこと（点数・点線）。「店」は「みせ」、「天」は「天気」、「転」は「回転」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -3430,9 +3430,9 @@
    "answer": "ちゃいろ",
    "choices": [
     "ちゃいろ",
-    "さいろ",
     "ちゃしょく",
-    "だいろ"
+    "じゃいろ",
+    "ちゃいる"
    ],
    "en": "Grandma's brown dog pretends to read the newspaper every morning.",
    "note": "「茶色」は、こげたような黒みのある赤黄色。「茶」は「チャ・サ」と読む（お茶・茶道（さどう））。",
@@ -3446,16 +3446,16 @@
    "id": "g9-b02-039",
    "grade": "9",
    "kind": "kaki",
-   "prompt": "{夏|なつ}になると、{金魚|きんぎょ}は「たまには{広|ひろ}いところへ」と[[カイスイヨク]]に{出|で}かける。",
-   "answer": "海水浴",
+   "prompt": "{夏|なつ}になると、{金魚|きんぎょ}は「たまには{広|ひろ}いところへ」と[[カイガイ]]{旅行|りょこう}に{出|で}かける。",
+   "answer": "海外",
    "choices": [
-    "海水浴",
-    "毎水浴",
-    "海氷浴",
-    "海水谷"
+    "海外",
+    "毎外",
+    "海夕",
+    "梅外"
    ],
-   "en": "When summer comes, the goldfish says, \"Somewhere roomy, for a change,\" and heads off for a swim in the sea.",
-   "note": "「海水浴」は海で泳いだり遊んだりすること。「海」は「うみ・カイ」と読む（海岸）。",
+   "en": "When summer comes, the goldfish says, \"Somewhere roomy, for a change,\" and heads off on a trip abroad.",
+   "note": "「海外」は、海の向こうの外国。「海」は「うみ・カイ」と読む（海水）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -3470,7 +3470,7 @@
    "answer": "南国",
    "choices": [
     "南国",
-    "南困",
+    "南図",
     "商国",
     "南固"
    ],
@@ -3565,17 +3565,17 @@
   {
    "id": "g9-b02-045",
    "grade": "9",
-   "kind": "doukun",
-   "prompt": "{放課後|ほうかご}の{教|きょう}[[シツ]]では、{机|つくえ}たちがこっそり{席|せき}がえをしている。",
-   "answer": "室",
+   "kind": "kaki",
+   "prompt": "{放課後|ほうかご}の[[キョウシツ]]では、{机|つくえ}たちがこっそり{席|せき}がえをしている。",
+   "answer": "教室",
    "choices": [
-    "室",
-    "質",
-    "失",
-    "湿"
+    "教室",
+    "教空",
+    "数室",
+    "救室"
    ],
    "en": "In the classroom after school, the desks quietly swap seats among themselves.",
-   "note": "「教室」の「室」は、へやのこと（室内・図書室）。「質」は「質問」、「失」は「失う」、「湿」は「湿気」。",
+   "note": "「教室」は、勉強をするへや。「室」は「シツ」と読む（室内・図書室）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -3592,10 +3592,10 @@
     "計",
     "形",
     "係",
-    "経"
+    "京"
    ],
    "en": "Using its tail fin, the goldfish finishes arithmetic drills faster than my big brother.",
-   "note": "「計算」の「計」は、数をかぞえること（時計・合計）。「形」は「図形」、「係」は「関係」、「経」は「経験」。",
+   "note": "「計算」の「計」は、数をかぞえること（時計・合計）。「形」は「図形」、「係」は「関係」、「京」は「京浜（けいひん）」の「ケイ」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -3690,9 +3690,9 @@
    "answer": "ふうせん",
    "choices": [
     "ふうせん",
-    "かぜふね",
-    "ふせん",
-    "ほうせん"
+    "ふうぜん",
+    "ほうせん",
+    "ふうしん"
    ],
    "en": "Ao-Oni wrote Ao-Oni's own name on a balloon and takes it out for a walk every day.",
    "note": "「風船」は、ゴムや紙のふくろに空気などを入れてふくらませたもの。「風」は「かぜ・フウ」と読む。",
@@ -3705,17 +3705,17 @@
   {
    "id": "g9-b02-052",
    "grade": "9",
-   "kind": "doukun",
-   "prompt": "{兄|あに}の{自転車|じてんしゃ}は、{後|うし}ろに{進|すす}むことはできるが、[[ゼン]]{進|しん}はまだできない。",
-   "answer": "前",
+   "kind": "kaki",
+   "prompt": "{兄|あに}の{自転車|じてんしゃ}は、[[ゴゼン]]{中|ちゅう}だけ{後|うし}ろ{向|む}きにしか{進|すす}まない。",
+   "answer": "午前",
    "choices": [
-    "前",
-    "全",
-    "善",
-    "然"
+    "午前",
+    "牛前",
+    "午全",
+    "牛全"
    ],
-   "en": "My big brother's bicycle can go backward, but it cannot yet move forward.",
-   "note": "「前進」は前へ進むこと。「前」は「まえ・ゼン」と読む（午前）。「全」は「全部」、「善」は「親善」、「然」は「自然」。",
+   "en": "In the morning, my big brother's bicycle will go nowhere but backward.",
+   "note": "「午前」は、夜中の十二時から昼の十二時まで。「前」は「まえ・ゼン」と読む（前進）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -3752,7 +3752,7 @@
     "日記",
     "日紀",
     "日起",
-    "日己"
+    "目記"
    ],
    "en": "Every entry in Grandpa's diary reads, \"Beat the raccoon dog at sumo again today.\"",
    "note": "「日記」は毎日のできごとを書きとめたもの。「記」は「キ」と読み、「記す（しるす）」とも読む。",
@@ -3830,9 +3830,9 @@
    "answer": "手紙",
    "choices": [
     "手紙",
-    "手神",
-    "手髪",
-    "手氏"
+    "手細",
+    "手市",
+    "手止"
    ],
    "en": "A letter arrived from the crow. Inside was a single black feather, and nothing else.",
    "note": "「手紙」は、用事や気持ちを書いて送る文。「紙」は「かみ」、音読みは「シ」（画用紙）。",
@@ -3854,7 +3854,7 @@
     "弱中",
     "強虫"
    ],
-   "en": "Ao-Oni insists on being a scaredy-cat, yet lives all alone in a haunted house.",
+   "en": "Ao-Oni claims to be a scaredy-cat, yet lives all alone in a haunted house.",
    "note": "「弱虫」は、こわがりで意気地のない人。「弱」は「よわい」、音読みは「ジャク」（強弱）。",
    "wrong": null,
    "verified": false,
@@ -3870,7 +3870,7 @@
    "answer": "なつ",
    "choices": [
     "なつ",
-    "か",
+    "あつ",
     "あき",
     "ふゆ"
    ],
@@ -3890,7 +3890,7 @@
    "answer": "はら",
    "choices": [
     "はら",
-    "げん",
+    "はな",
     "のら",
     "はま"
    ],
@@ -3930,7 +3930,7 @@
    "answer": "図書室",
    "choices": [
     "図書室",
-    "図書質",
+    "図所室",
     "図暑室",
     "頭書室"
    ],
@@ -4006,16 +4006,16 @@
    "id": "g9-b03-013",
    "grade": "9",
    "kind": "kaki",
-   "prompt": "{校長先生|こうちょうせんせい}は[[コクバン]]に{大|おお}きく「{本日|ほんじつ}はおひるね」とだけ{書|か}いた。",
-   "answer": "黒板",
+   "prompt": "{校長先生|こうちょうせんせい}は、[[シロクロ]]のしまもようのくつ{下|した}しかはかない。",
+   "answer": "白黒",
    "choices": [
-    "黒板",
-    "黒版",
-    "黒反",
-    "里板"
+    "白黒",
+    "百黒",
+    "白里",
+    "自黒"
    ],
-   "en": "On the blackboard, the principal wrote in large letters only: \"Today: naptime.\"",
-   "note": "「黒板」は、チョークで字を書く黒い板。「黒」は「くろ」とも読む（黒い）。",
+   "en": "The principal wears nothing but black-and-white striped socks.",
+   "note": "「白黒」は、白と黒。「黒」は「くろ」、音読みは「コク」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -4050,7 +4050,7 @@
    "answer": "ゆき",
    "choices": [
     "ゆき",
-    "せつ",
+    "ゆみ",
     "ゆう",
     "しも"
    ],
@@ -4070,7 +4070,7 @@
    "answer": "金魚",
    "choices": [
     "金魚",
-    "金漁",
+    "今魚",
     "全魚",
     "金角"
    ],
@@ -4170,8 +4170,8 @@
    "answer": "くも",
    "choices": [
     "くも",
-    "うん",
-    "ぐも",
+    "くま",
+    "くち",
     "きり"
    ],
    "en": "Ao-Oni can predict tomorrow's school lunch menu just by looking at the shapes of the clouds.",
@@ -4186,16 +4186,16 @@
    "id": "g9-b03-022",
    "grade": "9",
    "kind": "kaki",
-   "prompt": "カエルは{晴|は}れた{日|ひ}には{一歩|いっぽ}も{外|そと}に{出|で}ず、{大雨|おおあめ}の{日|ひ}にだけ[[カイモノ]]に{出|で}かける。",
-   "answer": "買い物",
+   "prompt": "カエルは{晴|は}れた{日|ひ}には{寄|よ}り{道|みち}をしないが、{大雨|おおあめ}の{日|ひ}にだけ{帰|かえ}り{道|みち}で[[カイグイ]]をする。",
+   "answer": "買い食い",
    "choices": [
-    "買い物",
-    "売い物",
-    "貝い物",
-    "買い者"
+    "買い食い",
+    "売い食い",
+    "貝い食い",
+    "見い食い"
    ],
-   "en": "The frog never steps outside on sunny days and goes shopping only when it pours.",
-   "note": "「買い物」は、品物を買うこと。「買」は「かう」、音読みは「バイ」（売買）。",
+   "en": "On sunny days the frog heads straight home, but on pouring rainy days it buys snacks to eat on the way.",
+   "note": "「買い食い」は、おかしなどを買って、その場や帰り道で食べること。「買」は「かう」、音読みは「バイ」（売買）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -4271,8 +4271,8 @@
    "choices": [
     "絵日記",
     "会日記",
-    "絵日紀",
-    "給日記"
+    "絵目記",
+    "組日記"
    ],
    "en": "Every page of my little brother's picture diary shows a different frog's face, but the text always says just \"It was fun.\"",
    "note": "「絵日記」は、絵と文で書く日記。「絵」は音読みで「エ」「カイ」（絵画）。",
@@ -4391,7 +4391,7 @@
    "choices": [
     "電話",
     "電語",
-    "雷話",
+    "雪話",
     "電活"
    ],
    "en": "The phone rang in the middle of the night; when I answered, the frog in the garden said only \"Ribbit\" and hung up.",
@@ -4452,7 +4452,7 @@
     "新聞",
     "新間",
     "親聞",
-    "新関"
+    "新門"
    ],
    "en": "Grandpa pretends to read the newspaper, but in truth he holds a silent conversation with the crow every morning, using only his eyes.",
    "note": "「新聞」は、ニュースをのせて毎日くばられる紙。「聞」は「きく」とも読む（話を聞く）。",
@@ -4526,16 +4526,16 @@
    "id": "g9-b03-039",
    "grade": "9",
    "kind": "yomi",
-   "prompt": "{写真|しゃしん}をとるとき、カエルはいつもとびきりの[[笑顔]]を{見|み}せるが、{目|め}は{笑|わら}っていない。",
-   "answer": "えがお",
+   "prompt": "{青|あお}オニは{毎朝|まいあさ}{鏡|かがみ}を{見|み}て、[[顔色]]がちゃんと{青|あお}いことをたしかめてから{学校|がっこう}へ{行|い}く。",
+   "answer": "かおいろ",
    "choices": [
-    "えがお",
-    "しょうがん",
-    "えかお",
-    "わらかお"
+    "かおいろ",
+    "かおしょく",
+    "がおいろ",
+    "かおいる"
    ],
-   "en": "Whenever a photo is taken, the frog flashes its brightest smile, though its eyes are not smiling.",
-   "note": "「笑顔」は、にこにこした顔。「顔」は「かお」、音読みは「ガン」（洗顔）。",
+   "en": "Every morning, Ao-Oni checks the mirror to make sure that the complexion is properly blue before setting off for school.",
+   "note": "「顔色」は、顔の色。体のちょうしや気持ちが顔にあらわれたようす。「顔」は「かお」、音読みは「ガン」（洗顔）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -4592,7 +4592,7 @@
     "黄",
     "木",
     "記",
-    "期"
+    "汽"
    ],
    "en": "Every time the traffic light turns yellow, Grandma stops and gives it a single bow.",
    "note": "「黄色」はレモンのような色。「黄」は音読みで「コウ」「オウ」（黄金）。",
@@ -4632,7 +4632,7 @@
     "道",
     "同",
     "動",
-    "堂"
+    "童"
    ],
    "en": "On rainy days, Ao-Oni walks along counting the puddles in the road, one by one.",
    "note": "「道路」は、人や車が通る道。「道」は「みち」とも読む。",
@@ -4652,7 +4652,7 @@
     "電",
     "田",
     "伝",
-    "殿"
+    "雲"
    ],
    "en": "Whenever Grandpa rides the train, he stands at the very front and imitates the driver.",
    "note": "「電車」は電気で走る乗り物。「田（た）」も「デン」と読む（水田）。",
@@ -4672,7 +4672,7 @@
     "園",
     "円",
     "遠",
-    "演"
+    "国"
    ],
    "en": "Every morning, the penguins at the zoo line up in single file at the entrance to await the visitors.",
    "note": "「動物園」は、いろいろな動物を見せるところ。「円」「遠（とおい）」も「エン」と読む。",
@@ -4752,7 +4752,7 @@
     "理",
     "里",
     "利",
-    "裏"
+    "野"
    ],
    "en": "During science class, Ao-Oni wrote only \"Blue again today\" in the morning-glory observation diary.",
    "note": "「理科」は、自然や生き物などを調べる教科。「里（さと）」も「リ」と読む。",
@@ -4926,16 +4926,16 @@
    "id": "g8-b01-007",
    "grade": "8",
    "kind": "yomi",
-   "prompt": "{青|あお}オニのツノは、{寒|さむ}い{日|ひ}にほんの{少|すこ}しだけ{色|いろ}が[[変化]]する。",
-   "answer": "へんか",
+   "prompt": "{青|あお}オニは{川原|かわら}で{見|み}つけた[[化石]]に、{毎朝|まいあさ}「おはよう」と{声|こえ}をかけている。",
+   "answer": "かせき",
    "choices": [
-    "へんか",
-    "へんが",
-    "へんこ",
-    "べんか"
+    "かせき",
+    "けせき",
+    "かいし",
+    "ばけいし"
    ],
-   "en": "On cold days, the color of Ao-Oni's horns changes, ever so slightly.",
-   "note": "「変化」は、ようすや形がかわること。「化」は「カ」「ケ」と読む（化学・お化け）。",
+   "en": "Every morning, Ao-Oni says \"Good morning\" to the fossil found on the riverbank.",
+   "note": "「化石」は、大昔の生き物のからだやあとが、石のようになって残ったもの。「化」は音読みで「カ」（化学）、訓読みで「ばける」（お化け）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -4986,16 +4986,16 @@
    "id": "g8-b01-010",
    "grade": "8",
    "kind": "yomi",
-   "prompt": "{祖母|そぼ}は{毎朝|まいあさ}、[[階段]]を{一段|いちだん}のぼるごとに「おはよう」と{言|い}う。",
-   "answer": "かいだん",
+   "prompt": "{祖母|そぼ}は{毎朝|まいあさ}、[[一階]]の{台所|だいどころ}で、{冷蔵庫|れいぞうこ}に「おはよう」と{言|い}う。",
+   "answer": "いっかい",
    "choices": [
-    "かいだん",
-    "かいたん",
-    "けいだん",
-    "かいどう"
+    "いっかい",
+    "いちかい",
+    "いっがい",
+    "ひとかい"
    ],
-   "en": "Every morning, Grandma says \"good morning\" to each step as she climbs the stairs.",
-   "note": "「階段」は、上り下りするための段。「階」の読みは「カイ」（二階・階下）。",
+   "en": "Every morning, in the first-floor kitchen, Grandma says \"good morning\" to the refrigerator.",
+   "note": "「一階」は、建物のいちばん下の階。「階」の読みは「カイ」（二階）。「一階」は「いっかい」と読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -5026,16 +5026,16 @@
    "id": "g8-b01-012",
    "grade": "8",
    "kind": "yomi",
-   "prompt": "{弟|おとうと}は{砂場|すなば}に、アリのための[[宮殿]]を{三日|みっか}かけて{作|つく}った。",
-   "answer": "きゅうでん",
+   "prompt": "{弟|おとうと}は{砂場|すなば}に、アリのための[[王宮]]を{三日|みっか}かけて{作|つく}った。",
+   "answer": "おうきゅう",
    "choices": [
-    "きゅうでん",
-    "ぐうでん",
-    "みやでん",
-    "きょうでん"
+    "おうきゅう",
+    "おうぐう",
+    "おうみや",
+    "おおきゅう"
    ],
    "en": "My little brother spent three days building a palace for the ants in the sandbox.",
-   "note": "「宮殿」は、王様などが住む大きくりっぱな建物。「宮」は「キュウ」「みや」と読む。",
+   "note": "「王宮」は、王様が住むりっぱな建物。「宮」は音読みで「キュウ」「グウ」、訓読みで「みや」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -5111,8 +5111,8 @@
    "choices": [
     "水泳",
     "水永",
-    "水詠",
-    "水栄"
+    "水氷",
+    "水英"
    ],
    "en": "The frog works as an instructor at the neighborhood swimming school.",
    "note": "「水泳」は、水の中をおよぐこと。「泳」は訓読みで「およぐ」。",
@@ -5130,9 +5130,9 @@
    "answer": "横",
    "choices": [
     "横",
-    "構",
     "黄",
-    "模"
+    "根",
+    "植"
    ],
    "en": "Whenever a photo is taken, Grandpa shows only his profile.",
    "note": "「横顔」は、横から見た顔。「横」の音読みは「オウ」（横断歩道）。",
@@ -5191,8 +5191,8 @@
    "choices": [
     "客",
     "各",
-    "容",
-    "格"
+    "室",
+    "宮"
    ],
    "en": "The very first customer at Ao-Oni's bakery was a crow holding an umbrella.",
    "note": "「客」は、店に来て物を買う人や、たずねて来た人。「キャク」と読む（客席・お客さん）。",
@@ -5210,7 +5210,7 @@
    "answer": "地球",
    "choices": [
     "地球",
-    "地救",
+    "地急",
     "地求",
     "池球"
    ],
@@ -5230,7 +5230,7 @@
    "answer": "鉄橋",
    "choices": [
     "鉄橋",
-    "鉄矯",
+    "鉄京",
     "鉄教",
     "鉄強"
    ],
@@ -5312,9 +5312,9 @@
     "君",
     "群",
     "郡",
-    "若"
+    "右"
    ],
-   "en": "In front of the mirror, Ao-Oni offered a compliment: \"You've got fine horns again today.\"",
+   "en": "In front of the mirror, Ao-Oni paid a compliment to the reflection: \"You've got fine horns again today.\"",
    "note": "「君」は、同じくらいの相手や年下の人をよぶことば。音読みは「クン」。",
    "wrong": null,
    "verified": false,
@@ -5351,7 +5351,7 @@
    "choices": [
     "全員",
     "全印",
-    "全因",
+    "全引",
     "然員"
    ],
    "en": "At the morning assembly, everyone, for some reason, was making horns on their heads with both hands.",
@@ -5574,7 +5574,7 @@
     "士",
     "大"
    ],
-   "en": "At last year's sports day, Ao-Oni ended up snagging every ball from the ball-toss game on Ao-Oni's own horns.",
+   "en": "At last year's sports day, every single ball from the ball toss ended up snagged on Ao-Oni's horns.",
    "note": "「去」の部首は「厶（む）」。「去年」は、今年の前の年。",
    "wrong": null,
    "verified": false,
@@ -5731,7 +5731,7 @@
    "choices": [
     "軽",
     "細",
-    "浅",
+    "短",
     "弱"
    ],
    "en": "Compared with my older brother's heavy school backpack, my little brother's is light. It holds a single rice ball.",
@@ -5910,7 +5910,7 @@
    "answer": "空港",
    "choices": [
     "空港",
-    "空航",
+    "空湖",
     "空校",
     "空工"
    ],
@@ -5926,16 +5926,16 @@
    "id": "g8-b02-007",
    "grade": "8",
    "kind": "yomi",
-   "prompt": "カエルの{親子|おやこ}は{横断歩道|おうだんほどう}で、[[信号]]が{青|あお}になってから{一礼|いちれい}して{渡|わた}る。",
-   "answer": "しんごう",
+   "prompt": "カエルは{背中|せなか}に[[番号]]を{書|か}いてもらい、{池|いけ}のマラソン{大会|たいかい}に{出|で}た。",
+   "answer": "ばんごう",
    "choices": [
-    "しんごう",
-    "しんこう",
-    "ちんごう",
-    "しんごお"
+    "ばんごう",
+    "ばんこう",
+    "はんごう",
+    "ばごう"
    ],
-   "en": "At the crosswalk, the frog family waits for the signal to turn green, bows once, and then crosses.",
-   "note": "「信号」は、色や光などで「進め」「止まれ」を知らせるもの。「号」の音読みは「ゴウ」（番号・記号）。",
+   "en": "With a number written on its back, the frog entered the pond marathon.",
+   "note": "「番号」は、順番などをあらわす数。「号」の音読みは「ゴウ」（記号・信号）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -6012,7 +6012,7 @@
     "仕事",
     "使事",
     "仕言",
-    "士事"
+    "化事"
    ],
    "en": "My little brother is convinced that Dad's job is reading picture books aloud to the goldfish at night.",
    "note": "「仕事」は、はたらいてすること。「仕」は「つかえる」の意味（仕える）。",
@@ -6026,16 +6026,16 @@
    "id": "g8-b02-012",
    "grade": "8",
    "kind": "yomi",
-   "prompt": "{兄|あに}は{坂道|さかみち}を{転|ころ}がっていくおにぎりを、[[必死]]で{追|お}いかけて{隣町|となりまち}まで{行|い}った。",
-   "answer": "ひっし",
+   "prompt": "かくれんぼで{弟|おとうと}は、{鬼|おに}から{見|み}えない[[死角]]を{見|み}つけたが、だれにも{見|み}つけてもらえないまま{夕方|ゆうがた}になった。",
+   "answer": "しかく",
    "choices": [
-    "ひっし",
-    "ひつし",
-    "ひし",
-    "ひっじ"
+    "しかく",
+    "しがく",
+    "じかく",
+    "しっかく"
    ],
-   "en": "My big brother chased a rice ball rolling down the hill with all his might, all the way to the next town.",
-   "note": "「必死」は、ありったけの力を出してがんばるようす。",
+   "en": "Playing hide-and-seek, my little brother found a blind spot the seeker could not see, and stayed undiscovered until evening.",
+   "note": "「死角」は、ある場所からはかくれて見えないところ。「死」の音読みは「シ」、訓読みは「しぬ」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -6130,9 +6130,9 @@
    "answer": "詩人",
    "choices": [
     "詩人",
-    "誌人",
-    "時人",
-    "試人"
+    "持人",
+    "記人",
+    "話人"
    ],
    "en": "Because the goldfish keeps opening and closing its mouth, my little brother believes it is a poet.",
    "note": "「詩人」は詩をつくる人。「詩」は、ことばのひびきや思いを短くあらわした文。",
@@ -6186,16 +6186,16 @@
    "id": "g8-b02-020",
    "grade": "8",
    "kind": "yomi",
-   "prompt": "{遠足|えんそく}の{日|ひ}、{弟|おとうと}はおやつではなく{自分|じぶん}の{枕|まくら}を[[持参]]した。",
-   "answer": "じさん",
+   "prompt": "{弟|おとうと}は{遠足|えんそく}の{前|まえ}の{晩|ばん}、うれしい[[気持ち]]をおさえるために、{枕|まくら}に{一時間|いちじかん}{話|はな}しかけた。",
+   "answer": "きもち",
    "choices": [
-    "じさん",
-    "じざん",
-    "もちさん",
-    "ちさん"
+    "きもち",
+    "きもつ",
+    "けもち",
+    "きじ"
    ],
-   "en": "On the day of the school outing, my little brother brought along not snacks but his own pillow.",
-   "note": "「持参」は、品物を持って行くこと。「持」は「もつ」とも読む。",
+   "en": "The night before the school outing, my little brother spent an hour talking to his pillow to keep his excitement in check.",
+   "note": "「気持ち」は、心に思うこと・感じること。「持」は「もつ」と読み、音読みは「ジ」（所持・持参）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -6211,8 +6211,8 @@
    "choices": [
     "式",
     "色",
-    "識",
-    "織"
+    "四",
+    "始"
    ],
    "en": "At the entrance ceremony, the one far more nervous than any new student was the principal.",
    "note": "「入学式」は、入学をいわう会。「式」は、決まったやり方でおこなう行事（卒業式・結婚式）。",
@@ -6306,16 +6306,16 @@
    "id": "g8-b02-026",
    "grade": "8",
    "kind": "kaki",
-   "prompt": "{青|あお}オニが[[ルス]]の{間|あいだ}、{家|いえ}の{番|ばん}をしていたのは{庭|にわ}のカエルだった。",
-   "answer": "留守",
+   "prompt": "{青|あお}オニが[[コモリウタ]]を{歌|うた}うと、{庭|にわ}のカエルのほうが{先|さき}にねむってしまう。",
+   "answer": "子守歌",
    "choices": [
-    "留守",
-    "留主",
-    "留首",
-    "流守"
+    "子守歌",
+    "子主歌",
+    "子取歌",
+    "小守歌"
    ],
-   "en": "While Ao-Oni was away, it was the frog from the garden that kept watch over the house.",
-   "note": "「留守」は、家をあけて出かけていること。「守」は「まもる」とも読む。",
+   "en": "Whenever Ao-Oni sings a lullaby, it is the frog in the garden that falls asleep first.",
+   "note": "「子守歌」は、子どもをねかしつけるときに歌う歌。「守」は「まもる・もり」と読み、音読みは「シュ・ス」（守備・留守）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -6355,7 +6355,7 @@
     "一"
    ],
    "en": "Whenever Grandpa drinks amazake, for some reason he addresses the goldfish in honorific language.",
-   "note": "「酒」の部首は右の「酉（とりへん）」。左の「氵」ではないので注意。甘酒は、米からつくるあまい飲み物。",
+   "note": "「酒」の部首は右の「酉（ひよみのとり・とりへん）」。左の「氵」ではないので注意。甘酒は、米からつくるあまい飲み物。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -6365,21 +6365,21 @@
   {
    "id": "g8-b02-029",
    "grade": "8",
-   "kind": "taigi",
-   "prompt": "{祖父|そふ}が{夜空|よぞら}に{送信|そうしん}した「おやすみ」を、なぜか{隣|となり}の{家|いえ}のカラスが[[□信]]したらしい。",
-   "answer": "受",
+   "kind": "okuri",
+   "prompt": "カエルは{毎朝|まいあさ}、{庭|にわ}で{朝日|あさひ}を{体|からだ}いっぱいに[[ウケル]]{体操|たいそう}をしている。",
+   "answer": "受ける",
    "choices": [
-    "受",
-    "手",
-    "主",
-    "守"
+    "受ける",
+    "受る",
+    "受うける",
+    "受けける"
    ],
-   "en": "The \"good night\" that Grandpa transmitted to the night sky was apparently received by the crow next door.",
-   "note": "「送信（おくる）」の反対は「受信（うける）」。「受」は「うける」とも読む。",
+   "en": "Every morning, the frog does exercises in the garden, soaking up the morning sun with its whole body.",
+   "note": "「受ける」の送りがなは「ける」。音読みは「ジュ」（受信・受験）。",
    "wrong": null,
    "verified": false,
-   "given": "送信",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "受"
   },
   {
@@ -6450,7 +6450,7 @@
    "answer": "習字",
    "choices": [
     "習字",
-    "集字",
+    "終字",
     "週字",
     "拾字"
    ],
@@ -6505,21 +6505,21 @@
   {
    "id": "g8-b02-036",
    "grade": "8",
-   "kind": "taigi",
-   "prompt": "{父|ちち}は{軽量|けいりょう}の{傘|かさ}を{注文|ちゅうもん}したのに、とどいたのは[[□量]]が{十|じゅっ}キロもある{傘|かさ}だった。",
-   "answer": "重",
+   "kind": "kaki",
+   "prompt": "カエルは{毎朝|まいあさ}[[タイジュウ]]をはかって、{一|いち}グラムふえるたびに{池|いけ}を{一周|いっしゅう}{走|はし}る。",
+   "answer": "体重",
    "choices": [
-    "重",
-    "住",
-    "十",
-    "中"
+    "体重",
+    "体住",
+    "休重",
+    "本重"
    ],
-   "en": "Dad ordered a lightweight umbrella, but the one that arrived weighed a full ten kilograms.",
-   "note": "「軽量（かるい）」の反対は「重量（おもい）」。「重」は「おもい」とも読む。",
+   "en": "Every morning the frog weighs itself, and for every gram gained it runs one lap of the pond.",
+   "note": "「体重」は、体の重さ。「重」は「おもい・かさねる」とも読み、音読みは「ジュウ・チョウ」（重大・貴重）。",
    "wrong": null,
    "verified": false,
-   "given": "軽量",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "重"
   },
   {
@@ -6551,8 +6551,8 @@
    "choices": [
     "台所",
     "代所",
-    "大所",
-    "台処"
+    "台書",
+    "台暑"
    ],
    "en": "Hearing a noise in the kitchen at midnight, I went to look and found Grandma having tea with a frog.",
    "note": "「台所」は、料理をするところ。「所」は「ところ」と読み、音読みは「ショ」（住所・近所）。",
@@ -6566,16 +6566,16 @@
    "id": "g8-b02-039",
    "grade": "8",
    "kind": "doukun",
-   "prompt": "{真夏|まなつ}の[[アツ]]い{日|ひ}、{青|あお}オニは{冷蔵庫|れいぞうこ}に{頭|あたま}だけ{入|い}れて{本|ほん}を{読|よ}んでいた。",
+   "prompt": "{青|あお}オニは[[ショ]]{中|ちゅう}{見舞|みま}いのはがきを、{冷蔵庫|れいぞうこ}でよく{冷|ひ}やしてから{出|だ}した。",
    "answer": "暑",
    "choices": [
     "暑",
-    "熱",
-    "厚",
-    "圧"
+    "所",
+    "助",
+    "書"
    ],
-   "en": "On a sweltering midsummer day, Ao-Oni sat reading a book with only its head inside the refrigerator.",
-   "note": "気温が高いときは「暑い」。さわってあついものは「熱い」、はばがあるものは「厚い」。",
+   "en": "Ao-Oni chilled the midsummer greeting cards thoroughly in the refrigerator before mailing them.",
+   "note": "「暑中見舞い」は、夏のいちばん暑いころに、相手のようすをたずねて送るはがきや手紙。「暑」は「あつい」とも読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -6646,16 +6646,16 @@
    "id": "g8-b02-043",
    "grade": "8",
    "kind": "kaki",
-   "prompt": "{近所|きんじょ}の[[ショウテンガイ]]では、{毎週|まいしゅう}{日曜日|にちようび}にカラスが{一羽|いちわ}だけで{見回|みまわ}りをしている。",
-   "answer": "商店街",
+   "prompt": "{近所|きんじょ}の{店|みせ}では、カラスが{毎朝|まいあさ}[[ショウヒン]]の{数|かず}をかぞえている。",
+   "answer": "商品",
    "choices": [
-    "商店街",
-    "商店外",
-    "章店街",
-    "勝店街"
+    "商品",
+    "章品",
+    "勝品",
+    "消品"
    ],
-   "en": "In the neighborhood shopping street, a lone crow makes its patrol every Sunday.",
-   "note": "「商店街」は、お店がたくさんならんでいる通り。「商」は、品物を売り買いすること（商売・商品）。",
+   "en": "At the shop down the street, a crow counts the merchandise every morning.",
+   "note": "「商品」は、売るための品物。「商」は、品物を売り買いすること（商売・商店）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -6685,21 +6685,21 @@
   {
    "id": "g8-b02-045",
    "grade": "8",
-   "kind": "taigi",
-   "prompt": "{兄|あに}はじゃんけんで{連敗|れんぱい}{中|ちゅう}だが、{庭|にわ}のカエルが{相手|あいて}のときだけは[[連□]]している。",
-   "answer": "勝",
+   "kind": "kaki",
+   "prompt": "{兄|あに}は{毎朝|まいあさ}、{庭|にわ}のカエルとにらめっこで[[ショウブ]]をしているが、まだ{一度|いちど}も{笑|わら}わせたことがない。",
+   "answer": "勝負",
    "choices": [
-    "勝",
-    "小",
-    "商",
-    "章"
+    "勝負",
+    "商負",
+    "勝貝",
+    "章負"
    ],
-   "en": "My brother is on a long losing streak at rock-paper-scissors, except against the frog in the garden, whom he beats every time.",
-   "note": "「連敗（つづけてまける）」の反対は「連勝（つづけてかつ）」。「勝」は「かつ」とも読む。",
+   "en": "Every morning my brother challenges the frog in the garden to a staring contest, yet he has never once made it laugh.",
+   "note": "「勝負」は、勝ち負けをきそうこと。「勝」は「かつ」と読み、音読みは「ショウ」（勝利・決勝）。",
    "wrong": null,
    "verified": false,
-   "given": "連敗",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "勝"
   },
   {
@@ -6712,7 +6712,7 @@
     "乗",
     "上",
     "場",
-    "城"
+    "定"
    ],
    "en": "At the station, the frog hops far more joyfully when getting off the train than when getting on.",
    "note": "「下車（おりる）」の反対は「乗車（のる）」。「乗」は「のる」とも読む。",
@@ -6931,8 +6931,8 @@
    "choices": [
     "全",
     "前",
-    "善",
-    "然"
+    "金",
+    "王"
    ],
    "en": "The principal is hopeless at praising the details of a painting, and merely surveys the whole and says, \"Round.\"",
    "note": "「部分」の反対は「全体」。「全」は「まったく」とも読む（全く）。",
@@ -6971,8 +6971,8 @@
    "choices": [
     "放送",
     "方送",
-    "放争",
-    "包送"
+    "放早",
+    "放想"
    ],
    "en": "During the school's lunchtime broadcast, the principal imitated a croaking frog for ten minutes.",
    "note": "「放送」は、テレビやラジオ、校内のスピーカーなどで流すこと。「送」は「おくる」とも読む。",
@@ -7051,8 +7051,8 @@
    "choices": [
     "家族",
     "家旅",
-    "家続",
-    "家俗"
+    "家放",
+    "家方"
    ],
    "en": "On Sundays, the entire family keeps a solemn watch over the ants marching across the garden.",
    "note": "「家族」は、いっしょにくらす親子・兄弟など。「族」は同じなかまの集まり（民族）。",
@@ -7105,21 +7105,21 @@
   {
    "id": "g8-b03-016",
    "grade": "8",
-   "kind": "taigi",
-   "prompt": "{学級会|がっきゅうかい}で「{給食|きゅうしょく}をぜんぶプリンにする」{案|あん}に{賛成|さんせい}したのは{一人|ひとり}、[[反□]]したのはカエル{一匹|いっぴき}だった。",
-   "answer": "対",
+   "kind": "kaki",
+   "prompt": "{学級会|がっきゅうかい}で「{給食|きゅうしょく}をぜんぶプリンにする」{案|あん}に[[ハンタイ]]したのは、カエル{一匹|いっぴき}だけだった。",
+   "answer": "反対",
    "choices": [
-    "対",
-    "体",
-    "待",
-    "代"
+    "反対",
+    "反体",
+    "反待",
+    "反代"
    ],
-   "en": "At the class meeting, one person supported the plan to make every school lunch pudding; the sole opponent was a frog.",
-   "note": "「賛成」の反対は「反対」。「対」は向かい合うこと（対話・一対一）。",
+   "en": "At the class meeting, the sole objector to the plan to make every school lunch pudding was a frog.",
+   "note": "「反対」は、ある考えにさんせいしないこと。「対」は向かい合うこと（対話・一対一）。",
    "wrong": null,
    "verified": false,
-   "given": "賛成",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "対"
   },
   {
@@ -7230,9 +7230,9 @@
    "answer": "短",
    "choices": [
     "短",
-    "単",
     "炭",
-    "担"
+    "談",
+    "反"
    ],
    "en": "Ao-Oni's strength is a booming voice; the weakness is a complete inability to whisper.",
    "note": "「長所」の反対は「短所」（よくないところ）。「短」は「みじかい」とも読む。",
@@ -7250,9 +7250,9 @@
    "answer": "相談",
    "choices": [
     "相談",
-    "相段",
-    "相断",
-    "相弾"
+    "相炭",
+    "相短",
+    "相話"
    ],
    "en": "Every night, my little brother consults the frog in the garden about his dreams for the future.",
    "note": "「相談」は、どうしたらよいか話し合うこと。「談」は話すこと（談話）。",
@@ -7312,7 +7312,7 @@
     "電柱",
     "電注",
     "電住",
-    "電駐"
+    "電主"
    ],
    "en": "Every morning, the same pigeon comes to the utility pole in town to hold a morning assembly.",
    "note": "「電柱」は電線をささえる柱。「柱」は「はしら」とも読む。",
@@ -7350,9 +7350,9 @@
    "answer": "手帳",
    "choices": [
     "手帳",
-    "手張",
-    "手長",
-    "手調"
+    "手調",
+    "手丁",
+    "手町"
    ],
    "en": "Every entry in Mom's planner, all the way through next year, simply reads \"nap.\"",
    "note": "「手帳」は予定などを書きこむ小さなノート。「帳」はノートのこと（通帳・帳面）。",
@@ -7412,7 +7412,7 @@
     "定",
     "丁",
     "庭",
-    "低"
+    "弟"
    ],
    "en": "Asked about her plans for Sunday, Grandma replied, \"Counting clouds.\"",
    "note": "「予定」は、前もって決めておくこと。「定」は「決定・定食」の「テイ」。",
@@ -7450,9 +7450,9 @@
    "answer": "口笛",
    "choices": [
     "口笛",
-    "口苗",
-    "口筆",
-    "口由"
+    "口由",
+    "口第",
+    "口箱"
    ],
    "en": "Whenever my little brother whistles, for some reason only the neighborhood chickens come running.",
    "note": "「口笛」は、口をすぼめて音を出すこと。「笛」は「テキ」とも読む（汽笛）。",
@@ -7466,16 +7466,16 @@
    "id": "g8-b03-034",
    "grade": "8",
    "kind": "yomi",
-   "prompt": "{青|あお}オニは{逆上|さかあ}がりをする{前|まえ}に、[[鉄棒]]へていねいにおじぎをする。",
-   "answer": "てつぼう",
+   "prompt": "{青|あお}オニは[[鉄道]]の{模型|もけい}を{作|つく}るたびに、なぜか{線路|せんろ}を{冷蔵庫|れいぞうこ}の{中|なか}まで{通|とお}す。",
+   "answer": "てつどう",
    "choices": [
-    "てつぼう",
-    "てっぽう",
-    "てつほう",
-    "かねぼう"
+    "てつどう",
+    "てっどう",
+    "てつとう",
+    "かねどう"
    ],
-   "en": "Before attempting a pullover, Ao-Oni bows courteously to the horizontal bar.",
-   "note": "「鉄棒」は、体操に使う鉄の棒。「鉄」の音読みは「テツ」（鉄道・地下鉄）。",
+   "en": "Every time Ao-Oni builds a model railway, for some reason the tracks run right into the refrigerator.",
+   "note": "「鉄道」は、レールの上を電車などが走るしくみ。「鉄」の音読みは「テツ」（地下鉄・鉄橋）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -7531,8 +7531,8 @@
    "choices": [
     "温度",
     "温土",
-    "温努",
-    "温途"
+    "温図",
+    "温庫"
    ],
    "en": "Every morning, Grandpa consults the frog before settling on the bath temperature.",
    "note": "「温度」は、あたたかさ・つめたさの度合い。「度」は回数もあらわす（今度・何度）。",
@@ -7670,9 +7670,9 @@
    "answer": "動",
    "choices": [
     "動",
-    "働",
     "同",
-    "童"
+    "童",
+    "道"
    ],
    "en": "In science class, my little brother courteously introduced himself to both the plants and the animals.",
    "note": "「植物」の反対は「動物」。「動」は「うごく」とも読む。",
@@ -7710,9 +7710,9 @@
    "answer": "農家",
    "choices": [
     "農家",
-    "脳家",
-    "濃家",
-    "能家"
+    "能家",
+    "曲家",
+    "豆家"
    ],
    "en": "Every morning, the farmer next door informs the scarecrow in the field of the day's weather.",
    "note": "「農家」は、田畑で作物を育てる仕事の家。「農」は「農業・農作物」の「ノウ」。",
@@ -7746,16 +7746,16 @@
    "id": "g8-b03-048",
    "grade": "8",
    "kind": "kaki",
-   "prompt": "{郵便|ゆうびん}の[[ハイタツ]]に{来|き}たのは、なぜか{首|くび}にかばんをかけたヤギだった。",
-   "answer": "配達",
+   "prompt": "{首|くび}にかばんをかけたヤギの{郵便|ゆうびん}やさんがなかなか{来|こ}ないので、{母|はは}は[[シンパイ]]して{門|もん}の{前|まえ}をうろうろしている。",
+   "answer": "心配",
    "choices": [
-    "配達",
-    "背達",
-    "配建",
-    "杯達"
+    "心配",
+    "心倍",
+    "心売",
+    "心記"
    ],
-   "en": "For some reason, the one who came to deliver the mail was a goat with a bag slung around its neck.",
-   "note": "「配達」は、品物や手紙を届けること。「配」は「くばる」とも読む。",
+   "en": "The mail-carrier goat with a bag around its neck is so late that Mom is pacing anxiously in front of the gate.",
+   "note": "「心配」は、どうなるか気になって不安に思うこと。「配」は「くばる」とも読み、音読みは「ハイ」（配達・配置）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -7772,7 +7772,7 @@
     "倍",
     "売",
     "買",
-    "梅"
+    "配"
    ],
    "en": "Whenever Ao-Oni praises them, the tomatoes in the garden ripen twice as fast as usual.",
    "note": "「倍」は、同じ数をくり返し足すこと。「二倍」は二つ分。",
@@ -7795,7 +7795,7 @@
     "艹"
    ],
    "en": "Every night, my little brother reads picture books to the robot he built from an empty box.",
-   "note": "「箱」の部首は「⺮（たけかんむり）」。竹に関係する字につく（笛・筆）。",
+   "note": "「箱」の部首は「竹（たけかんむり）」。竹に関係する字につく（笛・筆）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -7954,7 +7954,7 @@
     "美くしい",
     "美つくしい"
    ],
-   "en": "Gazing into the mirror at Ao-Oni's own horns glowing in the sunset, Ao-Oni murmured, \"Beautiful.\"",
+   "en": "Ao-Oni gazed into the mirror at the horns glowing in the sunset and murmured, \"Beautiful.\"",
    "note": "「美しい」は「しい」を送る。音読みは「ビ」（美人・美化）。",
    "wrong": null,
    "verified": false,
@@ -8052,10 +8052,10 @@
     "秒",
     "病",
     "平",
-    "描"
+    "氷"
    ],
    "en": "Every three seconds, the goldfish glances at the same spot in the tank and is astonished every single time.",
-   "note": "「秒」は時間の単位。「病（病気）」「平（平等）」も「ビョウ」と読む。",
+   "note": "「秒」は時間の単位。「病（病気）」「平（平等）」も「ビョウ」と読む。「氷」は「ヒョウ」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8072,7 +8072,7 @@
     "疒",
     "广",
     "冫",
-    "丙"
+    "厂"
    ],
    "en": "In the hospital waiting room, the principal played three games of shogi with a frog they had never met.",
    "note": "「病」の部首は「疒（やまいだれ）」。「广（まだれ）」とまちがえない。",
@@ -8111,7 +8111,7 @@
    "choices": [
     "負",
     "員",
-    "受",
+    "貝",
     "追"
    ],
    "en": "At the frog sumo tournament, those who lose gracefully earn more praise than those who win.",
@@ -8125,21 +8125,21 @@
   {
    "id": "g8-b04-017",
    "grade": "8",
-   "kind": "taigi",
-   "prompt": "{祖母|そぼ}のせんべいは{裏面|りめん}にだけしょうゆがぬってあり、[[□面]]はまっさらだ。",
+   "kind": "kaki",
+   "prompt": "{祖母|そぼ}のせんべいは、うらにだけしょうゆがぬってあり、[[オモテ]]はまっさらだ。",
    "answer": "表",
    "choices": [
     "表",
     "衣",
-    "長",
-    "毛"
+    "毛",
+    "長"
    ],
    "en": "Grandma's rice crackers are brushed with soy sauce only on the back; the front is perfectly bare.",
-   "note": "「裏面（うらがわ）」の反対は「表面（おもてがわ）」。「表」は「おもて」とも読む。",
+   "note": "「表（おもて）」は、ものの外がわや前の面。反対は「うら」。音読みは「ヒョウ」（表面・発表）。",
    "wrong": null,
    "verified": false,
-   "given": "裏面",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "表"
   },
   {
@@ -8252,10 +8252,10 @@
     "勉強",
     "便強",
     "勉境",
-    "免強"
+    "勉教"
    ],
    "en": "Before beginning to study, the frog always swims three laps of the pond.",
-   "note": "「勉強」は学ぶこと。「勉」を「便」「免」とまちがえない。",
+   "note": "「勉強」は学ぶこと。「勉」を「便」とまちがえない。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8290,12 +8290,12 @@
    "answer": "味見",
    "choices": [
     "味見",
-    "未見",
+    "末見",
     "味身",
     "妹見"
    ],
    "en": "Mother tastes the curry ten times, declaring each time, \"I still can't tell.\"",
-   "note": "「味見」は少し食べて味をたしかめること。「味」は「ミ」とも読む（意味）。",
+   "note": "「味見」は少し食べて味をたしかめること。「味」を「末」「妹」とまちがえない。「味」は「ミ」とも読む（意味）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8415,7 +8415,7 @@
     "しゆう"
    ],
    "en": "For his summer independent-research project, my little brother spent a whole month naming clouds.",
-   "note": "「自由」は自分の思うとおりにできること。「理由（りゆう）」も同じ読み。",
+   "note": "「自由」は自分の思うとおりにできること。「由」は「理由（りゆう）」でも「ユウ」と読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8432,7 +8432,7 @@
     "油",
     "由",
     "笛",
-    "抽"
+    "注"
    ],
    "en": "Oiling his bicycle chain, Father tells it, \"You're working hard too, aren't you?\"",
    "note": "「油」は「さんずい」に「由」。音読みは「ユ」（石油）。",
@@ -8490,12 +8490,12 @@
    "answer": "予定",
    "choices": [
     "予定",
-    "矛定",
+    "子定",
     "予庭",
     "余定"
    ],
    "en": "Ao-Oni's planner lists only one item on this week's schedule: \"Sneeze.\"",
-   "note": "「予定」は前もって決めておくこと。「予」を「矛」とまちがえない。",
+   "note": "「予定」は前もって決めておくこと。「予」を形のにた「子」とまちがえない。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8654,7 +8654,7 @@
     "人",
     "衣"
    ],
-   "en": "As a souvenir from every trip, Ao-Oni always buys just one photograph of Ao-Oni.",
+   "en": "As a souvenir from every trip, Ao-Oni always buys just one thing: a photograph of Ao-Oni.",
    "note": "「旅」の部首は「方（ほうへん・かたへん）」。",
    "wrong": null,
    "verified": false,
@@ -8691,11 +8691,11 @@
    "choices": [
     "緑",
     "録",
-    "縁",
-    "線"
+    "線",
+    "練"
    ],
    "en": "The frog knotted a green necktie and set off for the pond meeting.",
-   "note": "「緑」は「いとへん」の字。「録」「縁」とまちがえない。音読みは「リョク」（新緑）。",
+   "note": "「緑」は「いとへん」の字。「録」「線」とまちがえない。音読みは「リョク」（新緑）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8732,7 +8732,7 @@
     "行列",
     "行例",
     "行別",
-    "行烈"
+    "行利"
    ],
    "en": "On closer inspection, the queue outside the neighborhood bakery consisted entirely of pigeons.",
    "note": "「行列」は順にならんだ列。「列」を「例」「別」とまちがえない。",
@@ -8751,11 +8751,11 @@
    "choices": [
     "練習",
     "連習",
-    "錬習",
+    "線習",
     "練週"
    ],
    "en": "Every night before bed, Ao-Oni practices saying \"Good morning\" a hundred times in front of the mirror.",
-   "note": "「練習」はくり返して身につけること。「練」は「いとへん」。「連」とまちがえない。",
+   "note": "「練習」はくり返して身につけること。「練」は「いとへん」。「連」「線」とまちがえない。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8895,7 +8895,7 @@
     "位値"
    ],
    "en": "Every morning, Ao-Oni shifts the position of the garden stones by exactly one centimeter.",
-   "note": "「位置」は、ものがある場所。「位」は「くらい」とも読む（順位）。",
+   "note": "「位置」は、ものがある場所。「位」は「くらい」とも読み、音読みは「イ」（順位）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -8995,7 +8995,7 @@
     "あいえん"
    ],
    "en": "Every morning, Dad says \"good morning,\" but only to the mandarins from Ehime.",
-   "note": "「愛媛（えひめ）」は県の名前。「媛」は「ひめ」と読む。",
+   "note": "「愛媛（えひめ）」は県の名前で、特別な読み方。「媛」の音読みは「エン」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -9010,9 +9010,9 @@
    "answer": "塩",
    "choices": [
     "塩",
-    "潮",
     "温",
-    "坂"
+    "坂",
+    "地"
    ],
    "en": "Grandpa sprinkles sugar instead of salt on his watermelon, then tilts his head in puzzlement.",
    "note": "「塩」の音読みは「エン」（食塩）。海の「潮（しお）」とは別の字。",
@@ -9050,9 +9050,9 @@
    "answer": "一億",
    "choices": [
     "一億",
-    "一臆",
     "一憶",
-    "一意"
+    "一信",
+    "一健"
    ],
    "en": "At the morning assembly, the principal spoke at length about the weather one hundred million years from now.",
    "note": "「億」は一万の一万倍。にんべんの「億」で、「憶（記憶）」とは別の字。",
@@ -9065,21 +9065,21 @@
   {
    "id": "g7-b01-014",
    "grade": "7",
-   "kind": "taigi",
-   "prompt": "{池|いけ}の{金魚|きんぎょ}は{減少|げんしょう}したのに、なぜか{金魚|きんぎょ}すくいのおじさんは[[増□]]した。",
-   "answer": "加",
+   "kind": "okuri",
+   "prompt": "{祖父|そふ}はみそしるに、なぜか{毎朝|まいあさ}いちごを{一|ひと}つ[[クワエル]]。",
+   "answer": "加える",
    "choices": [
-    "加",
-    "化",
-    "可",
-    "科"
+    "加える",
+    "加る",
+    "加わえる",
+    "加くえる"
    ],
-   "en": "The goldfish in the pond decreased in number, yet somehow the goldfish-scooping vendors increased.",
-   "note": "「減少」の反対は「増加」。「加」は「くわえる」と読む。",
+   "en": "Every morning, for reasons unknown, Grandpa adds a single strawberry to his miso soup.",
+   "note": "「加える」は「える」を送る。音読みは「カ」（参加・追加）。",
    "wrong": null,
    "verified": false,
-   "given": "減少",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "加"
   },
   {
@@ -9110,9 +9110,9 @@
    "answer": "貨物",
    "choices": [
     "貨物",
-    "化物",
     "貸物",
-    "過物"
+    "過物",
+    "課物"
    ],
    "en": "A single penguin came to visit, riding a freight train.",
    "note": "「貨物」は、運ぶ荷物。「貨」は、お金や品物のこと（通貨・百貨店）。",
@@ -9167,16 +9167,16 @@
    "id": "g7-b01-019",
    "grade": "7",
    "kind": "yomi",
-   "prompt": "カエルの[[年賀状]]は、{毎年|まいとし}おたまじゃくしのころの{写真|しゃしん}だ。",
-   "answer": "ねんがじょう",
+   "prompt": "カエルの[[年賀]]はがきは、{毎年|まいとし}おたまじゃくしのころの{写真|しゃしん}だ。",
+   "answer": "ねんが",
    "choices": [
-    "ねんがじょう",
-    "ねんかじょう",
-    "ねんがしょう",
-    "としがじょう"
+    "ねんが",
+    "ねんか",
+    "としが",
+    "ねんがく"
    ],
-   "en": "Every year, the frog's New Year's card features a photo from its tadpole days.",
-   "note": "「年賀状」は、お正月に出すあいさつのはがき。「賀」は、いわうこと（祝賀）。",
+   "en": "Every year, the frog's New Year's postcard features a photo from its tadpole days.",
+   "note": "「年賀」は新年のおいわい。「年賀はがき」はお正月に出すあいさつのはがき。「賀」は、いわうこと（祝賀）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -9211,9 +9211,9 @@
    "answer": "機械",
    "choices": [
     "機械",
-    "機会",
-    "機戒",
-    "気械"
+    "機界",
+    "気械",
+    "期械"
    ],
    "en": "Grandpa insists he has built a machine that translates frog croaks into Japanese.",
    "note": "「機械」は、動力で動いて仕事をする仕かけ。「機会（チャンス）」とは別のことば。",
@@ -9226,21 +9226,21 @@
   {
    "id": "g7-b01-022",
    "grade": "7",
-   "kind": "taigi",
-   "prompt": "このキノコを、カエルは{有益|ゆうえき}だと{言|い}い、カラスは[[有□]]だと{言|い}って、{朝|あさ}まで{話|はな}し{合|あ}った。",
-   "answer": "害",
+   "kind": "kaki",
+   "prompt": "この{畑|はたけ}では、カエルが[[ガイチュウ]]を{一匹|いっぴき}{食|た}べるたびに、{祖父|そふ}が{拍手|はくしゅ}をする。",
+   "answer": "害虫",
    "choices": [
-    "害",
-    "外",
-    "会",
-    "貝"
+    "害虫",
+    "書虫",
+    "宮虫",
+    "外虫"
    ],
-   "en": "The frog called this mushroom beneficial, the crow called it harmful, and the two debated until dawn.",
-   "note": "「有益」の反対は「有害」。「害」は、そこなうこと（害虫・水害）。",
+   "en": "In this field, Grandpa applauds every time the frog eats a single pest.",
+   "note": "「害虫」は、作物などに害をあたえる虫。「害」は、そこなうこと（水害）。「書」「宮」とまちがえない。",
    "wrong": null,
    "verified": false,
-   "given": "有益",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "害"
   },
   {
@@ -9374,7 +9374,7 @@
     "管理",
     "館理",
     "官理",
-    "菅理"
+    "管里"
    ],
    "en": "The pond's caretaker is a frog, who also records the number of stars every night.",
    "note": "「管理」は、とりしまって世話をすること。「管」は「くだ」とも読む（水道管）。",
@@ -9412,9 +9412,9 @@
    "answer": "観光",
    "choices": [
     "観光",
-    "勧光",
+    "館光",
     "観行",
-    "館光"
+    "親光"
    ],
    "en": "The frog family boarded a sightseeing bus and set off for the rice paddy next door.",
    "note": "「観光」は、名所などを見物すること。「観」は、よく見ること（観察・観客）。",
@@ -9616,7 +9616,7 @@
     "泣いいて",
     "泣くて"
    ],
-   "en": "Onions make my little brother cry, so my brother cooks wearing swimming goggles.",
+   "en": "Onions make my little brother cry, so he cooks wearing swimming goggles.",
    "note": "「泣く」の送りがなは「く」で、「泣いて」となる。音読みは「キュウ」（号泣）。",
    "wrong": null,
    "verified": false,
@@ -9668,16 +9668,16 @@
    "id": "g7-b01-044",
    "grade": "7",
    "kind": "yomi",
-   "prompt": "{祖父|そふ}の{友|とも}だちの[[漁師]]は、{魚|さかな}より{長|なが}ぐつをよくつり{上|あ}げる。",
-   "answer": "りょうし",
+   "prompt": "{祖父|そふ}の{友|とも}だちが{乗|の}る[[漁船]]は、{魚|さかな}より{長|なが}ぐつをたくさんつり{上|あ}げる。",
+   "answer": "ぎょせん",
    "choices": [
-    "りょうし",
-    "りょうじ",
-    "ろうし",
-    "りゅうし"
+    "ぎょせん",
+    "りょうせん",
+    "ぎょぶね",
+    "ぎょうせん"
    ],
-   "en": "Grandpa's fisherman friend reels in boots more often than fish.",
-   "note": "「漁師」は、魚をとる仕事の人。「漁」は「ギョ」とも読む（漁業）。",
+   "en": "The fishing boat Grandpa's friend sails on hauls up more boots than fish.",
+   "note": "「漁船」は、魚をとるための船。「漁」は「ギョ」と読む（漁業）。「大漁（たいりょう）」では「リョウ」と読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -9694,7 +9694,7 @@
     "共",
     "交",
     "合",
-    "普",
+    "平",
     "開"
    ],
    "en": "Running the public bath as a joint venture, the frog and the crow discovered they had much in common.",
@@ -9735,7 +9735,7 @@
     "鏡",
     "境",
     "競",
-    "鐘"
+    "銀"
    ],
    "en": "Ao-Oni plays rock-paper-scissors with the mirror every morning and has yet to win a single round.",
    "note": "「鏡」の音読みは「キョウ」（望遠鏡）。土へんの「境」とは別の字。",
@@ -9749,7 +9749,7 @@
    "id": "g7-b01-048",
    "grade": "7",
    "kind": "shikibetsu",
-   "prompt": "□争・□技・□泳",
+   "prompt": "□争・□走・□泳",
    "answer": "競",
    "choices": [
     "競",
@@ -9758,8 +9758,8 @@
     "乗",
     "特"
    ],
-   "en": "The frog and the goldfish treat every competitive event as a fierce rivalry, competitive swimming most of all.",
-   "note": "競争（きょうそう）・競技（きょうぎ）・競泳（きょうえい）。「競」は、きそう・せる。",
+   "en": "The frog and the goldfish turn everything into a competition: a footrace on Mondays, competitive swimming on every other day.",
+   "note": "競争（きょうそう）・競走（きょうそう）・競泳（きょうえい）。「競」は、きそう・せる。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -9796,7 +9796,7 @@
     "熊",
     "態",
     "能",
-    "罷"
+    "熱"
    ],
    "en": "Before hibernating, the mountain bear always tidies up its den.",
    "note": "「熊」は「くま」と読む。「能」の下に点が四つついた形。",
@@ -10011,7 +10011,7 @@
    "id": "g7-b02-010",
    "grade": "7",
    "kind": "shikibetsu",
-   "prompt": "□康・□全・保□",
+   "prompt": "□康・□全・強□",
    "answer": "健",
    "choices": [
     "健",
@@ -10020,8 +10020,8 @@
     "録",
     "械"
    ],
-   "en": "The goldfish takes its health and soundness seriously, and visits the school health room every Friday.",
-   "note": "健康（けんこう）・健全（けんぜん）・保健（ほけん）。「健」は、すこやか・じょうぶ。",
+   "en": "The goldfish takes its health, its soundness and its robustness seriously, and swims ten laps of the tank every Friday.",
+   "note": "健康（けんこう）・健全（けんぜん）・強健（きょうけん）。「健」は、すこやか・じょうぶ。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -10036,9 +10036,9 @@
    "answer": "実験",
    "choices": [
     "実験",
-    "実検",
-    "実険",
-    "実剣"
+    "実健",
+    "実建",
+    "実県"
    ],
    "en": "My brother's summer project was an experiment counting how many songs a frog could sing.",
    "note": "「実験」は、ためしにやって確かめること。「験」は馬へん（試験・体験）。",
@@ -10056,9 +10056,9 @@
    "answer": "固",
    "choices": [
     "固",
-    "個",
-    "古",
-    "庫"
+    "湖",
+    "庫",
+    "戸"
    ],
    "en": "In science class, Ao-Oni held a taste test between liquid pudding and solid pudding.",
    "note": "「液体」の反対は「固体」（かたまりになっているもの）。「固」は「かたい」とも読む。",
@@ -10136,12 +10136,12 @@
    "answer": "天候",
    "choices": [
     "天候",
-    "天侯",
+    "天校",
     "天好",
     "天功"
    ],
    "en": "The weather-forecasting frog always describes tomorrow's weather as \"probably.\"",
-   "note": "「天候」は、天気のようす。「候」は「侯」とまちがえやすい（気候・候補）。",
+   "note": "「天候」は、天気のようす。「候」は「気候」「候補」にも使う。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -10172,16 +10172,16 @@
    "id": "g7-b02-018",
    "grade": "7",
    "kind": "yomi",
-   "prompt": "カラスは{校長先生|こうちょうせんせい}の[[補佐]]として、{朝礼|ちょうれい}のあいだずっと{肩|かた}にとまっている。",
-   "answer": "ほさ",
+   "prompt": "{父|ちち}は[[佐賀県]]の{有明海|ありあけかい}で、ムツゴロウとにらめっこをして{負|ま}けたらしい。",
+   "answer": "さがけん",
    "choices": [
-    "ほさ",
-    "ほざ",
-    "ほうさ",
-    "ほせ"
+    "さがけん",
+    "さかけん",
+    "ざがけん",
+    "さいがけん"
    ],
-   "en": "As the principal's assistant, the crow stays perched on the principal's shoulder throughout morning assembly.",
-   "note": "「補佐」は、そばで仕事を助けること。「佐」は、たすけるという意味。",
+   "en": "Dad apparently held a staring contest with a mudskipper at the Ariake Sea in Saga Prefecture, and lost.",
+   "note": "「佐」は「さ」。都道府県の名前「佐賀県」で覚えよう。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -10217,8 +10217,8 @@
    "choices": [
     "野菜",
     "野才",
-    "野採",
-    "野彩"
+    "野茶",
+    "野細"
    ],
    "en": "Every day, Ao-Oni reads the day's news aloud to the scarecrow in the vegetable patch.",
    "note": "「野菜」は、畑でつくって食べる草や根など。「菜」は「な」とも読む（菜の花）。",
@@ -10239,7 +10239,7 @@
     "当",
     "前",
     "以",
-    "至"
+    "毎"
    ],
    "en": "From the very first word to the very last, the frog's speech was simply the best.",
    "note": "最初（さいしょ）・最後（さいご）・最高（さいこう）。「最」は、もっとも。",
@@ -10361,7 +10361,7 @@
     "印刷",
     "印札",
     "印察",
-    "印擦"
+    "印別"
    ],
    "en": "My brother had a hundred hand fans printed with his own face, and did not manage to hand out a single one.",
    "note": "「印刷」は、文字や絵を紙などにすりうつすこと。「刷」は「する」とも読む。",
@@ -10435,7 +10435,7 @@
    "id": "g7-b02-031",
    "grade": "7",
    "kind": "taigi",
-   "prompt": "{朝|あさ}{七時|しちじ}に{集合|しゅうごう}したカラスたちは、{点呼|てんこ}だけして{七時一分|しちじいっぷん}に[[解□]]した。",
+   "prompt": "{校長先生|こうちょうせんせい}の{話|はなし}に{集中|しゅうちゅう}していたカラスたちの{注意|ちゅうい}は、パンくずが{一|ひと}つ{落|お}ちたとたんに[[分□]]した。",
    "answer": "散",
    "choices": [
     "散",
@@ -10443,11 +10443,11 @@
     "参",
     "産"
    ],
-   "en": "Having assembled at seven in the morning, the crows took roll call and dispersed at one minute past seven.",
-   "note": "「集合」の反対は「解散」。「散」は「ちる・ちらす」とも読む。",
+   "en": "The crows had been concentrating on the principal's talk, but the instant a single breadcrumb fell, their attention scattered.",
+   "note": "「集中」の反対は「分散」（ばらばらに分かれること）。「散」は「ちる・ちらす」とも読む。",
    "wrong": null,
    "verified": false,
-   "given": "集合",
+   "given": "集中",
    "relation": "反対",
    "kanji": "散"
   },
@@ -10555,16 +10555,16 @@
    "id": "g7-b02-037",
    "grade": "7",
    "kind": "yomi",
-   "prompt": "{青|あお}オニは{夏休|なつやす}みに{家|いえ}じゅうの{蚊|か}を[[退治]]すると{宣言|せんげん}して、{初日|しょにち}に{昼寝|ひるね}をした。",
-   "answer": "たいじ",
+   "prompt": "{祖母|そぼ}の{家|いえ}には[[明治]]{時代|じだい}から{続|つづ}くぬか{床|どこ}があり、{毎朝|まいあさ}あいさつをしないとすねる。",
+   "answer": "めいじ",
    "choices": [
-    "たいじ",
-    "たいち",
-    "だいじ",
-    "たいし"
+    "めいじ",
+    "めいち",
+    "みょうじ",
+    "あけじ"
    ],
-   "en": "Ao-Oni declared that every mosquito in the house would be vanquished over summer break, then napped on day one.",
-   "note": "「退治」は、悪いものや害になるものをほろぼすこと。「治」は「ジ・チ・おさめる・なおる」。",
+   "en": "Grandma's house keeps a rice-bran pickling bed that has been going since the Meiji era, and it sulks unless greeted every morning.",
+   "note": "「明治」は、日本の時代の名前（1868〜1912年）。「治」は「ジ・チ・おさめる・なおる」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -10660,8 +10660,8 @@
    "choices": [
     "借りる",
     "貸りる",
-    "仮りる",
-    "刈りる"
+    "昔りる",
+    "代りる"
    ],
    "en": "Whenever the frog borrows books from the library, it hands over a soaking-wet card.",
    "note": "「借りる」は、人の物を使わせてもらうこと。反対は「貸す」。音読みは「シャク」（借用）。",
@@ -10680,7 +10680,7 @@
    "choices": [
     "種類",
     "主類",
-    "種塁",
+    "首類",
     "手類"
    ],
    "en": "Grandpa sorted the stones in the garden into ten types and gave each a family name.",
@@ -10734,14 +10734,14 @@
   {
    "id": "g7-b02-046",
    "grade": "7",
-   "kind": "doukun",
-   "prompt": "{給食|きゅうしょく}のおかわりの[[ジュン]]{番|ばん}は、なぜかいつも{校長先生|こうちょうせんせい}がいちばんだ。",
-   "answer": "順",
+   "kind": "kaki",
+   "prompt": "{給食|きゅうしょく}のおかわりの[[ジュンバン]]は、なぜかいつも{校長先生|こうちょうせんせい}がいちばんだ。",
+   "answer": "順番",
    "choices": [
-    "順",
-    "純",
-    "準",
-    "巡"
+    "順番",
+    "川番",
+    "頭番",
+    "類番"
    ],
    "en": "For some reason, the principal is always first in line for second helpings at school lunch.",
    "note": "「順番」は、決まったならびの番。「順」は「ジュン」（順位・手順）。",
@@ -10781,7 +10781,7 @@
     "松林",
     "待林",
     "末林",
-    "抹林"
+    "祭林"
    ],
    "en": "In the pine grove by the sea, the crows convene a meeting every morning.",
    "note": "「松林」は、松がたくさん生えている林。「松」の音読みは「ショウ」（松竹梅）。",
@@ -10819,9 +10819,9 @@
    "answer": "合唱",
    "choices": [
     "合唱",
-    "合昌",
-    "合晶",
-    "合章"
+    "合章",
+    "合昭",
+    "合消"
    ],
    "en": "During music class, the frogs' chorus went on for three hours without end.",
    "note": "「合唱」は、大勢でいっしょに歌うこと。「唱」は「となえる」とも読む。",
@@ -10899,9 +10899,9 @@
    "answer": "縄",
    "choices": [
     "縄",
-    "綱",
-    "編",
-    "線"
+    "組",
+    "線",
+    "細"
    ],
    "en": "Every morning Grandpa skips rope a hundred times in the garden, then reads the paper as if nothing had happened.",
    "note": "「縄」は、わらなどをより合わせたひも。「縄とび」。音読みは「ジョウ」（縄文）。",
@@ -10981,7 +10981,7 @@
     "成",
     "正",
     "生",
-    "精"
+    "星"
    ],
    "en": "Even a pancake charred jet-black, Ao-Oni insists, becomes a success rather than a failure once it is on a plate.",
    "note": "「失敗」の反対は「成功」。「成」は「なる」とも読む（成長・完成）。",
@@ -11061,7 +11061,7 @@
     "席",
     "石",
     "積",
-    "責"
+    "赤"
    ],
    "en": "At the principal's \"Stand,\" everyone rose; at \"Be seated,\" everyone sat—except the principal, who had dozed off standing up.",
    "note": "「起立（立ち上がる）」の反対は「着席（席につく）」。",
@@ -11100,8 +11100,8 @@
    "choices": [
     "折",
     "織",
-    "押",
-    "居"
+    "下",
+    "追"
    ],
    "en": "Grandma folded a newspaper helmet and tried to place it on the goldfish, but was politely declined.",
    "note": "紙を曲げて形を作るのは「折る」。糸で布を作るのは「織る」。",
@@ -11362,7 +11362,7 @@
     "卒業",
     "率業",
     "平業",
-    "辛業"
+    "半業"
    ],
    "en": "On the day he graduated from kindergarten, my little brother presented the director with twelve haiku of his own composition.",
    "note": "「卒業」は、学校などで決められた学習を終えること。",
@@ -11501,12 +11501,12 @@
    "answer": "仲間",
    "choices": [
     "仲間",
-    "中間",
-    "伸間",
-    "件間"
+    "沖間",
+    "伝間",
+    "休間"
    ],
    "en": "In exchange for welcoming the park pigeons into its circle, the crow has them practice greetings every morning.",
-   "note": "「仲間」は、いっしょに何かをする人たち。「中間」は「ちゅうかん」と読む別の言葉。",
+   "note": "「仲間」は、いっしょに何かをする人たち。「仲」は「なか」（仲よし）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -11562,8 +11562,8 @@
    "choices": [
     "低",
     "底",
-    "抵",
-    "停"
+    "弟",
+    "庭"
    ],
    "en": "Our goldfish dislikes high temperatures in summer and low temperatures in winter; it is a most particular goldfish.",
    "note": "「高温」の反対は「低温」。「低」は「ひくい」とも読む。",
@@ -11682,8 +11682,8 @@
    "answer": "努力",
    "choices": [
     "努力",
-    "怒力",
-    "奴力",
+    "度力",
+    "土力",
     "努刀"
    ],
    "en": "Through daily effort, the snail can at last travel halfway round the garden in a single day.",
@@ -11702,7 +11702,7 @@
    "answer": "ひへん",
    "choices": [
     "ひへん",
-    "れんが",
+    "つちへん",
     "にちへん",
     "きへん"
    ],
@@ -11724,7 +11724,7 @@
     "にんべん",
     "ぎょうにんべん",
     "ちから",
-    "ひとやね"
+    "てへん"
    ],
    "en": "At Father's company, the beckoning-cat figurine is officially counted as a working employee.",
    "note": "「働」の部首は「亻（にんべん）」。音読みは「ドウ」（労働）。",
@@ -11822,12 +11822,12 @@
    "answer": "なし",
    "choices": [
     "なし",
-    "り",
+    "なす",
     "かき",
     "もも"
    ],
    "en": "Every time Grandma peels a pear, she attempts to fashion a hat for the goldfish from the skin.",
-   "note": "「梨」は果物のなし。音読みは「リ」。山梨県にも使う。",
+   "note": "「梨」は果物のなし。都道府県の名前「山梨県」にも使う。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -11844,10 +11844,10 @@
     "熱",
     "暑",
     "厚",
-    "圧"
+    "集"
    ],
    "en": "Even in the dead of winter, Grandpa declares, \"This tea is too hot,\" and spends an hour blowing on it.",
-   "note": "温度が高い物は「熱い」（熱いお茶）。気温が高いのは「暑い」、はばがあるのは「厚い」。",
+   "note": "温度が高い物は「熱い」（熱いお茶）。気温が高いのは「暑い」、はばがあるのは「厚い」。「集」は「あつめる」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -11884,10 +11884,10 @@
     "失敗",
     "失配",
     "矢敗",
-    "失販"
+    "失貝"
    ],
    "en": "My little brother failed ten times at frying an egg, and in the end settled for a boiled one.",
-   "note": "「失敗」は、うまくいかないこと。「敗」は「やぶれる」とも読む（勝敗）。",
+   "note": "「失敗」は、うまくいかないこと。「敗」の音読みは「ハイ」（勝敗）、訓読みは「やぶれる」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -11904,7 +11904,7 @@
     "梅",
     "海",
     "毎",
-    "枚"
+    "母"
    ],
    "en": "Each time the plum blossoms open, the frog composes a haiku by the pond.",
    "note": "「梅」は、春のはじめに白や赤の花がさく木。音読みは「バイ」（紅梅）。",
@@ -11922,7 +11922,7 @@
    "answer": "はくぶつかん",
    "choices": [
     "はくぶつかん",
-    "ばくぶつかん",
+    "はくぶっかん",
     "はかぶつかん",
     "ひろぶつかん"
    ],
@@ -11942,9 +11942,9 @@
    "answer": "おおさか",
    "choices": [
     "おおさか",
-    "おおざか",
+    "おおはん",
     "だいはん",
-    "おおはん"
+    "だいさか"
    ],
    "en": "Ao-Oni made the journey to Osaka by asking a goldfish for directions along the way.",
    "note": "「大阪」は近畿地方の府。「阪」は「さか」と読む。",
@@ -11982,9 +11982,9 @@
    "answer": "飛行機",
    "choices": [
     "飛行機",
-    "非行機",
     "飛向機",
-    "比行機"
+    "飛考機",
+    "飛行気"
    ],
    "en": "From the airplane window, the principal bowed politely to a cloud.",
    "note": "「飛行機」は空をとぶ乗り物。「飛」は「とぶ」とも読む。",
@@ -12064,7 +12064,7 @@
     "不",
     "無",
     "未",
-    "非"
+    "反"
    ],
    "en": "Even a frog at ease grows anxious and gazes at the sky when a week goes by without rain.",
    "note": "「安心」の反対は「不安」。「不」は「…でない」という意味（不便・不足）。",
@@ -12082,12 +12082,12 @@
    "answer": "くふう",
    "choices": [
     "くふう",
-    "こうふ",
+    "くうふ",
     "こうふう",
     "くぶう"
    ],
    "en": "Grandma put her ingenuity to work and made every ice cube in the barley tea star-shaped.",
-   "note": "「工夫」は、よいやり方を考え出すこと。「夫」は「おっと」とも読む。",
+   "note": "「工夫」は、よいやり方を考え出すこと。ここでは「夫」を「フウ」と読む。「夫」は「おっと」とも読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -12103,8 +12103,8 @@
    "choices": [
     "付",
     "着",
-    "就",
-    "突"
+    "次",
+    "作"
    ],
    "en": "My little brother attached a sign reading \"President's Office\" to the goldfish tank.",
    "note": "物をくっつけるのは「付ける」。服を身につけるのは「着る」「着ける」。",
@@ -12158,7 +12158,7 @@
    "id": "g7-b04-015",
    "grade": "7",
    "kind": "yomi",
-   "prompt": "{祖父|そふ}の{冷蔵庫|れいぞうこ}は{変化|へんか}に[[富む]]。{昨日|きのう}は{全部|ぜんぶ}の{段|だん}が{大根|だいこん}だった。",
+   "prompt": "{祖父|そふ}の{冷蔵庫|れいぞうこ}は{変化|へんか}に[[富む]]。{昨日|きのう}は{大根|だいこん}だらけ、{今日|きょう}はカボチャだらけだ。",
    "answer": "とむ",
    "choices": [
     "とむ",
@@ -12166,8 +12166,8 @@
     "とみる",
     "ふうむ"
    ],
-   "en": "Grandpa's fridge is rich in variety. Yesterday, every shelf held daikon.",
-   "note": "「富む」は、たくさんもっていること。音読みは「フ」「フウ」（豊富・富士山）。",
+   "en": "Grandpa's fridge is rich in variety: yesterday it was full of daikon, today it is full of pumpkins.",
+   "note": "「富む」は、たくさんもっていること。音読みは「フ」（豊富・富士山）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -12204,7 +12204,7 @@
     "兵隊",
     "兵体",
     "平隊",
-    "丘隊"
+    "兵帯"
    ],
    "en": "At night, my little brother's toy soldiers line up in a row and brush their teeth.",
    "note": "「兵隊」は、軍隊の一人一人の人。「兵」は「ヒョウ」とも読む（兵庫県）。",
@@ -12244,7 +12244,7 @@
     "辺",
     "変",
     "返",
-    "片"
+    "編"
    ],
    "en": "\"There ought to be an alien somewhere around here,\" said Grandma, turning over a garden stone.",
    "note": "「この辺」は、このあたり。「変」は「かわる」、「返」は「かえす」。",
@@ -12318,17 +12318,17 @@
    "id": "g7-b04-023",
    "grade": "7",
    "kind": "shikibetsu",
-   "prompt": "方□・□律・文□",
+   "prompt": "方□・文□・作□",
    "answer": "法",
    "choices": [
     "法",
     "向",
-    "規",
-    "章",
-    "化"
+    "化",
+    "学",
+    "品"
    ],
-   "en": "The frog studied the method, the law, and the grammar of croaking with the utmost seriousness.",
-   "note": "方法（ほうほう）・法律（ほうりつ）・文法（ぶんぽう）。「法」は、きまりややり方。",
+   "en": "The frog studied the method, the grammar, and the etiquette of croaking with the utmost seriousness.",
+   "note": "方法（ほうほう）・文法（ぶんぽう）・作法（さほう）。「法」は、きまりややり方。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -12363,9 +12363,9 @@
    "answer": "牧場",
    "choices": [
     "牧場",
-    "木場",
     "牧上",
-    "枚場"
+    "牧城",
+    "木上"
    ],
    "en": "Ao-Oni wrote a letter to each and every cow on the ranch.",
    "note": "「牧場」は牛や馬を放し飼いにするところ。「ぼくじょう」とも「まきば」とも読む。",
@@ -12404,8 +12404,8 @@
    "choices": [
     "満月",
     "万月",
-    "漫月",
-    "慢月"
+    "両月",
+    "満日"
    ],
    "en": "On the night of the full moon, Grandpa sat beside a raccoon dog and counted moon-viewing dumplings.",
    "note": "「満月」は、まんまるの月。「満」は「みちる」「みたす」とも読む（満員）。",
@@ -12465,7 +12465,7 @@
     "無",
     "不",
     "未",
-    "非"
+    "反"
    ],
    "en": "Even a famous painter frog becomes an unknown frog the moment it steps out of the pond.",
    "note": "「有名」の反対は「無名」。「無」は「ない」という意味（無事・無理）。",
@@ -12647,7 +12647,7 @@
     "料",
     "食",
     "代",
-    "資",
+    "年",
     "木"
    ],
    "en": "With its wages, the crow paid the fee and bought materials for a rather luxurious nest.",
@@ -12688,7 +12688,7 @@
     "指輪",
     "指話",
     "指和",
-    "指論"
+    "指車"
    ],
    "en": "Every night, the crow holds the ring it found up to the moon and shows it off.",
    "note": "「指輪」は指にはめるわ。「輪」は「リン」とも読む（車輪・一輪車）。",
@@ -13108,7 +13108,7 @@
    "choices": [
     "歴史",
     "歴使",
-    "暦史",
+    "列史",
     "歴士"
    ],
    "en": "Ao-Oni's home holds an old rice paddle with a thousand years of history.",
@@ -13323,16 +13323,16 @@
    "id": "g6-b01-024",
    "grade": "6",
    "kind": "kaki",
-   "prompt": "{祖父|そふ}は、{帽子|ぼうし}をカラスに{持|も}っていかれるという[[サイナン]]にあったが、なぜかうれしそうだ。",
-   "answer": "災難",
+   "prompt": "{祖父|そふ}は、[[ボウサイ]]の{日|ひ}に、{庭|にわ}のカラスにも{避難|ひなん}のしかたを{教|おし}えている。",
+   "answer": "防災",
    "choices": [
-    "災難",
-    "才難",
-    "災何",
-    "最難"
+    "防災",
+    "防才",
+    "方災",
+    "防菜"
    ],
-   "en": "Grandpa suffered the misfortune of having a crow make off with his hat, yet somehow he looks pleased.",
-   "note": "「災難」は、思いがけない不幸なできごと。「災」は「わざわい」とも読む。",
+   "en": "On Disaster Prevention Day, Grandpa teaches even the crows in the garden how to evacuate.",
+   "note": "「防災」は、災害をふせぐこと。「災」は「わざわい」とも読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -13531,7 +13531,7 @@
     "特技",
     "特枝",
     "得技",
-    "特伎"
+    "特持"
    ],
    "en": "The frog's special talent is impersonating the principal's throat-clearing.",
    "note": "「特技」は、とくにじょうずなわざ。「技」は「わざ」とも読む。「枝」とまちがえやすい。",
@@ -13671,7 +13671,7 @@
    "choices": [
     "枝豆",
     "技豆",
-    "肢豆",
+    "板豆",
     "支豆"
    ],
    "en": "My little brother addresses each edamame bean by name before eating it.",
@@ -13790,7 +13790,7 @@
    "answer": "招待",
    "choices": [
     "招待",
-    "紹待",
+    "招持",
     "招対",
     "昭待"
    ],
@@ -13866,16 +13866,16 @@
    "id": "g6-b02-002",
    "grade": "6",
    "kind": "yomi",
-   "prompt": "{祖父|そふ}の{時計|とけい}は[[故障]]しているのに、{昼|ひる}ごはんの{時間|じかん}だけは{正|ただ}しく{知|し}らせる。",
-   "answer": "こしょう",
+   "prompt": "{祖父|そふ}は{自転車|じてんしゃ}で{一度|いちど}も[[事故]]をおこしたことがない。{一度|いちど}もこいだことがないからだ。",
+   "answer": "じこ",
    "choices": [
-    "こしょう",
-    "こしょ",
-    "ごしょう",
-    "こじょう"
+    "じこ",
+    "じご",
+    "ちこ",
+    "じこう"
    ],
-   "en": "Grandpa's clock is broken, yet it never fails to announce lunchtime correctly.",
-   "note": "「故障」は、機械などがこわれて動かなくなること。（事故・故郷）",
+   "en": "Grandpa has never once had a bicycle accident, for he has never once pedaled one.",
+   "note": "「事故」は、思いがけず起こる悪いできごと。「故」は「コ」と読む（故人・故国）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -13930,9 +13930,9 @@
    "answer": "しゅうり",
    "choices": [
     "しゅうり",
-    "しゅり",
+    "しょうり",
     "しゅうりょう",
-    "しょうり"
+    "すうり"
    ],
    "en": "I asked Dad to repair the radio, and now it plays nothing but enka.",
    "note": "「修理」は、こわれたところを直すこと。「修」は「おさめる」とも読む（学問を修める）。",
@@ -14212,7 +14212,7 @@
     "小麦粉",
     "小麦子",
     "小麦古",
-    "小麦紛"
+    "小麦料"
    ],
    "en": "When Mom spilled some flour, the goldfish in the kitchen mistook it for snow and grew quite excited.",
    "note": "「小麦粉」は、小麦をひいて粉にしたもの。「粉」は「こ・こな」と読む（粉雪）。",
@@ -14230,9 +14230,9 @@
    "answer": "才能",
    "choices": [
     "才能",
-    "才脳",
+    "才態",
     "材能",
-    "才納"
+    "再能"
    ],
    "en": "My little brother has a gift for telling left socks from right ones with his eyes closed.",
    "note": "「才能」は、生まれつきの、ものごとをうまくやる力。（能力・機能）",
@@ -14291,8 +14291,8 @@
    "choices": [
     "任務",
     "任無",
-    "任霧",
-    "認務"
+    "任夢",
+    "人務"
    ],
    "en": "Ao-Oni's mission for today is to count the pigeons in the park.",
    "note": "「任務」は、まかされた仕事。「務」は「つとめる」とも読む（義務・事務）。",
@@ -14511,7 +14511,7 @@
    "choices": [
     "易",
     "意",
-    "異",
+    "移",
     "位"
    ],
    "en": "The handstand that is such a struggle for Ao-Oni is, it seems, child's play for the frog.",
@@ -14531,8 +14531,8 @@
    "choices": [
     "逆",
     "客",
-    "脚",
-    "却"
+    "格",
+    "積"
    ],
    "en": "The crow that glides along leisurely on tailwind days walks home on headwind days.",
    "note": "「順風（追い風）」の反対は「逆風（向かい風）」。",
@@ -14606,16 +14606,16 @@
    "id": "g6-b02-039",
    "grade": "6",
    "kind": "onkuntype",
-   "prompt": "カラスは{毎朝|まいあさ}{新聞|しんぶん}で[[株価]]を{調|しら}べるが、{持|も}っているのはビー{玉|だま}だけだ。",
-   "answer": "エ",
+   "prompt": "カラスはビー{玉|だま}に[[定価]]をつけて{店|みせ}を{開|ひら}いたが、{買|か}いに{来|く}るのは{自分|じぶん}だけだ。",
+   "answer": "ア",
    "choices": [
     "ア",
     "イ",
     "ウ",
     "エ"
    ],
-   "en": "The crow checks the stock prices in the paper every morning, though all it owns are marbles.",
-   "note": "「株（かぶ）」は訓読み、「価（カ）」は音読み。訓と音の組み合わせ。",
+   "en": "The crow opened a shop with a fixed price on every marble, but its only customer is itself.",
+   "note": "「定（テイ）」も「価（カ）」も音読み。音と音の組み合わせ。定価は、決められたねだん。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -14672,7 +14672,7 @@
     "査",
     "差",
     "左",
-    "砂"
+    "茶"
    ],
    "en": "The crow surveyed every bench in the park and determined the single most comfortable one.",
    "note": "「調査」は、くわしく調べること。（検査・審査）",
@@ -14820,7 +14820,7 @@
     "オ"
    ],
    "en": "When the principal began a solo at the school concert, the frogs took it upon themselves to provide accompaniment.",
-   "note": "「独りで唱う（うたう）」で、上の字が下の字を説明（修飾）している。",
+   "note": "「独りで唱える（歌う）」で、上の字が下の字を説明（修飾）している。独唱は、一人で歌うこと。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -15057,7 +15057,7 @@
     "保険",
     "保検",
     "保験",
-    "補険"
+    "歩険"
    ],
    "en": "Grandpa has even taken out insurance on his dentures.",
    "note": "「保険」は、もしものときにお金を受け取れるしくみ。「険」は「けわしい」とも読む（危険）。「検（しらべる）」「験（ためす）」と区別。",
@@ -15116,7 +15116,7 @@
    "choices": [
     "許可",
     "許化",
-    "虚可",
+    "去可",
     "許加"
    ],
    "en": "With the principal's permission, the crow cawed for five minutes at the morning assembly.",
@@ -15239,7 +15239,7 @@
     "通過",
     "通化",
     "通科",
-    "痛過"
+    "都過"
    ],
    "en": "The express train swept past the platform, and the waving Ao-Oni, in three seconds flat.",
    "note": "「通過」は、止まらずに通りすぎること。「過」は「すぎる」「すごす」とも読む（過去）。",
@@ -15318,7 +15318,7 @@
    "choices": [
     "絶対",
     "絶体",
-    "舌対",
+    "色対",
     "絶待"
    ],
    "en": "\"Tomorrow I will absolutely get up early,\" declared Ao-Oni, lining up twelve alarm clocks.",
@@ -15399,11 +15399,11 @@
    "choices": [
     "税金",
     "説金",
-    "脱金",
-    "悦金"
+    "程金",
+    "移金"
    ],
    "en": "In the land of goldfish, taxes are apparently set according to the size of one's fins.",
-   "note": "「税金」は、国や町に納めるお金。「税」は「のぎへん」の字。形のにた「説」「脱」と区別。",
+   "note": "「税金」は、国や町に納めるお金。「税」は「のぎへん」の字。形のにた「説」や、同じのぎへんの「程」「移」と区別。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -15483,7 +15483,7 @@
     "いんじょう"
    ],
    "en": "My first impression of the principal: \"eyebrows that move a lot.\"",
-   "note": "「印象」は、見たり聞いたりして心に残る感じ。「象」は「ゾウ」とも読む（対象・気象）。",
+   "note": "「印象」は、見たり聞いたりして心に残る感じ。「象」は「ショウ」（対象・気象）のほか、動物の「ゾウ」とも読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -15540,7 +15540,7 @@
     "復",
     "副",
     "福",
-    "腹"
+    "服"
    ],
    "en": "On the outbound leg of his walk Grandpa faces forward; on the way back, for some reason, he walks backward.",
    "note": "「往路（行き）」の反対は「復路（帰り）」。「復」は、もとにもどる意味（往復・回復）。",
@@ -15638,9 +15638,9 @@
    "answer": "貯金",
    "choices": [
     "貯金",
-    "著金",
+    "財金",
     "貯今",
-    "庁金"
+    "丁金"
    ],
    "en": "Grandpa saved one one-yen coin every morning, and after forty years he finally bought a bicycle.",
    "note": "「貯金」は、お金をためること。「貯」は、ためる・たくわえる意味（貯水）。",
@@ -15781,7 +15781,7 @@
     "禁",
     "金",
     "近",
-    "勤"
+    "均"
    ],
    "en": "The principal had intended to permit napping in the library, but after the meeting it was prohibited instead.",
    "note": "「許可」の反対は「禁止」。「禁」は、してはいけないと止めること。",
@@ -15855,16 +15855,16 @@
    "id": "g6-b04-003",
    "grade": "6",
    "kind": "kaki",
-   "prompt": "{祖父|そふ}は{庭|にわ}の{落|お}ち{葉|ば}を「{大切|たいせつ}な[[シゲン]]だ」と{言|い}って、{一枚|いちまい}ずつ{名前|なまえ}をつけている。",
-   "answer": "資源",
+   "prompt": "{祖父|そふ}は{庭|にわ}の{落|お}ち{葉|ば}を「{大切|たいせつ}な{研究|けんきゅう}の[[シリョウ]]だ」と{言|い}って、{一枚|いちまい}ずつ{名前|なまえ}をつけている。",
+   "answer": "資料",
    "choices": [
-    "資源",
-    "試源",
-    "資原",
-    "私源"
+    "資料",
+    "資科",
+    "次料",
+    "支料"
    ],
-   "en": "Grandpa calls the fallen leaves in the garden \"a precious resource\" and is naming them one by one.",
-   "note": "「資源」は、物を作るもとになる大切なもの。「資」は「もとで」の意味（資料・資金）。",
+   "en": "Grandpa calls the fallen leaves in the garden \"precious research material\" and is naming them one by one.",
+   "note": "「資料」は、調べたり考えたりするもとになる材料。「資」は「もとで」の意味（資金・資本）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -15879,9 +15879,9 @@
    "answer": "損",
    "choices": [
     "損",
-    "尊",
-    "存",
-    "孫"
+    "村",
+    "孫",
+    "速"
    ],
    "en": "The frog's little business loses more than it earns, yet the frog seems delighted every single day.",
    "note": "「利益（もうけ）」の反対は「損失（うしなうこと）」。",
@@ -16060,7 +16060,7 @@
    "choices": [
     "複",
     "福",
-    "腹",
+    "服",
     "副"
    ],
    "en": "Far from simple, my older brother's rules for tag were so complicated that only Ao-Oni could remember them.",
@@ -16159,9 +16159,9 @@
    "answer": "快適",
    "choices": [
     "快適",
-    "快敵",
-    "快滴",
-    "快的"
+    "快的",
+    "快笛",
+    "会適"
    ],
    "en": "Declaring the inside of a cardboard box \"the most comfortable place on earth,\" Dad spends his Sunday afternoons in it.",
    "note": "「快適」は、気持ちよく過ごせること。「適」は「ちょうどよく合う」の意味（適当・適度）。",
@@ -16263,7 +16263,7 @@
     "総数",
     "送数",
     "草数",
-    "窓数"
+    "想数"
    ],
    "en": "My older brother's summer research project was counting the total number of socks in the house.",
    "note": "「総数」は、全部の数。「総」は「全部まとめる」の意味（総合・総理）。",
@@ -16401,7 +16401,7 @@
    "answer": "編集",
    "choices": [
     "編集",
-    "偏集",
+    "辺集",
     "返集",
     "変集"
    ],
@@ -16503,9 +16503,9 @@
    "answer": "輸入",
    "choices": [
     "輸入",
-    "諭入",
-    "愉入",
-    "油入"
+    "輪入",
+    "油入",
+    "由入"
    ],
    "en": "Dad has given the light bulb he imported from abroad his own family name.",
    "note": "「輸入」は、外国から品物を買い入れること。反対は「輸出」。",
@@ -16640,16 +16640,16 @@
    "id": "g6-b04-042",
    "grade": "6",
    "kind": "onkuntype",
-   "prompt": "{祖母|そぼ}は{金魚|きんぎょ}の{写真|しゃしん}を、{家|いえ}でいちばん{立派|りっぱ}な[[額縁]]に{入|い}れてかざった。",
-   "answer": "イ",
+   "prompt": "{祖母|そぼ}は[[半額]]のシールがはられたキャベツを、うれしそうに{十個|じっこ}もかかえて{帰|かえ}ってきた。",
+   "answer": "ア",
    "choices": [
     "ア",
     "イ",
     "ウ",
     "エ"
    ],
-   "en": "Grandma put a photo of the goldfish in the most splendid picture frame in the house.",
-   "note": "「額縁」は「ガク（音）＋ぶち（訓）」で、音と訓。「額」は「ひたい」とも読む。",
+   "en": "Grandma came home happily hugging ten cabbages, every one of them bearing a half-price sticker.",
+   "note": "「半額」は「ハン（音）＋ガク（音）」で、音と音。決まったねだんの半分のこと。「額」は「ひたい」とも読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -16724,9 +16724,9 @@
    "answer": "保護",
    "choices": [
     "保護",
-    "保誤",
-    "補護",
-    "保語"
+    "保語",
+    "保講",
+    "歩護"
    ],
    "en": "Each time Grandpa rescues a snail from the road, he tries to ask for its address.",
    "note": "「保護」は、弱いものを守ること。「護」は「まもる」の意味（看護・護衛）。",
@@ -16740,16 +16740,16 @@
    "id": "g5-b01-001",
    "grade": "5",
    "kind": "yomi",
-   "prompt": "{古代|こだい}の[[遺跡]]から、{名札|なふだ}のついたカエルの{置物|おきもの}が{出|で}てきた。",
-   "answer": "いせき",
+   "prompt": "{兄|あに}のくしゃみが{必|かなら}ず{三回|さんかい}{続|つづ}くのは、{祖父|そふ}からの[[遺伝]]らしい。",
+   "answer": "いでん",
    "choices": [
-    "いせき",
-    "いあと",
-    "きせき",
-    "いしゃく"
+    "いでん",
+    "いてん",
+    "きでん",
+    "えでん"
    ],
-   "en": "From the ancient ruins emerged a frog figurine wearing a name tag.",
-   "note": "「遺跡」は、昔の人のくらしのあとや建物が残っている場所。「遺」はあとに残す意味（遺産・遺品）。",
+   "en": "My older brother's sneezes always come in threes; apparently it's something he inherited from Grandpa.",
+   "note": "「遺伝」は、親や祖父母の体の形や性質が子や孫に伝わること。「遺」はあとに残す意味（遺産・遺品）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -16860,7 +16860,7 @@
    "id": "g5-b01-007",
    "grade": "5",
    "kind": "yomi",
-   "prompt": "{祖母|そぼ}は{屋根|やね}の{上|うえ}で、カラスといっしょに[[干物]]を{作|つく}っている。",
+   "prompt": "{祖母|そぼ}はベランダで、カラスといっしょに[[干物]]を{作|つく}っている。",
    "answer": "ひもの",
    "choices": [
     "ひもの",
@@ -16868,7 +16868,7 @@
     "ひぶつ",
     "ほもの"
    ],
-   "en": "On the roof, Grandma is making dried fish together with a crow.",
+   "en": "On the balcony, Grandma is making dried fish together with a crow.",
    "note": "「干物」は、魚などを日に干したもの。「干」は「ほす・ひる」と読み、音読みは「カン」（干潮）。",
    "wrong": null,
    "verified": false,
@@ -16908,7 +16908,7 @@
     "はっこう",
     "ほっき"
    ],
-   "en": "The one who truly showed their ability at sports day was the neighbor's chicken, who had only come to cheer.",
+   "en": "The one who really showed what it could do at sports day was the neighbor's chicken, which had only come to cheer.",
    "note": "「発揮」は、持っている力を表に出すこと。（指揮）",
    "wrong": null,
    "verified": false,
@@ -17000,7 +17000,7 @@
    "id": "g5-b01-014",
    "grade": "5",
    "kind": "yomi",
-   "prompt": "{絵本|えほん}の[[皇后]]さまは、なぜかずっと{竹馬|たけうま}に{乗|の}っている。",
+   "prompt": "{外国|がいこく}の{昔話|むかしばなし}に{出|で}てくる[[皇后]]は、なぜかずっと{竹馬|たけうま}に{乗|の}っている。",
    "answer": "こうごう",
    "choices": [
     "こうごう",
@@ -17008,7 +17008,7 @@
     "おうごう",
     "こうご"
    ],
-   "en": "The empress in the picture book, for some reason, rides stilts the whole time.",
+   "en": "The empress in a foreign folktale, for some reason, rides stilts the whole time.",
    "note": "「皇后」は、天皇や皇帝の妻。「后」は「ゴウ」と読む。",
    "wrong": null,
    "verified": false,
@@ -17025,8 +17025,8 @@
    "choices": [
     "割引",
     "割号",
-    "括引",
-    "害引"
+    "害引",
+    "割弓"
    ],
    "en": "My little brother flashed a frog's membership card at the candy shop, hoping to get a discount.",
    "note": "「割引」は、決まったねだんから安くすること。「割」は「わる・わり」と読む（割合）。",
@@ -17125,10 +17125,10 @@
    "choices": [
     "感激",
     "感劇",
-    "感撃",
-    "完激"
+    "完激",
+    "観激"
    ],
-   "en": "The principal reads an essay of the principal's own writing and is deeply moved, all alone.",
+   "en": "The principal reads aloud an essay the principal wrote and is deeply moved, all alone.",
    "note": "「感激」は、強く心を動かされること。「激」は「はげしい」の字。「劇」（演劇）と区別。",
    "wrong": null,
    "verified": false,
@@ -17145,7 +17145,7 @@
    "choices": [
     "絹",
     "綿",
-    "網",
+    "組",
     "緑"
    ],
    "en": "Grandma prepared a silk handkerchief for the snowman.",
@@ -17184,12 +17184,12 @@
    "answer": "自己",
    "choices": [
     "自己",
-    "自巳",
-    "事故",
-    "自記"
+    "自古",
+    "自戸",
+    "白己"
    ],
    "en": "In front of the mirror, my older brother spent thirty minutes rehearsing his self-introduction.",
-   "note": "「自己」は、自分のこと。「己」は「おのれ」とも読む。「巳」（み）と形がにているので注意。",
+   "note": "「自己」は、自分のこと。「己」は「おのれ」とも読む（利己）。「自」を形のにた「白」と書かないように。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -17344,7 +17344,7 @@
    "answer": "りっとう",
    "choices": [
     "りっとう",
-    "かたな",
+    "ちから",
     "のぶん",
     "おおざと"
    ],
@@ -17420,16 +17420,16 @@
    "id": "g5-b01-035",
    "grade": "5",
    "kind": "onkuntype",
-   "prompt": "{青|あお}オニの[[胃袋]]は、なぜか{白|しろ}いごはんだけ{別腹|べつばら}らしい。",
-   "answer": "イ",
+   "prompt": "{青|あお}オニの[[胃腸]]はとても{丈夫|じょうぶ}で、{朝|あさ}ごはんにおにぎりを{十個|じっこ}{食|た}べても{平気|へいき}だ。",
+   "answer": "ア",
    "choices": [
     "ア",
     "イ",
     "ウ",
     "エ"
    ],
-   "en": "Ao-Oni's stomach apparently keeps a separate compartment reserved for plain white rice.",
-   "note": "「胃（イ）」は音読み、「袋（ふくろ）」は訓読み。音と訓の組み合わせ。",
+   "en": "Ao-Oni has such a sturdy stomach that ten rice balls for breakfast are no trouble at all.",
+   "note": "「胃腸」は「イ（音）＋チョウ（音）」で、音と音。胃と腸のこと。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -17506,7 +17506,7 @@
     "我",
     "画",
     "賀",
-    "牙"
+    "芽"
    ],
    "en": "The self-serving goldfish insists that every flake of food in the tank belongs to it alone.",
    "note": "「我田引水」は、自分の田にだけ水を引くように、自分につごうよく考えたり行動したりすること。",
@@ -17539,21 +17539,21 @@
   {
    "id": "g5-b01-041",
    "grade": "5",
-   "kind": "taigi",
-   "prompt": "{青|あお}オニの{似顔絵|にがおえ}は{需要|じゅよう}がないのに、{本人|ほんにん}が{描|か}きつづけるので[[□給]]だけが{増|ふ}えていく。",
-   "answer": "供",
+   "kind": "yomi",
+   "prompt": "{近所|きんじょ}のカラスが、{光|ひか}るボタンを{三|みっ}つも{青|あお}オニに[[提供]]してくれた。",
+   "answer": "ていきょう",
    "choices": [
-    "供",
-    "共",
-    "協",
-    "競"
+    "ていきょう",
+    "ていこう",
+    "てきょう",
+    "ていきゅう"
    ],
-   "en": "There is no demand for portraits of Ao-Oni, yet the supply keeps growing because Ao-Oni keeps drawing them.",
-   "note": "「需要（もとめること）」の反対は「供給（あたえること）」。",
+   "en": "A crow from the neighborhood kindly provided Ao-Oni with no fewer than three shiny buttons.",
+   "note": "「提供」は、自分の持っているものを相手のために差し出すこと。「供」は「そなえる・とも」とも読む（子供・お供）。",
    "wrong": null,
    "verified": false,
-   "given": "需要",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "供"
   },
   {
@@ -17768,8 +17768,8 @@
    "choices": [
     "鋼鉄",
     "綱鉄",
-    "網鉄",
-    "銅鉄"
+    "構鉄",
+    "講鉄"
    ],
    "en": "The rice crackers Grandma bakes are as hard as steel, yet wildly popular with the goldfish.",
    "note": "「鋼鉄」は、きたえてかたくした鉄。「鋼」は「はがね」とも読む。「綱（つな）」と形が似ているので注意。",
@@ -18324,17 +18324,17 @@
   {
    "id": "g5-b02-032",
    "grade": "5",
-   "kind": "yoji",
-   "prompt": "{金魚|きんぎょ}は{水槽|すいそう}の{中|なか}を[[□横無尽]]に{泳|およ}ぎ{回|まわ}り、ときどき{自分|じぶん}のしっぽに{驚|おどろ}いている。",
-   "answer": "縦",
+   "kind": "kaki",
+   "prompt": "カタツムリは{日本列島|にほんれっとう}を[[ジュウダン]]する{旅|たび}に{出|で}たが、まだ{庭|にわ}の{門|もん}の{前|まえ}にいる。",
+   "answer": "縦断",
    "choices": [
-    "縦",
-    "従",
-    "銃",
-    "重"
+    "縦断",
+    "従断",
+    "縦段",
+    "重断"
    ],
-   "en": "The goldfish swims freely in every direction about its tank, now and then startled by its own tail.",
-   "note": "「縦横無尽（じゅうおうむじん）」は、思う存分、自由自在にふるまうこと。「縦」は「たて」とも読む。",
+   "en": "The snail set off on a journey to travel the length of the Japanese archipelago, but is still in front of the garden gate.",
+   "note": "「縦断」は、たての方向（南北など）に通りぬけること。「縦」は「たて」とも読む（縦笛）。「従」と形が似ているので注意。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -18766,16 +18766,16 @@
    "id": "g5-b03-006",
    "grade": "5",
    "kind": "yomi",
-   "prompt": "{青|あお}オニは[[猫舌]]なので、かき{氷|ごおり}も{三十分|さんじゅっぷん}ほど{冷|さ}ましてから{食|た}べる。",
-   "answer": "ねこじた",
+   "prompt": "{青|あお}オニはかき{氷|ごおり}を[[舌先]]で{少|すこ}しずつなめて、{一杯|いっぱい}に{三十分|さんじゅっぷん}かける。",
+   "answer": "したさき",
    "choices": [
-    "ねこじた",
-    "ねこした",
-    "びょうぜつ",
-    "ねこぜつ"
+    "したさき",
+    "ぜっせん",
+    "したざき",
+    "ひたさき"
    ],
-   "en": "Ao-Oni cannot handle hot food, so even shaved ice is given thirty minutes to cool before being eaten.",
-   "note": "「猫舌」は、熱いものを食べたり飲んだりするのが苦手なこと。「舌」の音読みは「ゼツ」。",
+   "en": "Ao-Oni licks shaved ice bit by bit with the tip of the tongue, taking thirty minutes per cup.",
+   "note": "「舌先」は、舌の先のほう。「舌」の音読みは「ゼツ」（弁舌）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -19072,7 +19072,7 @@
    "choices": [
     "心臓",
     "心蔵",
-    "心像",
+    "心造",
     "新臓"
    ],
    "en": "At a health checkup, Ao-Oni was told, \"Your heartbeat sounds slightly like an old ballad.\"",
@@ -19434,8 +19434,8 @@
    "choices": [
     "家賃",
     "家貸",
-    "家質",
-    "屋賃"
+    "家貨",
+    "家賀"
    ],
    "en": "The raccoon dog that moved into the chicken coop in the yard comes every month to pay its rent in acorns.",
    "note": "「家賃」は、家や部屋を借りるときにはらうお金。「賃」はお金のこと（運賃・賃金）。「貸」とまちがえない。",
@@ -19458,7 +19458,7 @@
     "しかばね"
    ],
    "en": "Whenever Father has a headache, for some reason he talks to the cactus in the entryway.",
-   "note": "「痛」の部首は「疒（やまいだれ）」。病気に関係のある字につく（病・痛）。",
+   "note": "「痛」の部首は「疒（やまいだれ）」。病気に関係のある字につく（病も同じ部首）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -19555,7 +19555,7 @@
     "砂糖",
     "砂唐",
     "砂党",
-    "紗糖"
+    "砂当"
    ],
    "en": "For some reason, Grandma's curry always contains ten spoonfuls of sugar.",
    "note": "「砂糖」は、あまみをつける調味料。「糖」は「米（こめへん）」の字（糖分）。",
@@ -20036,7 +20036,7 @@
    "choices": [
     "補欠",
     "保欠",
-    "捕欠",
+    "宝欠",
     "歩欠"
    ],
    "en": "At the goldfish sports day, my little brother was somehow named a substitute player.",
@@ -20051,16 +20051,16 @@
    "id": "g5-b04-022",
    "grade": "5",
    "kind": "yomi",
-   "prompt": "{祖母|そぼ}は、となりの{家|いえ}のネコにまでお[[歳暮]]を{贈|おく}った。",
-   "answer": "せいぼ",
+   "prompt": "{祖母|そぼ}は[[夕暮]]れになると、となりの{家|いえ}のネコと{並|なら}んで{山|やま}をながめている。",
+   "answer": "ゆうぐ",
    "choices": [
-    "せいぼ",
-    "さいぼ",
-    "せいまく",
-    "さいまく"
+    "ゆうぐ",
+    "ゆうく",
+    "ゆうぼ",
+    "せきぐ"
    ],
-   "en": "Grandma sent a year-end gift even to the neighbor's cat.",
-   "note": "「歳暮」は年の暮れ、またはそのころに贈る品物。「暮」は「くれる」「くらす」とも読む。",
+   "en": "Come dusk, Grandma sits side by side with the neighbor's cat, gazing at the mountains.",
+   "note": "「夕暮れ（ゆうぐれ）」は、日がしずむころ。「暮」は「くれる」「くらす」と読み、音読みは「ボ」（暮色）。「夕」のあとでは「くれ」が「ぐれ」とにごる。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -20136,7 +20136,7 @@
    "answer": "忘れ物",
    "choices": [
     "忘れ物",
-    "忙れ物",
+    "念れ物",
     "亡れ物",
     "志れ物"
    ],
@@ -20156,9 +20156,9 @@
    "answer": "鉄棒",
    "choices": [
     "鉄棒",
-    "鉄捧",
-    "鉄奉",
-    "鉄防"
+    "鉄防",
+    "鉄望",
+    "鉄暴"
    ],
    "en": "Grandpa finished reading the newspaper while dangling from the horizontal bar.",
    "note": "「鉄棒」は、鉄でできた棒、またその棒を使う運動。「棒」は「ボウ」（相棒）。",
@@ -20237,7 +20237,7 @@
    "answer": "同盟",
    "choices": [
     "同盟",
-    "同名",
+    "同鳴",
     "同明",
     "同命"
    ],
@@ -20277,7 +20277,7 @@
    "answer": "通訳",
    "choices": [
     "通訳",
-    "通約",
+    "通駅",
     "通役",
     "通薬"
    ],
@@ -20312,21 +20312,21 @@
   {
    "id": "g5-b04-035",
    "grade": "5",
-   "kind": "taigi",
-   "prompt": "{綱引|つなひ}きで{劣勢|れっせい}だった{青組|あおぐみ}は、{青|あお}オニが{加|くわ}わったとたん[[□勢]]になった。",
-   "answer": "優",
+   "kind": "kaki",
+   "prompt": "{綱引|つなひ}きで{負|ま}けていた{青組|あおぐみ}は、{青|あお}オニが{加|くわ}わったとたん[[ユウセイ]]になった。",
+   "answer": "優勢",
    "choices": [
-    "優",
-    "有",
-    "遊",
-    "郵"
+    "優勢",
+    "有勢",
+    "遊勢",
+    "郵勢"
    ],
    "en": "The blue team, losing at tug-of-war, gained the upper hand the instant Ao-Oni joined in.",
-   "note": "「劣勢（おとっていること）」の反対は「優勢（まさっていること）」。「優」は「やさしい」「すぐれる」とも読む。",
+   "note": "「優勢」は、相手より勢いがまさっていること（反対は劣勢）。「優」は「やさしい」「すぐれる」とも読む。",
    "wrong": null,
    "verified": false,
-   "given": "劣勢",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "優"
   },
   {
@@ -20379,7 +20379,7 @@
     "欲",
     "浴",
     "翌",
-    "翼"
+    "谷"
    ],
    "en": "Driven purely by self-interest, the crow hogged the park slide all day long.",
    "note": "「私利私欲」は、自分だけの得と、自分だけのよくばりな気持ち。",
@@ -20419,7 +20419,7 @@
     "乱",
     "覧",
     "卵",
-    "欄"
+    "舌"
    ],
    "en": "With single-minded devotion, my little brother watched over a procession of pill bugs for three hours.",
    "note": "「一心不乱」は、ひとつのことに心を集中して、ほかのことに気をとられないこと。",
@@ -20519,7 +20519,7 @@
     "臨",
     "林",
     "輪",
-    "隣"
+    "品"
    ],
    "en": "When rain strikes on sports day, the principal adapts on the spot and starts a game of hide-and-seek in the gym.",
    "note": "「臨機応変」は、その場の変化に合わせて、うまくやり方を変えること。",
@@ -20559,7 +20559,7 @@
     "議論",
     "議輪",
     "義論",
-    "議倫"
+    "技論"
    ],
    "en": "My two brothers debated for three hours over which end of a pudding is its face.",
    "note": "「議論」は、たがいに意見を出し合って話し合うこと。「論」は「ロン」（結論・討論）。",
@@ -20573,16 +20573,16 @@
    "id": "g4-b01-001",
    "grade": "4",
    "kind": "yomi",
-   "prompt": "{祖父|そふ}は{庭|にわ}にいるアリの{数|かず}を、{一匹|いっぴき}{残|のこ}らず[[把握]]している。",
-   "answer": "はあく",
+   "prompt": "{祖父|そふ}は{毎朝|まいあさ}、{庭|にわ}のカエルと[[握手]]してから{新聞|しんぶん}を{読|よ}む。",
+   "answer": "あくしゅ",
    "choices": [
-    "はあく",
-    "はおく",
-    "ばあく",
-    "はやく"
+    "あくしゅ",
+    "おくしゅ",
+    "あくて",
+    "やくしゅ"
    ],
-   "en": "Grandpa keeps precise track of every last ant in the garden.",
-   "note": "「把握」は、しっかりとらえて理解すること。「握」は「にぎる」とも読む（握手・握力）。",
+   "en": "Every morning, Grandpa shakes hands with the frog in the garden before reading the newspaper.",
+   "note": "「握手」は、あいさつなどで手をにぎり合うこと。「握」の音読みは「アク」、訓読みは「にぎる」（握力）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -20779,7 +20779,7 @@
    "choices": [
     "里芋",
     "里宇",
-    "里竿",
+    "里干",
     "理芋"
    ],
    "en": "Dad has given each taro root from the field its own name, and addresses them accordingly.",
@@ -20798,7 +20798,7 @@
    "answer": "陽",
    "choices": [
     "陽",
-    "揚",
+    "洋",
     "様",
     "容"
    ],
@@ -20834,7 +20834,7 @@
    "id": "g4-b01-014",
    "grade": "4",
    "kind": "shikibetsu",
-   "prompt": "□響・撮□・人□",
+   "prompt": "□響・人□・月□",
    "answer": "影",
    "choices": [
     "影",
@@ -20843,8 +20843,8 @@
     "栄",
     "英"
    ],
-   "en": "A faint human figure appeared during the photo shoot, and its influence on the frog's mood was considerable.",
-   "note": "影響（えいきょう）・撮影（さつえい）・人影（ひとかげ）。「影」は、かげ・すがた。",
+   "en": "The figure glimpsed by moonlight had a considerable influence on the frog's mood.",
+   "note": "影響（えいきょう）・人影（ひとかげ）・月影（つきかげ）。「影」は、かげ・すがた・光。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -20902,7 +20902,7 @@
     "援",
     "園",
     "延",
-    "宴"
+    "遠"
    ],
    "en": "At sports day, Grandpa cheered with all his might—not for his grandchild, but for the ball-toss basket.",
    "note": "声をかけてはげますことは「応援」。「援」は、たすける意味（救援・支援）。",
@@ -20920,7 +20920,7 @@
    "answer": "煙",
    "choices": [
     "煙",
-    "炎",
+    "塩",
     "縁",
     "演",
     "援"
@@ -21045,7 +21045,7 @@
     "記憶",
     "記億",
     "紀憶",
-    "記臆"
+    "記意"
    ],
    "en": "Grandpa forgets yesterday's dinner, yet clearly remembers the face of a frog he met sixty years ago.",
    "note": "「記憶」は、覚えておくこと。「憶」は心をあらわす「忄（りっしんべん）」の字。「億」は数の単位。",
@@ -21063,7 +21063,7 @@
    "answer": "菓子",
    "choices": [
     "菓子",
-    "果子",
+    "課子",
     "貨子",
     "化子"
    ],
@@ -21203,12 +21203,12 @@
    "answer": "破壊",
    "choices": [
     "破壊",
-    "破懐",
+    "破環",
     "波壊",
     "破快"
    ],
    "en": "The sandcastle my brother built was quietly demolished by a single crab.",
-   "note": "「破壊」は、こわすこと。「壊」は「こわす・こわれる」とも読む。「懐」は「ふところ」。",
+   "note": "「破壊」は、こわすこと。「壊」は「こわす・こわれる」とも読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -21243,7 +21243,7 @@
    "answer": "獲",
    "choices": [
     "獲",
-    "穫",
+    "格",
     "確",
     "護",
     "拡"
@@ -21279,21 +21279,21 @@
   {
    "id": "g4-b01-036",
    "grade": "4",
-   "kind": "taigi",
-   "prompt": "{父|ちち}は{甘口|あまくち}のカレーを{食|た}べながら、「{人生|じんせい}は[[□口]]だ」と{遠|とお}くを{見|み}つめた。",
-   "answer": "辛",
+   "kind": "yomi",
+   "prompt": "{父|ちち}は[[甘口]]のカレーを{食|た}べながら、「{人生|じんせい}もこれくらいがいい」と{遠|とお}くを{見|み}つめた。",
+   "answer": "あまくち",
    "choices": [
-    "辛",
-    "幸",
-    "平",
-    "半"
+    "あまくち",
+    "かんこう",
+    "かんくち",
+    "あまぐち"
    ],
-   "en": "Eating his mild curry, Dad gazed into the distance and declared, \"Life is spicy.\"",
-   "note": "「甘口（味があまい）」の反対は「辛口（味がからい）」。「甘」は「あまい・あまえる」と読む。音読みは「カン」（甘味）。",
+   "en": "Eating his mild curry, Dad gazed into the distance and declared, \"Life should be about this sweet, too.\"",
+   "note": "「甘口」は、味があまいこと（反対は辛口）。「甘」は「あまい・あまえる」と読み、音読みは「カン」（甘味）。",
    "wrong": null,
    "verified": false,
-   "given": "甘口",
-   "relation": "反対",
+   "given": null,
+   "relation": null,
    "kanji": "甘"
   },
   {
@@ -21306,7 +21306,7 @@
     "冷や汗",
     "冷や干",
     "冷や汚",
-    "冷や肝"
+    "冷や汽"
    ],
    "en": "For reasons unknown, Ao-Oni breaks into a cold sweat whenever the goldfish stares at it.",
    "note": "「冷や汗」は、こわいときやはずかしいときに出るあせ。「汗」の音読みは「カン」（発汗）。",
@@ -21386,7 +21386,7 @@
    "answer": "監",
    "choices": [
     "監",
-    "環",
+    "刊",
     "鑑",
     "観",
     "完"
@@ -21407,7 +21407,7 @@
    "answer": "環",
    "choices": [
     "環",
-    "還",
+    "寒",
     "管",
     "完",
     "観"
@@ -21671,7 +21671,7 @@
     "普及",
     "普級",
     "普吸",
-    "譜及"
+    "普扱"
    ],
    "en": "For reasons unknown, bow ties have begun to catch on among the frogs in the pond.",
    "note": "「普及」は、広くいきわたること。「及」は「およぶ」とも読む（言及・追及）。",
@@ -21730,7 +21730,7 @@
    "answer": "巨大",
    "choices": [
     "巨大",
-    "拒大",
+    "拠大",
     "距大",
     "去大"
    ],
@@ -21773,7 +21773,7 @@
     "拠",
     "巨",
     "許",
-    "拒"
+    "挙"
    ],
    "en": "The goldfish and the frog get along splendidly, yet they always keep precisely one meter apart.",
    "note": "「距離」は、二つのものの間の長さ。「距」は、へだたりの意味。",
@@ -22007,8 +22007,8 @@
    "id": "g4-b02-019",
    "grade": "4",
    "kind": "jukugo",
-   "prompt": "{体育|たいいく}の{準備|じゅんび}{運動|うんどう}で、{校長先生|こうちょうせんせい}だけが[[屈伸]]を{百回|ひゃっかい}やっていた。",
-   "answer": "イ",
+   "prompt": "{校長先生|こうちょうせんせい}は{縄跳|なわと}びの{二重跳|にじゅうと}びに{百回|ひゃっかい}{失敗|しっぱい}しても、[[不屈]]の{精神|せいしん}で{跳|と}びつづけた。",
+   "answer": "オ",
    "choices": [
     "ア",
     "イ",
@@ -22016,8 +22016,8 @@
     "エ",
     "オ"
    ],
-   "en": "During PE warm-ups, the principal alone did a hundred knee bends.",
-   "note": "「屈（かがむ）」と「伸（のびる）」で、反対の意味の字を重ねた熟語。",
+   "en": "Having failed at double-unders a hundred times, the principal kept on jumping with an indomitable spirit.",
+   "note": "「不（〜ない）」が「屈（くじける）」を打ち消して、どんなことにもくじけないこと。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -22034,7 +22034,7 @@
     "発掘",
     "発堀",
     "発屈",
-    "発窟"
+    "発届"
    ],
    "en": "When my little brother excavated the sandbox, out came the lunch bag he had lost last year.",
    "note": "「発掘」は、地中にうまっているものをほり出すこと。「掘」は「ほる」とも読む。「堀（ほり）」とまちがえない。",
@@ -22154,7 +22154,7 @@
     "撃",
     "激",
     "劇",
-    "隙",
+    "芸",
     "極"
    ],
    "en": "Grandma witnessed the goldfish secretly doing a handstand in the middle of the night.",
@@ -22194,7 +22194,7 @@
    "choices": [
     "兼",
     "専",
-    "併",
+    "準",
     "装",
     "設"
    ],
@@ -22314,7 +22314,7 @@
    "answer": "玄関",
    "choices": [
     "玄関",
-    "弦関",
+    "源関",
     "現関",
     "玄間"
    ],
@@ -22329,8 +22329,8 @@
   {
    "id": "g4-b02-035",
    "grade": "4",
-   "kind": "yoji",
-   "prompt": "{祖父|そふ}の{盆栽|ぼんさい}{一鉢|ひとはち}に、{人|ひと}の{世|よ}の[[エイコ盛衰]]がつまっている。",
+   "kind": "kaki",
+   "prompt": "{祖父|そふ}の{盆栽|ぼんさい}{一鉢|ひとはち}に、{人|ひと}の{世|よ}の[[エイコ]]がつまっている。",
    "answer": "栄枯",
    "choices": [
     "栄枯",
@@ -22339,7 +22339,7 @@
     "永枯"
    ],
    "en": "All the rise and fall of human fortunes is packed into a single pot of Grandpa's bonsai.",
-   "note": "「栄枯盛衰」は、栄えたりおとろえたりすること。「枯」は「かれる」とも読む（枯葉）。",
+   "note": "「栄枯」は、さかえることとかれること。栄えたりおとろえたりすること（栄枯盛衰）。「枯」は「かれる」とも読む（枯葉）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -22521,7 +22521,7 @@
     "原稿",
     "原講",
     "原構",
-    "原綱"
+    "原高"
    ],
    "en": "On the manuscript paper for his book report, my brother wrote not his thoughts on the book but his thoughts on dinner.",
    "note": "「原稿」は、印刷や発表のもとになる文章。「稿」は、下書きの意味（投稿・草稿）。",
@@ -22539,13 +22539,13 @@
    "answer": "荒",
    "choices": [
     "荒",
-    "粗",
     "洗",
     "新",
-    "嵐"
+    "改",
+    "現"
    ],
    "en": "It is always on days when the waves are rough that the goldfish insists on going to see the sea.",
-   "note": "波や気性がはげしいのは「荒い」。きめや目がこまかくないのは「粗い」（目が粗い）。",
+   "note": "「荒い」は、波や風のいきおいがはげしいこと（荒波）。音読みは「コウ」（荒天）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -22602,7 +22602,7 @@
     "結婚",
     "結混",
     "結根",
-    "結魂"
+    "結婦"
    ],
    "en": "For some reason, Dad was asked to give a speech at the wedding of a frog from the pond next door.",
    "note": "「結婚」は、夫婦になること。「婚」は結婚の意味（婚約・新婚）。",
@@ -22616,7 +22616,7 @@
    "id": "g4-b02-049",
    "grade": "4",
    "kind": "shikibetsu",
-   "prompt": "連□・閉□・封□",
+   "prompt": "連□・閉□・□国",
    "answer": "鎖",
    "choices": [
     "鎖",
@@ -22625,8 +22625,8 @@
     "店",
     "幕"
    ],
-   "en": "In a chain reaction, the shop was shut down and the road sealed off, all because of a single stray sock.",
-   "note": "連鎖（れんさ）・閉鎖（へいさ）・封鎖（ふうさ）。「鎖」は、くさり。また、とざす意味。",
+   "en": "In a chain reaction set off by a single stray sock, the shop shut its doors and the pond closed itself off from the outside world.",
+   "note": "連鎖（れんさ）・閉鎖（へいさ）・鎖国（さこく）。「鎖」は、くさり。また、とざす意味。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -22702,7 +22702,7 @@
    "choices": [
     "洗剤",
     "洗済",
-    "洗斉",
+    "洗刺",
     "洗材"
    ],
    "en": "Dad is polishing every stone in the garden to a shine, one by one, with kitchen detergent.",
@@ -22802,12 +22802,12 @@
    "answer": "名刺",
    "choices": [
     "名刺",
-    "名詞",
-    "名指",
-    "名師"
+    "名束",
+    "名枝",
+    "名姉"
    ],
    "en": "On the power line, a crow is exchanging business cards with the crow next to it.",
-   "note": "「名刺」は名前や連絡先を書いた小さなカード。「名詞」は物の名前を表す言葉。「刺」は「さす」とも読む。",
+   "note": "「名刺」は名前や連絡先を書いた小さなカード。「刺」は「さす」とも読む（刺す）。「束」と形が似ているので注意。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -22940,16 +22940,16 @@
    "id": "g4-b03-012",
    "grade": "4",
    "kind": "yomi",
-   "prompt": "{祖母|そぼ}はふきんを[[煮沸]]するたびに、なぜか{一句|いっく}{詠|よ}む。",
-   "answer": "しゃふつ",
+   "prompt": "{祖母|そぼ}はお[[雑煮]]の{餅|もち}を{焼|や}くたびに、なぜか{一句|いっく}{詠|よ}む。",
+   "answer": "ぞうに",
    "choices": [
-    "しゃふつ",
-    "にふつ",
-    "しょふつ",
-    "じゃふつ"
+    "ぞうに",
+    "ざつに",
+    "ぞうしゃ",
+    "ざっしゃ"
    ],
-   "en": "Every time Grandma sterilizes the dish towels in boiling water, she composes a haiku, for reasons unknown.",
-   "note": "「煮沸」は、にたたせて消毒などをすること。「煮」は「にる」とも読む（煮物）。",
+   "en": "Every time Grandma toasts the rice cakes for the New Year's zoni soup, she composes a haiku, for reasons unknown.",
+   "note": "「雑煮」は、もちを入れた正月の汁物。「煮」は「にる」「にえる」とも読む（煮物）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -22965,7 +22965,7 @@
    "choices": [
     "釈",
     "尺",
-    "酌",
+    "赤",
     "石"
    ],
    "en": "My little brother apparently interpreted the teacher's \"Quiet, please\" as \"Sing, but softly.\"",
@@ -23087,7 +23087,7 @@
     "こぶね",
     "こふね",
     "しょうしゅう",
-    "おぶね"
+    "しょうふね"
    ],
    "en": "Aboard a small boat made from a bamboo leaf, the frog spent three days crossing to the far side of the puddle.",
    "note": "「小舟」は小さなふね。「舟」の音読みは「シュウ」。",
@@ -23161,16 +23161,16 @@
    "id": "g4-b03-023",
    "grade": "4",
    "kind": "kaki",
-   "prompt": "{校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{好|す}きな[[カイジュウ]]の{鳴|な}き{声|ごえ}を{三種類|さんしゅるい}{披露|ひろう}した。",
-   "answer": "怪獣",
+   "prompt": "{校長先生|こうちょうせんせい}は{朝礼|ちょうれい}で、{好|す}きな[[モウジュウ]]の{鳴|な}き{声|ごえ}を{三種類|さんしゅるい}{披露|ひろう}した。",
+   "answer": "猛獣",
    "choices": [
-    "怪獣",
-    "快獣",
-    "怪銃",
-    "会獣"
+    "猛獣",
+    "盛獣",
+    "猛従",
+    "毛獣"
    ],
-   "en": "At the morning assembly, the principal performed the cries of three favorite monsters.",
-   "note": "「怪獣」は、ふしぎな力をもつ大きなけもの。「獣」は「けもの」とも読む。",
+   "en": "At the morning assembly, the principal performed the roars of three favorite wild beasts.",
+   "note": "「猛獣」は、ライオンやトラのような、性質のあらいけもの。「獣」は「けもの」とも読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -23286,7 +23286,7 @@
    "answer": "起床",
    "choices": [
     "起床",
-    "起症",
+    "起庫",
     "記床",
     "起障"
    ],
@@ -23363,17 +23363,17 @@
    "id": "g4-b03-033",
    "grade": "4",
    "kind": "goji",
-   "prompt": "{弟|おとうと}は{遠足|えんそく}の{感想文|かんそうぶん}に、おやつの{祥細|しょうさい}だけを{五枚|ごまい}{書|か}いた。",
+   "prompt": "{弟|おとうと}は{遠足|えんそく}の{感想文|かんそうぶん}に、おやつの{証細|しょうさい}だけを{五枚|ごまい}{書|か}いた。",
    "answer": "詳",
    "choices": [
     "詳",
     "照",
     "称",
-    "晶"
+    "招"
    ],
    "en": "In his essay on the school trip, my little brother wrote five pages detailing nothing but the snacks.",
-   "note": "くわしいことがらは「詳細」。「詳」は「くわしい」とも読む。「祥」はめでたいしるし（発祥）。",
-   "wrong": "祥",
+   "note": "くわしいことがらは「詳細」。「詳」は「くわしい」とも読む。「証」は、あかし（証明）。",
+   "wrong": "証",
    "verified": false,
    "given": null,
    "relation": null,
@@ -23772,8 +23772,8 @@
    "choices": [
     "跡",
     "積",
-    "績",
-    "籍",
+    "責",
+    "石",
     "席"
    ],
    "en": "The ruins unearthed from the park sandbox turned out to be a castle my little brother built last year.",
@@ -23813,8 +23813,8 @@
    "choices": [
     "扇風機",
     "線風機",
-    "扇封機",
-    "旋風機"
+    "船風機",
+    "扇風期"
    ],
    "en": "Every summer, Grandpa greets the electric fan three times a day.",
    "note": "「扇風機」は、羽根を回して風を起こす機械。「扇」は「おうぎ」とも読む（扇子・扇形）。",
@@ -23929,16 +23929,16 @@
    "id": "g4-b04-008",
    "grade": "4",
    "kind": "yomi",
-   "prompt": "{町内会|ちょうないかい}は、{百歳|ひゃくさい}になった{亀|かめ}に{感謝状|かんしゃじょう}を[[贈呈]]した。{亀|かめ}は{首|くび}を{引|ひ}っこめた。",
-   "answer": "ぞうてい",
+   "prompt": "{祖母|そぼ}は、[[贈答]]{用|よう}の{箱|はこ}に{入|はい}った{高級|こうきゅう}なせっけんを、もったいなくて{十年|じゅうねん}も{飾|かざ}っている。",
+   "answer": "ぞうとう",
    "choices": [
-    "ぞうてい",
-    "そうてい",
-    "ぞうせい",
-    "ぞうけい"
+    "ぞうとう",
+    "ぞうどう",
+    "ぞくとう",
+    "ぞうたい"
    ],
-   "en": "The neighborhood association presented a certificate of gratitude to the tortoise on its hundredth birthday. The tortoise withdrew its head.",
-   "note": "「贈呈」は、人に物をさしあげること。訓読みは「おくる」（花を贈る）。",
+   "en": "Grandma has kept a fancy gift-boxed bar of soap on display for ten years, far too precious to use.",
+   "note": "「贈答」は、品物をおくったり、そのお返しをしたりすること。「贈」の訓読みは「おくる」（花を贈る）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -23954,7 +23954,7 @@
    "choices": [
     "即決",
     "即結",
-    "速決",
+    "則決",
     "足決"
    ],
    "en": "When it comes to second helpings at lunch, the principal decides on the spot and raises a hand before anyone else.",
@@ -23978,7 +23978,7 @@
     "よく"
    ],
    "en": "On what people commonly call a day when you would borrow even a cat's paws, our cat slept all day long.",
-   "note": "「俗に言う」は、世間でふつうに言われている、の意味。（風俗・民俗）",
+   "note": "「俗に言う」は、世間でふつうに言われている、の意味。「俗」の音読みは「ゾク」（俗語・民俗）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -24038,7 +24038,7 @@
     "こうさわ",
     "こうだく"
    ],
-   "en": "Every morning, Ao-Oni polishes Ao-Oni's horn and admires its luster in the mirror for ten minutes.",
+   "en": "Every morning, Ao-Oni gives the horn a good polish and admires its luster in the mirror for ten minutes.",
    "note": "「光沢」は、表面のつや。「沢」は「さわ」とも読む（沢登り）。",
    "wrong": null,
    "verified": false,
@@ -24054,7 +24054,7 @@
    "answer": "開拓",
    "choices": [
     "開拓",
-    "開択",
+    "開宅",
     "開沢",
     "解拓"
    ],
@@ -24260,7 +24260,7 @@
     "遅刻",
     "遅告",
     "致刻",
-    "遅克"
+    "遅黒"
    ],
    "en": "My little brother has never once been late. Every morning, he is the one who wakes up our chicken.",
    "note": "「遅刻」は、決まった時刻におくれること。「遅」は「おくれる・おそい」とも読む。",
@@ -24361,7 +24361,7 @@
     "沈",
     "珍",
     "賃",
-    "陳"
+    "深"
    ],
    "en": "Grandpa insists that the stone in his garden rises slightly on rainy days and sinks on sunny ones.",
    "note": "「浮上（うかびあがる）」の反対は「沈下（しずみさがる）」。「沈」は「しずむ・しずめる」とも読む。",
@@ -24423,7 +24423,7 @@
     "堤",
     "低",
     "底",
-    "貞"
+    "定"
    ],
    "en": "Every night, the frogs line up in a row on the river levee and gaze up at the moon.",
    "note": "川の水があふれないように築いた土手は「堤防」。土でできているので「土」へんの「堤」。「提（さげる）」は「提出」などに使う。",
@@ -24702,12 +24702,12 @@
    "answer": "桃",
    "choices": [
     "桃",
-    "挑",
-    "眺",
+    "逃",
+    "跳",
     "兆"
    ],
    "en": "Having picked up a peach floating down the river, Grandma took it straight to the police box without checking what was inside.",
-   "note": "「桃」は「もも」、音読みは「トウ」（白桃）。形の似た「挑（いどむ）」「眺（ながめる）」と区別する。",
+   "note": "「桃」は「もも」、音読みは「トウ」（白桃）。形の似た「逃（にげる）」「跳（はねる）」「兆（きざし）」と区別する。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -24763,12 +24763,12 @@
    "answer": "鉄塔",
    "choices": [
     "鉄塔",
-    "鉄搭",
+    "鉄堂",
     "鉄答",
     "鉄島"
    ],
    "en": "Every morning, the crows gather at the top of the town's steel tower to hold their morning assembly.",
-   "note": "「鉄塔」は、鉄でできた高い塔。「塔」は「土」へん。形の似た「搭（搭乗）」と区別する。",
+   "note": "「鉄塔」は、鉄でできた高い塔。「塔」は「土」へん。同じ音の「答」「島」とまちがえない。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -24845,7 +24845,7 @@
     "胴",
     "銅",
     "動",
-    "洞"
+    "道"
    ],
    "en": "My little brother's class won sports day, yet for some reason it was the principal who got tossed into the air.",
    "note": "「胴上げ」は、大勢で人の体を何度も投げ上げること。「胴」は体の真ん中の部分（胴体）。「月（にくづき）」がつくので体に関係がある。",
@@ -24883,9 +24883,9 @@
    "answer": "突然",
    "choices": [
     "突然",
-    "凸然",
     "特然",
-    "突前"
+    "突前",
+    "突念"
    ],
    "en": "At lunch break, the principal suddenly began doing handstands in the schoolyard.",
    "note": "「突然」は、思いがけなく急に起こるようす。「突」は「つく」とも読む（突く・突進）。",
@@ -24904,7 +24904,7 @@
    "choices": [
     "鈍",
     "曇",
-    "頓",
+    "鉛",
     "純"
    ],
    "en": "The goldfish is sensitive to changes in the weather; its owner, Father, is astonishingly oblivious.",
@@ -25086,7 +25086,7 @@
     "拍",
     "泊",
     "迫",
-    "薄",
+    "白",
     "博"
    ],
    "en": "The principal's morning-assembly talks somehow carry the overwhelming force of a monster movie.",
@@ -25328,7 +25328,7 @@
    "choices": [
     "彼岸",
     "被岸",
-    "披岸",
+    "波岸",
     "皮岸"
    ],
    "en": "Every equinox week, Grandma makes sweet rice cakes, with a share set aside for the goldfish.",
@@ -25405,17 +25405,17 @@
   {
    "id": "g4-b05-028",
    "grade": "4",
-   "kind": "yoji",
-   "prompt": "{兄|あに}の{言|い}い{訳|わけ}は[[シュビ一貫]]していて、{十年間|じゅうねんかん}ずっと「ねこがやった」だ。",
-   "answer": "首尾",
+   "kind": "kaki",
+   "prompt": "{名探偵|めいたんてい}にあこがれる{弟|おとうと}は、{近所|きんじょ}のねこを[[ビコウ]]して、{昼寝|ひるね}の{場所|ばしょ}を{十|じゅっ}か{所|しょ}も{見|み}つけた。",
+   "answer": "尾行",
    "choices": [
-    "首尾",
-    "主尾",
-    "首備",
-    "酒尾"
+    "尾行",
+    "鼻行",
+    "尾考",
+    "備行"
    ],
-   "en": "My brother's excuse has been perfectly consistent for ten years: \"The cat did it.\"",
-   "note": "「首尾一貫」は、始めから終わりまで考えや態度が変わらないこと。「尾」は「お」とも読む（尾根）。",
+   "en": "Dreaming of becoming a great detective, my little brother tailed the neighborhood cat and found no fewer than ten of its napping spots.",
+   "note": "「尾行」は、気づかれないように人や動物のあとをつけること。「尾」は「お」とも読み、しっぽのこと（尾根・尾ひれ）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -25471,7 +25471,7 @@
    "answer": "描写",
    "choices": [
     "描写",
-    "猫写",
+    "病写",
     "描者",
     "秒写"
    ],
@@ -25568,19 +25568,19 @@
    "id": "g4-b05-036",
    "grade": "4",
    "kind": "taigi",
-   "prompt": "{兄|あに}は{自分|じぶん}の{悩|なや}みを{特殊|とくしゅ}だと{思|おも}っていたが、「{月曜日|げつようび}がつらい」は[[□遍]]{的|てき}な{悩|なや}みだった。",
+   "prompt": "{兄|あに}は{自分|じぶん}の{悩|なや}みを{特別|とくべつ}だと{思|おも}っていたが、「{月曜日|げつようび}がつらい」はごく[[□通]]の{悩|なや}みだった。",
    "answer": "普",
    "choices": [
     "普",
-    "譜",
+    "富",
     "府",
     "浮"
    ],
-   "en": "My brother thought his troubles were unique, but \"Mondays are hard\" turned out to be a universal one.",
-   "note": "「特殊（ふつうとちがう）」の反対は「普遍（すべてに共通する）」。「普」は「普通」の「フ」。",
+   "en": "My brother thought his troubles were special, but \"Mondays are hard\" turned out to be a perfectly ordinary one.",
+   "note": "「特別（ほかとちがう）」の反対は「普通（ありふれている）」。「普」は「あまねく・広くゆきわたる」意味（普及）。",
    "wrong": null,
    "verified": false,
-   "given": "特殊",
+   "given": "特別",
    "relation": "反対",
    "kanji": "普"
   },
@@ -25772,9 +25772,9 @@
    "answer": "壁画",
    "choices": [
     "壁画",
-    "璧画",
+    "避画",
     "癖画",
-    "壁描"
+    "壁我"
    ],
    "en": "On close inspection of the ancient mural, a face exactly like Ao-Oni's turned up in one corner.",
    "note": "「壁画」は、かべに描かれた絵。「壁」は「かべ」とも読む。",
@@ -25794,7 +25794,7 @@
     "捕獲",
     "補獲",
     "捕穫",
-    "浦獲"
+    "保獲"
    ],
    "en": "For his summer research project, my brother captured the dust bunnies in our house and gave them names.",
    "note": "「捕獲」は、生き物などをとらえること。「捕」は「とらえる・つかまえる」とも読む。",
@@ -25813,7 +25813,7 @@
    "choices": [
     "舗",
     "捕",
-    "浦",
+    "歩",
     "保"
    ],
    "en": "Now that the village road has been neatly paved, the frogs rehearse their chorus on it every night.",
@@ -25872,7 +25872,7 @@
    "answer": "大砲",
    "choices": [
     "大砲",
-    "大泡",
+    "大包",
     "大抱",
     "大胞"
    ],
@@ -26028,7 +26028,7 @@
    "id": "g4-b06-006",
    "grade": "4",
    "kind": "shikibetsu",
-   "prompt": "□地・□栽・旧□",
+   "prompt": "□地・初□・旧□",
    "answer": "盆",
    "choices": [
     "盆",
@@ -26037,8 +26037,8 @@
     "盤",
     "皿"
    ],
-   "en": "In a quiet basin town, Grandpa trims his bonsai with great ceremony every year at the old-calendar Obon.",
-   "note": "盆地（ぼんち）・盆栽（ぼんさい）・旧盆（きゅうぼん）。「盆」は、ふちの浅いおぼん。お盆の行事にも使う。",
+   "en": "A town in a basin, a family's first Obon, and Obon by the old calendar: summer in this valley keeps its own schedule.",
+   "note": "盆地（ぼんち）・初盆（はつぼん）・旧盆（きゅうぼん）。「盆」は、ふちの浅いおぼん。お盆の行事にも使う。初盆は、亡くなった人をむかえる初めてのお盆。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -26208,17 +26208,17 @@
   {
    "id": "g4-b06-015",
    "grade": "4",
-   "kind": "yoji",
-   "prompt": "カエルは[[ユウモウ果敢]]にも、{庭|にわ}のホースの{水|みず}に{向|む}かって{一直線|いっちょくせん}に{跳|と}びこんでいった。",
-   "answer": "勇猛",
+   "kind": "kaki",
+   "prompt": "カエルは[[モウレツ]]な{勢|いきお}いで、{庭|にわ}のホースの{水|みず}に{向|む}かって{一直線|いっちょくせん}に{跳|と}びこんでいった。",
+   "answer": "猛烈",
    "choices": [
-    "勇猛",
-    "勇盲",
-    "優猛",
-    "勇網"
+    "猛烈",
+    "猛列",
+    "猛裂",
+    "網烈"
    ],
-   "en": "With dauntless courage, the frog leapt straight into the spray of the garden hose.",
-   "note": "「勇猛果敢」は、勇ましく強く、思いきってものごとをするようす。「猛」は強くあらあらしいの意味（猛烈・猛暑）。",
+   "en": "With tremendous force, the frog leapt straight into the spray of the garden hose.",
+   "note": "「猛烈」は、勢いがとてもはげしいようす。「猛」は強くあらあらしいの意味（猛暑・勇猛）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -26538,7 +26538,7 @@
    "answer": "空欄",
    "choices": [
     "空欄",
-    "空蘭",
+    "空練",
     "空覧",
     "空乱"
    ],
@@ -26716,16 +26716,16 @@
    "id": "g4-b06-040",
    "grade": "4",
    "kind": "kaki",
-   "prompt": "{金魚|きんぎょ}は{毎朝|まいあさ}、[[カレイ]]なターンを{三回|さんかい}{決|き}めてから{朝|あさ}ごはんを{食|た}べる。",
-   "answer": "華麗",
+   "prompt": "{金魚|きんぎょ}は{毎朝|まいあさ}、[[ビレイ]]なひれを{三回|さんかい}{広|ひろ}げて{見|み}せてから{朝|あさ}ごはんを{食|た}べる。",
+   "answer": "美麗",
    "choices": [
-    "華麗",
-    "華礼",
-    "花麗",
-    "華齢"
+    "美麗",
+    "美礼",
+    "美齢",
+    "備麗"
    ],
-   "en": "Every morning, the goldfish executes three elegant turns before eating breakfast.",
-   "note": "「華麗」は、はなやかで美しいこと。「麗」は「うるわしい」とも読む（美麗・端麗）。",
+   "en": "Every morning, the goldfish fans out its exquisite fins three times before eating breakfast.",
+   "note": "「美麗」は、あでやかで美しいこと。「麗」は「うるわしい」とも読む（端麗）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -26736,16 +26736,16 @@
    "id": "g4-b06-041",
    "grade": "4",
    "kind": "yomi",
-   "prompt": "{祖父|そふ}は[[還暦]]のお{祝|いわ}いに、{赤|あか}いちゃんちゃんこではなく{赤|あか}いスキー{板|いた}をほしがった。",
-   "answer": "かんれき",
+   "prompt": "{祖父|そふ}は{日記|にっき}の{日付|ひづけ}を、[[西暦]]ではなく「カエルが{鳴|な}きはじめてから{何日目|なんにちめ}」で{書|か}いている。",
+   "answer": "せいれき",
    "choices": [
-    "かんれき",
-    "かんれい",
-    "かんりゃく",
-    "げんれき"
+    "せいれき",
+    "さいれき",
+    "せいりゃく",
+    "にしこよみ"
    ],
-   "en": "For his sixtieth-birthday celebration, Grandpa asked not for a red sleeveless jacket but for a pair of red skis.",
-   "note": "「還暦」は、数え年で六十一歳（満六十歳）のこと。暦がひとまわりして元にもどることから。「暦」は「こよみ」とも読む。",
+   "en": "Grandpa dates his diary entries not by the Western calendar but by \"days since the frogs began croaking.\"",
+   "note": "「西暦」は、キリストが生まれたとされる年を元年とする年の数え方。「暦」は「こよみ」とも読む（旧暦）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -26817,16 +26817,16 @@
    "id": "g4-b06-045",
    "grade": "4",
    "kind": "yomi",
-   "prompt": "{弟|おとうと}は{親|しん}せきの{前|まえ}で、{三|さん}か{月|げつ}{練習|れんしゅう}した「カエルのものまね」を[[披露]]した。",
-   "answer": "ひろう",
+   "prompt": "カエルは{葉|は}っぱの{上|うえ}の[[夜露]]を{一滴|いってき}ずつ{集|あつ}めて、{自分|じぶん}{専用|せんよう}のプールを{作|つく}ろうとしている。",
+   "answer": "よつゆ",
    "choices": [
-    "ひろう",
-    "ひろ",
-    "ひろく",
-    "はろう"
+    "よつゆ",
+    "やろ",
+    "よろ",
+    "やつゆ"
    ],
-   "en": "In front of our relatives, my little brother performed the frog impression he had rehearsed for three months.",
-   "note": "「披露」は、多くの人に広く見せること。「露」は「つゆ」とも読む（夜露・露天）。",
+   "en": "Drop by drop, the frog is gathering the night dew from the leaves, intent on building a swimming pool all its own.",
+   "note": "「夜露」は、夜のあいだに草や木の葉などにつく露。「露」は「ロ」とも読む（露天・露出）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -26862,7 +26862,7 @@
    "choices": [
     "迷惑",
     "迷感",
-    "迷或",
+    "迷域",
     "迷戒"
    ],
    "en": "Holding in its beak a sign reading \"We apologize for the inconvenience,\" the crow began building a nest on the roof.",
@@ -26881,9 +26881,9 @@
    "answer": "腕前",
    "choices": [
     "腕前",
-    "碗前",
-    "椀前",
-    "脱前"
+    "脱前",
+    "腸前",
+    "院前"
    ],
    "en": "Grandma's skill at origami is remarkable; the cranes she folds look ready to take flight at any moment.",
    "note": "「腕前」は、身につけた技のたしかさ。「腕」の音読みは「ワン」（腕力・手腕）。",
@@ -27057,16 +27057,16 @@
    "id": "g3-kaki-01",
    "grade": "3",
    "kind": "kaki",
-   "prompt": "{夕暮|ゆうぐ}れの{公園|こうえん}で、{青|あお}オニの{背中|せなか}は[[アイシュウ]]に{満|み}ちていた。{原因|げんいん}は{財布|さいふ}だ。",
-   "answer": "哀愁",
+   "prompt": "{夕暮|ゆうぐ}れの{公園|こうえん}で、{青|あお}オニの{背中|せなか}は[[ヒアイ]]に{満|み}ちていた。{原因|げんいん}は{財布|さいふ}だ。",
+   "answer": "悲哀",
    "choices": [
-    "哀愁",
-    "愛集",
-    "哀秋",
-    "愛愁"
+    "悲哀",
+    "非哀",
+    "悲合",
+    "比愛"
    ],
-   "en": "In the park at dusk, Ao-Oni's back was full of melancholy. The cause: the wallet.",
-   "note": "「哀愁」はもの悲しい感じ。「哀」は「あわれ・あわれむ」とも読む。",
+   "en": "In the park at dusk, Ao-Oni's back was steeped in pathos. The cause: the wallet.",
+   "note": "「悲哀」は悲しくあわれなこと。「哀」は「あわれ・あわれむ」とも読む。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -29216,18 +29216,17 @@
   {
    "id": "g3-b02-022",
    "grade": "3",
-   "kind": "jukugo",
-   "prompt": "リモコンの{置|お}き{場所|ばしょ}をめぐって、{父|ちち}と{母|はは}の{間|あいだ}に[[摩擦]]が{生|しょう}じている。",
-   "answer": "ア",
+   "kind": "yomi",
+   "prompt": "カエルは{逆上|さかあ}がりの{練習|れんしゅう}で、{生|う}まれて{初|はじ}めての[[擦り傷]]を{作|つく}った。",
+   "answer": "すりきず",
    "choices": [
-    "ア",
-    "イ",
-    "ウ",
-    "エ",
-    "オ"
+    "すりきず",
+    "ふりきず",
+    "さつきず",
+    "すりしょう"
    ],
-   "en": "Friction has arisen between Mom and Dad over where the remote control belongs.",
-   "note": "「摩（こする）」も「擦（する）」も、似た意味の字を重ねた熟語。",
+   "en": "Practicing pull-overs on the bar, the frog got the very first scrape of its life.",
+   "note": "「擦り傷」は、こすれてできた傷。「擦」は「する・すれる」と読み、音読みは「サツ」。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -29378,17 +29377,17 @@
   {
    "id": "g3-b02-030",
    "grade": "3",
-   "kind": "yoji",
-   "prompt": "{弟|おとうと}は{宿題|しゅくだい}となると{牛歩|ぎゅうほ}だが、おやつの{時間|じかん}だけは[[シップウ迅雷]]の{速|はや}さで{台所|だいどころ}へ{向|む}かう。",
-   "answer": "疾風",
+   "kind": "yomi",
+   "prompt": "{弟|おとうと}は{宿題|しゅくだい}となると{牛歩|ぎゅうほ}だが、おやつの{時間|じかん}だけは[[疾風]]のように{台所|だいどころ}へ{向|む}かう。",
+   "answer": "しっぷう",
    "choices": [
-    "疾風",
-    "失風",
-    "湿風",
-    "質風"
+    "しっぷう",
+    "しつふう",
+    "しっぽう",
+    "しゅうふう"
    ],
-   "en": "My little brother moves at a snail's pace for homework, but at snack time he reaches the kitchen like a bolt of lightning.",
-   "note": "「疾風迅雷」は、はやい風とはげしい雷のように行動がすばやいこと。「疾」は速い意味（疾走）。",
+   "en": "My little brother moves at a snail's pace for homework, but at snack time he heads to the kitchen like a gale.",
+   "note": "「疾風」は、はやく激しい風。「疾」は速い意味（疾走）。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -32780,17 +32779,17 @@
   {
    "id": "g3-b05-043",
    "grade": "3",
-   "kind": "yoji",
-   "prompt": "{祖母|そぼ}は{商店街|しょうてんがい}の{福引|ふくびき}では[[百戦レンマ]]で、{回|まわ}し{方|かた}だけで{一等|いっとう}を{当|あ}ててしまう。",
-   "answer": "錬磨",
+   "kind": "kaki",
+   "prompt": "{祖母|そぼ}は{商店街|しょうてんがい}の{福引|ふくびき}にそなえて、{毎朝|まいあさ}{手首|てくび}の[[タンレン]]を{欠|か}かさない。",
+   "answer": "鍛錬",
    "choices": [
-    "錬磨",
-    "連磨",
-    "廉磨",
-    "錬魔"
+    "鍛錬",
+    "段錬",
+    "鍛連",
+    "担錬"
    ],
-   "en": "At the shopping-street lottery, Grandma is a seasoned veteran; her cranking technique alone wins her first prize.",
-   "note": "「百戦錬磨」は、多くの戦いや経験をつんで鍛えられていること。「錬」は金属をきたえる意味（鍛錬）。",
+   "en": "In preparation for the shopping-street lottery, Grandma never skips her morning wrist training.",
+   "note": "「鍛錬」は、きびしい練習をくりかえして心や体をきたえること。「錬」は金属をきたえる意味。「鍛練」とも書く。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -32921,7 +32920,7 @@
    "id": "g3-s01-001",
    "grade": "3",
    "kind": "shikibetsu",
-   "prompt": "悲□・□愁・□願",
+   "prompt": "悲□・□切・□願",
    "answer": "哀",
    "choices": [
     "哀",
@@ -32930,8 +32929,8 @@
     "悔",
     "慨"
    ],
-   "en": "The scarecrow pleaded with deep sorrow and an air of melancholy, which the crows found rather overdone.",
-   "note": "悲哀（ひあい）・哀愁（あいしゅう）・哀願（あいがん）。「哀」は、かなしい・あわれむ。",
+   "en": "In tones of poignant sorrow, the scarecrow pleaded with the crows, who found it all rather overdone.",
+   "note": "悲哀（ひあい）・哀切（あいせつ）・哀願（あいがん）。「哀」は、かなしい・あわれむ。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -33446,17 +33445,17 @@
    "id": "g3-s01-026",
    "grade": "3",
    "kind": "shikibetsu",
-   "prompt": "□走・□患・□病",
+   "prompt": "□走・□風・□病",
    "answer": "疾",
    "choices": [
     "疾",
     "逃",
-    "疫",
+    "強",
     "看",
     "族"
    ],
-   "en": "The doctor sprinted down the hall at full speed, merely to say the hamster had no illness of any kind.",
-   "note": "疾走（しっそう）・疾患（しっかん）・疾病（しっぺい）。「疾」は、はやい・病気。",
+   "en": "The doctor tore down the hall like a gale, merely to announce that the hamster had no illness of any kind.",
+   "note": "疾走（しっそう）・疾風（しっぷう）・疾病（しっぺい）。「疾」は、はやい・病気。",
    "wrong": null,
    "verified": false,
    "given": null,
@@ -36860,7 +36859,7 @@
     "照介",
     "紹会"
    ],
-   "en": "On his first day at the new school, Ao-Oni stirred the classroom by saying, \"My favorite food is beans.\"",
+   "en": "On the first day at the new school, Ao-Oni stirred the classroom by saying, \"My favorite food is beans.\"",
    "note": "「紹介」は人や物を知らせ、引き合わせること。",
    "wrong": null,
    "verified": false,
@@ -42336,7 +42335,7 @@
     "がんこく",
     "かんごく"
    ],
-   "en": "In his Korean class, Ao-Oni somehow always ends up in charge of the drum.",
+   "en": "In Korean class, Ao-Oni somehow always ends up in charge of the drum.",
    "note": "「韓」の音読みは「カン」（日韓・来韓）。常用漢字表に訓読みはない。",
    "wrong": null,
    "verified": false,
@@ -42356,7 +42355,7 @@
     "ほうびつ",
     "はつみつ"
    ],
-   "en": "Ao-Oni spread so much honey on his bread that the bread vanished from sight.",
+   "en": "Ao-Oni spread so much honey on the bread that the bread vanished from sight.",
    "note": "「蜜」の音読みは「ミツ」（蜜月・糖蜜）。常用漢字表に訓読みはない。",
    "wrong": null,
    "verified": false,

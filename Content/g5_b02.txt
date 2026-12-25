@@ -35,7 +35,7 @@ kind: kaki
 kanji: 鋼
 q: {祖母|そぼ}が{焼|や}いたおせんべいは[[コウテツ]]のようにかたいが、{金魚|きんぎょ}には{大人気|だいにんき}だ。
 a: 鋼鉄
-c: 鋼鉄 / 綱鉄 / 網鉄 / 銅鉄
+c: 鋼鉄 / 綱鉄 / 構鉄 / 講鉄
 en: The rice crackers Grandma bakes are as hard as steel, yet wildly popular with the goldfish.
 note: 「鋼鉄」は、きたえてかたくした鉄。「鋼」は「はがね」とも読む。「綱（つな）」と形が似ているので注意。
 
@@ -285,13 +285,13 @@ en: My little brother obediently follows the dog's orders and is taken for a wal
 note: 「従」の部首は「彳（ぎょうにんべん）」。（役・後・得も同じ部首）
 
 id: g5-b02-032
-kind: yoji
+kind: kaki
 kanji: 縦
-q: {金魚|きんぎょ}は{水槽|すいそう}の{中|なか}を[[□横無尽]]に{泳|およ}ぎ{回|まわ}り、ときどき{自分|じぶん}のしっぽに{驚|おどろ}いている。
-a: 縦
-c: 縦 / 従 / 銃 / 重
-en: The goldfish swims freely in every direction about its tank, now and then startled by its own tail.
-note: 「縦横無尽（じゅうおうむじん）」は、思う存分、自由自在にふるまうこと。「縦」は「たて」とも読む。
+q: カタツムリは{日本列島|にほんれっとう}を[[ジュウダン]]する{旅|たび}に{出|で}たが、まだ{庭|にわ}の{門|もん}の{前|まえ}にいる。
+a: 縦断
+c: 縦断 / 従断 / 縦段 / 重断
+en: The snail set off on a journey to travel the length of the Japanese archipelago, but is still in front of the garden gate.
+note: 「縦断」は、たての方向（南北など）に通りぬけること。「縦」は「たて」とも読む（縦笛）。「従」と形が似ているので注意。
 
 id: g5-b02-033
 kind: taigi

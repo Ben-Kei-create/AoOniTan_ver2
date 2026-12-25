@@ -15,7 +15,7 @@ kind: kaki
 kanji: 突
 q: {昼休|ひるやす}みに、{校長先生|こうちょうせんせい}が[[トツゼン]]{校庭|こうてい}で{逆立|さかだ}ちを{始|はじ}めた。
 a: 突然
-c: 突然 / 凸然 / 特然 / 突前
+c: 突然 / 特然 / 突前 / 突念
 en: At lunch break, the principal suddenly began doing handstands in the schoolyard.
 note: 「突然」は、思いがけなく急に起こるようす。「突」は「つく」とも読む（突く・突進）。
 
@@ -26,7 +26,7 @@ given: 敏感
 relation: 反対
 q: {金魚|きんぎょ}は{天気|てんき}の{変化|へんか}に{敏感|びんかん}だが、{飼|か}い{主|ぬし}の{父|ちち}はおどろくほど[[□感]]だ。
 a: 鈍
-c: 鈍 / 曇 / 頓 / 純
+c: 鈍 / 曇 / 鉛 / 純
 en: The goldfish is sensitive to changes in the weather; its owner, Father, is astonishingly oblivious.
 note: 「敏感（感じやすい）」の反対は「鈍感（感じにくい）」。「鈍」は「にぶい」とも読む。
 
@@ -109,7 +109,7 @@ kind: doukun
 kanji: 迫
 q: {校長先生|こうちょうせんせい}の{朝礼|ちょうれい}の{話|はなし}には、なぜか{怪獣映画|かいじゅうえいが}のような[[ハク]]{力|りょく}がある。
 a: 迫
-c: 拍 / 泊 / 迫 / 薄 / 博
+c: 拍 / 泊 / 迫 / 白 / 博
 en: The principal's morning-assembly talks somehow carry the overwhelming force of a monster movie.
 note: 「迫力」は、人の心にせまってくる強い力。「迫」は「せまる」とも読む。
 
@@ -218,7 +218,7 @@ kind: kaki
 kanji: 彼
 q: {祖母|そぼ}はお[[ヒガン]]になると、{金魚|きんぎょ}の{分|ぶん}までおはぎを{作|つく}る。
 a: 彼岸
-c: 彼岸 / 被岸 / 披岸 / 皮岸
+c: 彼岸 / 被岸 / 波岸 / 皮岸
 en: Every equinox week, Grandma makes sweet rice cakes, with a share set aside for the goldfish.
 note: 「彼岸」は、春分・秋分の日を中心にした七日間。「彼」は「かれ」とも読む。
 
@@ -250,13 +250,13 @@ en: Calling it a summer retreat, Father has planted himself in front of the refr
 note: 「暑さを避ける」で、下の字が上の字の目的語になっている。「避」は「さける」とも読む。
 
 id: g4-b05-028
-kind: yoji
+kind: kaki
 kanji: 尾
-q: {兄|あに}の{言|い}い{訳|わけ}は[[シュビ一貫]]していて、{十年間|じゅうねんかん}ずっと「ねこがやった」だ。
-a: 首尾
-c: 首尾 / 主尾 / 首備 / 酒尾
-en: My brother's excuse has been perfectly consistent for ten years: "The cat did it."
-note: 「首尾一貫」は、始めから終わりまで考えや態度が変わらないこと。「尾」は「お」とも読む（尾根）。
+q: {名探偵|めいたんてい}にあこがれる{弟|おとうと}は、{近所|きんじょ}のねこを[[ビコウ]]して、{昼寝|ひるね}の{場所|ばしょ}を{十|じゅっ}か{所|しょ}も{見|み}つけた。
+a: 尾行
+c: 尾行 / 鼻行 / 尾考 / 備行
+en: Dreaming of becoming a great detective, my little brother tailed the neighborhood cat and found no fewer than ten of its napping spots.
+note: 「尾行」は、気づかれないように人や動物のあとをつけること。「尾」は「お」とも読み、しっぽのこと（尾根・尾ひれ）。
 
 id: g4-b05-029
 kind: shikibetsu
@@ -281,7 +281,7 @@ kind: kaki
 kanji: 描
 q: {弟|おとうと}の{作文|さくぶん}は、{朝|あさ}ごはんの{目玉焼|めだまや}きの[[ビョウシャ]]だけで{原稿用紙|げんこうようし}{五枚|ごまい}をこえた。
 a: 描写
-c: 描写 / 猫写 / 描者 / 秒写
+c: 描写 / 病写 / 描者 / 秒写
 en: My brother's essay ran past five manuscript pages on the description of his breakfast fried egg alone.
 note: 「描写」は、ありさまを文や絵でえがき表すこと。「描」は「えがく」とも読む。
 
@@ -324,13 +324,13 @@ note: 「浮（うく）」と「沈（しずむ）」で、反対の意味の�
 id: g4-b05-036
 kind: taigi
 kanji: 普
-given: 特殊
+given: 特別
 relation: 反対
-q: {兄|あに}は{自分|じぶん}の{悩|なや}みを{特殊|とくしゅ}だと{思|おも}っていたが、「{月曜日|げつようび}がつらい」は[[□遍]]{的|てき}な{悩|なや}みだった。
+q: {兄|あに}は{自分|じぶん}の{悩|なや}みを{特別|とくべつ}だと{思|おも}っていたが、「{月曜日|げつようび}がつらい」はごく[[□通]]の{悩|なや}みだった。
 a: 普
-c: 普 / 譜 / 府 / 浮
-en: My brother thought his troubles were unique, but "Mondays are hard" turned out to be a universal one.
-note: 「特殊（ふつうとちがう）」の反対は「普遍（すべてに共通する）」。「普」は「普通」の「フ」。
+c: 普 / 富 / 府 / 浮
+en: My brother thought his troubles were special, but "Mondays are hard" turned out to be a perfectly ordinary one.
+note: 「特別（ほかとちがう）」の反対は「普通（ありふれている）」。「普」は「あまねく・広くゆきわたる」意味（普及）。
 
 id: g4-b05-037
 kind: yomi
@@ -419,7 +419,7 @@ kind: kaki
 kanji: 壁
 q: {古|ふる}い[[ヘキガ]]をよく{見|み}ると、すみっこに{青|あお}オニそっくりの{顔|かお}がかいてあった。
 a: 壁画
-c: 壁画 / 璧画 / 癖画 / 壁描
+c: 壁画 / 避画 / 癖画 / 壁我
 en: On close inspection of the ancient mural, a face exactly like Ao-Oni's turned up in one corner.
 note: 「壁画」は、かべに描かれた絵。「壁」は「かべ」とも読む。
 
@@ -428,7 +428,7 @@ kind: kaki
 kanji: 捕
 q: {兄|あに}は{夏休|なつやす}みの{自由研究|じゆうけんきゅう}で、{家|いえ}の{中|なか}のほこりを[[ホカク]]して{名前|なまえ}をつけた。
 a: 捕獲
-c: 捕獲 / 補獲 / 捕穫 / 浦獲
+c: 捕獲 / 補獲 / 捕穫 / 保獲
 en: For his summer research project, my brother captured the dust bunnies in our house and gave them names.
 note: 「捕獲」は、生き物などをとらえること。「捕」は「とらえる・つかまえる」とも読む。
 
@@ -438,7 +438,7 @@ kanji: 舗
 q: {村|むら}の{道|みち}がきれいに{補装|ほそう}されたので、カエルたちは{毎晩|まいばん}そこで{合唱|がっしょう}の{練習|れんしゅう}をしている。
 wrong: 補
 a: 舗
-c: 舗 / 捕 / 浦 / 保
+c: 舗 / 捕 / 歩 / 保
 en: Now that the village road has been neatly paved, the frogs rehearse their chorus on it every night.
 note: 道の表面をかためるのは「舗装」。「補」は、おぎなうこと（補足）。
 
@@ -465,7 +465,7 @@ kind: kaki
 kanji: 砲
 q: {祖父|そふ}のくしゃみは、{遠|とお}くで[[タイホウ]]を{撃|う}ったような{音|おと}がする。
 a: 大砲
-c: 大砲 / 大泡 / 大抱 / 大胞
+c: 大砲 / 大包 / 大抱 / 大胞
 en: Grandpa's sneezes sound like a cannon going off in the distance.
 note: 「大砲」は、大きな弾を遠くへうち出す昔の兵器。「砲」は「鉄砲」「砲丸」の「ホウ」。
 

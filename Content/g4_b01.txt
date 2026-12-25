@@ -4,11 +4,11 @@
 id: g4-b01-001
 kind: yomi
 kanji: 握
-q: {祖父|そふ}は{庭|にわ}にいるアリの{数|かず}を、{一匹|いっぴき}{残|のこ}らず[[把握]]している。
-a: はあく
-c: はあく / はおく / ばあく / はやく
-en: Grandpa keeps precise track of every last ant in the garden.
-note: 「把握」は、しっかりとらえて理解すること。「握」は「にぎる」とも読む（握手・握力）。
+q: {祖父|そふ}は{毎朝|まいあさ}、{庭|にわ}のカエルと[[握手]]してから{新聞|しんぶん}を{読|よ}む。
+a: あくしゅ
+c: あくしゅ / おくしゅ / あくて / やくしゅ
+en: Every morning, Grandpa shakes hands with the frog in the garden before reading the newspaper.
+note: 「握手」は、あいさつなどで手をにぎり合うこと。「握」の音読みは「アク」、訓読みは「にぎる」（握力）。
 
 id: g4-b01-002
 kind: okuri
@@ -97,7 +97,7 @@ kind: kaki
 kanji: 芋
 q: {父|ちち}は{畑|はたけ}でとれた[[サトイモ]]に{一|ひと}つずつ{名前|なまえ}をつけて、{名前|なまえ}で{呼|よ}んでいる。
 a: 里芋
-c: 里芋 / 里宇 / 里竿 / 理芋
+c: 里芋 / 里宇 / 里干 / 理芋
 en: Dad has given each taro root from the field its own name, and addresses them accordingly.
 note: 「里芋」は、ねばりのあるイモ。「芋」は「いも」と読む（焼き芋）。
 
@@ -108,7 +108,7 @@ given: 陰気
 relation: 反対
 q: {陰気|いんき}な{顔|かお}の{雪|ゆき}だるまに{帽子|ぼうし}をかぶせたら、{急|きゅう}に[[□気]]に{見|み}えてきた。
 a: 陽
-c: 陽 / 揚 / 様 / 容
+c: 陽 / 洋 / 様 / 容
 en: Once we put a hat on the gloomy-faced snowman, it suddenly looked rather cheerful.
 note: 「陰気（暗くて元気がない）」の反対は「陽気（明るくにぎやか）」。「陰」は「かげ」とも読む（日陰）。
 
@@ -124,11 +124,11 @@ note: 「隠れる」の送りがなは「れる」。音読みは「イン」�
 id: g4-b01-014
 kind: shikibetsu
 kanji: 影
-q: □響・撮□・人□
+q: □響・人□・月□
 a: 影
 c: 影 / 映 / 景 / 栄 / 英
-en: A faint human figure appeared during the photo shoot, and its influence on the frog's mood was considerable.
-note: 影響（えいきょう）・撮影（さつえい）・人影（ひとかげ）。「影」は、かげ・すがた。
+en: The figure glimpsed by moonlight had a considerable influence on the frog's mood.
+note: 影響（えいきょう）・人影（ひとかげ）・月影（つきかげ）。「影」は、かげ・すがた・光。
 
 id: g4-b01-015
 kind: yoji
@@ -154,7 +154,7 @@ kanji: 援
 q: {運動会|うんどうかい}で、{祖父|そふ}は{孫|まご}ではなく{玉入|たまい}れのかごを{全力|ぜんりょく}で{応円|おうえん}していた。
 wrong: 円
 a: 援
-c: 援 / 園 / 延 / 宴
+c: 援 / 園 / 延 / 遠
 en: At sports day, Grandpa cheered with all his might—not for his grandchild, but for the ball-toss basket.
 note: 声をかけてはげますことは「応援」。「援」は、たすける意味（救援・支援）。
 
@@ -163,7 +163,7 @@ kind: shikibetsu
 kanji: 煙
 q: □突・禁□・黒□
 a: 煙
-c: 煙 / 炎 / 縁 / 演 / 援
+c: 煙 / 塩 / 縁 / 演 / 援
 en: The chimney declared itself a no-smoking zone, yet continued to emit black smoke with perfect composure.
 note: 煙突（えんとつ）・禁煙（きんえん）・黒煙（こくえん）。「煙」は、けむり。
 
@@ -217,7 +217,7 @@ kind: kaki
 kanji: 憶
 q: {祖父|そふ}は{昨日|きのう}の{夕飯|ゆうはん}は{忘|わす}れるのに、{六十年前|ろくじゅうねんまえ}に{会|あ}ったカエルの{顔|かお}ははっきり[[キオク]]している。
 a: 記憶
-c: 記憶 / 記億 / 紀憶 / 記臆
+c: 記憶 / 記億 / 紀憶 / 記意
 en: Grandpa forgets yesterday's dinner, yet clearly remembers the face of a frog he met sixty years ago.
 note: 「記憶」は、覚えておくこと。「憶」は心をあらわす「忄（りっしんべん）」の字。「億」は数の単位。
 
@@ -226,7 +226,7 @@ kind: kaki
 kanji: 菓
 q: {青|あお}オニは、お[[カシ]]の{箱|はこ}の{絵|え}が{中身|なかみ}より{大|おお}きいことに、{毎回|まいかい}{本気|ほんき}で{抗議|こうぎ}している。
 a: 菓子
-c: 菓子 / 果子 / 貨子 / 化子
+c: 菓子 / 課子 / 貨子 / 化子
 en: Every single time, Ao-Oni earnestly protests that the sweets pictured on the box are larger than the contents.
 note: 「菓子」は、おやつなどに食べるもの（和菓子・製菓）。「果」は木の実（果物）。
 
@@ -289,9 +289,9 @@ kind: kaki
 kanji: 壊
 q: {弟|おとうと}の{作|つく}った{砂|すな}の{城|しろ}は、{一匹|いっぴき}のカニによって{静|しず}かに[[ハカイ]]された。
 a: 破壊
-c: 破壊 / 破懐 / 波壊 / 破快
+c: 破壊 / 破環 / 波壊 / 破快
 en: The sandcastle my brother built was quietly demolished by a single crab.
-note: 「破壊」は、こわすこと。「壊」は「こわす・こわれる」とも読む。「懐」は「ふところ」。
+note: 「破壊」は、こわすこと。「壊」は「こわす・こわれる」とも読む。
 
 id: g4-b01-033
 kind: yomi
@@ -307,7 +307,7 @@ kind: shikibetsu
 kanji: 獲
 q: □得・捕□・漁□
 a: 獲
-c: 獲 / 穫 / 確 / 護 / 拡
+c: 獲 / 格 / 確 / 護 / 拡
 en: The heron captured a single fish, declared it the day's catch, and accepted the acquisition with great solemnity.
 note: 獲得（かくとく）・捕獲（ほかく）・漁獲（ぎょかく）。「獲」は「える」とも読み、えものをとる意味。
 
@@ -321,22 +321,20 @@ en: Every summer, my brother trims the garden shrubs into the same close crop as
 note: 「丸刈り」は、かみの毛を短くかりこむこと。「刈」は「かる」と読む（草刈り・稲刈り）。
 
 id: g4-b01-036
-kind: taigi
+kind: yomi
 kanji: 甘
-given: 甘口
-relation: 反対
-q: {父|ちち}は{甘口|あまくち}のカレーを{食|た}べながら、「{人生|じんせい}は[[□口]]だ」と{遠|とお}くを{見|み}つめた。
-a: 辛
-c: 辛 / 幸 / 平 / 半
-en: Eating his mild curry, Dad gazed into the distance and declared, "Life is spicy."
-note: 「甘口（味があまい）」の反対は「辛口（味がからい）」。「甘」は「あまい・あまえる」と読む。音読みは「カン」（甘味）。
+q: {父|ちち}は[[甘口]]のカレーを{食|た}べながら、「{人生|じんせい}もこれくらいがいい」と{遠|とお}くを{見|み}つめた。
+a: あまくち
+c: あまくち / かんこう / かんくち / あまぐち
+en: Eating his mild curry, Dad gazed into the distance and declared, "Life should be about this sweet, too."
+note: 「甘口」は、味があまいこと（反対は辛口）。「甘」は「あまい・あまえる」と読み、音読みは「カン」（甘味）。
 
 id: g4-b01-037
 kind: kaki
 kanji: 汗
 q: {青|あお}オニは、{金魚|きんぎょ}にじっと{見|み}つめられると、なぜか[[ヒヤアセ]]をかく。
 a: 冷や汗
-c: 冷や汗 / 冷や干 / 冷や汚 / 冷や肝
+c: 冷や汗 / 冷や干 / 冷や汚 / 冷や汽
 en: For reasons unknown, Ao-Oni breaks into a cold sweat whenever the goldfish stares at it.
 note: 「冷や汗」は、こわいときやはずかしいときに出るあせ。「汗」の音読みは「カン」（発汗）。
 
@@ -373,7 +371,7 @@ kind: doukun
 kanji: 監
 q: {台所|だいどころ}では、ネコが{冷蔵庫|れいぞうこ}を{一日|いちにち}じゅう[[カン]]{視|し}している。
 a: 監
-c: 監 / 環 / 鑑 / 観 / 完
+c: 監 / 刊 / 鑑 / 観 / 完
 en: In the kitchen, the cat keeps the refrigerator under surveillance all day long.
 note: 「監視」は、見はること。「監」は、見はる・とりしまる意味（監督）。「観」は、ながめる（観察）。
 
@@ -382,7 +380,7 @@ kind: shikibetsu
 kanji: 環
 q: □境・□状・一□
 a: 環
-c: 環 / 還 / 管 / 完 / 観
+c: 環 / 寒 / 管 / 完 / 観
 en: As part of its commitment to the environment, the frog now swims only in circular laps around the pond.
 note: 環境（かんきょう）・環状（かんじょう）・一環（いっかん）。「環」は、わ・まわりをとりまく意味。
 

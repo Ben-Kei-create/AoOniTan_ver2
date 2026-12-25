@@ -4,11 +4,11 @@
 id: g5-b01-001
 kind: yomi
 kanji: 遺
-q: {古代|こだい}の[[遺跡]]から、{名札|なふだ}のついたカエルの{置物|おきもの}が{出|で}てきた。
-a: いせき
-c: いせき / いあと / きせき / いしゃく
-en: From the ancient ruins emerged a frog figurine wearing a name tag.
-note: 「遺跡」は、昔の人のくらしのあとや建物が残っている場所。「遺」はあとに残す意味（遺産・遺品）。
+q: {兄|あに}のくしゃみが{必|かなら}ず{三回|さんかい}{続|つづ}くのは、{祖父|そふ}からの[[遺伝]]らしい。
+a: いでん
+c: いでん / いてん / きでん / えでん
+en: My older brother's sneezes always come in threes; apparently it's something he inherited from Grandpa.
+note: 「遺伝」は、親や祖父母の体の形や性質が子や孫に伝わること。「遺」はあとに残す意味（遺産・遺品）。
 
 id: g5-b01-002
 kind: yomi
@@ -58,10 +58,10 @@ note: 「改革」は、しくみなどをあらためて新しくすること�
 id: g5-b01-007
 kind: yomi
 kanji: 干
-q: {祖母|そぼ}は{屋根|やね}の{上|うえ}で、カラスといっしょに[[干物]]を{作|つく}っている。
+q: {祖母|そぼ}はベランダで、カラスといっしょに[[干物]]を{作|つく}っている。
 a: ひもの
 c: ひもの / かんもの / ひぶつ / ほもの
-en: On the roof, Grandma is making dried fish together with a crow.
+en: On the balcony, Grandma is making dried fish together with a crow.
 note: 「干物」は、魚などを日に干したもの。「干」は「ほす・ひる」と読み、音読みは「カン」（干潮）。
 
 id: g5-b01-008
@@ -79,7 +79,7 @@ kanji: 揮
 q: {運動会|うんどうかい}でいちばん{実力|じつりょく}を[[発揮]]したのは、{応援|おうえん}に{来|き}た{近所|きんじょ}のニワトリだった。
 a: はっき
 c: はっき / はつき / はっこう / ほっき
-en: The one who truly showed their ability at sports day was the neighbor's chicken, who had only come to cheer.
+en: The one who really showed what it could do at sports day was the neighbor's chicken, which had only come to cheer.
 note: 「発揮」は、持っている力を表に出すこと。（指揮）
 
 id: g5-b01-010
@@ -121,10 +121,10 @@ note: 「系統立てる」は、すじみちにそって順序よくまとめ�
 id: g5-b01-014
 kind: yomi
 kanji: 后
-q: {絵本|えほん}の[[皇后]]さまは、なぜかずっと{竹馬|たけうま}に{乗|の}っている。
+q: {外国|がいこく}の{昔話|むかしばなし}に{出|で}てくる[[皇后]]は、なぜかずっと{竹馬|たけうま}に{乗|の}っている。
 a: こうごう
 c: こうごう / こうこう / おうごう / こうご
-en: The empress in the picture book, for some reason, rides stilts the whole time.
+en: The empress in a foreign folktale, for some reason, rides stilts the whole time.
 note: 「皇后」は、天皇や皇帝の妻。「后」は「ゴウ」と読む。
 
 id: g5-b01-015
@@ -132,7 +132,7 @@ kind: kaki
 kanji: 割
 q: {弟|おとうと}はカエルの{会員証|かいいんしょう}を{見|み}せて、{駄菓子屋|だがしや}で[[ワリビキ]]してもらおうとした。
 a: 割引
-c: 割引 / 割号 / 括引 / 害引
+c: 割引 / 割号 / 害引 / 割弓
 en: My little brother flashed a frog's membership card at the candy shop, hoping to get a discount.
 note: 「割引」は、決まったねだんから安くすること。「割」は「わる・わり」と読む（割合）。
 
@@ -177,8 +177,8 @@ kind: kaki
 kanji: 激
 q: {校長先生|こうちょうせんせい}は{自分|じぶん}で{書|か}いた{作文|さくぶん}を{読|よ}んで、{一人|ひとり}で[[カンゲキ]]している。
 a: 感激
-c: 感激 / 感劇 / 感撃 / 完激
-en: The principal reads an essay of the principal's own writing and is deeply moved, all alone.
+c: 感激 / 感劇 / 完激 / 観激
+en: The principal reads aloud an essay the principal wrote and is deeply moved, all alone.
 note: 「感激」は、強く心を動かされること。「激」は「はげしい」の字。「劇」（演劇）と区別。
 
 id: g5-b01-021
@@ -186,7 +186,7 @@ kind: kaki
 kanji: 絹
 q: {祖母|そぼ}は{雪|ゆき}だるまのために、[[キヌ]]のハンカチを{用意|ようい}した。
 a: 絹
-c: 絹 / 綿 / 網 / 緑
+c: 絹 / 綿 / 組 / 緑
 en: Grandma prepared a silk handkerchief for the snowman.
 note: 「絹」は、カイコのまゆからとった糸や布。音読みは「ケン」（絹糸）。
 
@@ -204,9 +204,9 @@ kind: kaki
 kanji: 己
 q: {兄|あに}は{鏡|かがみ}の{前|まえ}で、{三十分|さんじゅっぷん}かけて[[ジコ]]{紹介|しょうかい}の{練習|れんしゅう}をした。
 a: 自己
-c: 自己 / 自巳 / 事故 / 自記
+c: 自己 / 自古 / 自戸 / 白己
 en: In front of the mirror, my older brother spent thirty minutes rehearsing his self-introduction.
-note: 「自己」は、自分のこと。「己」は「おのれ」とも読む。「巳」（み）と形がにているので注意。
+note: 「自己」は、自分のこと。「己」は「おのれ」とも読む（利己）。「自」を形のにた「白」と書かないように。
 
 id: g5-b01-024
 kind: kaki
@@ -276,7 +276,7 @@ kind: bushumei
 kanji: 劇
 q: {学芸会|がくげいかい}の{劇|げき}で、{校長先生|こうちょうせんせい}はセリフのない{木|き}の{役|やく}を{三|さん}か{月|げつ}{練習|れんしゅう}した。
 a: りっとう
-c: りっとう / かたな / のぶん / おおざと
+c: りっとう / ちから / のぶん / おおざと
 en: For the school play, the principal rehearsed for three months to play a tree with no lines.
 note: 「劇」の部首は右の「刂（りっとう）」。（演劇・劇場）
 
@@ -310,11 +310,11 @@ note: 「敬う」は、相手をとうとんで大切にすること。送り�
 id: g5-b01-035
 kind: onkuntype
 kanji: 胃
-q: {青|あお}オニの[[胃袋]]は、なぜか{白|しろ}いごはんだけ{別腹|べつばら}らしい。
-a: イ
+q: {青|あお}オニの[[胃腸]]はとても{丈夫|じょうぶ}で、{朝|あさ}ごはんにおにぎりを{十個|じっこ}{食|た}べても{平気|へいき}だ。
+a: ア
 c: ア / イ / ウ / エ
-en: Ao-Oni's stomach apparently keeps a separate compartment reserved for plain white rice.
-note: 「胃（イ）」は音読み、「袋（ふくろ）」は訓読み。音と訓の組み合わせ。
+en: Ao-Oni has such a sturdy stomach that ten rice balls for breakfast are no trouble at all.
+note: 「胃腸」は「イ（音）＋チョウ（音）」で、音と音。胃と腸のこと。
 
 id: g5-b01-036
 kind: onkuntype
@@ -348,7 +348,7 @@ kind: yoji
 kanji: 我
 q: {金魚|きんぎょ}は[[□田引水]]で、{水槽|すいそう}のえさは{全部|ぜんぶ}{自分|じぶん}のものだと{言|い}いはる。
 a: 我
-c: 我 / 画 / 賀 / 牙
+c: 我 / 画 / 賀 / 芽
 en: The self-serving goldfish insists that every flake of food in the tank belongs to it alone.
 note: 「我田引水」は、自分の田にだけ水を引くように、自分につごうよく考えたり行動したりすること。
 
@@ -362,15 +362,13 @@ en: Having learned about the separation of powers in social studies, my little b
 note: 「三権分立」は、国の力を立法・行政・司法の三つに分けること。
 
 id: g5-b01-041
-kind: taigi
+kind: yomi
 kanji: 供
-given: 需要
-relation: 反対
-q: {青|あお}オニの{似顔絵|にがおえ}は{需要|じゅよう}がないのに、{本人|ほんにん}が{描|か}きつづけるので[[□給]]だけが{増|ふ}えていく。
-a: 供
-c: 供 / 共 / 協 / 競
-en: There is no demand for portraits of Ao-Oni, yet the supply keeps growing because Ao-Oni keeps drawing them.
-note: 「需要（もとめること）」の反対は「供給（あたえること）」。
+q: {近所|きんじょ}のカラスが、{光|ひか}るボタンを{三|みっ}つも{青|あお}オニに[[提供]]してくれた。
+a: ていきょう
+c: ていきょう / ていこう / てきょう / ていきゅう
+en: A crow from the neighborhood kindly provided Ao-Oni with no fewer than three shiny buttons.
+note: 「提供」は、自分の持っているものを相手のために差し出すこと。「供」は「そなえる・とも」とも読む（子供・お供）。
 
 id: g5-b01-042
 kind: taigi

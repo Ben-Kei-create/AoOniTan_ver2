@@ -15,7 +15,7 @@ kind: kaki
 kanji: 及
 q: {池|いけ}のカエルたちの{間|あいだ}で、なぜか{蝶|ちょう}ネクタイが[[フキュウ]]しはじめた。
 a: 普及
-c: 普及 / 普級 / 普吸 / 譜及
+c: 普及 / 普級 / 普吸 / 普扱
 en: For reasons unknown, bow ties have begun to catch on among the frogs in the pond.
 note: 「普及」は、広くいきわたること。「及」は「およぶ」とも読む（言及・追及）。
 
@@ -42,7 +42,7 @@ kind: kaki
 kanji: 巨
 q: {弟|おとうと}は{夢|ゆめ}の{中|なか}で、[[キョダイ]]なおにぎりに{乗|の}って{登校|とうこう}したそうだ。
 a: 巨大
-c: 巨大 / 拒大 / 距大 / 去大
+c: 巨大 / 拠大 / 距大 / 去大
 en: My little brother says that in his dream he rode to school on a gigantic rice ball.
 note: 「巨大」は、とても大きいこと。「巨」は大きいの意味（巨人・巨額）。
 
@@ -60,7 +60,7 @@ kind: doukun
 kanji: 距
 q: {金魚|きんぎょ}とカエルは{仲|なか}がいいが、いつもきっちり{一|いち}メートルの[[キョ]]{離|り}を{保|たも}っている。
 a: 距
-c: 距 / 拠 / 巨 / 許 / 拒
+c: 距 / 拠 / 巨 / 許 / 挙
 en: The goldfish and the frog get along splendidly, yet they always keep precisely one meter apart.
 note: 「距離」は、二つのものの間の長さ。「距」は、へだたりの意味。
 
@@ -169,18 +169,18 @@ note: 「駆使」は、思いのままに使いこなすこと。「駆」は�
 id: g4-b02-019
 kind: jukugo
 kanji: 屈
-q: {体育|たいいく}の{準備|じゅんび}{運動|うんどう}で、{校長先生|こうちょうせんせい}だけが[[屈伸]]を{百回|ひゃっかい}やっていた。
-a: イ
+q: {校長先生|こうちょうせんせい}は{縄跳|なわと}びの{二重跳|にじゅうと}びに{百回|ひゃっかい}{失敗|しっぱい}しても、[[不屈]]の{精神|せいしん}で{跳|と}びつづけた。
+a: オ
 c: ア / イ / ウ / エ / オ
-en: During PE warm-ups, the principal alone did a hundred knee bends.
-note: 「屈（かがむ）」と「伸（のびる）」で、反対の意味の字を重ねた熟語。
+en: Having failed at double-unders a hundred times, the principal kept on jumping with an indomitable spirit.
+note: 「不（〜ない）」が「屈（くじける）」を打ち消して、どんなことにもくじけないこと。
 
 id: g4-b02-020
 kind: kaki
 kanji: 掘
 q: {弟|おとうと}が{砂場|すなば}を[[ハックツ]]したら、{去年|きょねん}なくした{自分|じぶん}の{給食|きゅうしょく}{袋|ぶくろ}が{出|で}てきた。
 a: 発掘
-c: 発掘 / 発堀 / 発屈 / 発窟
+c: 発掘 / 発堀 / 発屈 / 発届
 en: When my little brother excavated the sandbox, out came the lunch bag he had lost last year.
 note: 「発掘」は、地中にうまっているものをほり出すこと。「掘」は「ほる」とも読む。「堀（ほり）」とまちがえない。
 
@@ -234,7 +234,7 @@ kind: doukun
 kanji: 撃
 q: {祖母|そぼ}は、{金魚|きんぎょ}が{夜中|よなか}にこっそり{逆立|さかだ}ちしているところを{目|もく}[[ゲキ]]した。
 a: 撃
-c: 撃 / 激 / 劇 / 隙 / 極
+c: 撃 / 激 / 劇 / 芸 / 極
 en: Grandma witnessed the goldfish secretly doing a handstand in the middle of the night.
 note: 「目撃」は、その場で実際に見ること。「撃」は「うつ」とも読む（攻撃）。
 
@@ -252,7 +252,7 @@ kind: shikibetsu
 kanji: 兼
 q: □備・□務・□用
 a: 兼
-c: 兼 / 専 / 併 / 装 / 設
+c: 兼 / 専 / 準 / 装 / 設
 en: The scarecrow, blessed with both talent and charm, holds two posts at once and wears one hat for summer and winter alike.
 note: 兼備（けんび）・兼務（けんむ）・兼用（けんよう）。「兼」は、二つ以上をあわせもつ。「かねる」とも読む。
 
@@ -306,18 +306,18 @@ kind: kaki
 kanji: 玄
 q: {校長先生|こうちょうせんせい}は{毎朝|まいあさ}、{学校|がっこう}の[[ゲンカン]]で{全員|ぜんいん}に{俳句|はいく}を{一句|いっく}ずつ{手渡|てわた}す。
 a: 玄関
-c: 玄関 / 弦関 / 現関 / 玄間
+c: 玄関 / 源関 / 現関 / 玄間
 en: Every morning at the school entrance, the principal hands each student a single haiku.
 note: 「玄関」は、建物の正面の出入り口。「玄」は「ゲン」と読む（玄米）。
 
 id: g4-b02-035
-kind: yoji
+kind: kaki
 kanji: 枯
-q: {祖父|そふ}の{盆栽|ぼんさい}{一鉢|ひとはち}に、{人|ひと}の{世|よ}の[[エイコ盛衰]]がつまっている。
+q: {祖父|そふ}の{盆栽|ぼんさい}{一鉢|ひとはち}に、{人|ひと}の{世|よ}の[[エイコ]]がつまっている。
 a: 栄枯
 c: 栄枯 / 栄古 / 英枯 / 永枯
 en: All the rise and fall of human fortunes is packed into a single pot of Grandpa's bonsai.
-note: 「栄枯盛衰」は、栄えたりおとろえたりすること。「枯」は「かれる」とも読む（枯葉）。
+note: 「栄枯」は、さかえることとかれること。栄えたりおとろえたりすること（栄枯盛衰）。「枯」は「かれる」とも読む（枯葉）。
 
 id: g4-b02-036
 kind: yomi
@@ -398,7 +398,7 @@ kind: kaki
 kanji: 稿
 q: {兄|あに}は{読書感想文|どくしょかんそうぶん}の[[ゲンコウ]]{用紙|ようし}に、{本|ほん}の{感想|かんそう}ではなく{夕飯|ゆうはん}の{感想|かんそう}を{書|か}いた。
 a: 原稿
-c: 原稿 / 原講 / 原構 / 原綱
+c: 原稿 / 原講 / 原構 / 原高
 en: On the manuscript paper for his book report, my brother wrote not his thoughts on the book but his thoughts on dinner.
 note: 「原稿」は、印刷や発表のもとになる文章。「稿」は、下書きの意味（投稿・草稿）。
 
@@ -407,9 +407,9 @@ kind: doukun
 kanji: 荒
 q: {波|なみ}が[[アラ]]い{日|ひ}にかぎって、{金魚|きんぎょ}は{海|うみ}を{見|み}に{行|い}きたがる。
 a: 荒
-c: 荒 / 粗 / 洗 / 新 / 嵐
+c: 荒 / 洗 / 新 / 改 / 現
 en: It is always on days when the waves are rough that the goldfish insists on going to see the sea.
-note: 波や気性がはげしいのは「荒い」。きめや目がこまかくないのは「粗い」（目が粗い）。
+note: 「荒い」は、波や風のいきおいがはげしいこと（荒波）。音読みは「コウ」（荒天）。
 
 id: g4-b02-046
 kind: bushu
@@ -434,18 +434,18 @@ kind: kaki
 kanji: 婚
 q: {隣|となり}の{池|いけ}のカエルの[[ケッコン]]{式|しき}で、なぜか{父|ちち}がスピーチを{頼|たの}まれた。
 a: 結婚
-c: 結婚 / 結混 / 結根 / 結魂
+c: 結婚 / 結混 / 結根 / 結婦
 en: For some reason, Dad was asked to give a speech at the wedding of a frog from the pond next door.
 note: 「結婚」は、夫婦になること。「婚」は結婚の意味（婚約・新婚）。
 
 id: g4-b02-049
 kind: shikibetsu
 kanji: 鎖
-q: 連□・閉□・封□
+q: 連□・閉□・□国
 a: 鎖
 c: 鎖 / 結 / 印 / 店 / 幕
-en: In a chain reaction, the shop was shut down and the road sealed off, all because of a single stray sock.
-note: 連鎖（れんさ）・閉鎖（へいさ）・封鎖（ふうさ）。「鎖」は、くさり。また、とざす意味。
+en: In a chain reaction set off by a single stray sock, the shop shut its doors and the pond closed itself off from the outside world.
+note: 連鎖（れんさ）・閉鎖（へいさ）・鎖国（さこく）。「鎖」は、くさり。また、とざす意味。
 
 id: g4-b02-050
 kind: yomi
@@ -480,6 +480,6 @@ kind: kaki
 kanji: 剤
 q: {父|ちち}は{台所用|だいどころよう}の[[センザイ]]で、{庭|にわ}の{石|いし}を{一|ひと}つずつピカピカに{磨|みが}いている。
 a: 洗剤
-c: 洗剤 / 洗済 / 洗斉 / 洗材
+c: 洗剤 / 洗済 / 洗刺 / 洗材
 en: Dad is polishing every stone in the garden to a shine, one by one, with kitchen detergent.
 note: 「洗剤」は、よごれを落とすための薬品。「剤」は、薬などを調合したもの（薬剤・錠剤）。

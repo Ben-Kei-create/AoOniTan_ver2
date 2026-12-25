@@ -49,11 +49,11 @@ note: 「誠実」は、まじめでうそがないこと。「誠」は「ま�
 id: g5-b03-006
 kind: yomi
 kanji: 舌
-q: {青|あお}オニは[[猫舌]]なので、かき{氷|ごおり}も{三十分|さんじゅっぷん}ほど{冷|さ}ましてから{食|た}べる。
-a: ねこじた
-c: ねこじた / ねこした / びょうぜつ / ねこぜつ
-en: Ao-Oni cannot handle hot food, so even shaved ice is given thirty minutes to cool before being eaten.
-note: 「猫舌」は、熱いものを食べたり飲んだりするのが苦手なこと。「舌」の音読みは「ゼツ」。
+q: {青|あお}オニはかき{氷|ごおり}を[[舌先]]で{少|すこ}しずつなめて、{一杯|いっぱい}に{三十分|さんじゅっぷん}かける。
+a: したさき
+c: したさき / ぜっせん / したざき / ひたさき
+en: Ao-Oni licks shaved ice bit by bit with the tip of the tongue, taking thirty minutes per cup.
+note: 「舌先」は、舌の先のほう。「舌」の音読みは「ゼツ」（弁舌）。
 
 id: g5-b03-007
 kind: yomi
@@ -188,7 +188,7 @@ kind: kaki
 kanji: 臓
 q: {青|あお}オニは{健康|けんこう}{診断|しんだん}で、「[[シンゾウ]]の{音|おと}が{少|すこ}しだけ{演歌|えんか}っぽい」と{言|い}われた。
 a: 心臓
-c: 心臓 / 心蔵 / 心像 / 新臓
+c: 心臓 / 心蔵 / 心造 / 新臓
 en: At a health checkup, Ao-Oni was told, "Your heartbeat sounds slightly like an old ballad."
 note: 「心臓」は、血液を体中に送り出す器官。「臓」は体の中の器官（内臓）。「蔵」とまちがえない。
 
@@ -352,7 +352,7 @@ kind: kaki
 kanji: 賃
 q: {庭|にわ}の{鳥小屋|とりごや}に{住|す}みついたタヌキが、{毎月|まいつき}どんぐりで[[ヤチン]]をはらいに{来|く}る。
 a: 家賃
-c: 家賃 / 家貸 / 家質 / 屋賃
+c: 家賃 / 家貸 / 家貨 / 家賀
 en: The raccoon dog that moved into the chicken coop in the yard comes every month to pay its rent in acorns.
 note: 「家賃」は、家や部屋を借りるときにはらうお金。「賃」はお金のこと（運賃・賃金）。「貸」とまちがえない。
 
@@ -363,7 +363,7 @@ q: {父|ちち}は{頭痛|ずつう}がすると、なぜか{玄関|げんかん
 a: やまいだれ
 c: やまいだれ / まだれ / がんだれ / しかばね
 en: Whenever Father has a headache, for some reason he talks to the cactus in the entryway.
-note: 「痛」の部首は「疒（やまいだれ）」。病気に関係のある字につく（病・痛）。
+note: 「痛」の部首は「疒（やまいだれ）」。病気に関係のある字につく（病も同じ部首）。
 
 id: g5-b03-041
 kind: doukun
@@ -406,7 +406,7 @@ kind: kaki
 kanji: 糖
 q: {祖母|そぼ}のカレーには、なぜか{毎回|まいかい}[[サトウ]]がスプーン{十杯|じゅっぱい}{入|はい}っている。
 a: 砂糖
-c: 砂糖 / 砂唐 / 砂党 / 紗糖
+c: 砂糖 / 砂唐 / 砂党 / 砂当
 en: For some reason, Grandma's curry always contains ten spoonfuls of sugar.
 note: 「砂糖」は、あまみをつける調味料。「糖」は「米（こめへん）」の字（糖分）。
 

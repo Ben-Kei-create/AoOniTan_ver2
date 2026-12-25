@@ -22,11 +22,11 @@ note: 「勢い」は、物事が進むときの強い力。音読みは「セ�
 id: g6-b04-003
 kind: kaki
 kanji: 資
-q: {祖父|そふ}は{庭|にわ}の{落|お}ち{葉|ば}を「{大切|たいせつ}な[[シゲン]]だ」と{言|い}って、{一枚|いちまい}ずつ{名前|なまえ}をつけている。
-a: 資源
-c: 資源 / 試源 / 資原 / 私源
-en: Grandpa calls the fallen leaves in the garden "a precious resource" and is naming them one by one.
-note: 「資源」は、物を作るもとになる大切なもの。「資」は「もとで」の意味（資料・資金）。
+q: {祖父|そふ}は{庭|にわ}の{落|お}ち{葉|ば}を「{大切|たいせつ}な{研究|けんきゅう}の[[シリョウ]]だ」と{言|い}って、{一枚|いちまい}ずつ{名前|なまえ}をつけている。
+a: 資料
+c: 資料 / 資科 / 次料 / 支料
+en: Grandpa calls the fallen leaves in the garden "precious research material" and is naming them one by one.
+note: 「資料」は、調べたり考えたりするもとになる材料。「資」は「もとで」の意味（資金・資本）。
 
 id: g6-b04-004
 kind: taigi
@@ -35,7 +35,7 @@ given: 利益
 relation: 反対
 q: カエルの{商売|しょうばい}は、{利益|りえき}より[[□失]]のほうが{大|おお}きいのに、{毎日|まいにち}{楽|たの}しそうだ。
 a: 損
-c: 損 / 尊 / 存 / 孫
+c: 損 / 村 / 孫 / 速
 en: The frog's little business loses more than it earns, yet the frog seems delighted every single day.
 note: 「利益（もうけ）」の反対は「損失（うしなうこと）」。
 
@@ -118,7 +118,7 @@ given: 単純
 relation: 反対
 q: {兄|あに}の{考|かんが}えた{鬼|おに}ごっこのルールは、{単純|たんじゅん}どころか[[□雑]]すぎて、{青|あお}オニしか{覚|おぼ}えられなかった。
 a: 複
-c: 複 / 福 / 腹 / 副
+c: 複 / 福 / 服 / 副
 en: Far from simple, my older brother's rules for tag were so complicated that only Ao-Oni could remember them.
 note: 「単純」の反対は「複雑（こみいっていること）」。
 
@@ -163,7 +163,7 @@ kind: kaki
 kanji: 適
 q: {父|ちち}は{段|だん}ボール{箱|ばこ}の{中|なか}を「{世界一|せかいいち}[[カイテキ]]だ」と{言|い}って、{日曜|にちよう}の{午後|ごご}をそこで{過|す}ごす。
 a: 快適
-c: 快適 / 快敵 / 快滴 / 快的
+c: 快適 / 快的 / 快笛 / 会適
 en: Declaring the inside of a cardboard box "the most comfortable place on earth," Dad spends his Sunday afternoons in it.
 note: 「快適」は、気持ちよく過ごせること。「適」は「ちょうどよく合う」の意味（適当・適度）。
 
@@ -208,7 +208,7 @@ kind: kaki
 kanji: 総
 q: {兄|あに}の{夏休|なつやす}みの{自由研究|じゆうけんきゅう}は、{家|いえ}じゅうのくつ{下|した}の[[ソウスウ]]を{数|かぞ}えることだった。
 a: 総数
-c: 総数 / 送数 / 草数 / 窓数
+c: 総数 / 送数 / 草数 / 想数
 en: My older brother's summer research project was counting the total number of socks in the house.
 note: 「総数」は、全部の数。「総」は「全部まとめる」の意味（総合・総理）。
 
@@ -275,7 +275,7 @@ kind: kaki
 kanji: 編
 q: {弟|おとうと}は{金魚|きんぎょ}の{一日|いちにち}を{撮影|さつえい}して、{三時間|さんじかん}の{映画|えいが}に[[ヘンシュウ]]した。
 a: 編集
-c: 編集 / 偏集 / 返集 / 変集
+c: 編集 / 辺集 / 返集 / 変集
 en: My little brother filmed a day in the life of the goldfish and edited it into a three-hour movie.
 note: 「編集」は、集めた材料をまとめて本や映像にすること。「編」は「あむ」とも読む（編み物）。
 
@@ -320,7 +320,7 @@ kind: kaki
 kanji: 輸
 q: {父|ちち}は{外国|がいこく}から[[ユニュウ]]した{電球|でんきゅう}に、{自分|じぶん}の{名字|みょうじ}をつけてよんでいる。
 a: 輸入
-c: 輸入 / 諭入 / 愉入 / 油入
+c: 輸入 / 輪入 / 油入 / 由入
 en: Dad has given the light bulb he imported from abroad his own family name.
 note: 「輸入」は、外国から品物を買い入れること。反対は「輸出」。
 
@@ -381,11 +381,11 @@ note: 「講義」は、学問などの内容を説明して教えること。�
 id: g6-b04-042
 kind: onkuntype
 kanji: 額
-q: {祖母|そぼ}は{金魚|きんぎょ}の{写真|しゃしん}を、{家|いえ}でいちばん{立派|りっぱ}な[[額縁]]に{入|い}れてかざった。
-a: イ
+q: {祖母|そぼ}は[[半額]]のシールがはられたキャベツを、うれしそうに{十個|じっこ}もかかえて{帰|かえ}ってきた。
+a: ア
 c: ア / イ / ウ / エ
-en: Grandma put a photo of the goldfish in the most splendid picture frame in the house.
-note: 「額縁」は「ガク（音）＋ぶち（訓）」で、音と訓。「額」は「ひたい」とも読む。
+en: Grandma came home happily hugging ten cabbages, every one of them bearing a half-price sticker.
+note: 「半額」は「ハン（音）＋ガク（音）」で、音と音。決まったねだんの半分のこと。「額」は「ひたい」とも読む。
 
 id: g6-b04-043
 kind: kaki
@@ -419,6 +419,6 @@ kind: kaki
 kanji: 護
 q: {祖父|そふ}は{道|みち}でカタツムリを[[ホゴ]]するたびに、{住所|じゅうしょ}を{聞|き}こうとする。
 a: 保護
-c: 保護 / 保誤 / 補護 / 保語
+c: 保護 / 保語 / 保講 / 歩護
 en: Each time Grandpa rescues a snail from the road, he tries to ask for its address.
 note: 「保護」は、弱いものを守ること。「護」は「まもる」の意味（看護・護衛）。

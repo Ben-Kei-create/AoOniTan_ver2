@@ -118,7 +118,7 @@ kind: kaki
 kanji: 史
 q: {青|あお}オニの{家|いえ}には、{千年|せんねん}の[[レキシ]]をもつ{古|ふる}いしゃもじがある。
 a: 歴史
-c: 歴史 / 歴使 / 暦史 / 歴士
+c: 歴史 / 歴使 / 列史 / 歴士
 en: Ao-Oni's home holds an old rice paddle with a thousand years of history.
 note: 「歴史」は、昔から今までのうつりかわり。「史」は「使」とまちがえやすい。
 
@@ -219,11 +219,11 @@ note: 「在（ザイ）」も「校（コウ）」も音読みなので、音�
 id: g6-b01-024
 kind: kaki
 kanji: 災
-q: {祖父|そふ}は、{帽子|ぼうし}をカラスに{持|も}っていかれるという[[サイナン]]にあったが、なぜかうれしそうだ。
-a: 災難
-c: 災難 / 才難 / 災何 / 最難
-en: Grandpa suffered the misfortune of having a crow make off with his hat, yet somehow he looks pleased.
-note: 「災難」は、思いがけない不幸なできごと。「災」は「わざわい」とも読む。
+q: {祖父|そふ}は、[[ボウサイ]]の{日|ひ}に、{庭|にわ}のカラスにも{避難|ひなん}のしかたを{教|おし}えている。
+a: 防災
+c: 防災 / 防才 / 方災 / 防菜
+en: On Disaster Prevention Day, Grandpa teaches even the crows in the garden how to evacuate.
+note: 「防災」は、災害をふせぐこと。「災」は「わざわい」とも読む。
 
 id: g6-b01-025
 kind: kaki
@@ -311,7 +311,7 @@ kind: kaki
 kanji: 技
 q: カエルの[[トクギ]]は、{校長先生|こうちょうせんせい}のせきばらいのものまねだ。
 a: 特技
-c: 特技 / 特枝 / 得技 / 特伎
+c: 特技 / 特枝 / 得技 / 特持
 en: The frog's special talent is impersonating the principal's throat-clearing.
 note: 「特技」は、とくにじょうずなわざ。「技」は「わざ」とも読む。「枝」とまちがえやすい。
 
@@ -374,7 +374,7 @@ kind: kaki
 kanji: 枝
 q: {弟|おとうと}は[[エダマメ]]を{一粒|ひとつぶ}ずつ{名前|なまえ}で{呼|よ}んでから{食|た}べる。
 a: 枝豆
-c: 枝豆 / 技豆 / 肢豆 / 支豆
+c: 枝豆 / 技豆 / 板豆 / 支豆
 en: My little brother addresses each edamame bean by name before eating it.
 note: 「枝豆」は、えだについたまま取った若い大豆。「枝」は「技」とまちがえやすい。
 
@@ -428,7 +428,7 @@ kind: kaki
 kanji: 招
 q: {青|あお}オニは{誕生日会|たんじょうびかい}に、{池|いけ}のカエルを{全員|ぜんいん}[[ショウタイ]]した。
 a: 招待
-c: 招待 / 紹待 / 招対 / 昭待
+c: 招待 / 招持 / 招対 / 昭待
 en: Ao-Oni invited every last frog in the pond to the birthday party.
 note: 「招待」は、客としてまねくこと。「招」は「まねく」とも読む。
 

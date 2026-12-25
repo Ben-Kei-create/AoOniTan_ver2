@@ -196,13 +196,13 @@ en: With his new smartphone, Grandpa photographs almost nothing but the inside o
 note: 「撮影」は、写真や映像をとること。「撮」は「とる」とも読む。「撤」はとりさる（撤去）。
 
 id: g3-b02-022
-kind: jukugo
+kind: yomi
 kanji: 擦
-q: リモコンの{置|お}き{場所|ばしょ}をめぐって、{父|ちち}と{母|はは}の{間|あいだ}に[[摩擦]]が{生|しょう}じている。
-a: ア
-c: ア / イ / ウ / エ / オ
-en: Friction has arisen between Mom and Dad over where the remote control belongs.
-note: 「摩（こする）」も「擦（する）」も、似た意味の字を重ねた熟語。
+q: カエルは{逆上|さかあ}がりの{練習|れんしゅう}で、{生|う}まれて{初|はじ}めての[[擦り傷]]を{作|つく}った。
+a: すりきず
+c: すりきず / ふりきず / さつきず / すりしょう
+en: Practicing pull-overs on the bar, the frog got the very first scrape of its life.
+note: 「擦り傷」は、こすれてできた傷。「擦」は「する・すれる」と読み、音読みは「サツ」。
 
 id: g3-b02-023
 kind: yomi
@@ -268,13 +268,13 @@ en: The hanging scroll in Grandpa's room bears a single word in elegant brushwor
 note: 「掛け軸」は、書や絵を表装して床の間などにかけるもの。「軸」は音読み「ジク」（地軸・車軸）。
 
 id: g3-b02-030
-kind: yoji
+kind: yomi
 kanji: 疾
-q: {弟|おとうと}は{宿題|しゅくだい}となると{牛歩|ぎゅうほ}だが、おやつの{時間|じかん}だけは[[シップウ迅雷]]の{速|はや}さで{台所|だいどころ}へ{向|む}かう。
-a: 疾風
-c: 疾風 / 失風 / 湿風 / 質風
-en: My little brother moves at a snail's pace for homework, but at snack time he reaches the kitchen like a bolt of lightning.
-note: 「疾風迅雷」は、はやい風とはげしい雷のように行動がすばやいこと。「疾」は速い意味（疾走）。
+q: {弟|おとうと}は{宿題|しゅくだい}となると{牛歩|ぎゅうほ}だが、おやつの{時間|じかん}だけは[[疾風]]のように{台所|だいどころ}へ{向|む}かう。
+a: しっぷう
+c: しっぷう / しつふう / しっぽう / しゅうふう
+en: My little brother moves at a snail's pace for homework, but at snack time he heads to the kitchen like a gale.
+note: 「疾風」は、はやく激しい風。「疾」は速い意味（疾走）。
 
 id: g3-b02-031
 kind: taigi
